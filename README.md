@@ -4,16 +4,35 @@ Coleção de skills em português para agentes de IA. Os fluxos cobrem engenhari
 
 Cada skill fica em `skills/<nome>/SKILL.md` e define quando usar o fluxo, como executá-lo e o que verificar antes de entregar. Você pode usar uma skill isoladamente ou encadear várias no mesmo projeto.
 
+## Instalação em um comando
+
+Com Node.js, npm e Git disponíveis, execute no terminal:
+
+```bash
+npx --yes skills add dclaumanndeveloper/mega-skills --all -g
+```
+
+O comando instala todas as skills nos agentes suportados pelo instalador, sem pedir seleção. A opção `-g` deixa as skills disponíveis entre projetos. Para uma instalação limitada a um projeto, execute na raiz dele e remova `-g`.
+
+O repositório é privado. Configure no terminal o acesso de uma conta autorizada, pelo Git, GitHub CLI ou SSH. Se o seu acesso usa SSH, você pode passar `git@github.com:dclaumanndeveloper/mega-skills.git` como origem.
+
+Para instalar todas as skills só no Codex, Claude Code e Cursor:
+
+```bash
+npx --yes skills add dclaumanndeveloper/mega-skills --skill "*" --agent codex claude-code cursor -g -y
+```
+
+Para consultar o catálogo pelo instalador antes de instalar:
+
+```bash
+npx --yes skills add dclaumanndeveloper/mega-skills --list
+```
+
+[Agentes suportados e opções do instalador](https://github.com/vercel-labs/skills/blob/main/docs/commands.md)
+
 ## Como usar
 
-1. Escolha uma skill no catálogo. Se for trabalhar localmente, clone o repositório com uma conta que tenha acesso.
-
-   ```bash
-   git clone https://github.com/dclaumanndeveloper/mega-skills.git
-   ```
-
-2. Em um agente que carrega skills, coloque a pasta escolhida no diretório de skills suportado pelo ambiente. Para usar instruções diretamente, peça ao agente para ler o `SKILL.md` pelo caminho e aplicá-lo ao projeto.
-3. Informe o repositório ou os arquivos de entrada, o objetivo e o ambiente de destino. Quando usar skills encadeadas que se referenciam, preserve a estrutura de pastas relativa do catálogo.
+Peça ao agente para aplicar uma skill pelo nome e informe o projeto, os arquivos de entrada, o objetivo e o ambiente de destino. Você também pode pedir que leia um `SKILL.md` diretamente. Para usar fluxos encadeados, instale as skills relacionadas junto com a escolhida.
 
 Exemplo de pedido
 
