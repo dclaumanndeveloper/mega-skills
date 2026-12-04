@@ -47,6 +47,7 @@ A execução depende das ferramentas, acessos e integrações disponíveis no am
 | Skill | Quando usar |
 | --- | --- |
 | [`cybersecurity-review`](skills/cybersecurity-review/SKILL.md) | Revisa código, dependências e alertas de CVE e entrega um relatório priorizado. |
+| [`defensive-red-team`](skills/defensive-red-team/SKILL.md) | Revisa controles de aplicações e APIs e simula a resposta a incidentes de infraestrutura. |
 | [`cybersecurity-remediation`](skills/cybersecurity-remediation/SKILL.md) | Verifica os achados do relatório, aplica correções e registra a validação. |
 | [`secrets-and-credential-management`](skills/secrets-and-credential-management/SKILL.md) | Audita segredos e permissões, configura armazenamento e conduz rotações autorizadas. |
 | [`post-quantum-api-security`](skills/post-quantum-api-security/SKILL.md) | Cria ou reforça APIs e avalia criptografia pós-quântica por componente. |
