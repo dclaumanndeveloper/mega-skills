@@ -10,6 +10,7 @@ Transforme o tema fornecido pelo usuário em um vídeo narrado com animação de
 ## 1. Definir história, estilo e voz
 
 - Identifique tema, público, idioma, duração, proporção e destino. Se faltarem detalhes que não alterem o objetivo, use padrões reversíveis e registre as escolhas. Use os arquivos e referências autorizados pelo usuário.
+- Quando o usuário indicar um vídeo como referência de qualidade, examine o movimento, a atuação, os materiais, a iluminação, os enquadramentos e o ritmo dos cortes. Converta esses aspectos em critérios de aceitação para uma produção original. Se o vídeo estiver inacessível, registre essa limitação e use somente os critérios já confirmados.
 - Escreva o roteiro com abertura, desenvolvimento e desfecho. Em conteúdo factual, verifique afirmações relevantes e guarde as referências. Divida a narração em trechos que possam ser ajustados separadamente.
 - Use [authorized-voice-cloning](../authorized-voice-cloning/SKILL.md) para cadastrar uma voz ou selecionar um clone existente. Confirme o escopo autorizado para idioma, finalidade e canal. Preserve as amostras e identifique a narração como sintética na entrega. Se faltar autorização, solicite-a ou ofereça uma voz sintética licenciada como alternativa com aprovação do usuário.
 
@@ -17,7 +18,7 @@ Transforme o tema fornecido pelo usuário em um vídeo narrado com animação de
 
 - Gere um teste curto da voz autorizada para conferir pronúncia e ritmo. Finalize e cronometre os trechos de narração antes de produzir os planos finais. Use um animatic para validar o tempo e deixar margem para pausas, mudanças de cena e leitura de textos. Quando a voz final estiver pendente, use uma faixa provisória identificada.
 - Crie referências consistentes para personagens, figurino, objetos e cenários. Fixe paleta, materiais, escala e iluminação. Em cada plano, registre trecho narrado, duração, enquadramento, ação, referência visual e estado de continuidade na entrada e na saída.
-- Escolha ferramentas disponíveis que atendam à proporção, resolução e duração. Use as mesmas referências autorizadas em cada geração. Valide um plano representativo antes de produzir o restante. Se houver texto na cena, adicione-o na edição quando isso preservar legibilidade e grafia.
+- Escolha ferramentas disponíveis que atendam à proporção, resolução e duração. Use as mesmas referências autorizadas em cada geração. Renderize e revise um plano representativo na qualidade pretendida antes de produzir o restante. Confira atuação legível, contato dos personagens com os objetos, qualidade de texturas e luz e continuidade do movimento. Se o teste ficar abaixo da referência, ajuste o método ou mantenha a cena como teste de movimento até atingir os critérios. Se houver texto na cena, adicione-o na edição quando isso preservar legibilidade e grafia.
 
 ## 3. Animar e finalizar
 
@@ -29,7 +30,7 @@ Transforme o tema fornecido pelo usuário em um vídeo narrado com animação de
 
 ## 4. Verificar e entregar
 
-Reproduza cada plano narrativo com ação e inspecione quadros no começo, meio e fim. Confirme que a ação muda ao longo do tempo em relação ao cenário, como um braço que se articula ou uma fruta que percorre a esteira. Quando houver movimento de câmera, compense mentalmente ou tecnicamente o deslocamento global ao comparar. Um plano que depende de movimento e só muda por transformação global de uma imagem fica pendente. Reproduza o vídeo final para verificar história, continuidade visual, sincronismo, voz, inteligibilidade, legendas e enquadramento. Confira formato, duração e proporção. Entregue o vídeo e os arquivos solicitados, como roteiro, legendas ou narração separada. Informe as verificações feitas e os artefatos pendentes se a geração ou renderização estiver bloqueada.
+Reproduza cada plano narrativo com ação e inspecione quadros no começo, meio e fim. Confirme que a ação muda ao longo do tempo em relação ao cenário, como um braço que se articula ou uma fruta que percorre a esteira. Quando houver movimento de câmera, compense mentalmente ou tecnicamente o deslocamento global ao comparar. Um plano que depende de movimento e só muda por transformação global de uma imagem fica pendente. Quando houver referência, compare os planos escolhidos com os critérios visuais e de movimento extraídos dela e registre qualquer diferença material. Reproduza o vídeo final para verificar história, continuidade visual, sincronismo, voz, inteligibilidade, legendas e enquadramento. Confira formato, duração e proporção. Entregue o vídeo e os arquivos solicitados, como roteiro, legendas ou narração separada. Informe as verificações feitas e os artefatos pendentes se a geração ou renderização estiver bloqueada.
 
 ### Exemplo
 
