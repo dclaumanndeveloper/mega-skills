@@ -1,1 +1,91 @@
 # mega-skills
+
+Coleção de skills em português para agentes de IA. Os fluxos cobrem engenharia de software, segurança, bancos de dados, infraestrutura, operação, machine learning e produção de conteúdo.
+
+Cada skill fica em `skills/<nome>/SKILL.md` e define quando usar o fluxo, como executá-lo e o que verificar antes de entregar. Você pode usar uma skill isoladamente ou encadear várias no mesmo projeto.
+
+## Como usar
+
+1. Escolha uma skill no catálogo. Se for trabalhar localmente, clone o repositório com uma conta que tenha acesso.
+
+   ```bash
+   git clone https://github.com/dclaumanndeveloper/mega-skills.git
+   ```
+
+2. Em um agente que carrega skills, coloque a pasta escolhida no diretório de skills suportado pelo ambiente. Para usar instruções diretamente, peça ao agente para ler o `SKILL.md` pelo caminho e aplicá-lo ao projeto.
+3. Informe o repositório ou os arquivos de entrada, o objetivo e o ambiente de destino. Quando usar skills encadeadas que se referenciam, preserve a estrutura de pastas relativa do catálogo.
+
+Exemplo de pedido
+
+> Use `skills/orm-schema-validation/SKILL.md` para comparar os modelos e as migrations deste projeto. Se houver acesso autorizado, compare também com o banco de homologação e gere o relatório de divergências.
+
+A execução depende das ferramentas, acessos e integrações disponíveis no ambiente. Deploys, publicações, envio de alertas e ações em produção seguem a autorização informada na tarefa.
+
+## Catálogo
+
+### Segurança e arquitetura
+
+| Skill | Quando usar |
+| --- | --- |
+| [`cybersecurity-review`](skills/cybersecurity-review/SKILL.md) | Revisa código, dependências e alertas de CVE e entrega um relatório priorizado. |
+| [`cybersecurity-remediation`](skills/cybersecurity-remediation/SKILL.md) | Verifica os achados do relatório, aplica correções e registra a validação. |
+| [`post-quantum-api-security`](skills/post-quantum-api-security/SKILL.md) | Cria ou reforça APIs e avalia criptografia pós-quântica por componente. |
+| [`post-quantum-microservices`](skills/post-quantum-microservices/SKILL.md) | Cria ou extrai microserviços e verifica a proteção do tráfego entre eles. |
+| [`secure-redundant-apis`](skills/secure-redundant-apis/SKILL.md) | Implementa segurança e redundância na API, no banco e nas filas. |
+| [`rabbitmq-implementation`](skills/rabbitmq-implementation/SKILL.md) | Implementa ou otimiza produtores, consumidores, filas, confirmações e retries. |
+
+### Dados
+
+| Skill | Quando usar |
+| --- | --- |
+| [`database-modeling`](skills/database-modeling/SKILL.md) | Modela bancos relacionais ou documenta esquemas existentes com Mermaid, dicionário e SQL quando aplicável. |
+| [`orm-schema-validation`](skills/orm-schema-validation/SKILL.md) | Detecta ORMs, compara modelos, migrations e catálogo e gera um relatório. |
+| [`orm-schema-remediation`](skills/orm-schema-remediation/SKILL.md) | Implementa correções a partir do relatório de validação do ORM. |
+| [`backup-and-recovery`](skills/backup-and-recovery/SKILL.md) | Configura backups, testa restauração e conduz recuperações autorizadas. |
+
+### Desenvolvimento e entrega
+
+| Skill | Quando usar |
+| --- | --- |
+| [`frontend-design`](skills/frontend-design/SKILL.md) | Cria e refina interfaces com identidade visual, acessibilidade e responsividade. |
+| [`automated-regression-testing`](skills/automated-regression-testing/SKILL.md) | Cria ou amplia testes e configura checks obrigatórios de merge. |
+| [`release-readiness-review`](skills/release-readiness-review/SKILL.md) | Emite um parecer de release e integra o bloqueio de deploy ao CI. |
+| [`hostinger-auto-deploy`](skills/hostinger-auto-deploy/SKILL.md) | Configura deploy automático independente para hPanel ou VPS. |
+| [`vercel-auto-deploy`](skills/vercel-auto-deploy/SKILL.md) | Configura previews e deploy de produção pela integração Git ou pelo CI. |
+
+### Operação e desempenho
+
+| Skill | Quando usar |
+| --- | --- |
+| [`microservices-observability`](skills/microservices-observability/SKILL.md) | Instrumenta métricas, logs e traces e configura painéis e alertas. |
+| [`incident-monitoring-setup`](skills/incident-monitoring-setup/SKILL.md) | Versiona regras de alerta e testa disparo, entrega e resolução. |
+| [`incident-response`](skills/incident-response/SKILL.md) | Investiga incidentes, executa mitigações autorizadas e verifica a recuperação. |
+| [`browser-monitoring`](skills/browser-monitoring/SKILL.md) | Monitora jornadas de sites e diagnostica consumo de recursos do navegador local. |
+| [`docker-compose-performance`](skills/docker-compose-performance/SKILL.md) | Mede, melhora e monitora o desempenho de Docker e Docker Compose. |
+| [`windows-wsl-setup`](skills/windows-wsl-setup/SKILL.md) | Instala e diagnostica WSL e configura Git, Docker e VS Code. |
+| [`windows-resource-management`](skills/windows-resource-management/SKILL.md) | Mede gargalos no Windows e aplica ajustes reversíveis. |
+| [`cross-platform-performance`](skills/cross-platform-performance/SKILL.md) | Diagnostica desempenho em diferentes sistemas e avalia upgrades de hardware. |
+
+### IA e conteúdo
+
+| Skill | Quando usar |
+| --- | --- |
+| [`multi-agent-engine`](skills/multi-agent-engine/SKILL.md) | Implementa coordenação de tarefas e colaboração entre agentes com decisões humanas. |
+| [`machine-learning-development`](skills/machine-learning-development/SKILL.md) | Treina, avalia, implanta e monitora modelos de machine learning. |
+| [`ai-system-improvement`](skills/ai-system-improvement/SKILL.md) | Diagnostica e melhora sistemas com LLMs, RAG, agentes ou ML tradicional. |
+| [`authorized-voice-cloning`](skills/authorized-voice-cloning/SKILL.md) | Cria clones de voz autorizados e gera áudio com clones existentes. |
+| [`professional-video-editing`](skills/professional-video-editing/SKILL.md) | Monta ou refina vídeos, trata áudio e cor e exporta versões para redes sociais. |
+| [`narrated-animated-video`](skills/narrated-animated-video/SKILL.md) | Produz vídeos animados originais com movimento em cena e narração autorizada. |
+| [`social-content-publishing`](skills/social-content-publishing/SKILL.md) | Publica ou agenda conteúdo pronto em redes sociais quando houver integração autorizada. |
+
+## Fluxos combinados
+
+- **Segurança** — execute `cybersecurity-review`, use o relatório em `cybersecurity-remediation` e verifique as correções com `automated-regression-testing`.
+- **Banco de dados** — modele ou documente com `database-modeling`, valide o ORM com `orm-schema-validation` e implemente as correções com `orm-schema-remediation`.
+- **Entrega** — execute `automated-regression-testing` e `release-readiness-review`. Depois, use `hostinger-auto-deploy` ou `vercel-auto-deploy` conforme o destino.
+- **Operação** — instrumente com `microservices-observability`, configure alertas com `incident-monitoring-setup` e use `incident-response` quando houver falha. Acione `backup-and-recovery` quando a recuperação envolver dados.
+- **Conteúdo** — produza o vídeo com `narrated-animated-video` ou `professional-video-editing` e use `social-content-publishing` para os canais autorizados.
+
+## Adicionar uma skill
+
+Crie `skills/<nome-em-kebab-case>/SKILL.md` com os campos `name` e `description` no cabeçalho YAML. Descreva entradas, fluxo, verificações, entrega e limites. Use links relativos para skills relacionadas e atualize o catálogo.
