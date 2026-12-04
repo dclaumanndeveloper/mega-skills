@@ -98,6 +98,7 @@ A execução depende das ferramentas, acessos e integrações disponíveis no am
 | [`professional-video-editing`](skills/professional-video-editing/SKILL.md) | Monta ou refina vídeos, trata áudio e cor e exporta versões para redes sociais. |
 | [`narrated-animated-video`](skills/narrated-animated-video/SKILL.md) | Produz vídeos animados originais com movimento em cena e narração autorizada. |
 | [`social-content-publishing`](skills/social-content-publishing/SKILL.md) | Publica ou agenda conteúdo pronto em redes sociais quando houver integração autorizada. |
+| [`social-content-performance`](skills/social-content-performance/SKILL.md) | Analisa retenção, alcance e engajamento e gera relatórios sob demanda ou periódicos. |
 
 ## Fluxos combinados
 
