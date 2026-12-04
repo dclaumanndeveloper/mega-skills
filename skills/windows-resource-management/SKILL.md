@@ -1,0 +1,37 @@
+---
+name: windows-resource-management
+description: Use when diagnosing Windows resource usage, reporting CPU, memory, disk, or network bottlenecks, or applying measured performance adjustments to Windows and WSL.
+---
+
+# Controle de recursos do Windows
+
+Meça o consumo, identifique o gargalo e aplique mudanças reversíveis que atendam à carga de trabalho. Entregue um relatório com o antes, o depois e o impacto observado.
+
+## 1. Medir e diagnosticar
+
+- Confirme o sintoma, a carga que o produz, a versão do Windows, o hardware e se o computador é gerenciado. Use o Gerenciador de Tarefas para triagem. Use Monitor de Recursos ou Monitor de Desempenho para correlacionar processos com recursos ao longo do tempo. Se usar PowerShell, descubra os nomes dos contadores disponíveis na instalação, que podem variar com o idioma.
+- Registre duração, intervalo de amostragem, carga, eventos de segundo plano e horário. Compare períodos de repouso e de uso representativo. Repita cargas instáveis quando possível.
+
+| Recurso | Evidência a coletar |
+| --- | --- |
+| CPU | Uso total e por processo, duração dos picos e tempo da tarefa |
+| Memória | Memória disponível, comprometida, consumo por processo e atividade de paginação |
+| Disco | Espaço livre, latência, atividade, fila e processos com I/O. Correlacione com paginação, sincronização e workloads em segundo plano. |
+| Rede | Taxa de transferência por processo ou interface, latência e erros quando disponíveis |
+| Inicialização | Aplicativos habilitados, impacto observado e dependências de serviços ou tarefas agendadas |
+
+- Para `vmmemWSL`, use `wsl --list --verbose` para identificar distribuições em execução. Identifique processos e contêineres na distro e compare memória disponível, cache, swap e atividade de disco com as medições do Windows. Exemplos de ferramentas Linux incluem `free -h`, `vmstat` e `ps`. Registre quais fontes sustentam a atribuição do gargalo.
+
+## 2. Aplicar ajustes
+
+- Priorize o processo ou configuração ligado à evidência. Ajuste a carga, concorrência ou agenda pelo aplicativo quando possível. Para inicialização, confirme a função e o impacto antes de desabilitar itens opcionais. Preserve serviços essenciais, controles de segurança e políticas administradas.
+- Para WSL 2, avalie limites de memória ou processadores em `%UserProfile%\.wslconfig` conforme a capacidade do host e o mínimo da carga Linux. Preserve as demais opções, registre o valor anterior e considere que o arquivo afeta as distribuições WSL 2 do usuário. Monitore swap, latência e falhas por falta de memória. Consulte [windows-wsl-setup](../windows-wsl-setup/SKILL.md) para diagnóstico da instalação.
+- Aplique alterações autorizadas uma de cada vez ou em grupos que precisem mudar juntos. Registre valores anteriores e como revertê-los. Antes de parar serviços, encerrar o WSL ou reiniciar, preserve o trabalho e confirme que a interrupção foi autorizada. Em máquina gerenciada, encaminhe mudanças que dependam de política ou elevação ao administrador se essa autorização estiver indisponível.
+
+## 3. Verificar e relatar
+
+Repita a carga com condições comparáveis. Confira a métrica alvo, o tempo percebido pelo usuário e efeitos em outros recursos. Reverta o ajuste se a carga piorar e a reversão for segura. Informe a causa confirmada ou hipótese em aberto, as evidências, os valores antes e depois, as alterações aplicadas, seu procedimento de reversão e qualquer verificação pendente.
+
+### Exemplo
+
+Se o disco e `vmmemWSL` apresentarem picos ao mesmo tempo, verifique se o disco acompanha paginação do host, swap na distro ou I/O do processo Linux. Se a causa confirmada for concorrência excessiva no build, ajuste primeiro a concorrência do build. Meça novamente o tempo total, a latência de disco e a pressão de memória antes de considerar um limite global do WSL.
