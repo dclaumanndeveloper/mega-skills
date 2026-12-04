@@ -5,7 +5,7 @@ description: Use when turning a user-provided theme into an original animated ca
 
 # Vídeo animado ultrarrealista com narração
 
-Transforme o tema fornecido pelo usuário em um vídeo narrado. Use personagens originais de desenho animado com expressões e silhuetas estilizadas, materiais realistas, iluminação coerente e movimento com peso e contato convincentes.
+Transforme o tema fornecido pelo usuário em um vídeo narrado com animação de cena. O resultado final deve mostrar movimento perceptível de personagens, objetos ou elementos do ambiente dentro de cada plano narrativo que exige ação. Use personagens originais de desenho animado com expressões e silhuetas estilizadas, materiais realistas, iluminação coerente e movimento com peso e contato convincentes.
 
 ## 1. Definir história, estilo e voz
 
@@ -21,13 +21,15 @@ Transforme o tema fornecido pelo usuário em um vídeo narrado. Use personagens 
 
 ## 3. Animar e finalizar
 
-- Gere ou anime plano a plano. Confira rosto, figurino, proporções, cenário, direção do movimento, continuidade de objetos e artefatos temporais. Refazer um plano deve preservar a duração e os pontos de encaixe, ou atualizar a timeline correspondente.
+- Produza movimento plano a plano com geração de vídeo, animação 2D ou 3D, rig em camadas ou sequência de quadros desenhada. Inclua ações coerentes com o roteiro, como gestos, expressões, deslocamentos ou interação com objetos. Use zoom e panorâmica como movimentos de câmera adicionais.
+- Ilustrações fixas com zoom, panorâmica, parallax de câmera, cortes, efeitos de transição ou legendas animadas formam um animatic. Se não houver ferramenta capaz de gerar o movimento de cena necessário, informe a etapa bloqueada e identifique o material parcial como animatic ou storyboard.
+- Confira rosto, figurino, proporções, cenário, direção do movimento, continuidade de objetos e artefatos temporais. Refazer um plano deve preservar a duração e os pontos de encaixe, ou atualizar a timeline correspondente.
 - Monte a sequência com [professional-video-editing](../professional-video-editing/SKILL.md). Combine narração, ambientes e efeitos licenciados, e mantenha a fala inteligível. Adicione legendas revisadas e sincronizadas quando solicitadas.
 - Se uma revisão alongar a narração, cronometre novamente e redistribua os planos, use imagens de apoio ou regenere trechos. Encurte o roteiro quando isso preservar o sentido. Gere novamente apenas as frases afetadas, mantendo a configuração da voz. Preserve a naturalidade em vez de acelerar artificialmente a fala para encaixá-la.
 
 ## 4. Verificar e entregar
 
-Reproduza o vídeo final para verificar história, continuidade visual, sincronismo, voz, inteligibilidade, legendas e enquadramento. Confira formato, duração e proporção. Entregue o vídeo e os arquivos solicitados, como roteiro, legendas ou narração separada. Informe as verificações feitas e os artefatos pendentes se a geração ou renderização estiver bloqueada.
+Reproduza cada plano narrativo com ação e inspecione quadros no começo, meio e fim. Confirme que a ação muda ao longo do tempo em relação ao cenário, como um braço que se articula ou uma fruta que percorre a esteira. Quando houver movimento de câmera, compense mentalmente ou tecnicamente o deslocamento global ao comparar. Um plano que depende de movimento e só muda por transformação global de uma imagem fica pendente. Reproduza o vídeo final para verificar história, continuidade visual, sincronismo, voz, inteligibilidade, legendas e enquadramento. Confira formato, duração e proporção. Entregue o vídeo e os arquivos solicitados, como roteiro, legendas ou narração separada. Informe as verificações feitas e os artefatos pendentes se a geração ou renderização estiver bloqueada.
 
 ### Exemplo
 
