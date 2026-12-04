@@ -72,6 +72,7 @@ A execução depende das ferramentas, acessos e integrações disponíveis no am
 | [`release-readiness-review`](skills/release-readiness-review/SKILL.md) | Emite um parecer de release e integra o bloqueio de deploy ao CI. |
 | [`hostinger-auto-deploy`](skills/hostinger-auto-deploy/SKILL.md) | Configura deploy automático independente para hPanel ou VPS. |
 | [`vercel-auto-deploy`](skills/vercel-auto-deploy/SKILL.md) | Configura previews e deploy de produção pela integração Git ou pelo CI. |
+| [`infrastructure-as-code`](skills/infrastructure-as-code/SKILL.md) | Provisiona ou importa infraestrutura com Terraform ou OpenTofu e revisa o plano antes de aplicar. |
 
 ### Operação e desempenho
 
