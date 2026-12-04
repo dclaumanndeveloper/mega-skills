@@ -1,0 +1,32 @@
+---
+name: incident-response
+description: Use when triaging service alerts, investigating operational or security incidents, recommending or executing authorized mitigations, and verifying recovery.
+---
+
+# Resposta a incidentes
+
+Investigue o alerta, reduza o impacto dentro do escopo autorizado e confirme a recuperação com sinais observáveis. Mantenha uma linha do tempo com horário e fuso.
+
+## 1. Triar e delimitar o impacto
+
+- Registre origem, horário, ambiente, serviço, versão, dependências e sintomas. Confirme se a falha afeta usuários, processos internos ou a própria coleta. Estime abrangência, duração e gravidade pela política do projeto. Identifique o responsável e o canal de coordenação.
+- Consulte métricas, logs e traces conforme [microservices-observability](../microservices-observability/SKILL.md). Correlacione o primeiro sinal com releases, configurações, filas, bancos e dependências externas. Registre evidências e hipóteses com seu grau de confiança. Proteja dados sensíveis e preserve evidências, especialmente em incidentes de segurança.
+
+## 2. Recomendar e executar mitigação
+
+- Escolha a menor ação reversível que reduza o impacto. Informe alvo, efeito esperado, riscos para dados, critérios de sucesso e condições de retorno. Verifique a autorização existente e registre quem autorizou ações que mudem produção. Quando faltar autorização, prossiga com a investigação e deixe a ação indicada como pendente.
+- Antes de reverter um deploy, confirme o artefato anterior e a compatibilidade com o banco e os eventos atuais. Use a skill de deploy da plataforma, [Hostinger](../hostinger-auto-deploy/SKILL.md) ou [Vercel](../vercel-auto-deploy/SKILL.md).
+- Se for necessário recuperar dados, use [backup-and-recovery](../backup-and-recovery/SKILL.md) para confirmar ambiente, ponto de recuperação, impacto em escritas e validações antes da troca. Se houver vulnerabilidade confirmada no código, use [cybersecurity-remediation](../cybersecurity-remediation/SKILL.md) para preparar e verificar a correção defensiva.
+- Execute ações autorizadas em etapas. Registre horário, alvo, resultado e próxima verificação. Se uma operação retornar resultado indeterminado, consulte o estado antes de repetir. Envie comunicações externas somente com autorização explícita.
+
+## 3. Confirmar recuperação
+
+Compare erros, latência e sucesso do fluxo principal com as condições anteriores ao incidente. Confira dependências, filas, integridade de dados e se o alerta resolveu. Observe uma janela compatível com o tráfego e a natureza da falha. Se a mitigação for parcial ou faltar evidência, registre o impacto residual e mantenha o estado em monitoramento.
+
+## 4. Entregar relatório
+
+Inclua resumo, impacto, linha do tempo, evidências, hipóteses, ações recomendadas e executadas, verificação e estado final. Registre a causa confirmada quando houver evidência e deixe as perguntas em aberto explícitas. Vincule ações de acompanhamento aos responsáveis quando conhecidos.
+
+### Exemplo
+
+Se erros aumentarem após um deploy, compare as versões e valide se uma migration tornou a anterior incompatível. Se a reversão for compatível e autorizada, execute-a e confirme o fluxo principal, a taxa de erros e o processamento da fila. Se a causa ainda estiver em investigação, registre a recuperação do serviço e a hipótese separadamente.
