@@ -54,6 +54,7 @@ A execução depende das ferramentas, acessos e integrações disponíveis no am
 | [`post-quantum-microservices`](skills/post-quantum-microservices/SKILL.md) | Cria ou extrai microserviços e verifica a proteção do tráfego entre eles. |
 | [`secure-redundant-apis`](skills/secure-redundant-apis/SKILL.md) | Implementa segurança e redundância na API, no banco e nas filas. |
 | [`rabbitmq-implementation`](skills/rabbitmq-implementation/SKILL.md) | Implementa ou otimiza produtores, consumidores, filas, confirmações e retries. |
+| [`event-replay-and-dlq-recovery`](skills/event-replay-and-dlq-recovery/SKILL.md) | Diagnostica filas de falhas e planeja e executa reprocessamentos autorizados. |
 
 ### Dados
 
