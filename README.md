@@ -96,6 +96,7 @@ A execução depende das ferramentas, acessos e integrações disponíveis no am
 | [`autoscaling-and-capacity-management`](skills/autoscaling-and-capacity-management/SKILL.md) | Dimensiona serviços e implementa e testa políticas de escalonamento automático. |
 | [`rate-limiting-and-backpressure`](skills/rate-limiting-and-backpressure/SKILL.md) | Implementa limites de tráfego e proteção contra sobrecarga em APIs, filas e workers. |
 | [`idempotency-and-reconciliation`](skills/idempotency-and-reconciliation/SKILL.md) | Evita efeitos duplicados e reconcilia operações com resultado incerto em APIs, webhooks e filas. |
+| [`distributed-transactions-and-sagas`](skills/distributed-transactions-and-sagas/SKILL.md) | Desenha, revisa, implementa e testa sagas e compensações entre serviços. |
 
 ### Operação e desempenho
 
