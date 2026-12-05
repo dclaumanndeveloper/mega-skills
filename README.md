@@ -83,6 +83,7 @@ A execução depende das ferramentas, acessos e integrações disponíveis no am
 | [`hostinger-auto-deploy`](skills/hostinger-auto-deploy/SKILL.md) | Configura deploy automático independente para hPanel ou VPS. |
 | [`vercel-auto-deploy`](skills/vercel-auto-deploy/SKILL.md) | Configura previews e deploy de produção pela integração Git ou pelo CI. |
 | [`preview-environments`](skills/preview-environments/SKILL.md) | Cria ambientes temporários por PR com Docker Compose no CI e previews remotos. |
+| [`progressive-delivery`](skills/progressive-delivery/SKILL.md) | Planeja e executa implantações canário ou blue-green com critérios de avanço e reversão. |
 | [`infrastructure-as-code`](skills/infrastructure-as-code/SKILL.md) | Provisiona ou importa infraestrutura com Terraform ou OpenTofu e revisa o plano antes de aplicar. |
 
 ### Operação e desempenho
