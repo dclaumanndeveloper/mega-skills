@@ -98,6 +98,7 @@ A execução depende das ferramentas, acessos e integrações disponíveis no am
 | Skill | Quando usar |
 | --- | --- |
 | [`microservices-observability`](skills/microservices-observability/SKILL.md) | Instrumenta métricas, logs e traces e configura painéis e alertas. |
+| [`slo-and-error-budget`](skills/slo-and-error-budget/SKILL.md) | Define metas de confiabilidade, mede o orçamento de falhas e integra alertas e revisão de release. |
 | [`incident-monitoring-setup`](skills/incident-monitoring-setup/SKILL.md) | Versiona regras de alerta e testa disparo, entrega e resolução. |
 | [`incident-response`](skills/incident-response/SKILL.md) | Investiga incidentes, executa mitigações autorizadas e verifica a recuperação. |
 | [`browser-monitoring`](skills/browser-monitoring/SKILL.md) | Monitora jornadas de sites e diagnostica consumo de recursos do navegador local. |
