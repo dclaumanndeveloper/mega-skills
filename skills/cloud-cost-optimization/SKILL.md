@@ -1,0 +1,31 @@
+---
+name: cloud-cost-optimization
+description: Use when auditing infrastructure spending, estimating savings, or implementing and validating authorized cloud cost optimizations.
+---
+
+# Otimização de custos de infraestrutura
+
+Identifique a origem do gasto, proponha ajustes mensuráveis e preserve as metas de desempenho e confiabilidade do serviço.
+
+## 1. Auditar e estabelecer a referência
+
+- Confirme contas, projetos, ambientes, período, moeda e acesso autorizado. Use faturas, exportações de billing e métricas de uso em leitura. Reutilize tags e centros de custo. Marque gastos compartilhados e alocações estimadas.
+- Registre se a base inclui impostos, descontos, créditos, preços negociados e compromissos amortizados. Trate períodos incompletos e dados ainda não faturados como provisórios. Compare períodos equivalentes.
+- Quebre a variação por serviço, unidade de cobrança, volume e preço efetivo. Quando houver dados, calcule custo por unidade relevante, como pedido concluído ou requisição bem-sucedida, e identifique a cobertura. Avalie compute, banco, armazenamento, transferência de dados, logs e recursos temporários conforme a evidência.
+- Consulte a tabela e o contrato vigentes para estimar economia. Inclua custos de transição, cobranças mínimas, compromissos, tráfego e efeitos de sazonalidade. Registre pressupostos e apresente faixas quando a estimativa depender de uso futuro.
+
+## 2. Priorizar e aplicar ajustes autorizados
+
+- Registre para cada proposta proprietário, base de comparação, economia estimada, esforço, risco, dependências, condições de aceitação e reversão. Considere a capacidade medida em [load-and-capacity-testing](../load-and-capacity-testing/SKILL.md) e as metas de [slo-and-error-budget](../slo-and-error-budget/SKILL.md).
+- Considere redimensionamento, autoscaling, janelas de execução, retenção de logs e remoção de recursos confirmados como ociosos. Use [unused-code-and-data-cleanup](../unused-code-and-data-cleanup/SKILL.md) e [data-retention-lifecycle](../data-retention-lifecycle/SKILL.md) quando a proposta afetar dados. Preserve capacidade de recuperação e requisitos de retenção.
+- Aplique mudanças no ambiente autorizado e pelo fluxo normal do projeto. Revise o plano de [infraestrutura como código](../infrastructure-as-code/SKILL.md) quando aplicável. Faça ajustes em etapas e verifique a saúde após cada etapa. Confirme explicitamente exclusões irreversíveis e compromissos financeiros antes de executar.
+
+## 3. Validar e entregar
+
+- Compare desempenho, erros, capacidade e confiabilidade antes e depois em condições comparáveis. Se o ajuste exceder os limites acordados, reverta conforme o plano autorizado.
+- Compare custo absoluto e custo unitário em janelas equivalentes. Acompanhe o atraso do faturamento e mantenha a economia como estimada até obter evidência faturada. Registre economia recorrente e efeito líquido após custos de transição, quando mensuráveis.
+- Entregue relatório priorizado, fontes, mudanças realizadas, verificações, economia estimada ou observada e pendências. Se solicitado, configure orçamentos e alertas no destino autorizado e valide a entrega.
+
+### Exemplo
+
+Se a fatura do banco subir, compare o volume de operações e o custo por pedido. Se o banco mantiver margem de capacidade nos picos, teste uma configuração menor mantendo as metas do serviço. Verifique latência e erros após a mudança e confirme a economia quando houver uma janela de faturamento comparável.
