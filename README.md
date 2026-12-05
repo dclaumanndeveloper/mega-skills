@@ -94,6 +94,7 @@ A execução depende das ferramentas, acessos e integrações disponíveis no am
 | [`infrastructure-as-code`](skills/infrastructure-as-code/SKILL.md) | Provisiona ou importa infraestrutura com Terraform ou OpenTofu e revisa o plano antes de aplicar. |
 | [`cloud-cost-optimization`](skills/cloud-cost-optimization/SKILL.md) | Audita custos de infraestrutura, estima economia e valida ajustes autorizados. |
 | [`autoscaling-and-capacity-management`](skills/autoscaling-and-capacity-management/SKILL.md) | Dimensiona serviços e implementa e testa políticas de escalonamento automático. |
+| [`rate-limiting-and-backpressure`](skills/rate-limiting-and-backpressure/SKILL.md) | Implementa limites de tráfego e proteção contra sobrecarga em APIs, filas e workers. |
 
 ### Operação e desempenho
 
