@@ -60,6 +60,7 @@ A execução depende das ferramentas, acessos e integrações disponíveis no am
 | Skill | Quando usar |
 | --- | --- |
 | [`database-modeling`](skills/database-modeling/SKILL.md) | Modela bancos relacionais ou documenta esquemas existentes com Mermaid, dicionário e SQL quando aplicável. |
+| [`database-migration`](skills/database-migration/SKILL.md) | Migra dados entre instâncias ou motores, valida a integridade e planeja a transferência de escritas. |
 | [`database-performance-optimization`](skills/database-performance-optimization/SKILL.md) | Diagnostica gargalos em bancos relacionais e NoSQL e compara o efeito de melhorias. |
 | [`orm-schema-validation`](skills/orm-schema-validation/SKILL.md) | Detecta ORMs, compara modelos, migrations e catálogo e gera um relatório. |
 | [`orm-schema-remediation`](skills/orm-schema-remediation/SKILL.md) | Implementa correções a partir do relatório de validação do ORM. |
