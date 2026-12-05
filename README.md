@@ -92,6 +92,7 @@ A execução depende das ferramentas, acessos e integrações disponíveis no am
 | [`ab-testing-experimentation`](skills/ab-testing-experimentation/SKILL.md) | Planeja, instrumenta e analisa testes A/B e conduz experimentos autorizados. |
 | [`product-analytics-instrumentation`](skills/product-analytics-instrumentation/SKILL.md) | Audita eventos de produto, implementa coleta e valida funis e painéis. |
 | [`infrastructure-as-code`](skills/infrastructure-as-code/SKILL.md) | Provisiona ou importa infraestrutura com Terraform ou OpenTofu e revisa o plano antes de aplicar. |
+| [`cloud-cost-optimization`](skills/cloud-cost-optimization/SKILL.md) | Audita custos de infraestrutura, estima economia e valida ajustes autorizados. |
 
 ### Operação e desempenho
 
