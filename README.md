@@ -65,6 +65,7 @@ A execução depende das ferramentas, acessos e integrações disponíveis no am
 | [`zero-downtime-schema-migrations`](skills/zero-downtime-schema-migrations/SKILL.md) | Revisa, implementa e ensaia mudanças de esquema com tráfego ativo. |
 | [`data-quality-validation`](skills/data-quality-validation/SKILL.md) | Diagnostica problemas de qualidade de dados e configura verificações contínuas com alertas. |
 | [`data-lineage-catalog`](skills/data-lineage-catalog/SKILL.md) | Mapeia origens, transformações e consumidores e mantém catálogos de dados atualizados. |
+| [`read-models-and-projections`](skills/read-models-and-projections/SKILL.md) | Avalia, implementa e testa modelos de leitura, projeções e reconstruções. |
 | [`data-retention-lifecycle`](skills/data-retention-lifecycle/SKILL.md) | Audita retenção e implementa rotinas de arquivamento, anonimização e exclusão aprovadas. |
 | [`safe-test-data`](skills/safe-test-data/SKILL.md) | Gera dados sintéticos e mascara cópias autorizadas para testes e homologação. |
 | [`database-performance-optimization`](skills/database-performance-optimization/SKILL.md) | Diagnostica gargalos em bancos relacionais e NoSQL e compara o efeito de melhorias. |
