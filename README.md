@@ -75,6 +75,7 @@ A execução depende das ferramentas, acessos e integrações disponíveis no am
 | Skill | Quando usar |
 | --- | --- |
 | [`frontend-design`](skills/frontend-design/SKILL.md) | Cria e refina interfaces com identidade visual, acessibilidade e responsividade. |
+| [`accessibility-audit-and-remediation`](skills/accessibility-audit-and-remediation/SKILL.md) | Audita acessibilidade, prioriza achados e implementa correções com testes de regressão. |
 | [`automated-regression-testing`](skills/automated-regression-testing/SKILL.md) | Cria ou amplia testes e configura checks obrigatórios de merge. |
 | [`unused-code-and-data-cleanup`](skills/unused-code-and-data-cleanup/SKILL.md) | Identifica código e dados sem uso, verifica remoções de código e prepara operações de dados para aprovação. |
 | [`api-contract-compatibility`](skills/api-contract-compatibility/SKILL.md) | Verifica compatibilidade de APIs HTTP, eventos RabbitMQ e gRPC e integra a revisão ao CI. |
