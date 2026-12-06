@@ -1,6 +1,6 @@
 ---
 name: automated-regression-testing
-description: Use when creating or extending automated test suites, preventing regressions, or configuring CI checks required for merging.
+description: Use when creating or extending automated test suites, preventing regressions, or configuring CI checks required for merging. Use também para criar ou ampliar testes automatizados, prevenir regressões e configurar checks obrigatórios no CI.
 ---
 
 # Testes automatizados e regressão

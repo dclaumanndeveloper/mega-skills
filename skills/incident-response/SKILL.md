@@ -1,11 +1,13 @@
 ---
 name: incident-response
-description: Use when triaging service alerts, investigating operational or security incidents, recommending or executing authorized mitigations, and verifying recovery.
+description: Use when triaging service alerts, investigating operational or security incidents, recommending or executing authorized mitigations, and verifying recovery. Use também para triar alertas, investigar incidentes operacionais ou de segurança, mitigar e validar recuperação.
 ---
 
 # Resposta a incidentes
 
 Investigue o alerta, reduza o impacto dentro do escopo autorizado e confirme a recuperação com sinais observáveis. Mantenha uma linha do tempo com horário e fuso.
+
+**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
 
 ## 1. Triar e delimitar o impacto
 
@@ -25,7 +27,7 @@ Compare erros, latência e sucesso do fluxo principal com as condições anterio
 
 ## 4. Entregar relatório
 
-Inclua resumo, impacto, linha do tempo, evidências, hipóteses, ações recomendadas e executadas, verificação e estado final. Registre a causa confirmada quando houver evidência e deixe as perguntas em aberto explícitas. Vincule ações de acompanhamento aos responsáveis quando conhecidos.
+Inclua resumo, impacto, linha do tempo, hipóteses, ações recomendadas e executadas, verificação e estado final, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Registre a causa confirmada quando houver evidência, deixe perguntas em aberto explícitas e vincule ações aos responsáveis quando conhecidos. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

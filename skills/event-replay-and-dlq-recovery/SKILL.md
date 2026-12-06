@@ -1,11 +1,13 @@
 ---
 name: event-replay-and-dlq-recovery
-description: Use when diagnosing dead-letter queues, planning event replay, or implementing and executing authorized message recovery.
+description: Use when diagnosing dead-letter queues, planning event replay, or implementing and executing authorized message recovery. Use também para diagnosticar DLQs, planejar replay de eventos e executar recuperação autorizada de mensagens.
 ---
 
 # Reprocessamento de eventos e recuperação de filas
 
 Recupere mensagens após verificar a causa da falha, a compatibilidade dos consumidores e o risco de efeitos duplicados. Use o mecanismo de recuperação da plataforma quando adequado.
+
+**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
 
 ## 1. Diagnosticar e planejar
 
@@ -22,7 +24,7 @@ Recupere mensagens após verificar a causa da falha, a compatibilidade dos consu
 ## 3. Verificar e entregar
 
 - Teste evento antigo, mensagens duplicadas, falha entre publicação e confirmação, roteamento inválido e retomada. Compare quantidades selecionadas, encaminhadas, concluídas, duplicadas, em aberto e em quarentena. Verifique a integridade dos efeitos finais.
-- Entregue diagnóstico, plano, scripts ou configuração, evidências e pendências. Registre o último checkpoint e distinga simulação, aceite pelo broker e processamento confirmado.
+- Entregue diagnóstico, plano, scripts ou configuração, evidências e pendências, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Registre o último checkpoint e distinga simulação, aceite pelo broker e processamento confirmado. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

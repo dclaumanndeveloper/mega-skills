@@ -1,11 +1,13 @@
 ---
 name: rate-limiting-and-backpressure
-description: Use when designing, implementing, or testing HTTP rate limits, overload protection, and backpressure for queues and workers.
+description: Use when designing, implementing, or testing HTTP rate limits, overload protection, and backpressure for queues and workers. Use também para auditar ou implementar rate limiting, proteção contra sobrecarga e backpressure em APIs e filas.
 ---
 
 # Limites de tráfego e proteção contra sobrecarga
 
 Controle a admissão de trabalho para manter os fluxos críticos dentro da capacidade medida. Preserve contratos, isolamento por cliente e integridade do processamento.
+
+**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
 
 ## 1. Medir e definir políticas
 
@@ -26,7 +28,7 @@ Controle a admissão de trabalho para manter os fluxos críticos dentro da capac
 ## 4. Testar e entregar
 
 - Em ambiente autorizado, teste carga representativa, rajada de um cliente, múltiplas réplicas, recuperação do limitador, consumidor lento e saturação de dependências. Confirme que outros clientes mantêm os objetivos definidos e que o backlog volta a níveis normais.
-- Meça latência por fluxo, rejeições por motivo, idade da fila, vazão concluída e carga na origem. Entregue política, configuração, testes, comparação antes e depois, condições de reversão e pendências. Ative controles de produção dentro do escopo autorizado.
+- Meça latência por fluxo, rejeições por motivo, idade da fila, vazão concluída e carga na origem. Entregue política, configuração, testes, comparação antes e depois, condições de reversão e pendências, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Ative controles de produção dentro do escopo autorizado. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

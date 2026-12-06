@@ -1,6 +1,6 @@
 ---
 name: safe-test-data
-description: Use when generating synthetic test data or masking authorized datasets for development, CI, load testing, migrations, or staging.
+description: Use when generating synthetic test data or masking authorized datasets for development, CI, load testing, migrations, or staging. Use também para gerar dados sintéticos ou mascarar cópias autorizadas para testes e homologação.
 ---
 
 # Dados seguros para testes e homologação
@@ -27,7 +27,7 @@ Prepare dados que cubram o comportamento esperado e os casos de borda. Preserve 
 
 - Teste schema, relações, regras de negócio, cobertura dos cenários e tamanho. Faça verificações automatizadas de dados sensíveis residuais e revise superfícies não estruturadas no ambiente protegido. Para carga, compare distribuições relevantes e documente simplificações.
 - Carregue o conjunto em destino de teste autorizado e execute os fluxos pertinentes, incluindo reexecução do seed ou importação quando suportada. Confirme que o ambiente usa credenciais e destinos de teste.
-- Entregue gerador ou pipeline, fixtures ou referência de acesso, instruções reproduzíveis e relatório sanitizado com testes, limitações e pendências.
+- Entregue gerador ou pipeline, fixtures ou referência de acesso, instruções reproduzíveis e relatório sanitizado com testes, limitações e pendências. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

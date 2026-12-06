@@ -1,11 +1,13 @@
 ---
 name: backup-and-recovery
-description: Use when configuring automatic backups for databases or Docker volumes, testing restores, measuring recovery objectives, or carrying out an authorized production recovery.
+description: Use when configuring automatic backups for databases or Docker volumes, testing restores, measuring recovery objectives, or carrying out an authorized production recovery. Use também para auditar ou configurar backups, testar restauração, medir RTO/RPO e conduzir recuperação de dados.
 ---
 
 # Backup e recuperação
 
 Detecte os dados que precisam ser protegidos, automatize cópias, teste a recuperação e use evidências da restauração para decidir se os objetivos foram atendidos.
+
+**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
 
 ## 1. Inventariar dados e dependências
 
@@ -29,7 +31,7 @@ Detecte os dados que precisam ser protegidos, automatize cópias, teste a recupe
 
 - Confirme com o responsável o ambiente, os dados, o ponto de recuperação, a interrupção esperada e o plano de retorno antes da troca de tráfego ou substituição de dados. Preserve o estado atual quando possível. Suspenda escritas e consumidores conforme o plano para evitar divergências.
 - Prefira restaurar em destino paralelo. Confira a origem do backup, integridade e chave. Verifique os dados, a aplicação e jobs dependentes antes de redirecionar tráfego. Quando houver escritas posteriores ao corte escolhido, use o procedimento autorizado para reconciliá-las. Se a validação falhar, mantenha o incidente aberto e siga o plano de retorno.
-- Após o corte, verifique o fluxo crítico, monitore erros e retome consumidores e tarefas na ordem definida. Registre perda observada, duração, evidências, pendências e versão efetivamente restaurada.
+- Após o corte, verifique o fluxo crítico, monitore erros e retome consumidores e tarefas na ordem definida. Registre perda observada, duração, evidências, pendências e versão efetivamente restaurada, reportando achados e lacunas no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`.
 
 ### Exemplo
 

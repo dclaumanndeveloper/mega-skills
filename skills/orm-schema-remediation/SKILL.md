@@ -1,6 +1,6 @@
 ---
 name: orm-schema-remediation
-description: Use when implementing fixes from an orm-schema-validation report covering ORM mappings, missing or pending migrations, and physical database schema drift.
+description: Use when implementing fixes from an orm-schema-validation report covering ORM mappings, missing or pending migrations, and physical database schema drift. Use também para corrigir divergências de mapeamento ORM, migrations pendentes e drift no banco de dados.
 ---
 
 # Correção de divergências de esquema com ORM

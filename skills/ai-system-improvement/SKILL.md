@@ -1,11 +1,13 @@
 ---
 name: ai-system-improvement
-description: Use when diagnosing, evaluating, or improving existing AI systems, including LLM assistants, agents, RAG pipelines, and traditional machine learning models.
+description: Use when diagnosing, evaluating, or improving existing AI systems, including LLM assistants, agents, RAG pipelines, and traditional machine learning models. Use também para diagnosticar, avaliar ou melhorar sistemas de IA, LLMs, RAG, agentes e modelos de ML.
 ---
 
 # Aprimoramento de sistemas de IA
 
 Diagnostique o comportamento atual, implemente mudanças sustentadas por evidência e entregue uma comparação reproduzível. A melhoria deve atender ao objetivo da tarefa e aos limites de qualidade, custo, latência e segurança.
+
+**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
 
 ## 1. Estabelecer a referência
 
@@ -29,7 +31,7 @@ Diagnostique o comportamento atual, implemente mudanças sustentadas por evidên
 
 - Execute avaliações de regressão e o conjunto reservado nas configurações comparáveis. Repita avaliações quando a saída for estocástica. Use critérios verificáveis e revisão humana amostral para qualidade subjetiva ou casos críticos. Se usar um LLM avaliador, compare seu julgamento com exemplos revisados.
 - Compare sucesso por tarefa, qualidade das fontes, erros, custos por tarefa concluída e latência, incluindo percentis quando disponíveis. Registre tamanhos de amostra, dispersão e regressões mesmo se a média subir.
-- Entregue as alterações e um relatório com causas, hipóteses testadas, comparação antes e depois, limitações e decisão por candidato. Promova apenas se atender aos critérios definidos. Para implantação autorizada, use amostragem de tráfego ou implantação gradual e monitore os limites de reversão.
+- Entregue as alterações e um relatório com causas, hipóteses testadas, comparação antes e depois, limitações e decisão por candidato, reportando os achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Promova apenas se atender aos critérios definidos. Para implantação autorizada, use amostragem de tráfego ou implantação gradual e monitore os limites de reversão. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

@@ -1,11 +1,13 @@
 ---
 name: unused-code-and-data-cleanup
-description: Use when identifying unused code or data, removing confirmed dead code with regression tests, or preparing data archival or deletion for approval.
+description: Use when identifying unused code or data, removing confirmed dead code with regression tests, or preparing data archival or deletion for approval. Use também para auditar código morto e dados sem uso, remover código confirmado e planejar arquivamento ou exclusão.
 ---
 
 # Limpeza de código e dados sem uso
 
 Inventarie candidatos, determine quem ainda pode depender deles e entregue um relatório. Remova código confirmado conforme o escopo e prepare o plano de arquivamento ou exclusão de dados para aprovação.
+
+**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
 
 ## 1. Investigar uso
 
@@ -28,7 +30,7 @@ Inventarie candidatos, determine quem ainda pode depender deles e entregue um re
 
 ## 4. Entregar
 
-Para cada candidato, informe revisão ou ambiente, evidência de uso, cobertura, estado e decisão. Liste arquivos alterados, testes executados, plano de reversão e dados aguardando aprovação. Identifique claramente quais operações de dados foram apenas preparadas e quais foram executadas.
+Para cada candidato, reporte os achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, informando revisão ou ambiente, cobertura e decisão. Liste arquivos alterados, testes executados, plano de reversão e operações de dados preparadas ou executadas. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

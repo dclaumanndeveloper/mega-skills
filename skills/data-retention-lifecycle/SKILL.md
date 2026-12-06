@@ -1,11 +1,13 @@
 ---
 name: data-retention-lifecycle
-description: Use when auditing data retention, proposing lifecycle policies, or implementing approved archival, anonymization, and deletion routines.
+description: Use when auditing data retention, proposing lifecycle policies, or implementing approved archival, anonymization, and deletion routines. Use também para auditar retenção de dados, propor políticas de ciclo de vida e implementar arquivamento, anonimização ou exclusão aprovada.
 ---
 
 # Retenção e ciclo de vida de dados
 
 Audite a retenção atual ou implemente políticas aprovadas. Confirme com os responsáveis os prazos, as exceções e o tratamento ao vencer cada prazo.
+
+**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
 
 ## 1. Auditar e propor
 
@@ -23,7 +25,7 @@ Audite a retenção atual ou implemente políticas aprovadas. Confirme com os re
 ## 3. Tratar cópias e verificar
 
 - Confirme o efeito em réplicas, caches, índices e exportações. Para cópias que expiram pela política do provedor, registre a janela residual e as restrições de acesso. Evite reintroduzir dados excluídos ao restaurar backups. Teste o processo em isolamento com [backup-and-recovery](../backup-and-recovery/SKILL.md).
-- Entregue a matriz de políticas, os achados priorizados, o resultado da simulação, as aprovações e as evidências por destino. Para rotinas recorrentes, informe frequência, alertas e última execução confirmada. Indique o que ficou preparado, aguardando aprovação ou pendente de verificação.
+- Entregue a matriz de políticas, os achados priorizados, o resultado da simulação, as aprovações e as evidências por destino, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Para rotinas recorrentes, informe frequência, alertas e última execução confirmada. Indique o que ficou preparado, aguardando aprovação ou pendente de verificação. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

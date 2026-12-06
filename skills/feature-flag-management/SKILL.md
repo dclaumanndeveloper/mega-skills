@@ -1,6 +1,6 @@
 ---
 name: feature-flag-management
-description: Use when implementing and testing feature flags, managing authorized audience rollouts, or retiring flags and their old code paths.
+description: Use when implementing and testing feature flags, managing authorized audience rollouts, or retiring flags and their old code paths. Use também para implementar feature flags, gerenciar liberações por público e remover flags antigas.
 ---
 
 # Feature flags e liberação por público
@@ -24,7 +24,7 @@ Implemente controles para ativar funcionalidades por ambiente ou público. Teste
 ## 3. Retirar a flag e entregar
 
 - Quando a decisão de manter ou retirar a função estiver confirmada, verifique versões ainda em execução, consumidores e dependências. Remova o caminho obsoleto e o uso da flag com testes de regressão. Remova a configuração do provedor depois de confirmar que os clientes ativos deixaram de consultá-la.
-- Entregue alterações, testes, estado por ambiente, grupos liberados, métricas, procedimento de desativação e prazo de retirada. Informe as operações preparadas ou executadas e verificações pendentes.
+- Entregue alterações, testes, estado por ambiente, grupos liberados, métricas, procedimento de desativação e prazo de retirada. Informe as operações preparadas ou executadas e verificações pendentes. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

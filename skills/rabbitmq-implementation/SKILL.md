@@ -1,6 +1,6 @@
 ---
 name: rabbitmq-implementation
-description: Use when implementing RabbitMQ producers and consumers, configuring a broker, or improving the reliability and performance of an existing RabbitMQ integration.
+description: Use when implementing RabbitMQ producers and consumers, configuring a broker, or improving the reliability and performance of an existing RabbitMQ integration. Use também para implementar ou otimizar produtores, consumidores, filas e confiabilidade no RabbitMQ.
 ---
 
 # Implementação eficiente de RabbitMQ

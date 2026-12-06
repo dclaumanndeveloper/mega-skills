@@ -1,11 +1,13 @@
 ---
 name: read-models-and-projections
-description: Use when evaluating, implementing, or testing event-driven read models, materialized projections, and rebuilds.
+description: Use when evaluating, implementing, or testing event-driven read models, materialized projections, and rebuilds. Use também para avaliar, implementar ou testar modelos de leitura, projeções materializadas e reconstruções.
 ---
 
 # Modelos de leitura e projeções
 
 Projete o modelo de leitura a partir de uma consulta real. Mantenha a fonte de verdade identificável e verifique o atraso, a consistência e a recuperação da projeção.
+
+**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
 
 ## 1. Avaliar e desenhar
 
@@ -24,7 +26,7 @@ Projete o modelo de leitura a partir de uma consulta real. Mantenha a fonte de v
 - Construa a nova projeção em destino distinto. Vincule um snapshot consistente ao checkpoint correspondente ou reexecute o histórico disponível quando completo. Continue aplicando alterações até alcançar o ponto definido. Confirme a retenção necessária e impeça efeitos externos durante a reconstrução.
 - Valide origem e projeção no mesmo ponto lógico com contagens, amostras, invariantes e consultas representativas. Teste inclusão e exclusão, duplicatas, atrasos, falha antes e depois do checkpoint, retomada e reconstrução com escritas concorrentes.
 - Antes de trocar o destino de leitura, confirme compatibilidade, paridade, atraso aceitável e autorização. Preserve a projeção anterior durante a janela acordada. Planeje como mantê-la atualizada ou sincronizá-la antes de uma reversão.
-- Entregue desenho, implementação, testes, métricas, limites e procedimentos de reconstrução e troca. Registre quais etapas foram ensaiadas e quais ocorreram no ambiente de destino.
+- Entregue desenho, implementação, testes, métricas, limites e procedimentos de reconstrução e troca, reportando achados e divergências no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Registre quais etapas foram ensaiadas e quais ocorreram no ambiente de destino. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

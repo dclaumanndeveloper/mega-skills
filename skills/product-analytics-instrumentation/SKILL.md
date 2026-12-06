@@ -1,11 +1,13 @@
 ---
 name: product-analytics-instrumentation
-description: Use when auditing product analytics, designing a tracking plan, instrumenting product events, or building and validating funnels and dashboards.
+description: Use when auditing product analytics, designing a tracking plan, instrumenting product events, or building and validating funnels and dashboards. Use também para auditar analytics de produto, definir plano de eventos e validar funis e painéis.
 ---
 
 # Instrumentação de analytics de produto
 
 Audite a medição atual e implemente eventos, coleta e painéis de acordo com as decisões que o projeto precisa tomar.
+
+**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
 
 ## 1. Auditar e planejar
 
@@ -27,7 +29,7 @@ Audite a medição atual e implemente eventos, coleta e painéis de acordo com a
 
 ## 4. Entregar
 
-Inclua inventário, plano de eventos, alterações na coleta, consultas ou painéis, evidências de reconciliação e pendências por ambiente. Registre divergências ainda em investigação e links dos painéis quando verificados.
+Inclua inventário, plano de eventos, alterações na coleta, consultas ou painéis, evidências de reconciliação e pendências por ambiente, reportando lacunas e divergências no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Registre divergências em investigação e links dos painéis quando verificados. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

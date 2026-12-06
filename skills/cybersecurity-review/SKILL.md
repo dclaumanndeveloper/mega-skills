@@ -1,6 +1,6 @@
 ---
 name: cybersecurity-review
-description: Use when reviewing code or a pull request for security vulnerabilities, checking project dependencies for affected versions, or triaging CVE and security advisories.
+description: Use when reviewing code or a pull request for security vulnerabilities, checking project dependencies for affected versions, or triaging CVE and security advisories. Use também para revisão de segurança, vulnerabilidades em código ou PR, auditoria de dependências e triagem de CVEs.
 ---
 
 # Revisão de segurança
@@ -18,6 +18,8 @@ Revise o código, verifique as dependências e investigue os alertas de CVE ness
 - Use manifestos e lockfiles para identificar o ecossistema, o nome do pacote e a versão resolvida. Registre se cada dependência afetada é direta ou transitiva e, quando houver evidência, se faz parte do ambiente de produção.
 - Use auditorias disponíveis e bases como [OSV](https://osv.dev/) e [GitHub Advisory Database](https://github.com/advisories) para encontrar avisos. Leve os alertas encontrados para a etapa 3.
 - Quando só houver uma faixa declarada, registre a versão instalada como desconhecida. Indique a informação necessária para confirmar se a dependência é afetada.
+- Em monorepos híbridos, audite todos os ecossistemas presentes no repositório (JS/TS, Python, Go, Java/.NET, Docker etc.) a partir de todos os manifestos, lockfiles e `Dockerfile`s, mesmo quando o pedido ou diff focar um único diretório. Verifique workflows de CI (`paths`, `paths-ignore`, filtros por pacote ou matrizes condicionais) para confirmar se auditorias de segurança ou dependências de ecossistemas sem diff estão sendo puladas e registre lacunas de cobertura como achado.
+- Em ambiente offline ou com scanner/base externa indisponível (`npm audit`, `pip-audit`, `trivy` etc.), conclua a inspeção local de manifestos e lockfiles e registre cada verificação pendente (ecossistema, ferramenta/fonte ausente e comando ou consulta necessários) com estado `pendente de verificação`, sem inferir ausência de vulnerabilidade.
 
 ## 3. Investigar alertas de CVE
 
@@ -35,7 +37,7 @@ Revise o código, verifique as dependências e investigue os alertas de CVE ness
 
 ## Entregar o relatório
 
-Resuma o escopo e apresente as três etapas na ordem executada. Para cada achado, informe gravidade, evidência local, estado da aplicabilidade, impacto e ação recomendada. Para alertas externos, inclua identificadores, links oficiais e data de consulta. Priorize as correções considerando a exposição observada, o impacto e a exploração conhecida. Registre limitações e diga o que verificar após a correção.
+Resuma o escopo, a cobertura por ecossistema e as três etapas na ordem executada. Reporte cada achado no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, informando impacto e, para alertas externos, identificadores, links oficiais e data de consulta. Priorize correções por exposição observada, impacto e exploração conhecida, registrando limitações, verificações pendentes e o que revalidar após corrigir.
 
 ### Exemplo de triagem
 

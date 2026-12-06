@@ -1,6 +1,6 @@
 ---
 name: database-migration
-description: Use when moving existing data between database instances or engines, rehearsing a migration, validating copied data, or performing an authorized cutover.
+description: Use when moving existing data between database instances or engines, rehearsing a migration, validating copied data, or performing an authorized cutover. Use também para migrar dados entre instâncias ou motores de banco, ensaiar carga, validar paridade e conduzir virada autorizada.
 ---
 
 # Migração de dados entre bancos
@@ -29,7 +29,7 @@ Planeje, ensaie e verifique a transferência de dados. Preserve a origem e trate
 
 ## 4. Entregar
 
-Inclua mapeamento, comandos ou configuração, resultados do ensaio, evidências de paridade, divergências aceitas, checkpoints, tempo medido e plano de troca e recuperação. Informe quais etapas foram ensaiadas ou executadas e o estado de cada ambiente.
+Inclua mapeamento, comandos ou configuração, resultados do ensaio, evidências de paridade, divergências aceitas, checkpoints, tempo medido e plano de troca e recuperação. Informe quais etapas foram ensaiadas ou executadas e o estado de cada ambiente. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

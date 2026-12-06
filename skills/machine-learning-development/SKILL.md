@@ -1,6 +1,6 @@
 ---
 name: machine-learning-development
-description: Use when creating and training machine learning models, evaluating or improving existing models, or preparing model deployment and production monitoring.
+description: Use when creating and training machine learning models, evaluating or improving existing models, or preparing model deployment and production monitoring. Use também para desenvolver, treinar, avaliar, implantar e monitorar modelos de machine learning.
 ---
 
 # Desenvolvimento de modelos de machine learning

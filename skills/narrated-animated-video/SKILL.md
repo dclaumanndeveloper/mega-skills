@@ -1,6 +1,6 @@
 ---
 name: narrated-animated-video
-description: Use when turning a user-provided theme into an original animated cartoon video with photorealistic rendering and authorized cloned-voice narration.
+description: Use when turning a user-provided theme into an original animated cartoon video with photorealistic rendering and authorized cloned-voice narration. Use também para produzir vídeo animado narrado com personagens originais e voz autorizada.
 ---
 
 # Vídeo animado ultrarrealista com narração
@@ -30,7 +30,7 @@ Transforme o tema fornecido pelo usuário em um vídeo narrado com animação de
 
 ## 4. Verificar e entregar
 
-Reproduza cada plano narrativo com ação e inspecione quadros no começo, meio e fim. Confirme que a ação muda ao longo do tempo em relação ao cenário, como um braço que se articula ou uma fruta que percorre a esteira. Quando houver movimento de câmera, compense mentalmente ou tecnicamente o deslocamento global ao comparar. Um plano que depende de movimento e só muda por transformação global de uma imagem fica pendente. Quando houver referência, compare os planos escolhidos com os critérios visuais e de movimento extraídos dela e registre qualquer diferença material. Reproduza o vídeo final para verificar história, continuidade visual, sincronismo, voz, inteligibilidade, legendas e enquadramento. Confira formato, duração e proporção. Entregue o vídeo e os arquivos solicitados, como roteiro, legendas ou narração separada. Informe as verificações feitas e os artefatos pendentes se a geração ou renderização estiver bloqueada.
+Reproduza cada plano narrativo com ação e inspecione quadros no começo, meio e fim. Confirme que a ação muda ao longo do tempo em relação ao cenário, como um braço que se articula ou uma fruta que percorre a esteira. Quando houver movimento de câmera, compense mentalmente ou tecnicamente o deslocamento global ao comparar. Um plano que depende de movimento e só muda por transformação global de uma imagem fica pendente. Quando houver referência, compare os planos escolhidos com os critérios visuais e de movimento extraídos dela e registre qualquer diferença material. Reproduza o vídeo final para verificar história, continuidade visual, sincronismo, voz, inteligibilidade, legendas e enquadramento. Confira formato, duração e proporção. Entregue o vídeo e os arquivos solicitados, como roteiro, legendas ou narração separada. Informe as verificações feitas e os artefatos pendentes se a geração ou renderização estiver bloqueada. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

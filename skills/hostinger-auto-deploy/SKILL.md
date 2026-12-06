@@ -1,6 +1,6 @@
 ---
 name: hostinger-auto-deploy
-description: Use when configuring or maintaining independent automatic deployments to Hostinger shared hosting or a Hostinger VPS.
+description: Use when configuring or maintaining independent automatic deployments to Hostinger shared hosting or a Hostinger VPS. Use também para configurar ou manter deploy automático na Hostinger hPanel ou VPS.
 ---
 
 # Deploy automático na Hostinger

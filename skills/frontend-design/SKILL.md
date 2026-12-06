@@ -1,6 +1,6 @@
 ---
 name: frontend-design
-description: Use when creating a frontend from scratch or refining an existing interface that feels generic, visually repetitive, or disconnected from its users, content, and brand.
+description: Use when creating a frontend from scratch or refining an existing interface that feels generic, visually repetitive, or disconnected from its users, content, and brand. Use também para criar ou refinar interfaces frontend com identidade visual, acessibilidade e responsividade.
 ---
 
 # Design de frontend com identidade

@@ -1,6 +1,6 @@
 ---
 name: preview-environments
-description: Use when creating temporary pull request environments with Docker Compose in CI or deploying isolated remote previews with test data and automatic cleanup.
+description: Use when creating temporary pull request environments with Docker Compose in CI or deploying isolated remote previews with test data and automatic cleanup. Use também para criar ambientes de preview por PR com Docker Compose no CI ou previews remotos isolados.
 ---
 
 # Ambientes temporários por pull request
@@ -28,7 +28,7 @@ Implemente um ambiente reproduzível para validar o commit de um PR. Use Docker 
 ## 4. Validar e entregar
 
 - Verifique criação, atualização de commit, testes, falha de inicialização e limpeza. Teste dois PRs concorrentes ou use simulação quando o provedor não estiver disponível.
-- Entregue configurações, comandos, evidências e estado por ambiente. Inclua o SHA validado, resultado dos testes, URL quando disponível, acesso esperado e prazo de expiração. Registre os passos remotos que ficaram pendentes.
+- Entregue configurações, comandos, evidências e estado por ambiente. Inclua o SHA validado, resultado dos testes, URL quando disponível, acesso esperado e prazo de expiração. Registre os passos remotos que ficaram pendentes. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

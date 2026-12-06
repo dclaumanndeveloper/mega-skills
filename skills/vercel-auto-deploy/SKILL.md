@@ -1,6 +1,6 @@
 ---
 name: vercel-auto-deploy
-description: Use when configuring or maintaining independent Vercel preview and production deployments through Git integration or custom CI.
+description: Use when configuring or maintaining independent Vercel preview and production deployments through Git integration or custom CI. Use também para configurar ou manter deploy automático e previews na Vercel.
 ---
 
 # Deploy automático na Vercel

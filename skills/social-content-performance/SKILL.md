@@ -1,6 +1,6 @@
 ---
 name: social-content-performance
-description: Use when analyzing published content performance on demand or producing recurring reports for YouTube, Instagram, Facebook, TikTok, and Kwai.
+description: Use when analyzing published content performance on demand or producing recurring reports for YouTube, Instagram, Facebook, TikTok, and Kwai. Use também para analisar desempenho de conteúdo publicado e gerar relatórios de retenção, alcance e engajamento.
 ---
 
 # Análise de desempenho de conteúdo
@@ -31,7 +31,7 @@ Analise publicações existentes e transforme os resultados em hipóteses testá
 
 ## 4. Entregar
 
-Inclua período, fontes, cobertura, métricas com definições, comparação, achados e testes priorizados. Em relatórios recorrentes, informe próxima execução quando confirmada e o estado de cada integração.
+Inclua período, fontes, cobertura, métricas com definições, comparação, achados e testes priorizados. Em relatórios recorrentes, informe próxima execução quando confirmada e o estado de cada integração. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

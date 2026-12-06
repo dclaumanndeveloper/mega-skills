@@ -1,11 +1,13 @@
 ---
 name: windows-resource-management
-description: Use when diagnosing Windows resource usage, reporting CPU, memory, disk, or network bottlenecks, or applying measured performance adjustments to Windows and WSL.
+description: Use when diagnosing Windows resource usage, reporting CPU, memory, disk, or network bottlenecks, or applying measured performance adjustments to Windows and WSL. Use também para diagnosticar consumo de recursos no Windows e WSL e aplicar ajustes reversíveis de desempenho.
 ---
 
 # Controle de recursos do Windows
 
 Meça o consumo, identifique o gargalo e aplique mudanças reversíveis que atendam à carga de trabalho. Entregue um relatório com o antes, o depois e o impacto observado.
+
+**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
 
 ## 1. Medir e diagnosticar
 
@@ -30,7 +32,7 @@ Meça o consumo, identifique o gargalo e aplique mudanças reversíveis que aten
 
 ## 3. Verificar e relatar
 
-Repita a carga com condições comparáveis. Confira a métrica alvo, o tempo percebido pelo usuário e efeitos em outros recursos. Reverta o ajuste se a carga piorar e a reversão for segura. Informe a causa confirmada ou hipótese em aberto, as evidências, os valores antes e depois, as alterações aplicadas, seu procedimento de reversão e qualquer verificação pendente.
+Repita a carga com condições comparáveis. Confira a métrica alvo, o tempo percebido pelo usuário e efeitos em outros recursos. Reverta o ajuste se a carga piorar e a reversão for segura. Informe causa confirmada ou hipótese em aberto, valores antes e depois, alterações, reversão e pendências no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

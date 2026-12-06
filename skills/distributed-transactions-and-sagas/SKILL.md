@@ -1,11 +1,13 @@
 ---
 name: distributed-transactions-and-sagas
-description: Use when designing, reviewing, implementing, or testing sagas for multi-service business transactions and compensating actions.
+description: Use when designing, reviewing, implementing, or testing sagas for multi-service business transactions and compensating actions. Use também para desenhar, revisar, implementar ou testar sagas, transações distribuídas e ações de compensação.
 ---
 
 # Transações distribuídas e compensação
 
 Coordene transações locais entre serviços com armazenamento próprio. Defina como cada etapa avança, se recupera ou compensa seus efeitos conforme os invariantes do negócio.
+
+**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
 
 ## 1. Desenhar e revisar
 
@@ -23,7 +25,7 @@ Coordene transações locais entre serviços com armazenamento próprio. Defina 
 
 - Use ambiente autorizado com dados sintéticos e dependências isoladas. Teste sucesso, falha em cada etapa relevante, queda após gravar e antes de publicar ou confirmar, mensagens duplicadas ou fora de ordem, timeout com resultado incerto e falha na própria compensação.
 - Confirme o estado final em todos os serviços, o número de efeitos persistidos e a capacidade de retomar ou reconciliar com segurança. Use [service-resilience-testing](../service-resilience-testing/SKILL.md) para falhas controladas e [automated-regression-testing](../automated-regression-testing/SKILL.md) para regressões.
-- Entregue a revisão do desenho, estados e transições, alterações, matriz de falhas, resultados e procedimento para sagas pendentes. Informe o que foi simulado, executado e o que ainda depende de validação.
+- Entregue a revisão do desenho, estados e transições, alterações, matriz de falhas, resultados e procedimento para sagas pendentes, reportando riscos e achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Informe o que foi simulado, executado e o que ainda depende de validação. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

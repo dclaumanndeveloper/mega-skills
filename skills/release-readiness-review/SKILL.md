@@ -1,11 +1,13 @@
 ---
 name: release-readiness-review
-description: Use when reviewing a release candidate, generating a release readiness report, or enforcing release criteria before a production deployment.
+description: Use when reviewing a release candidate, generating a release readiness report, or enforcing release criteria before a production deployment. Use também para revisar candidato a release, emitir parecer de prontidão e validar critérios antes de deploy.
 ---
 
 # Revisão de release
 
 Emita um parecer para o candidato e ambiente solicitados. Quando o pedido incluir CI, implemente uma verificação obrigatória que controle o caminho real de deploy.
+
+**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
 
 ## 1. Identificar o candidato e a política
 
@@ -34,7 +36,7 @@ Para cada item, registre o estado, a evidência e a ação necessária. Classifi
 
 ## 4. Entregar
 
-Resuma o parecer, o candidato, o ambiente, as evidências e as pendências. Informe se a integração do CI foi preparada ou se o bloqueio foi efetivamente verificado. A revisão pode ser executada sob demanda com as mesmas regras de decisão.
+Resuma o parecer, o candidato, o ambiente, as evidências e as pendências, reportando bloqueios e lacunas no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Informe se a integração do CI foi preparada ou verificada. A revisão pode ser executada sob demanda com as mesmas regras de decisão. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

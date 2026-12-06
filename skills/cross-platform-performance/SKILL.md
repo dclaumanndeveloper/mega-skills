@@ -1,11 +1,13 @@
 ---
 name: cross-platform-performance
-description: Use when diagnosing or improving machine performance across operating systems, measuring resource bottlenecks, or evaluating hardware upgrades.
+description: Use when diagnosing or improving machine performance across operating systems, measuring resource bottlenecks, or evaluating hardware upgrades. Use também para diagnosticar desempenho de máquina em diferentes sistemas, medir gargalos e avaliar upgrades.
 ---
 
 # Aprimoramento de desempenho da máquina
 
 Identifique o sistema operacional automaticamente, meça a carga real, aplique ajustes reversíveis e recomende upgrades compatíveis quando houver evidência.
+
+**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
 
 ## 1. Identificar o ambiente
 
@@ -33,7 +35,7 @@ Identifique o sistema operacional automaticamente, meça a carga real, aplique a
 
 ## 4. Verificar e entregar
 
-Repita a carga em condições comparáveis. Compare métricas de desempenho e efeitos colaterais. Registre alterações e como reverter cada uma. Entregue um relatório com ambiente, evidências, causa confirmada ou hipótese, números antes e depois, upgrades priorizados e verificações pendentes.
+Repita a carga em condições comparáveis. Compare métricas de desempenho e efeitos colaterais. Registre alterações e como reverter cada uma. Entregue um relatório com ambiente, causa confirmada ou hipótese, números antes e depois, upgrades priorizados e pendências no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

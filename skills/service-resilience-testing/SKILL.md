@@ -1,6 +1,6 @@
 ---
 name: service-resilience-testing
-description: Use when planning, implementing, or running controlled service resilience tests in authorized environments and verifying recovery after dependency failures.
+description: Use when planning, implementing, or running controlled service resilience tests in authorized environments and verifying recovery after dependency failures. Use também para planejar e executar testes controlados de resiliência e recuperação a falhas.
 ---
 
 # Resiliência de serviços e testes de falha
@@ -28,7 +28,7 @@ Verifique como a aplicação degrada e se recupera quando uma dependência fica 
 ## 3. Entregar e revalidar
 
 - Entregue plano, scripts ou testes, comandos de execução e relatório. Inclua ambiente, revisão, carga, duração, impacto, tempo até recuperação, integridade dos dados, evidências, correções priorizadas e etapas pendentes. Diferencie cenários preparados, simulados e executados.
-- Após uma correção autorizada, repita o cenário nas mesmas condições e compare os resultados. Use [automated-regression-testing](../automated-regression-testing/SKILL.md) para manter verificações determinísticas em ambientes isolados.
+- Após uma correção autorizada, repita o cenário nas mesmas condições e compare os resultados. Use [automated-regression-testing](../automated-regression-testing/SKILL.md) para manter verificações determinísticas em ambientes isolados. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

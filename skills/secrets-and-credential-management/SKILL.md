@@ -1,11 +1,13 @@
 ---
 name: secrets-and-credential-management
-description: Use when auditing secret storage and access, configuring a secret manager, or planning and executing authorized credential and certificate rotation.
+description: Use when auditing secret storage and access, configuring a secret manager, or planning and executing authorized credential and certificate rotation. Use também para auditar segredos e permissões, configurar cofre de segredos e rotacionar credenciais ou certificados.
 ---
 
 # Gestão de segredos e credenciais
 
 Audite o uso de segredos e implemente mudanças autorizadas no ambiente escolhido. Registre metadados e evidências sanitizadas ao longo do trabalho.
+
+**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
 
 ## 1. Inventariar e auditar
 
@@ -29,7 +31,7 @@ Audite o uso de segredos e implemente mudanças autorizadas no ambiente escolhid
 
 ## 4. Entregar
 
-Inclua escopo, inventário sanitizado, achados priorizados, mudanças realizadas, verificações por consumidor e pendências. Informe se a credencial anterior continua ativa e por qual motivo, quando aplicável.
+Inclua escopo, inventário sanitizado, achados priorizados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, mudanças realizadas, verificações por consumidor e pendências. Informe se a credencial anterior continua ativa e por qual motivo, quando aplicável. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

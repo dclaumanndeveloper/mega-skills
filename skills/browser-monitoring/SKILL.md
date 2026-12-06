@@ -1,11 +1,13 @@
 ---
 name: browser-monitoring
-description: Use when setting up synthetic browser checks for authorized websites, diagnosing local browser resource usage, or implementing browser monitoring reports and alerts.
+description: Use when setting up synthetic browser checks for authorized websites, diagnosing local browser resource usage, or implementing browser monitoring reports and alerts. Use também para monitoramento sintético de sites, diagnóstico de consumo no navegador local e alertas de jornada.
 ---
 
 # Monitoramento de navegador
 
 Use um fluxo para verificar sites pelo navegador e outro para diagnosticar abas, extensões e processos locais. Entregue um relatório sob demanda, configure monitoramento contínuo ou faça ambos conforme o pedido.
+
+**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
 
 ## 1. Monitorar sites
 
@@ -27,7 +29,7 @@ Use um fluxo para verificar sites pelo navegador e outro para diagnosticar abas,
 
 ## 4. Entregar
 
-Informe o que foi verificado, quando, resultados, evidências sanitizadas, impacto e limitações. Para monitor contínuo, informe frequência, último resultado confirmado e estado da configuração e dos alertas.
+Informe o que foi verificado, quando, resultados, impacto e limitações, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Para monitor contínuo, informe frequência, último resultado confirmado e estado da configuração e dos alertas.
 
 ### Exemplo
 

@@ -1,11 +1,13 @@
 ---
 name: cloud-cost-optimization
-description: Use when auditing infrastructure spending, estimating savings, or implementing and validating authorized cloud cost optimizations.
+description: Use when auditing infrastructure spending, estimating savings, or implementing and validating authorized cloud cost optimizations. Use também para auditar custos de infraestrutura em nuvem, estimar economia e otimizar gastos autorizados.
 ---
 
 # Otimização de custos de infraestrutura
 
 Identifique a origem do gasto, proponha ajustes mensuráveis e preserve as metas de desempenho e confiabilidade do serviço.
+
+**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
 
 ## 1. Auditar e estabelecer a referência
 
@@ -24,7 +26,7 @@ Identifique a origem do gasto, proponha ajustes mensuráveis e preserve as metas
 
 - Compare desempenho, erros, capacidade e confiabilidade antes e depois em condições comparáveis. Se o ajuste exceder os limites acordados, reverta conforme o plano autorizado.
 - Compare custo absoluto e custo unitário em janelas equivalentes. Acompanhe o atraso do faturamento e mantenha a economia como estimada até obter evidência faturada. Registre economia recorrente e efeito líquido após custos de transição, quando mensuráveis.
-- Entregue relatório priorizado, fontes, mudanças realizadas, verificações, economia estimada ou observada e pendências. Se solicitado, configure orçamentos e alertas no destino autorizado e valide a entrega.
+- Entregue relatório priorizado, fontes, mudanças realizadas, verificações, economia estimada ou observada e pendências, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Se solicitado, configure orçamentos e alertas no destino autorizado e valide a entrega. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

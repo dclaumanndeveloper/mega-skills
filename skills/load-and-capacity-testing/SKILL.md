@@ -1,11 +1,13 @@
 ---
 name: load-and-capacity-testing
-description: Use when creating load tests, measuring service capacity, diagnosing bottlenecks under load, or adding performance regression checks to CI.
+description: Use when creating load tests, measuring service capacity, diagnosing bottlenecks under load, or adding performance regression checks to CI. Use também para criar testes de carga, medir capacidade, diagnosticar gargalos sob pressão e validar desempenho no CI.
 ---
 
 # Testes de carga e capacidade
 
 Implemente testes reproduzíveis para serviços autorizados. Use um teste curto para detectar regressões no CI e cenários representativos para medir capacidade sob demanda.
+
+**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
 
 ## 1. Definir ambiente, carga e critérios
 
@@ -34,7 +36,7 @@ Implemente testes reproduzíveis para serviços autorizados. Use um teste curto 
 
 ## 4. Entregar
 
-Inclua scripts, comandos, configuração de CI e relatório com revisão, dados, ambiente, carga oferecida e concluída, latência, erros, capacidade observada e evidência do gargalo. Registre quais testes e checks foram executados e quais dependem de acesso ou infraestrutura.
+Inclua scripts, comandos, configuração de CI e relatório com revisão, dados, ambiente, carga oferecida e concluída, latência, erros e capacidade observada, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Registre quais testes e checks foram executados e quais dependem de acesso ou infraestrutura. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

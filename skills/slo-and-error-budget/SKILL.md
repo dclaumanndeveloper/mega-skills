@@ -1,11 +1,13 @@
 ---
 name: slo-and-error-budget
-description: Use when defining reliability indicators and objectives, reporting error budgets, or implementing SLO dashboards, burn-rate alerts, and release checks.
+description: Use when defining reliability indicators and objectives, reporting error budgets, or implementing SLO dashboards, burn-rate alerts, and release checks. Use também para definir SLIs e SLOs, auditar orçamento de erros e configurar alertas ou gates de release.
 ---
 
 # Metas de confiabilidade e orçamento de falhas
 
 Defina indicadores a partir de jornadas críticas e implemente verificações que ajudem a decidir quando corrigir o serviço, ampliar um deploy ou pausar uma release.
+
+**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
 
 ## 1. Definir e medir
 
@@ -23,7 +25,7 @@ Defina indicadores a partir de jornadas críticas e implemente verificações qu
 
 - Defina com o responsável quando alertar, pausar ou bloquear a publicação, quais releases têm exceção, quem autoriza e quando a liberação pode voltar. Para falta de evidência, aplique a política do projeto e registre o resultado como pendente. Preserve o fluxo autorizado para correções urgentes de confiabilidade ou segurança.
 - Integre o resultado ao caminho real de publicação quando previsto em [release-readiness-review](../release-readiness-review/SKILL.md). Confirme ambiente, janela e atualidade da medição antes da decisão. Teste um candidato que passa e outro que deve pausar ou bloquear segundo a política.
-- Entregue configuração, evidências, decisões por ambiente e pendências de ativação. Registre quais verificações foram executadas e quais dependem de acesso ou integração.
+- Entregue configuração, evidências, decisões por ambiente e pendências de ativação, reportando desvios e riscos no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Registre quais verificações foram executadas e quais dependem de acesso ou integração. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

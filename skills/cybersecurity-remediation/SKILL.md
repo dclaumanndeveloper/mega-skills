@@ -1,6 +1,6 @@
 ---
 name: cybersecurity-remediation
-description: Use when implementing and verifying fixes from a cybersecurity-review report covering code, vulnerable dependencies, or CVE findings.
+description: Use when implementing and verifying fixes from a cybersecurity-review report covering code, vulnerable dependencies, or CVE findings. Use também para corrigir e verificar vulnerabilidades de código, dependências e CVEs apontadas em revisão de segurança.
 ---
 
 # Correção de vulnerabilidades

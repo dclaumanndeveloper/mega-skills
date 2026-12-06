@@ -1,11 +1,13 @@
 ---
 name: data-quality-validation
-description: Use when diagnosing data quality issues on demand or setting up recurring checks and alerts for databases, files, and data pipelines.
+description: Use when diagnosing data quality issues on demand or setting up recurring checks and alerts for databases, files, and data pipelines. Use também para auditar qualidade de dados ou configurar checagens e alertas contínuos em bancos e pipelines.
 ---
 
 # Qualidade de dados
 
 Verifique se os dados atendem às regras do negócio. Entregue um diagnóstico sob demanda ou implemente verificações contínuas conforme o escopo solicitado.
+
+**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
 
 ## 1. Identificar fontes e definir regras
 
@@ -27,7 +29,7 @@ Verifique se os dados atendem às regras do negócio. Entregue um diagnóstico s
 
 ## 4. Entregar
 
-Inclua escopo, regras, resultados, evidências sanitizadas, prioridades e responsáveis conhecidos. Para verificações contínuas, informe frequência, última execução confirmada e status dos alertas. Registre correções de dados como ações separadas conforme autorização.
+Inclua escopo, regras, resultados, prioridades e responsáveis conhecidos, reportando violações no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Para verificações contínuas, informe frequência, última execução confirmada e status dos alertas. Registre correções de dados como ações separadas conforme autorização. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 
