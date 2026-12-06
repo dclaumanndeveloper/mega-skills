@@ -1,6 +1,6 @@
 ---
 name: progressive-delivery
-description: Use when preparing or executing authorized canary or blue-green releases on Hostinger VPS, Vercel, or a compatible deployment platform.
+description: Use when preparing or executing authorized canary or blue-green releases on Hostinger VPS, Vercel, or a compatible deployment platform. Use também para planejar ou executar entregas progressivas canário ou blue-green e reversões seguras.
 ---
 
 # Implantação progressiva
@@ -28,7 +28,7 @@ Valide uma nova versão com tráfego limitado ou em um ambiente paralelo antes d
 
 - Em degradação que exceda os limites, interrompa a ampliação. Se a reversão estiver autorizada e a versão anterior estiver compatível, restaure o roteamento, confirme a revisão servida e valide recuperação. Se houve mudanças incompatíveis nos dados, siga o plano acordado e consulte [incident-response](../incident-response/SKILL.md) e [backup-and-recovery](../backup-and-recovery/SKILL.md).
 - Teste em ambiente autorizado um avanço, uma pausa e uma reversão, conforme o suporte disponível. Verifique domínio, TLS, saúde, versão servida e estado dos gatilhos de deploy depois da troca.
-- Entregue configuração e relatório com versões, etapas, distribuição observada, métricas por janela, decisões, ações executadas e pendências. Se o provedor ou acesso impedir validação, identifique o mecanismo que ficou sem teste.
+- Entregue configuração e relatório com versões, etapas, distribuição observada, métricas por janela, decisões, ações executadas e pendências. Se o provedor ou acesso impedir validação, identifique o mecanismo que ficou sem teste. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

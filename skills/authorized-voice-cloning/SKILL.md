@@ -1,6 +1,6 @@
 ---
 name: authorized-voice-cloning
-description: Use when creating a voice clone from authorized recordings or generating audio with an existing voice clone for a permitted project.
+description: Use when creating a voice clone from authorized recordings or generating audio with an existing voice clone for a permitted project. Use também para clonagem de voz autorizada e geração de áudio sintético a partir de clone existente.
 ---
 
 # Clonagem de voz autorizada

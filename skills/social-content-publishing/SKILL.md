@@ -1,6 +1,6 @@
 ---
 name: social-content-publishing
-description: Use when publishing or scheduling ready-made content across YouTube, Instagram, Facebook, TikTok, and Kwai from uploads or a user-authorized repository.
+description: Use when publishing or scheduling ready-made content across YouTube, Instagram, Facebook, TikTok, and Kwai from uploads or a user-authorized repository. Use também para publicar ou agendar conteúdo pronto em YouTube, Instagram, Facebook, TikTok e Kwai.
 ---
 
 # Publicação multiplataforma de conteúdo pronto

@@ -1,6 +1,6 @@
 ---
 name: secure-redundant-apis
-description: Use when building a secure highly available API or hardening an existing API across application replicas, databases, queues, and failover paths.
+description: Use when building a secure highly available API or hardening an existing API across application replicas, databases, queues, and failover paths. Use também para implementar ou reforçar APIs seguras com redundância entre réplicas, banco, filas e failover.
 ---
 
 # APIs seguras e redundantes
@@ -29,7 +29,7 @@ Implemente resiliência sem enfraquecer os controles de segurança. Use [post-qu
 
 - Em ambiente de teste, verifique indisponibilidade de réplica, troca de primário, atraso de replicação e reentrega de mensagens conforme a arquitetura. Teste reinício durante uma escrita, solicitação repetida e restauração de backup quando aplicável. Meça o tempo de recuperação e compare a perda de dados observada com o objetivo.
 - Verifique autorização, isolamento entre tenants, validade de certificados e negociação TLS durante o failover. Monitore erros, latência, saturação, atraso de réplica e idade da fila sem registrar segredos.
-- Entregue código, configuração e instruções para executar, testar e recuperar o serviço. Registre evidências, objetivos medidos, lacunas e dependências do ambiente. Execute testes de falha em ambiente compartilhado somente com autorização para aquele alvo.
+- Entregue código, configuração e instruções para executar, testar e recuperar o serviço. Registre evidências, objetivos medidos, lacunas e dependências do ambiente. Execute testes de falha em ambiente compartilhado somente com autorização para aquele alvo. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

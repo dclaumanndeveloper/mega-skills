@@ -1,6 +1,6 @@
 ---
 name: defensive-red-team
-description: Use when reviewing application, API, and infrastructure controls from an adversarial perspective, or running tabletop exercises to evaluate incident detection, escalation, and recovery.
+description: Use when reviewing application, API, and infrastructure controls from an adversarial perspective, or running tabletop exercises to evaluate incident detection, escalation, and recovery. Use também para revisão adversarial de controles de aplicação, API e infraestrutura ou exercícios de mesa de resposta a incidentes.
 ---
 
 # Red team defensivo
@@ -27,7 +27,7 @@ Avalie se os controles previstos protegem os ativos críticos e se a equipe cons
 
 ## 4. Entregar um relatório único
 
-Inclua escopo, cenários, ativos afetados, evidências sanitizadas e verificações pendentes. Para cada achado, descreva condição, impacto, prioridade, ação corretiva, responsável quando conhecido e critério para revalidar. Identifique a origem da evidência, como revisão de configuração, teste defensivo ou exercício de mesa. Encaminhe correções de código e dependências para [cybersecurity-remediation](../cybersecurity-remediation/SKILL.md).
+Inclua escopo, cenários, ativos afetados, evidências sanitizadas e verificações pendentes. Reporte cada achado no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, indicando responsável quando conhecido e critério para revalidar (ex. revisão de configuração, teste defensivo ou exercício de mesa). Encaminhe correções de código e dependências para [cybersecurity-remediation](../cybersecurity-remediation/SKILL.md). Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

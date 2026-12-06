@@ -1,11 +1,13 @@
 ---
 name: accessibility-audit-and-remediation
-description: Use when auditing web accessibility against WCAG 2.2 AA, fixing accessibility barriers, or adding accessibility regression tests.
+description: Use when auditing web accessibility against WCAG 2.2 AA, fixing accessibility barriers, or adding accessibility regression tests. Use também para auditoria e correção de acessibilidade WCAG, navegação por teclado e testes de regressão.
 ---
 
 # Auditoria e correção de acessibilidade digital
 
 Use WCAG 2.2 níveis A e AA como referência, salvo quando o projeto definir outro padrão. Audite jornadas reais, priorize barreiras e corrija os problemas no escopo solicitado.
+
+**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
 
 ## 1. Definir o escopo
 
@@ -27,7 +29,7 @@ Use WCAG 2.2 níveis A e AA como referência, salvo quando o projeto definir out
 
 ## Entregar
 
-Inclua relatório priorizado, alterações implementadas, testes executados, evidências e pendências. Para cada correção, indique a verificação usada para confirmar o resultado.
+Inclua relatório priorizado, alterações implementadas, testes executados, evidências e pendências. Reporte os achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada` e, para cada correção, indique a verificação usada. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

@@ -1,11 +1,13 @@
 ---
 name: cache-strategy-and-invalidation
-description: Use when auditing, designing, implementing, or testing browser, CDN, or backend caching and invalidation.
+description: Use when auditing, designing, implementing, or testing browser, CDN, or backend caching and invalidation. Use também para auditar, projetar ou implementar cache e invalidação no navegador, CDN ou backend.
 ---
 
 # Estratégia de cache e invalidação
 
 Audite o comportamento atual e implemente a estratégia dentro do escopo solicitado. Preserve a correção das respostas e o isolamento de dados.
+
+**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
 
 ## 1. Auditar e recomendar
 
@@ -24,7 +26,7 @@ Audite o comportamento atual e implemente a estratégia dentro do escopo solicit
 
 - Verifique miss, hit, expiração, alteração na origem e convergência em cada camada. Teste com usuários ou tenants distintos, cache aquecido pela primeira identidade e requisições subsequentes pelas demais. Use dados de teste e confira o estado real da CDN quando houver acesso.
 - Teste escritas concorrentes, atraso ou perda de invalidação e indisponibilidade do cache. Compare a mesma carga antes e depois, incluindo p95, taxa de acertos, carga na origem e tempo de propagação da invalidação.
-- Entregue diagnóstico, estratégia, mudanças, evidências, procedimento de reversão e pendências por ambiente. Execute purgas de produção dentro do escopo autorizado e registre os alvos.
+- Entregue diagnóstico, estratégia, mudanças, procedimento de reversão e pendências por ambiente, reportando os achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Execute purgas de produção dentro do escopo autorizado e registre os alvos.
 
 ### Exemplo
 

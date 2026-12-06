@@ -1,11 +1,13 @@
 ---
 name: database-performance-optimization
-description: Use when diagnosing or improving database performance across relational and NoSQL engines, analyzing query plans, or measuring the impact of database changes.
+description: Use when diagnosing or improving database performance across relational and NoSQL engines, analyzing query plans, or measuring the impact of database changes. Use também para diagnosticar lentidão em bancos relacionais e NoSQL, analisar planos de consulta e otimizar desempenho.
 ---
 
 # Otimização de desempenho de bancos de dados
 
 Identifique o motor, meça o gargalo e entregue recomendações ou implemente melhorias conforme o escopo autorizado. Use a documentação da versão e do serviço gerenciado para motores e recursos específicos.
+
+**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
 
 ## 1. Identificar o ambiente e medir
 
@@ -38,7 +40,7 @@ Para motores fora da tabela, confirme o modelo de dados e consulte documentaçã
 
 ## 4. Verificar e entregar
 
-Repita a carga em condições comparáveis. Registre o ambiente, evidências, causa ou hipótese, alterações propostas ou aplicadas, métricas antes e depois, efeitos colaterais e reversão. Identifique medições e validações pendentes por ambiente.
+Repita a carga em condições comparáveis. Registre o ambiente, causa ou hipótese, alterações propostas ou aplicadas, métricas antes e depois, efeitos colaterais e reversão, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Identifique medições e validações pendentes por ambiente. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

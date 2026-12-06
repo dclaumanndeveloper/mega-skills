@@ -1,11 +1,13 @@
 ---
 name: data-lineage-catalog
-description: Use when mapping data lineage, assessing upstream or downstream impact, or building and refreshing a data catalog from project metadata.
+description: Use when mapping data lineage, assessing upstream or downstream impact, or building and refreshing a data catalog from project metadata. Use também para mapear linhagem de dados, analisar impacto e auditar ou atualizar catálogos de dados.
 ---
 
 # Linhagem e catálogo de dados
 
 Gere mapas sob demanda e mantenha inventários atualizados conforme o escopo. Mostre de onde vêm os dados, como são transformados e quais ativos os consomem.
+
+**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
 
 ## 1. Inventariar ativos e fontes
 
@@ -27,7 +29,7 @@ Gere mapas sob demanda e mantenha inventários atualizados conforme o escopo. Mo
 
 ## 4. Entregar
 
-Inclua mapa, inventário ou relatório de impacto, ambiente, fontes, revisão, dependências verificadas e lacunas. Para o catálogo contínuo, informe a frequência, o estado da última execução e quais fontes foram verificadas.
+Inclua mapa, inventário ou relatório de impacto, ambiente, fontes, revisão, dependências verificadas e lacunas, reportando riscos e inconsistências no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Para o catálogo contínuo, informe a frequência, o estado da última execução e quais fontes foram verificadas. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

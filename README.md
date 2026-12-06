@@ -40,6 +40,23 @@ Exemplo de pedido
 
 A execução depende das ferramentas, acessos e integrações disponíveis no ambiente. Deploys, publicações, envio de alertas e ações em produção seguem a autorização informada na tarefa.
 
+- **Modo auditoria vs. implementação:** nas skills mistas (diagnóstico e correção), pedidos de revisão ou auditoria mantêm o agente em **modo somente leitura** — sem editar arquivos, alterar CI, fazer deploy ou modificar o ambiente — entregando apenas diagnóstico e plano priorizado. O modo implementação só inicia quando autorizado explicitamente.
+- **Fallback em instalações parciais:** quando uma skill referenciar `` `../<outra-skill>/SKILL.md` `` e a skill irmã não estiver instalada localmente, o agente aplica a verificação mínima equivalente e registra o que ficou fora de escopo ou pendente em vez de falhar.
+
+### Esquema mínimo de achados
+
+Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão e auditoria reportam cada achado no esquema:
+
+`Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`
+
+| Campo | Conteúdo esperado |
+| --- | --- |
+| **Severidade** | `Crítica`, `Alta`, `Média`, `Baixa` ou `Informativa`. |
+| **Origem** | Skill/etapa e origem no projeto (introduzido no PR, preexistente ou indeterminado). |
+| **Evidência** | Arquivo, linha, manifesto/lockfile, comando ou log sanitizado. |
+| **Aplicabilidade/Estado** | `Confirmado`, `Descartado`, `Mitigado` ou `Pendente de verificação` (com motivo). |
+| **Ação recomendada** | Correção objetiva ou próximo passo e critério para revalidar. |
+
 ## Catálogo
 
 ### Segurança e arquitetura
@@ -78,6 +95,7 @@ A execução depende das ferramentas, acessos e integrações disponíveis no am
 
 | Skill | Quando usar |
 | --- | --- |
+| [`project-review-router`](skills/project-review-router/SKILL.md) | Detecta stack e fase do pedido e seleciona e ordena as skills para revisão encadeada. |
 | [`frontend-design`](skills/frontend-design/SKILL.md) | Cria e refina interfaces com identidade visual, acessibilidade e responsividade. |
 | [`accessibility-audit-and-remediation`](skills/accessibility-audit-and-remediation/SKILL.md) | Audita acessibilidade, prioriza achados e implementa correções com testes de regressão. |
 | [`frontend-performance-optimization`](skills/frontend-performance-optimization/SKILL.md) | Audita Core Web Vitals, corrige gargalos e configura limites de desempenho no CI. |
@@ -137,6 +155,17 @@ A execução depende das ferramentas, acessos e integrações disponíveis no am
 - **Operação** — instrumente com `microservices-observability`, configure alertas com `incident-monitoring-setup` e use `incident-response` quando houver falha. Acione `backup-and-recovery` quando a recuperação envolver dados.
 - **Conteúdo** — produza o vídeo com `narrated-animated-video` ou `professional-video-editing` e use `social-content-publishing` para os canais autorizados.
 
+### Perfis de revisão (`project-review-router`)
+
+Para projetos com múltiplas camadas, use [`project-review-router`](skills/project-review-router/SKILL.md) para detectar a stack e encadear o perfil adequado em modo somente leitura:
+
+| Perfil | Skills encadeadas |
+| --- | --- |
+| **Pré-PR** | `cybersecurity-review` -> `api-contract-compatibility` -> `orm-schema-validation` -> `automated-regression-testing` |
+| **Pré-release** | `cybersecurity-review` -> `secrets-and-credential-management` -> `zero-downtime-schema-migrations` -> `api-contract-compatibility` -> `release-readiness-review` |
+| **Auditoria de segurança e dados** | `cybersecurity-review` -> `defensive-red-team` -> `secrets-and-credential-management` -> `orm-schema-validation` -> `data-retention-lifecycle` |
+| **Monorepo híbrido** | Perfil da fase em todos os ecossistemas + skills dos componentes ativos (`idempotency-and-reconciliation`, `rate-limiting-and-backpressure`, `docker-compose-performance`, `accessibility-audit-and-remediation`, `frontend-performance-optimization`, `database-performance-optimization`, `cache-strategy-and-invalidation`, `ai-system-improvement`). |
+
 ## Adicionar uma skill
 
-Crie `skills/<nome-em-kebab-case>/SKILL.md` com os campos `name` e `description` no cabeçalho YAML. Descreva entradas, fluxo, verificações, entrega e limites. Use links relativos para skills relacionadas e atualize o catálogo.
+Crie `skills/<nome-em-kebab-case>/SKILL.md` (~30–55 linhas) com os campos `name` e `description` bilíngue (EN + PT) no cabeçalho YAML. Descreva entradas, fluxo, verificações, entrega e limites. Em skills mistas de auditoria e implementação, explicite o **modo somente leitura** para pedidos de revisão; em skills de revisão/auditoria, alinhe a entrega ao **esquema mínimo de achados** (`Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`). Use links relativos para skills relacionadas, documente o fallback para instalações parciais quando houver links `` `../<outra-skill>/SKILL.md` `` e atualize o catálogo.

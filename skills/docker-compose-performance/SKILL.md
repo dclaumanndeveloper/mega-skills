@@ -1,11 +1,13 @@
 ---
 name: docker-compose-performance
-description: Use when measuring, monitoring, or improving Docker containers, Dockerfiles, or Docker Compose workloads in development or production.
+description: Use when measuring, monitoring, or improving Docker containers, Dockerfiles, or Docker Compose workloads in development or production. Use também para auditar, medir e otimizar desempenho de Docker, Dockerfiles e Docker Compose.
 ---
 
 # Desempenho de Docker e Docker Compose
 
 Diagnostique o gargalo sob carga representativa, aplique a menor mudança sustentada pela evidência e verifique o efeito. Cubra observação sob demanda e monitoramento contínuo conforme o ambiente.
+
+**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
 
 ## 1. Confirmar o ambiente e medir
 
@@ -29,7 +31,7 @@ Diagnostique o gargalo sob carga representativa, aplique a menor mudança susten
 
 - Reutilize a stack de observabilidade do projeto. Colete métricas por serviço, incluindo disponibilidade, latência, erros e vazão, e por infraestrutura, incluindo saturação, throttling, OOM, reinícios e espaço em disco. Correlacione com métricas de banco ou fila quando fizer parte da carga.
 - Configure painéis e alertas com janela, gravidade e destino conforme a política existente. Baseie limiares nos objetivos do serviço ou na linha de base observada. Valide a entrega de alertas pelo fluxo de teste autorizado. Restrinja acesso a métricas e ao daemon Docker.
-- Entregue as mudanças, a comparação antes e depois, os critérios de alerta, os passos de reversão e as verificações pendentes por ambiente.
+- Entregue as mudanças, a comparação antes e depois, os critérios de alerta, os passos de reversão e as verificações pendentes por ambiente, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`.
 
 ### Exemplo
 

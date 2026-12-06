@@ -1,11 +1,13 @@
 ---
 name: frontend-performance-optimization
-description: Use when auditing frontend performance and Core Web Vitals, fixing web performance bottlenecks, or configuring performance budgets in CI.
+description: Use when auditing frontend performance and Core Web Vitals, fixing web performance bottlenecks, or configuring performance budgets in CI. Use também para auditar Core Web Vitals e desempenho de frontend, corrigir gargalos e configurar orçamentos no CI.
 ---
 
 # Desempenho de frontend e Core Web Vitals
 
 Meça jornadas representativas, corrija gargalos comprovados e configure verificações de regressão. Use os recursos de diagnóstico e monitoramento do projeto.
+
+**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
 
 ## 1. Auditar
 
@@ -29,7 +31,7 @@ Meça jornadas representativas, corrija gargalos comprovados e configure verific
 
 - Reutilize a infraestrutura de [testes automatizados](../automated-regression-testing/SKILL.md). Versione rotas, condições, ferramentas, repetições e limites. Use orçamentos de tamanho de bundles e recursos e métricas de laboratório estáveis. Escolha os limites pela linha de base e pelos objetivos do projeto.
 - Separe falha da aplicação, indisponibilidade do runner e amostra insuficiente no relatório. Verifique um cenário que passa e um que deve falhar antes de tornar o check obrigatório. Vincule à [revisão de release](../release-readiness-review/SKILL.md) quando previsto no projeto.
-- Entregue relatório priorizado, alterações, comparação antes e depois e configuração do CI. Informe testes executados e verificações de campo ou de CI ainda pendentes.
+- Entregue relatório priorizado, alterações, comparação antes e depois e configuração do CI, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Informe testes executados e verificações de campo ou de CI ainda pendentes. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

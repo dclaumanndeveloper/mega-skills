@@ -1,6 +1,6 @@
 ---
 name: multi-agent-engine
-description: Use when building an AI multi-agent engine that delegates sequential or parallel tasks, exchanges messages, coordinates peer review, or pauses for human decisions.
+description: Use when building an AI multi-agent engine that delegates sequential or parallel tasks, exchanges messages, coordinates peer review, or pauses for human decisions. Use também para implementar motor multiagente de IA com delegação de tarefas, colaboração e decisões humanas.
 ---
 
 # Motor multiagente para IA

@@ -1,11 +1,13 @@
 ---
 name: api-contract-compatibility
-description: Use when reviewing HTTP APIs, RabbitMQ events, or gRPC contracts for breaking changes, planning compatible migrations, or configuring contract checks in CI.
+description: Use when reviewing HTTP APIs, RabbitMQ events, or gRPC contracts for breaking changes, planning compatible migrations, or configuring contract checks in CI. Use também para revisar compatibilidade de contratos de API HTTP, eventos RabbitMQ ou gRPC e checagens no CI.
 ---
 
 # Contratos e compatibilidade de APIs e eventos
 
 Compare o candidato com os contratos publicados que ainda têm consumidores. Avalie se versões antigas e novas podem coexistir durante a implantação.
+
+**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
 
 ## 1. Identificar contratos e versões
 
@@ -31,7 +33,7 @@ Compare o candidato com os contratos publicados que ainda têm consumidores. Ava
 
 ## Entregar
 
-Apresente referências comparadas, resultado por contrato, evidências, impacto, estratégia de migração e estado do CI. Use [rabbitmq-implementation](../rabbitmq-implementation/SKILL.md) para aplicar mudanças de topologia ou mensageria.
+Apresente referências comparadas, resultado por contrato, estratégia de migração e estado do CI, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Use [rabbitmq-implementation](../rabbitmq-implementation/SKILL.md) para aplicar mudanças de topologia ou mensageria. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

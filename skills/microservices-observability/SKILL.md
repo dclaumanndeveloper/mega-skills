@@ -1,6 +1,6 @@
 ---
 name: microservices-observability
-description: Use when implementing or improving continuous microservice monitoring with metrics, structured logs, distributed traces, dashboards, and alerts.
+description: Use when implementing or improving continuous microservice monitoring with metrics, structured logs, distributed traces, dashboards, and alerts. Use também para instrumentar observabilidade em microserviços com métricas, logs estruturados, traces, painéis e alertas.
 ---
 
 # Monitoramento contínuo de microserviços

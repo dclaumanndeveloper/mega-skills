@@ -1,6 +1,6 @@
 ---
 name: professional-video-editing
-description: Use when automatically assembling raw footage, refining an existing edit, or delivering polished videos with captions, audio treatment, color correction, and platform-specific exports.
+description: Use when automatically assembling raw footage, refining an existing edit, or delivering polished videos with captions, audio treatment, color correction, and platform-specific exports. Use também para editar vídeos, tratar áudio e cor, gerar legendas e exportar formatos para redes sociais.
 ---
 
 # Edição automatizada e profissional de vídeo
@@ -33,7 +33,7 @@ Entregue vídeos editados e verificados a partir de material bruto, de uma timel
 
 ## 4. Verificar e entregar
 
-Reproduza cada render final e confira continuidade, sincronismo, inteligibilidade, enquadramento, legibilidade, cortes no início e no fim e aderência à duração. Use inspeção técnica para confirmar as especificações e registre o que não pôde ser verificado. Entregue vídeos, legendas solicitadas e notas de revisão com timestamps quando aplicável. Se houver publicação autorizada, encaminhe os arquivos aprovados para [social-content-publishing](../social-content-publishing/SKILL.md).
+Reproduza cada render final e confira continuidade, sincronismo, inteligibilidade, enquadramento, legibilidade, cortes no início e no fim e aderência à duração. Use inspeção técnica para confirmar as especificações e registre o que não pôde ser verificado. Entregue vídeos, legendas solicitadas e notas de revisão com timestamps quando aplicável. Se houver publicação autorizada, encaminhe os arquivos aprovados para [social-content-publishing](../social-content-publishing/SKILL.md). Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

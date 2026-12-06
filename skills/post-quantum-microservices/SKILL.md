@@ -1,6 +1,6 @@
 ---
 name: post-quantum-microservices
-description: Use when extracting microservices from an existing codebase or building new microservices with secure, post-quantum-capable service-to-service communication.
+description: Use when extracting microservices from an existing codebase or building new microservices with secure, post-quantum-capable service-to-service communication. Use também para extrair ou criar microserviços com comunicação segura e suporte pós-quântico.
 ---
 
 # Microserviços com comunicação pós-quântica
@@ -34,7 +34,7 @@ Implemente um serviço executável e seus pontos de integração. Use [post-quan
 
 - Execute testes de contrato e integração para o caminho síncrono e para entrega repetida quando houver eventos. Na extração, verifique paridade, consistência em falha parcial e viabilidade de corte e reversão. Teste com dependências representativas quando disponíveis.
 - Verifique em ambiente de teste o perfil negociado por trecho, comportamento diante de pares incompatíveis, rotação de credenciais e impacto de latência. Registre quais trechos foram medidos e quais dependem da infraestrutura de destino.
-- Entregue código, contratos e configuração necessários para executar o serviço. Resuma propriedade dos dados, integrações, cobertura pós-quântica e pendências. Inclua sequência de migração e reversão quando extrair código existente.
+- Entregue código, contratos e configuração necessários para executar o serviço. Resuma propriedade dos dados, integrações, cobertura pós-quântica e pendências. Inclua sequência de migração e reversão quando extrair código existente. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

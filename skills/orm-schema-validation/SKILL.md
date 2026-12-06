@@ -1,6 +1,6 @@
 ---
 name: orm-schema-validation
-description: Use when validating ORM models, checking database migrations, or investigating schema drift between an application and a relational database.
+description: Use when validating ORM models, checking database migrations, or investigating schema drift between an application and a relational database. Use também para validar modelos ORM, conferir migrations e auditar divergências de esquema no banco.
 ---
 
 # Validação de esquema com ORM
@@ -31,7 +31,7 @@ Detecte os ORMs e valide o esquema de cada serviço ou módulo. Entregue um rela
 
 ## 3. Entregar o relatório
 
-Comece com a revisão do código, os ORMs detectados, o escopo por serviço e as fontes verificadas. Para cada divergência, indique serviço, ambiente e schema, objeto, valor esperado, valor observado, tipo de divergência, impacto e evidência verificável. Informe as verificações executadas e o que ficou pendente. Entregue o relatório sem alterar modelos ou gerar migrations.
+Comece com a revisão do código, os ORMs detectados, o escopo por serviço e as fontes verificadas. Reporte cada divergência no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, detalhando serviço, ambiente, schema, objeto, valor esperado e observado. Informe as verificações executadas e o que ficou pendente, sem alterar modelos ou gerar migrations.
 
 ### Exemplo
 

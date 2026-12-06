@@ -1,11 +1,13 @@
 ---
 name: zero-downtime-schema-migrations
-description: Use when reviewing, implementing, or rehearsing schema changes for databases serving live traffic and mixed application versions.
+description: Use when reviewing, implementing, or rehearsing schema changes for databases serving live traffic and mixed application versions. Use também para revisar, planejar ou executar migrações de esquema sem downtime com tráfego ativo.
 ---
 
 # Migrações de esquema sem indisponibilidade
 
 Planeje mudanças compatíveis com tráfego ativo e versões simultâneas. Confirme por ensaio se a estratégia atende à janela e aos limites do serviço.
+
+**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
 
 ## 1. Revisar o plano
 
@@ -24,7 +26,7 @@ Planeje mudanças compatíveis com tráfego ativo e versões simultâneas. Confi
 
 - Em ambiente autorizado com dados e carga representativos, teste versão antiga e nova, escrita concorrente, timeout de lock, atraso de réplica, falha parcial, retomada e reversão por etapa. Diferencie o que foi medido em ensaio do que foi verificado no destino real.
 - Registre a duração do DDL e do preenchimento, a pressão em banco e réplicas e o comportamento do fluxo principal. Em caso de resultado indeterminado, consulte catálogo, histórico de migrations e checkpoints antes de repetir.
-- Entregue código, migrations, passos de deploy, resultados e pendências. Vincule os critérios à [revisão de release](../release-readiness-review/SKILL.md). Se houver execução autorizada em produção, confira a revisão e a saúde do serviço após cada etapa.
+- Entregue código, migrations, passos de deploy, resultados e pendências, reportando riscos e achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Vincule os critérios à [revisão de release](../release-readiness-review/SKILL.md). Se houver execução autorizada em produção, confira a revisão e a saúde do serviço após cada etapa. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

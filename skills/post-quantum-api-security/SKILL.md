@@ -1,11 +1,13 @@
 ---
 name: post-quantum-api-security
-description: Use when building a secure API, hardening an existing API, or planning post-quantum migration for TLS, signatures, or encryption key management.
+description: Use when building a secure API, hardening an existing API, or planning post-quantum migration for TLS, signatures, or encryption key management. Use também para auditar ou reforçar segurança de APIs, TLS, assinaturas e criptografia pós-quântica.
 ---
 
 # Segurança de APIs e criptografia pós-quântica
 
 Implemente controles de segurança da API e avalie a migração pós-quântica por componente. Baseie cada decisão no risco, no tempo de proteção exigido e no suporte verificável da infraestrutura e dos consumidores.
+
+**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
 
 ## 1. Identificar escopo e risco
 
@@ -35,7 +37,7 @@ ML-KEM é um mecanismo de encapsulamento de chaves. ML-DSA e SLH-DSA são algori
 - Teste localmente autenticação, autorização e isolamento entre tenants. Para webhooks, verifique rejeição de mensagens alteradas, expiradas ou repetidas. Teste rotação com chaves novas e antigas conforme a política.
 - Em homologação, verifique negociação TLS por trecho, algoritmos efetivamente em uso, interoperabilidade com clientes e impacto de desempenho. Registre o que ficou sem verificação por falta de acesso ou suporte.
 - Se precisar manter compatibilidade legada, delimite os clientes autorizados, meça uso e falhas de negociação, defina prazo e critérios para encerrar a exceção e registre a estratégia de reversão. Se o perfil for obrigatório, trate negociação incompatível como falha.
-- Entregue as mudanças e um resumo com controles implementados, cobertura pós-quântica por trecho ou componente, testes executados e pendências. Registre dependências de infraestrutura quando uma mudança no código da API não alcançar o ponto de terminação TLS.
+- Entregue as mudanças e um resumo com controles implementados, cobertura pós-quântica por trecho ou componente, testes executados e pendências, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Registre dependências de infraestrutura quando uma mudança no código da API não alcançar o ponto de terminação TLS.
 
 ### Referências
 

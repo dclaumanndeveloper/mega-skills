@@ -1,6 +1,6 @@
 ---
 name: incident-monitoring-setup
-description: Use when implementing incident monitoring and actionable alerts in a project or integrating and testing its existing alerting and notification stack.
+description: Use when implementing incident monitoring and actionable alerts in a project or integrating and testing its existing alerting and notification stack. Use também para configurar monitoramento de incidentes, regras de alerta e roteamento de notificações.
 ---
 
 # Monitoramento de incidentes no projeto
@@ -24,7 +24,7 @@ Implemente regras, roteamento e instruções de resposta no repositório. Use a 
 
 - Valide a sintaxe e teste regras com séries ou eventos sintéticos. Cubra normalidade, falha sustentada, pico transitório, ausência de dados e recuperação. Confirme que um problema gera o conjunto esperado de alertas.
 - Em ambiente de teste, verifique o fluxo de coleta, avaliação, disparo, entrega e resolução no canal autorizado. Separe falhas na regra, no monitor e na integração de envio. Use notificações externas de teste somente para destinos autorizados.
-- Entregue alterações versionadas e um relatório com cobertura, critérios, responsáveis, destinos e resultados. Informe quais ambientes tiveram o fluxo verificado e quais dependem de credenciais, infraestrutura ou implantação pendente.
+- Entregue alterações versionadas e um relatório com cobertura, critérios, responsáveis, destinos e resultados. Informe quais ambientes tiveram o fluxo verificado e quais dependem de credenciais, infraestrutura ou implantação pendente. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

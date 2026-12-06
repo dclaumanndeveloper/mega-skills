@@ -1,11 +1,13 @@
 ---
 name: infrastructure-as-code
-description: Use when provisioning, importing, or reviewing infrastructure with Terraform or OpenTofu across Hostinger VPS, Vercel, AWS, Azure, or Google Cloud.
+description: Use when provisioning, importing, or reviewing infrastructure with Terraform or OpenTofu across Hostinger VPS, Vercel, AWS, Azure, or Google Cloud. Use também para provisionar, importar ou revisar infraestrutura como código com Terraform ou OpenTofu.
 ---
 
 # Infraestrutura como código
 
 Implemente configuração versionada para criar ambientes novos ou adotar recursos existentes. Use Terraform ou OpenTofu conforme a stack já adotada e revise o plano antes de aplicar.
+
+**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
 
 ## 1. Detectar stack e escopo
 
@@ -34,7 +36,7 @@ Para capacidade indisponível no provider, documente a dependência ou use uma i
 - Execute formatação, inicialização adequada ao ambiente, validação e plano. Relate criações, alterações, substituições e remoções, com impacto, custo relevante e dependências. Trate mudança inesperada de identidade, região ou destino como motivo para interromper.
 - Em CI, separe validação de aplicação, proteja credenciais e serialize operações no mesmo estado. Vincule a execução ao commit, backend, ambiente e plano revisados. Regenere o plano se o estado, a configuração ou o alvo mudar. Proteja planos e logs de acesso indevido.
 - Aplique apenas dentro da autorização para aquele ambiente e mudança. Confirme explicitamente remoções ou substituições destrutivas. Verifique estado observado, saúde e conectividade dos recursos após aplicar. Se houver falha parcial, consulte estado e provedor e gere um novo plano antes de repetir.
-- Entregue código, instruções de execução, evidências do plano e estado da aplicação por ambiente. Para reversão, descreva mudanças compensatórias e a recuperação de dados quando necessária. Use [backup-and-recovery](../backup-and-recovery/SKILL.md) para restaurar dados.
+- Entregue código, instruções de execução, evidências do plano e estado da aplicação por ambiente, reportando desvios e riscos no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Para reversão, descreva mudanças compensatórias e a recuperação de dados quando necessária. Use [backup-and-recovery](../backup-and-recovery/SKILL.md) para restaurar dados. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

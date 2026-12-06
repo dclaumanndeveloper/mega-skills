@@ -1,11 +1,13 @@
 ---
 name: idempotency-and-reconciliation
-description: Use when preventing duplicate effects or reconciling uncertain outcomes in HTTP APIs, webhooks, queues, and workers.
+description: Use when preventing duplicate effects or reconciling uncertain outcomes in HTTP APIs, webhooks, queues, and workers. Use também para revisar ou implementar idempotência, deduplicação e reconciliação em APIs, webhooks e filas.
 ---
 
 # Idempotência e reconciliação de operações
 
 Identifique efeitos que precisam ocorrer uma única vez por intenção de negócio. Preserve esse requisito durante concorrência, retries, falhas parciais e reentregas.
+
+**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
 
 ## Diagnosticar e definir o contrato
 
@@ -24,7 +26,7 @@ Identifique efeitos que precisam ocorrer uma única vez por intenção de negóc
 
 - Use um ambiente autorizado com dados de teste e sandboxes. Teste duplicatas sequenciais e concorrentes, reutilização da chave com dados diferentes, entrega fora de ordem quando relevante e queda depois de persistir o efeito mas antes do ACK ou da resposta. Teste timeout antes e depois de o provedor registrar a operação.
 - Verifique quantidade de efeitos, estado final, resposta às repetições e comportamento no vencimento da chave. Registre o procedimento para reconciliar ou encaminhar operações pendentes.
-- Entregue diagnóstico, implementação, testes e evidências. Informe o escopo das garantias, as dependências externas e as verificações pendentes.
+- Entregue diagnóstico, implementação, testes e evidências, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Informe o escopo das garantias, as dependências externas e as verificações pendentes. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

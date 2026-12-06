@@ -1,6 +1,6 @@
 ---
 name: ab-testing-experimentation
-description: Use when designing, instrumenting, running authorized A/B tests, or analyzing randomized experiments and their guardrail metrics.
+description: Use when designing, instrumenting, running authorized A/B tests, or analyzing randomized experiments and their guardrail metrics. Use também para planejar, instrumentar, executar ou analisar testes A/B e experimentos controlados.
 ---
 
 # Experimentação e testes A/B
@@ -22,7 +22,7 @@ Meça o efeito de uma mudança por comparação controlada. Use a infraestrutura
 
 - Confira qualidade e maturidade dos eventos antes de estimar o efeito. Faça a análise principal pela atribuição original quando esse for o desenho definido, sem excluir seletivamente usuários que não concluíram o fluxo. Analise segmentos exploratórios como hipóteses.
 - Relate tamanho dos grupos, efeito absoluto e relativo, intervalo de confiança ou incerteza equivalente, qualidade da medição e resultados das métricas de proteção. Preserve a unidade de randomização na análise. Verifique importância prática e registre como inconclusivo quando a evidência for insuficiente.
-- Entregue código ou configuração, verificações executadas, relatório e decisão proposta. Distinga experimentos preparados, iniciados, pausados e concluídos. Promova ou encerre o rollout conforme a autorização e registre o estado final.
+- Entregue código ou configuração, verificações executadas, relatório e decisão proposta. Distinga experimentos preparados, iniciados, pausados e concluídos. Promova ou encerre o rollout conforme a autorização e registre o estado final. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 

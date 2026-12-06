@@ -1,6 +1,6 @@
 ---
 name: database-modeling
-description: Use when designing a relational database from requirements, documenting an existing schema, or generating an ER diagram, data dictionary, or database DDL.
+description: Use when designing a relational database from requirements, documenting an existing schema, or generating an ER diagram, data dictionary, or database DDL. Use também para modelar banco relacional, documentar esquema existente, gerar diagrama ER, dicionário de dados ou DDL.
 ---
 
 # Modelagem e diagramação de banco de dados

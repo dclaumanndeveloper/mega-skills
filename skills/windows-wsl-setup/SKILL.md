@@ -1,11 +1,13 @@
 ---
 name: windows-wsl-setup
-description: Use when installing WSL on Windows, diagnosing an existing WSL distribution, migrating from WSL 1 to WSL 2, or configuring Git, Docker, and VS Code for WSL development.
+description: Use when installing WSL on Windows, diagnosing an existing WSL distribution, migrating from WSL 1 to WSL 2, or configuring Git, Docker, and VS Code for WSL development. Use também para diagnosticar WSL no Windows, instalar distribuições e configurar Git, Docker e VS Code.
 ---
 
 # Ambiente de desenvolvimento com WSL no Windows
 
 Use o fluxo de instalação ou diagnóstico conforme o estado do computador. Identifique em cada etapa onde executar os comandos: PowerShell no Windows ou terminal da distribuição Linux.
+
+**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
 
 ## 1. Verificar o ambiente
 
@@ -31,7 +33,7 @@ Se a conversão falhar, conserve a distribuição e o backup. Investigue a causa
 
 ## 4. Verificar e entregar
 
-Confirme que a distro inicia com a versão e o usuário esperados. Verifique Git, Docker e VS Code quando incluídos no escopo. Rode um comando de desenvolvimento do projeto quando disponível. Registre distribuição, versão, ferramentas verificadas e qualquer pendência de reinício, permissão ou política.
+Confirme que a distro inicia com a versão e o usuário esperados. Verifique Git, Docker e VS Code quando incluídos no escopo. Rode um comando de desenvolvimento do projeto quando disponível. Registre distribuição, versão, ferramentas verificadas e pendências de reinício, permissão ou política, reportando problemas no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`.
 
 ### Referências oficiais
 
