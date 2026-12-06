@@ -87,6 +87,7 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | [`event-schema-evolution`](skills/event-schema-evolution/SKILL.md) | Revisa, planeja, implementa e testa a evolução de esquemas de eventos e CDC. |
 | [`kafka-stream-processing`](skills/kafka-stream-processing/SKILL.md) | Planeja, implementa e testa consumidores Kafka e topologias Kafka Streams. |
 | [`transactional-outbox`](skills/transactional-outbox/SKILL.md) | Revisa, implementa e testa publicação confiável de eventos por worker ou CDC com Kafka e RabbitMQ. |
+| [`transactional-inbox`](skills/transactional-inbox/SKILL.md) | Planeja, implementa e testa recebimento transacional e deduplicação em Kafka, RabbitMQ e webhooks. |
 | [`data-retention-lifecycle`](skills/data-retention-lifecycle/SKILL.md) | Audita retenção e implementa rotinas de arquivamento, anonimização e exclusão aprovadas. |
 | [`safe-test-data`](skills/safe-test-data/SKILL.md) | Gera dados sintéticos e mascara cópias autorizadas para testes e homologação. |
 | [`database-performance-optimization`](skills/database-performance-optimization/SKILL.md) | Diagnostica gargalos em bancos relacionais e NoSQL e compara o efeito de melhorias. |
