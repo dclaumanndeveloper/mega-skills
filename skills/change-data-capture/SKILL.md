@@ -1,9 +1,11 @@
 ---
 name: change-data-capture
-description: Use when designing, implementing, or testing continuous database change capture and recovery with snapshots and checkpoints.
+description: Use when designing, implementing, or testing continuous database change capture and recovery with snapshots and checkpoints. Use também para avaliar, desenhar, implementar ou testar captura contínua de alterações de dados (CDC), snapshots e checkpoints.
 ---
 
 # Captura de alterações de dados (CDC)
+
+**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
 
 ## Avaliar e desenhar
 
@@ -20,7 +22,7 @@ description: Use when designing, implementing, or testing continuous database ch
 ## Testar e entregar
 
 - Em um ambiente autorizado, teste inserções, atualizações e exclusões durante e após a cópia, reinício, falha entre gravação e checkpoint, duplicatas, alteração de esquema e recuperação de histórico expirado. Inclua failover quando pertinente.
-- Compare origem e destino no mesmo ponto lógico usando contagens, chaves e invariantes. Registre tempo de recuperação, atraso e impacto na origem. Entregue desenho, configuração, testes, evidências e passos de retomada. Identifique as etapas que dependem de acesso ou autorização para ativação.
+- Compare origem e destino no mesmo ponto lógico usando contagens, chaves e invariantes. Registre tempo de recuperação, atraso e impacto na origem. Entregue desenho, configuração, testes, evidências e passos de retomada, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Identifique etapas que dependem de acesso ou autorização para ativação. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
 ### Exemplo
 
