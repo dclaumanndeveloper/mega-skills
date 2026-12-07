@@ -1,0 +1,21 @@
+---
+name: hands-on-learning-lab-design
+description: "Use when a course needs a hands-on lab with a reproducible starter project, notebook, or sample database. Use ao criar ou revisar laboratórios práticos com ambiente reproduzível."
+---
+
+# Criação de laboratórios práticos para cursos
+
+## Parte 1 — Leitura e planejamento
+
+1. Defina o objetivo observável, a tarefa e o que o aluno deve entregar ou demonstrar. Indique pré-requisitos, tempo estimado, ferramentas disponíveis e quais aspectos serão avaliados. Dê ao aluno um cenário e condições de sucesso que permitam abordagens equivalentes.
+2. Escolha o formato adequado à tarefa, como projeto inicial, notebook ou banco local. Documente o estado inicial, os sistemas e versões suportados, as dependências, os requisitos de hardware e a necessidade de conexão. Planeje dados sintéticos que cubram casos comuns e casos de borda relevantes.
+3. Defina o que preparar, verificar, reiniciar e remover. Separe recursos e credenciais do laboratório dos recursos pessoais ou do projeto. Para bancos ou serviços compartilhados, defina nomes e conexões exclusivos da atividade e como validar o destino antes de qualquer reinicialização.
+
+## Parte 2 — Implementação e validação
+
+1. Prepare os arquivos iniciais com dependências e dados de exemplo versionados. Documente instalação, verificação de prontidão, execução, entrega e solução de falhas previsíveis. Mantenha as instruções para o aluno e o material de correção em locais apropriados aos seus públicos.
+2. Torne a preparação repetível. Forneça um modo de restaurar o estado inicial que verifique os identificadores dos recursos do laboratório antes de modificá-los. Se o destino for ambíguo, preserve os dados e indique como corrigir a configuração. Documente o que será descartado e como salvar o trabalho antes de reiniciar. Trate colisões de portas ou nomes usando recursos próprios do laboratório.
+3. Valide resultados e propriedades da solução com base no objetivo pedagógico. Em SQL, por exemplo, compare valores e multiplicidade das linhas esperadas e inclua a ordem somente quando ela fizer parte do requisito. Use `learning-assessment-design` quando houver pontuação ou rubrica. Teste uma solução correta, uma alternativa equivalente e uma incorreta que pareça plausível.
+4. Execute como aluno em um ambiente limpo, sem depender de arquivos, credenciais ou caches da máquina de autoria. Verifique instalação, dados iniciais, execução, salvamento, reinicialização após mudanças e nova execução. Simule uma falha de preparação e confira a recuperação. Quando houver perfis de ambiente diferentes, registre quais foram verificados e as limitações encontradas.
+
+Entregue as instruções do aluno, o ambiente ou arquivos iniciais, os dados de exemplo, os critérios de validação e os passos de reinicialização. Registre os testes realizados e os cenários ainda pendentes.
