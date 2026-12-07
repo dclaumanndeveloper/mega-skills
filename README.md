@@ -66,8 +66,8 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | Dados | 22 |
 | Desenvolvimento e entrega | 62 |
 | Operação e desempenho | 10 |
-| IA e conteúdo | 49 |
-| **Total do repositório** | **163** |
+| IA e conteúdo | 50 |
+| **Total do repositório** | **164** |
 
 ### Segurança
 
@@ -221,6 +221,7 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | [`llm-routing-and-fallback`](skills/llm-routing-and-fallback/SKILL.md) | Configura seleção de modelos e fallback entre provedores com testes de compatibilidade e falhas. |
 | [`prompt-versioning-and-release`](skills/prompt-versioning-and-release/SKILL.md) | Versiona, avalia, publica e reverte prompts de aplicações, agentes e pipelines RAG. |
 | [`ai-progressive-delivery`](skills/ai-progressive-delivery/SKILL.md) | Implanta mudanças de IA em etapas, compara versões e testa a reversão. |
+| [`ai-incident-response`](skills/ai-incident-response/SKILL.md) | Diagnostica, contém e valida a recuperação de incidentes em aplicações de IA. |
 | [`agent-memory-and-context-management`](skills/agent-memory-and-context-management/SKILL.md) | Gerencia contexto de sessão e memória persistente com retenção, correção e isolamento. |
 | [`human-in-the-loop-agent-workflows`](skills/human-in-the-loop-agent-workflows/SKILL.md) | Implementa aprovação humana na conversa ou por painel e fila, com retomada e deduplicação. |
 | [`llm-structured-outputs-and-tool-contracts`](skills/llm-structured-outputs-and-tool-contracts/SKILL.md) | Define e valida respostas JSON e contratos de entrada e saída de ferramentas de IA. |
