@@ -1,0 +1,22 @@
+---
+name: incremental-service-extraction
+description: "Use when extracting a module or workflow from a monolith into an independently deployed service while migrating consumers and data ownership. Use ao extrair um microsserviço em etapas."
+---
+
+# Extração incremental de microsserviços
+
+## Parte 1 — Leitura e diagnóstico
+
+1. Defina o motivo da extração e os critérios de sucesso, como independência de deploy, escala ou isolamento de falhas. Confirme o limite do domínio, o responsável pelo novo serviço e a capacidade de operá-lo. Use `architecture-tradeoff-analysis` se a topologia ainda estiver em decisão.
+2. Inventarie entradas, consumidores, relatórios, tarefas agendadas, escritas diretas e efeitos externos. Mapeie invariantes transacionais. Preserve junto o que exige a mesma fronteira atômica ou desenhe um fluxo distribuído com estados intermediários e compensações explícitas. Use `distributed-transactions-and-sagas` quando aplicável.
+3. Escolha um fluxo e delimite a unidade de migração, como organização, partição ou conjunto de operações. Defina o proprietário das escritas em cada etapa, os contratos compatíveis, os limites de atraso e divergência e quando pausar. Planeje a transferência e o retorno da propriedade dos dados separadamente da mudança de tráfego. Em modo somente leitura, entregue o plano sem modificar código ou dados.
+
+## Parte 2 — Implementação e validação
+
+1. Introduza uma interface no ponto de entrada e um adaptador para o serviço novo. Preserve os contratos usados pelos consumidores. Estabeleça autenticação entre componentes, autorização do recurso, timeouts, identificadores de operação e observabilidade. Em comparação paralela, execute apenas leituras ou suprima os efeitos externos no caminho candidato.
+2. Carregue os dados e sincronize alterações a partir da fonte oficial, usando um ponto de partida consistente. Preserve versões, exclusões e permissões. Valide a cobertura e a integridade com reconciliação por partição, acompanhando atraso e divergência. Mantenha o destino sem autoridade de escrita até a transferência.
+3. No corte autorizado, interrompa a admissão no caminho antigo e drene ou concilie operações em andamento. Bloqueie no ponto de escrita os clientes antigos, inclusive workers e tarefas reservadas. Confirme que a sincronização consumiu as alterações até o marco final da origem e que as invariantes estão preservadas. Só então habilite o novo escritor e direcione a ele os consumidores migrados.
+4. Antes da primeira escrita no destino, ensaie a reversão. Se houver escritas após o corte, para devolver a autoridade à origem, suspenda novas escritas no destino, concilie e replique as alterações aceitas e confirme a integridade antes de mudar o roteamento. Se a origem não puder receber o estado com segurança, mantenha a autoridade no destino ou o fluxo pausado até a recuperação. Nunca encaminhe uma nova tentativa de efeito externo sem conciliar o resultado anterior.
+5. Teste contratos pelos pontos de entrada reais e simule atraso, duplicação, falha parcial, worker antigo reiniciado, divergência e reversão após escritas novas. Monitore por partição antes de ampliar. Desative rotas, acessos e replicação antigos somente depois de verificar consumidores remanescentes e encerrar a janela de reversão autorizada.
+
+Entregue o mapa de dependências, o plano de migração, o controle de propriedade dos dados, os resultados dos testes e as condições para a próxima etapa.
