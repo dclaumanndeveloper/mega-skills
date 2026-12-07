@@ -66,8 +66,8 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | Dados | 22 |
 | Desenvolvimento e entrega | 62 |
 | Operação e desempenho | 10 |
-| IA e conteúdo | 24 |
-| **Total do repositório** | **138** |
+| IA e conteúdo | 25 |
+| **Total do repositório** | **139** |
 
 ### Segurança
 
@@ -231,6 +231,7 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | [`authorized-voice-cloning`](skills/authorized-voice-cloning/SKILL.md) | Cria clones de voz autorizados e gera áudio com clones existentes. |
 | [`professional-video-editing`](skills/professional-video-editing/SKILL.md) | Monta ou refina vídeos, trata áudio e cor e exporta versões para redes sociais. |
 | [`video-quality-control-and-export`](skills/video-quality-control-and-export/SKILL.md) | Audita nitidez, movimento e sincronismo e valida exportações verticais e horizontais. |
+| [`long-video-to-short-clips`](skills/long-video-to-short-clips/SKILL.md) | Seleciona trechos com marcações de tempo e edita e exporta cortes curtos de vídeos longos. |
 | [`narrated-animated-video`](skills/narrated-animated-video/SKILL.md) | Produz vídeos animados originais com movimento em cena e narração autorizada. |
 | [`animated-video-script-and-storyboard`](skills/animated-video-script-and-storyboard/SKILL.md) | Cria roteiros, storyboards e animatics para vídeos animados curtos e explicativos mais longos. |
 | [`animated-character-consistency`](skills/animated-character-consistency/SKILL.md) | Cria ou padroniza personagens animados e verifica identidade, figurino e escala entre planos. |
