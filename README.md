@@ -63,10 +63,10 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | --- | ---: |
 | Segurança e arquitetura | 9 |
 | Dados | 22 |
-| Desenvolvimento e entrega | 41 |
+| Desenvolvimento e entrega | 42 |
 | Operação e desempenho | 9 |
 | IA e conteúdo | 8 |
-| **Total do repositório** | **89** |
+| **Total do repositório** | **90** |
 
 ### Segurança e arquitetura
 
@@ -141,6 +141,7 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | [`release-readiness-review`](skills/release-readiness-review/SKILL.md) | Emite um parecer de release e integra o bloqueio de deploy ao CI. |
 | [`release-versioning-and-publishing`](skills/release-versioning-and-publishing/SKILL.md) | Automatiza versões, changelogs e publicação de aplicações, bibliotecas e SDKs. |
 | [`sbom-and-artifact-provenance`](skills/sbom-and-artifact-provenance/SKILL.md) | Gera SBOMs, assina artefatos e verifica atestações de proveniência no fluxo de release. |
+| [`dependency-license-compliance`](skills/dependency-license-compliance/SKILL.md) | Audita licenças de dependências, gera avisos de terceiros e aplica verificações no CI e nos releases. |
 | [`hostinger-auto-deploy`](skills/hostinger-auto-deploy/SKILL.md) | Configura deploy automático independente para hPanel ou VPS. |
 | [`vercel-auto-deploy`](skills/vercel-auto-deploy/SKILL.md) | Configura previews e deploy de produção pela integração Git ou pelo CI. |
 | [`preview-environments`](skills/preview-environments/SKILL.md) | Cria ambientes temporários por PR com Docker Compose no CI e previews remotos. |
