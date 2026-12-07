@@ -61,14 +61,15 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 
 | Área | Skills |
 | --- | ---: |
-| Segurança e arquitetura | 9 |
+| Segurança | 8 |
+| Arquitetura | 7 |
 | Dados | 22 |
-| Desenvolvimento e entrega | 50 |
+| Desenvolvimento e entrega | 44 |
 | Operação e desempenho | 9 |
 | IA e conteúdo | 8 |
 | **Total do repositório** | **98** |
 
-### Segurança e arquitetura
+### Segurança
 
 | Skill | Quando usar |
 | --- | --- |
@@ -79,8 +80,19 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | [`post-quantum-api-security`](skills/post-quantum-api-security/SKILL.md) | Cria ou reforça APIs e avalia criptografia pós-quântica por componente. |
 | [`post-quantum-microservices`](skills/post-quantum-microservices/SKILL.md) | Cria ou extrai microserviços e verifica a proteção do tráfego entre eles. |
 | [`secure-redundant-apis`](skills/secure-redundant-apis/SKILL.md) | Implementa segurança e redundância na API, no banco e nas filas. |
+| [`sbom-and-artifact-provenance`](skills/sbom-and-artifact-provenance/SKILL.md) | Gera SBOMs, assina artefatos e verifica atestações de proveniência no fluxo de release. |
+
+### Arquitetura
+
+| Skill | Quando usar |
+| --- | --- |
 | [`rabbitmq-implementation`](skills/rabbitmq-implementation/SKILL.md) | Implementa ou otimiza produtores, consumidores, filas, confirmações e retries. |
 | [`event-replay-and-dlq-recovery`](skills/event-replay-and-dlq-recovery/SKILL.md) | Diagnostica filas de falhas e planeja e executa reprocessamentos autorizados. |
+| [`incremental-legacy-modernization`](skills/incremental-legacy-modernization/SKILL.md) | Moderniza sistemas legados por modularização interna e extração gradual de serviços independentes. |
+| [`architecture-tests-and-module-boundaries`](skills/architecture-tests-and-module-boundaries/SKILL.md) | Verifica dependências, ciclos e fronteiras de módulos em monólitos modulares e monorepos com serviços. |
+| [`architecture-documentation-and-decisions`](skills/architecture-documentation-and-decisions/SKILL.md) | Documenta a arquitetura com diagramas C4 versionados e registros de decisões arquiteturais. |
+| [`service-catalog-and-ownership`](skills/service-catalog-and-ownership/SKILL.md) | Cria catálogos em YAML e integra serviços, responsáveis e referências operacionais ao Backstage. |
+| [`distributed-transactions-and-sagas`](skills/distributed-transactions-and-sagas/SKILL.md) | Desenha, revisa, implementa e testa sagas e compensações entre serviços. |
 
 ### Dados
 
@@ -132,10 +144,6 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | [`mutation-testing-and-assertion-quality`](skills/mutation-testing-and-assertion-quality/SKILL.md) | Mede a qualidade das asserções com testes de mutação, orienta melhorias e integra a análise ao CI. |
 | [`property-based-testing`](skills/property-based-testing/SKILL.md) | Verifica invariantes de funções e fluxos com estado usando entradas geradas e contraexemplos reproduzíveis. |
 | [`differential-testing-and-migration-validation`](skills/differential-testing-and-migration-validation/SKILL.md) | Compara implementações e valida refatorações, trocas de bibliotecas e migrações entre serviços ou stacks. |
-| [`incremental-legacy-modernization`](skills/incremental-legacy-modernization/SKILL.md) | Moderniza sistemas legados por modularização interna e extração gradual de serviços independentes. |
-| [`architecture-tests-and-module-boundaries`](skills/architecture-tests-and-module-boundaries/SKILL.md) | Verifica dependências, ciclos e fronteiras de módulos em monólitos modulares e monorepos com serviços. |
-| [`architecture-documentation-and-decisions`](skills/architecture-documentation-and-decisions/SKILL.md) | Documenta a arquitetura com diagramas C4 versionados e registros de decisões arquiteturais. |
-| [`service-catalog-and-ownership`](skills/service-catalog-and-ownership/SKILL.md) | Cria catálogos em YAML e integra serviços, responsáveis e referências operacionais ao Backstage. |
 | [`flaky-test-diagnosis-and-remediation`](skills/flaky-test-diagnosis-and-remediation/SKILL.md) | Diagnostica e corrige testes intermitentes unitários, de integração e de ponta a ponta no navegador. |
 | [`integration-test-dependencies`](skills/integration-test-dependencies/SKILL.md) | Provisiona serviços descartáveis e simula APIs externas para testes de integração isolados. |
 | [`unused-code-and-data-cleanup`](skills/unused-code-and-data-cleanup/SKILL.md) | Identifica código e dados sem uso, verifica remoções de código e prepara operações de dados para aprovação. |
@@ -147,7 +155,6 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | [`service-resilience-testing`](skills/service-resilience-testing/SKILL.md) | Planeja e executa testes de falha controlados e verifica a recuperação dos serviços. |
 | [`release-readiness-review`](skills/release-readiness-review/SKILL.md) | Emite um parecer de release e integra o bloqueio de deploy ao CI. |
 | [`release-versioning-and-publishing`](skills/release-versioning-and-publishing/SKILL.md) | Automatiza versões, changelogs e publicação de aplicações, bibliotecas e SDKs. |
-| [`sbom-and-artifact-provenance`](skills/sbom-and-artifact-provenance/SKILL.md) | Gera SBOMs, assina artefatos e verifica atestações de proveniência no fluxo de release. |
 | [`dependency-license-compliance`](skills/dependency-license-compliance/SKILL.md) | Audita licenças de dependências, gera avisos de terceiros e aplica verificações no CI e nos releases. |
 | [`dependency-update-automation`](skills/dependency-update-automation/SKILL.md) | Automatiza atualizações de dependências e orienta migrações de versões principais com validação no CI. |
 | [`hostinger-auto-deploy`](skills/hostinger-auto-deploy/SKILL.md) | Configura deploy automático independente para hPanel ou VPS. |
@@ -162,7 +169,6 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | [`autoscaling-and-capacity-management`](skills/autoscaling-and-capacity-management/SKILL.md) | Dimensiona serviços e implementa e testa políticas de escalonamento automático. |
 | [`rate-limiting-and-backpressure`](skills/rate-limiting-and-backpressure/SKILL.md) | Implementa limites de tráfego e proteção contra sobrecarga em APIs, filas e workers. |
 | [`idempotency-and-reconciliation`](skills/idempotency-and-reconciliation/SKILL.md) | Evita efeitos duplicados e reconcilia operações com resultado incerto em APIs, webhooks e filas. |
-| [`distributed-transactions-and-sagas`](skills/distributed-transactions-and-sagas/SKILL.md) | Desenha, revisa, implementa e testa sagas e compensações entre serviços. |
 
 ### Operação e desempenho
 
