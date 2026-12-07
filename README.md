@@ -64,10 +64,10 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | Segurança | 13 |
 | Arquitetura | 7 |
 | Dados | 22 |
-| Desenvolvimento e entrega | 59 |
+| Desenvolvimento e entrega | 60 |
 | Operação e desempenho | 10 |
 | IA e conteúdo | 8 |
-| **Total do repositório** | **119** |
+| **Total do repositório** | **120** |
 
 ### Segurança
 
@@ -164,6 +164,7 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | [`spec-to-implementation`](skills/spec-to-implementation/SKILL.md) | Transforma requisitos de funcionalidades novas ou existentes em alterações verificáveis. |
 | [`requirements-discovery-and-solution-design`](skills/requirements-discovery-and-solution-design/SKILL.md) | Define requisitos e valida soluções para funcionalidades novas e fluxos existentes. |
 | [`git-worktree-workflows`](skills/git-worktree-workflows/SKILL.md) | Cria e valida worktrees isoladas para funcionalidades, correções e revisão de PRs. |
+| [`development-branch-integration`](skills/development-branch-integration/SKILL.md) | Integra branches por PR ou localmente, valida o resultado e orienta a limpeza segura. |
 | [`integration-test-dependencies`](skills/integration-test-dependencies/SKILL.md) | Provisiona serviços descartáveis e simula APIs externas para testes de integração isolados. |
 | [`unused-code-and-data-cleanup`](skills/unused-code-and-data-cleanup/SKILL.md) | Identifica código e dados sem uso, verifica remoções de código e prepara operações de dados para aprovação. |
 | [`api-contract-compatibility`](skills/api-contract-compatibility/SKILL.md) | Verifica compatibilidade de APIs HTTP, eventos RabbitMQ e gRPC e integra a revisão ao CI. |
