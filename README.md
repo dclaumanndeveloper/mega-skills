@@ -63,10 +63,10 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | --- | ---: |
 | Segurança e arquitetura | 9 |
 | Dados | 22 |
-| Desenvolvimento e entrega | 30 |
+| Desenvolvimento e entrega | 31 |
 | Operação e desempenho | 9 |
 | IA e conteúdo | 8 |
-| **Total do repositório** | **78** |
+| **Total do repositório** | **79** |
 
 ### Segurança e arquitetura
 
@@ -122,6 +122,7 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | [`technical-seo-and-indexing`](skills/technical-seo-and-indexing/SKILL.md) | Audita e implementa rastreamento, indexação, metadados e validação de migrações de sites. |
 | [`application-search-and-relevance`](skills/application-search-and-relevance/SKILL.md) | Implementa busca interna no banco ou em motor dedicado e avalia relevância, latência e permissões. |
 | [`transactional-notifications-and-delivery`](skills/transactional-notifications-and-delivery/SKILL.md) | Implementa e-mail transacional, push e avisos no aplicativo com filas, deduplicação e acompanhamento de entrega. |
+| [`file-upload-and-object-storage`](skills/file-upload-and-object-storage/SKILL.md) | Implementa uploads pelo backend ou com URLs assinadas, validação de arquivos e downloads autorizados. |
 | [`cache-strategy-and-invalidation`](skills/cache-strategy-and-invalidation/SKILL.md) | Audita e implementa cache e invalidação no navegador, na CDN e no backend. |
 | [`offline-first-and-data-sync`](skills/offline-first-and-data-sync/SKILL.md) | Implementa consulta e edição offline, sincronização e resolução de conflitos em aplicações web. |
 | [`automated-regression-testing`](skills/automated-regression-testing/SKILL.md) | Cria ou amplia testes e configura checks obrigatórios de merge. |
