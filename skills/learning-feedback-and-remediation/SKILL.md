@@ -1,0 +1,21 @@
+---
+name: learning-feedback-and-remediation
+description: "Use when assessment results call for actionable learner feedback, targeted practice, or a follow-up assessment of the same competency. Use ao elaborar feedback educacional e planos de recuperação."
+---
+
+# Feedback educacional e planos de recuperação
+
+## Parte 1 — Leitura e diagnóstico
+
+1. Reúna os objetivos, a versão da avaliação, a rubrica, as respostas disponíveis e a política de recuperação. Confirme quem recebe o feedback, os prazos, as acomodações e como uma nova tentativa pode afetar a nota.
+2. Relacione cada achado a uma evidência da resposta e a um critério da rubrica. Distinga erro de conceito, erro de execução e evidência insuficiente. Verifique se houve falha de acesso ou envio, questão ambígua, gabarito incorreto ou solução divulgada. Uma entrega ausente fica sem evidência de aprendizagem até que a situação seja verificada. Encaminhe problemas da avaliação ao responsável antes de atribuir a dificuldade ao aluno.
+3. Priorize lacunas que impedem os próximos objetivos. Use padrões agregados para planejar revisões com a turma, conforme as regras de privacidade. Restrinja respostas e feedback individuais aos destinatários autorizados e use exemplos sintéticos em materiais compartilhados.
+
+## Parte 2 — Implementação e validação
+
+1. Escreva feedback vinculado ao critério avaliado. Indique o que o aluno demonstrou, onde a resposta precisa mudar e qual ação concreta deve tentar em seguida. Quando a resposta não sustentar um diagnóstico, proponha uma atividade curta para coletar evidência.
+2. Prepare um plano por objetivo com prática orientada, exercício independente, prazo e evidência de progresso. Crie uma nova atividade com contexto ou dados diferentes para medir a mesma competência com demanda, critérios e condições comparáveis. Use `learning-assessment-design` para revisar a rubrica e testar respostas de exemplo. Preserve as acomodações e verifique se o feedback ou os exemplos de prática revelam a solução da nova atividade.
+3. Teste o fluxo no LMS com contas sintéticas quando houver acesso a uma instância de teste. Confira destinatários, liberação do feedback, permissões, prazo, envio e registro da nova tentativa. Preserve as tentativas e notas anteriores. Antes de alterações autorizadas, simule o cálculo conforme a política vigente e revise exceções. Após aplicar, confira os resultados e guarde o registro das mudanças. Em caso de falha de envio ou item comprometido, registre a ocorrência, identifique as tentativas afetadas e aplique de forma consistente a medida definida pelo responsável.
+4. Compare a evidência inicial e a nova resposta por critério. Registre o que foi demonstrado, o que exige outra prática e o que segue sem evidência. Se a nova atividade ainda não foi realizada, deixe a recuperação como pendente.
+
+Entregue o diagnóstico com evidências, o feedback, o plano de prática, a atividade de reavaliação e seus critérios. Registre as verificações realizadas e as decisões pendentes sobre tentativas ou notas.
