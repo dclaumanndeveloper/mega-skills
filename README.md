@@ -66,8 +66,8 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | Dados | 22 |
 | Desenvolvimento e entrega | 62 |
 | Operação e desempenho | 10 |
-| IA e conteúdo | 29 |
-| **Total do repositório** | **143** |
+| IA e conteúdo | 30 |
+| **Total do repositório** | **144** |
 
 ### Segurança
 
@@ -233,6 +233,7 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | [`authorized-voice-cloning`](skills/authorized-voice-cloning/SKILL.md) | Cria clones de voz autorizados e gera áudio com clones existentes. |
 | [`professional-video-editing`](skills/professional-video-editing/SKILL.md) | Monta ou refina vídeos, trata áudio e cor e exporta versões para redes sociais. |
 | [`video-quality-control-and-export`](skills/video-quality-control-and-export/SKILL.md) | Audita nitidez, movimento e sincronismo e valida exportações verticais e horizontais. |
+| [`video-color-correction-and-grading`](skills/video-color-correction-and-grading/SKILL.md) | Corrige diferenças de cor entre planos e valida o estilo visual na exportação de vídeos. |
 | [`long-video-to-short-clips`](skills/long-video-to-short-clips/SKILL.md) | Seleciona trechos com marcações de tempo e edita e exporta cortes curtos de vídeos longos. |
 | [`video-thumbnails-and-titles`](skills/video-thumbnails-and-titles/SKILL.md) | Cria e valida títulos, miniaturas e capas para YouTube, Shorts, Reels e TikTok. |
 | [`social-video-editorial-planning`](skills/social-video-editorial-planning/SKILL.md) | Planeja pautas, calendários e campanhas de vídeo para um canal ou várias redes. |
