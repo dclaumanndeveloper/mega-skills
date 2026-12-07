@@ -64,10 +64,10 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | Segurança | 13 |
 | Arquitetura | 7 |
 | Dados | 22 |
-| Desenvolvimento e entrega | 60 |
+| Desenvolvimento e entrega | 61 |
 | Operação e desempenho | 10 |
 | IA e conteúdo | 8 |
-| **Total do repositório** | **120** |
+| **Total do repositório** | **121** |
 
 ### Segurança
 
@@ -172,6 +172,7 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | [`cli-design-and-development`](skills/cli-design-and-development/SKILL.md) | Cria e moderniza CLIs para pessoas e automações com saídas previsíveis e testes de instalação. |
 | [`monorepo-build-and-ci`](skills/monorepo-build-and-ci/SKILL.md) | Organiza monorepos JavaScript/TypeScript e híbridos e otimiza builds e testes no CI. |
 | [`reproducible-development-environments`](skills/reproducible-development-environments/SKILL.md) | Padroniza ambientes nativos e em contêineres e valida a instalação a partir de um clone limpo. |
+| [`technical-documentation-and-maintenance`](skills/technical-documentation-and-maintenance/SKILL.md) | Cria e revisa guias técnicos de instalação, contribuição e manutenção com validação dos exemplos. |
 | [`load-and-capacity-testing`](skills/load-and-capacity-testing/SKILL.md) | Mede capacidade sob carga e configura verificações de regressão de desempenho no CI. |
 | [`service-resilience-testing`](skills/service-resilience-testing/SKILL.md) | Planeja e executa testes de falha controlados e verifica a recuperação dos serviços. |
 | [`release-readiness-review`](skills/release-readiness-review/SKILL.md) | Emite um parecer de release e integra o bloqueio de deploy ao CI. |
