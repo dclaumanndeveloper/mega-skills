@@ -61,13 +61,13 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 
 | Área | Skills |
 | --- | ---: |
-| Segurança | 11 |
+| Segurança | 12 |
 | Arquitetura | 7 |
 | Dados | 22 |
 | Desenvolvimento e entrega | 45 |
 | Operação e desempenho | 9 |
 | IA e conteúdo | 8 |
-| **Total do repositório** | **102** |
+| **Total do repositório** | **103** |
 
 ### Segurança
 
@@ -80,6 +80,7 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | [`authentication-and-session-management`](skills/authentication-and-session-management/SKILL.md) | Audita e implementa login, SSO, MFA, passkeys, recuperação de conta e revogação de sessões. |
 | [`authorization-and-tenant-isolation`](skills/authorization-and-tenant-isolation/SKILL.md) | Implementa RBAC, ABAC e isolamento de dados e operações entre organizações. |
 | [`security-threat-modeling`](skills/security-threat-modeling/SKILL.md) | Modela ameaças com evidências do projeto e orienta a implementação e validação de controles defensivos. |
+| [`sensitive-code-ownership`](skills/sensitive-code-ownership/SKILL.md) | Mapeia responsáveis por código sensível e corrige e valida a cobertura do CODEOWNERS. |
 | [`post-quantum-api-security`](skills/post-quantum-api-security/SKILL.md) | Cria ou reforça APIs e avalia criptografia pós-quântica por componente. |
 | [`post-quantum-microservices`](skills/post-quantum-microservices/SKILL.md) | Cria ou extrai microserviços e verifica a proteção do tráfego entre eles. |
 | [`secure-redundant-apis`](skills/secure-redundant-apis/SKILL.md) | Implementa segurança e redundância na API, no banco e nas filas. |
