@@ -66,8 +66,8 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | Dados | 22 |
 | Desenvolvimento e entrega | 62 |
 | Operação e desempenho | 10 |
-| IA e conteúdo | 15 |
-| **Total do repositório** | **129** |
+| IA e conteúdo | 16 |
+| **Total do repositório** | **130** |
 
 ### Segurança
 
@@ -222,6 +222,7 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | [`prompt-versioning-and-release`](skills/prompt-versioning-and-release/SKILL.md) | Versiona, avalia, publica e reverte prompts de aplicações, agentes e pipelines RAG. |
 | [`agent-memory-and-context-management`](skills/agent-memory-and-context-management/SKILL.md) | Gerencia contexto de sessão e memória persistente com retenção, correção e isolamento. |
 | [`human-in-the-loop-agent-workflows`](skills/human-in-the-loop-agent-workflows/SKILL.md) | Implementa aprovação humana na conversa ou por painel e fila, com retomada e deduplicação. |
+| [`llm-structured-outputs-and-tool-contracts`](skills/llm-structured-outputs-and-tool-contracts/SKILL.md) | Define e valida respostas JSON e contratos de entrada e saída de ferramentas de IA. |
 | [`authorized-voice-cloning`](skills/authorized-voice-cloning/SKILL.md) | Cria clones de voz autorizados e gera áudio com clones existentes. |
 | [`professional-video-editing`](skills/professional-video-editing/SKILL.md) | Monta ou refina vídeos, trata áudio e cor e exporta versões para redes sociais. |
 | [`narrated-animated-video`](skills/narrated-animated-video/SKILL.md) | Produz vídeos animados originais com movimento em cena e narração autorizada. |
