@@ -84,6 +84,7 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | [`cross-system-data-reconciliation`](skills/cross-system-data-reconciliation/SKILL.md) | Diagnostica divergências entre sistemas e configura conciliação recorrente e reparos autorizados. |
 | [`financial-ledger-and-audit-trail`](skills/financial-ledger-and-audit-trail/SKILL.md) | Modela e implementa partidas dobradas e trilha de auditoria para pagamentos, estornos e carteiras. |
 | [`subscription-billing`](skills/subscription-billing/SKILL.md) | Planeja e implementa assinaturas de valor fixo e cobrança por consumo. |
+| [`payment-checkout-integration`](skills/payment-checkout-integration/SKILL.md) | Planeja e implementa checkout de pagamentos avulsos e assinaturas, confirmação e estornos. |
 | [`subscription-entitlements-and-quotas`](skills/subscription-entitlements-and-quotas/SKILL.md) | Define e aplica permissões, limites de assentos e cotas de consumo por plano. |
 | [`data-lineage-catalog`](skills/data-lineage-catalog/SKILL.md) | Mapeia origens, transformações e consumidores e mantém catálogos de dados atualizados. |
 | [`read-models-and-projections`](skills/read-models-and-projections/SKILL.md) | Avalia, implementa e testa modelos de leitura, projeções e reconstruções. |
