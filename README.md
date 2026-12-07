@@ -66,8 +66,8 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | Dados | 22 |
 | Desenvolvimento e entrega | 62 |
 | Operação e desempenho | 10 |
-| IA e conteúdo | 30 |
-| **Total do repositório** | **144** |
+| IA e conteúdo | 31 |
+| **Total do repositório** | **145** |
 
 ### Segurança
 
@@ -239,6 +239,7 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | [`social-video-editorial-planning`](skills/social-video-editorial-planning/SKILL.md) | Planeja pautas, calendários e campanhas de vídeo para um canal ou várias redes. |
 | [`narrated-animated-video`](skills/narrated-animated-video/SKILL.md) | Produz vídeos animados originais com movimento em cena e narração autorizada. |
 | [`animated-video-script-and-storyboard`](skills/animated-video-script-and-storyboard/SKILL.md) | Cria roteiros, storyboards e animatics para vídeos animados curtos e explicativos mais longos. |
+| [`motion-graphics-and-animated-infographics`](skills/motion-graphics-and-animated-infographics/SKILL.md) | Produz e valida textos, elementos gráficos, gráficos de dados e diagramas animados. |
 | [`animated-character-consistency`](skills/animated-character-consistency/SKILL.md) | Cria ou padroniza personagens animados e verifica identidade, figurino e escala entre planos. |
 | [`social-content-publishing`](skills/social-content-publishing/SKILL.md) | Publica ou agenda conteúdo pronto em redes sociais quando houver integração autorizada. |
 | [`social-content-performance`](skills/social-content-performance/SKILL.md) | Analisa retenção, alcance e engajamento e gera relatórios sob demanda ou periódicos. |
