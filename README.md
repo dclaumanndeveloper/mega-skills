@@ -63,10 +63,10 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | --- | ---: |
 | Segurança e arquitetura | 9 |
 | Dados | 22 |
-| Desenvolvimento e entrega | 27 |
+| Desenvolvimento e entrega | 28 |
 | Operação e desempenho | 9 |
 | IA e conteúdo | 8 |
-| **Total do repositório** | **75** |
+| **Total do repositório** | **76** |
 
 ### Segurança e arquitetura
 
@@ -119,6 +119,7 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | [`internationalization-and-localization`](skills/internationalization-and-localization/SKILL.md) | Planeja e implementa suporte a idiomas e formatos regionais em aplicações novas e existentes. |
 | [`accessibility-audit-and-remediation`](skills/accessibility-audit-and-remediation/SKILL.md) | Audita acessibilidade, prioriza achados e implementa correções com testes de regressão. |
 | [`frontend-performance-optimization`](skills/frontend-performance-optimization/SKILL.md) | Audita Core Web Vitals, corrige gargalos e configura limites de desempenho no CI. |
+| [`technical-seo-and-indexing`](skills/technical-seo-and-indexing/SKILL.md) | Audita e implementa rastreamento, indexação, metadados e validação de migrações de sites. |
 | [`cache-strategy-and-invalidation`](skills/cache-strategy-and-invalidation/SKILL.md) | Audita e implementa cache e invalidação no navegador, na CDN e no backend. |
 | [`offline-first-and-data-sync`](skills/offline-first-and-data-sync/SKILL.md) | Implementa consulta e edição offline, sincronização e resolução de conflitos em aplicações web. |
 | [`automated-regression-testing`](skills/automated-regression-testing/SKILL.md) | Cria ou amplia testes e configura checks obrigatórios de merge. |
