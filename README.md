@@ -63,10 +63,10 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | --- | ---: |
 | Segurança e arquitetura | 9 |
 | Dados | 22 |
-| Desenvolvimento e entrega | 46 |
+| Desenvolvimento e entrega | 47 |
 | Operação e desempenho | 9 |
 | IA e conteúdo | 8 |
-| **Total do repositório** | **94** |
+| **Total do repositório** | **95** |
 
 ### Segurança e arquitetura
 
@@ -132,6 +132,7 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | [`mutation-testing-and-assertion-quality`](skills/mutation-testing-and-assertion-quality/SKILL.md) | Mede a qualidade das asserções com testes de mutação, orienta melhorias e integra a análise ao CI. |
 | [`property-based-testing`](skills/property-based-testing/SKILL.md) | Verifica invariantes de funções e fluxos com estado usando entradas geradas e contraexemplos reproduzíveis. |
 | [`differential-testing-and-migration-validation`](skills/differential-testing-and-migration-validation/SKILL.md) | Compara implementações e valida refatorações, trocas de bibliotecas e migrações entre serviços ou stacks. |
+| [`incremental-legacy-modernization`](skills/incremental-legacy-modernization/SKILL.md) | Moderniza sistemas legados por modularização interna e extração gradual de serviços independentes. |
 | [`flaky-test-diagnosis-and-remediation`](skills/flaky-test-diagnosis-and-remediation/SKILL.md) | Diagnostica e corrige testes intermitentes unitários, de integração e de ponta a ponta no navegador. |
 | [`integration-test-dependencies`](skills/integration-test-dependencies/SKILL.md) | Provisiona serviços descartáveis e simula APIs externas para testes de integração isolados. |
 | [`unused-code-and-data-cleanup`](skills/unused-code-and-data-cleanup/SKILL.md) | Identifica código e dados sem uso, verifica remoções de código e prepara operações de dados para aprovação. |
