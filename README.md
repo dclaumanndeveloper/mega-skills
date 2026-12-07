@@ -64,10 +64,10 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | Segurança | 13 |
 | Arquitetura | 7 |
 | Dados | 22 |
-| Desenvolvimento e entrega | 49 |
+| Desenvolvimento e entrega | 50 |
 | Operação e desempenho | 9 |
 | IA e conteúdo | 8 |
-| **Total do repositório** | **108** |
+| **Total do repositório** | **109** |
 
 ### Segurança
 
@@ -134,6 +134,7 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | [`skill-catalog-validation-and-maintenance`](skills/skill-catalog-validation-and-maintenance/SKILL.md) | Verifica arquivos de skills, links, subtotais, instalação e correspondência com o catálogo remoto. |
 | [`frontend-design`](skills/frontend-design/SKILL.md) | Cria e refina interfaces com identidade visual, acessibilidade e responsividade. |
 | [`design-system-and-component-library`](skills/design-system-and-component-library/SKILL.md) | Cria ou consolida design systems com tokens, componentes acessíveis e testes de regressão visual. |
+| [`react-component-composition`](skills/react-component-composition/SKILL.md) | Cria e refatora APIs de componentes React com composição, slots, variantes e testes de interação. |
 | [`internationalization-and-localization`](skills/internationalization-and-localization/SKILL.md) | Planeja e implementa suporte a idiomas e formatos regionais em aplicações novas e existentes. |
 | [`accessibility-audit-and-remediation`](skills/accessibility-audit-and-remediation/SKILL.md) | Audita acessibilidade, prioriza achados e implementa correções com testes de regressão. |
 | [`frontend-performance-optimization`](skills/frontend-performance-optimization/SKILL.md) | Audita Core Web Vitals, corrige gargalos e configura limites de desempenho no CI. |
