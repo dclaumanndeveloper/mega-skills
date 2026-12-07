@@ -65,9 +65,9 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | Arquitetura | 7 |
 | Dados | 22 |
 | Desenvolvimento e entrega | 52 |
-| Operação e desempenho | 9 |
+| Operação e desempenho | 10 |
 | IA e conteúdo | 8 |
-| **Total do repositório** | **111** |
+| **Total do repositório** | **112** |
 
 ### Segurança
 
@@ -190,6 +190,7 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | [`microservices-observability`](skills/microservices-observability/SKILL.md) | Instrumenta métricas, logs e traces e configura painéis e alertas. |
 | [`slo-and-error-budget`](skills/slo-and-error-budget/SKILL.md) | Define metas de confiabilidade, mede o orçamento de falhas e integra alertas e revisão de release. |
 | [`incident-monitoring-setup`](skills/incident-monitoring-setup/SKILL.md) | Versiona regras de alerta e testa disparo, entrega e resolução. |
+| [`sentry-error-monitoring-and-triage`](skills/sentry-error-monitoring-and-triage/SKILL.md) | Configura captura e triagem de erros no Sentry para web, APIs e aplicativos móveis. |
 | [`incident-response`](skills/incident-response/SKILL.md) | Investiga incidentes, executa mitigações autorizadas e verifica a recuperação. |
 | [`browser-monitoring`](skills/browser-monitoring/SKILL.md) | Monitora jornadas de sites e diagnostica consumo de recursos do navegador local. |
 | [`docker-compose-performance`](skills/docker-compose-performance/SKILL.md) | Mede, melhora e monitora o desempenho de Docker e Docker Compose. |
