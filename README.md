@@ -59,6 +59,15 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 
 ## Catálogo
 
+| Área | Skills |
+| --- | ---: |
+| Segurança e arquitetura | 9 |
+| Dados | 22 |
+| Desenvolvimento e entrega | 24 |
+| Operação e desempenho | 9 |
+| IA e conteúdo | 8 |
+| **Total do repositório** | **72** |
+
 ### Segurança e arquitetura
 
 | Skill | Quando usar |
@@ -177,4 +186,4 @@ Para projetos com múltiplas camadas, use [`project-review-router`](skills/proje
 
 ## Adicionar uma skill
 
-Crie `skills/<nome-em-kebab-case>/SKILL.md` (~30–55 linhas) com os campos `name` e `description` bilíngue (EN + PT) no cabeçalho YAML. Descreva entradas, fluxo, verificações, entrega e limites. Em skills mistas de auditoria e implementação, explicite o **modo somente leitura** para pedidos de revisão; em skills de revisão/auditoria, alinhe a entrega ao **esquema mínimo de achados** (`Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`). Use links relativos para skills relacionadas, documente o fallback para instalações parciais quando houver links `` `../<outra-skill>/SKILL.md` `` e atualize o catálogo.
+Crie `skills/<nome-em-kebab-case>/SKILL.md` (~30–55 linhas) com os campos `name` e `description` bilíngue (EN + PT) no cabeçalho YAML. Descreva entradas, fluxo, verificações, entrega e limites. Em skills mistas de auditoria e implementação, explicite o **modo somente leitura** para pedidos de revisão; em skills de revisão/auditoria, alinhe a entrega ao **esquema mínimo de achados** (`Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`). Use links relativos para skills relacionadas, documente o fallback para instalações parciais quando houver links `` `../<outra-skill>/SKILL.md` `` e atualize a contagem por área e o total do catálogo.
