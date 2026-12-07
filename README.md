@@ -309,4 +309,6 @@ Para projetos com múltiplas camadas, use [`project-review-router`](skills/proje
 
 ## Adicionar uma skill
 
+**Regra obrigatória de escopo.** Antes de criar uma skill, pesquise o catálogo e leia os `SKILL.md` das candidatas, inclusive em outras categorias. Compare quando cada uma é usada, seu objetivo, fluxo e entregáveis. Se a proposta duplicar ou sobrepor responsabilidades existentes, amplie a skill que já cobre o assunto ou consolide as relacionadas. Crie uma skill somente quando houver uma lacuna com escopo próprio. Registre no PR ou na entrega quais candidatas foram comparadas e qual lacuna justifica a criação.
+
 Crie `skills/<nome-em-kebab-case>/SKILL.md` (~30–55 linhas) com os campos `name` e `description` bilíngue (EN + PT) no cabeçalho YAML. Descreva entradas, fluxo, verificações, entrega e limites. Em skills mistas de auditoria e implementação, explicite o **modo somente leitura** para pedidos de revisão; em skills de revisão/auditoria, alinhe a entrega ao **esquema mínimo de achados** (`Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`). Use links relativos para skills relacionadas, documente o fallback para instalações parciais quando houver links `` `../<outra-skill>/SKILL.md` `` e atualize a contagem por área e o total do catálogo.

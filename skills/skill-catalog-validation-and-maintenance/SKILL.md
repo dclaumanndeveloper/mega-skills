@@ -10,7 +10,8 @@ description: "Use when validating or maintaining an Agent Skills repository, its
 1. Identifique a branch de referência, a estrutura das skills, o formato do catálogo e os agentes que o projeto declara suportar. Leia o README, os comandos de instalação e as regras de contribuição existentes.
 2. Compare os caminhos dos arquivos SKILL.md com as entradas do catálogo. Identifique skills ausentes, entradas órfãs, caminhos repetidos e divergências entre os subtotais, a soma e o total de arquivos.
 3. Valide o cabeçalho YAML e confira se o campo name corresponde à pasta, a descrição indica quando aplicar a skill e os links relativos apontam para arquivos existentes. Considere que uma instalação parcial pode não incluir as skills relacionadas.
-4. Para mudanças de conteúdo, use exemplos de pedidos dentro e fora do escopo. Registre quais verificações podem rodar automaticamente e quais exigem uma sessão real no agente. Em pedidos de auditoria, entregue apenas diagnóstico, evidências e correções propostas.
+4. Antes de aprovar uma skill nova, procure candidatas por termos e sinônimos em todas as categorias e compare os `SKILL.md` por gatilhos, objetivos, fluxo e entregáveis. Se houver duplicação ou sobreposição funcional, encaminhe a ampliação ou consolidação de uma skill existente. Para uma nova skill, verifique se a entrega registra as candidatas comparadas e a lacuna de escopo.
+5. Para mudanças de conteúdo, use exemplos de pedidos dentro e fora do escopo. Registre quais verificações podem rodar automaticamente e quais exigem uma sessão real no agente. Em pedidos de auditoria, entregue apenas diagnóstico, evidências e correções propostas.
 
 ## Parte 2 — Implementação e testes
 
