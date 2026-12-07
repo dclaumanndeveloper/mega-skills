@@ -64,7 +64,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Área | Skills |
 | --- | ---: |
 | Segurança | 14 |
-| Arquitetura | 13 |
+| Arquitetura | 14 |
 | Dados | 15 |
 | Desenvolvimento | 49 |
 | Entrega e CI/CD | 13 |
@@ -72,7 +72,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | IA e agentes | 18 |
 | Educação e treinamento | 10 |
 | Produção de conteúdo e mídia | 24 |
-| **Total do repositório** | **168** |
+| **Total do repositório** | **169** |
 
 ### Segurança
 
@@ -103,6 +103,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`architecture-tests-and-module-boundaries`](skills/architecture-tests-and-module-boundaries/SKILL.md) | Verifica dependências, ciclos e fronteiras de módulos em monólitos modulares e monorepos com serviços. |
 | [`architecture-documentation-and-decisions`](skills/architecture-documentation-and-decisions/SKILL.md) | Documenta a arquitetura com diagramas C4 versionados e registros de decisões arquiteturais. |
 | [`domain-driven-architecture`](skills/domain-driven-architecture/SKILL.md) | Define contextos delimitados, donos de regras e contratos e valida os limites em um fluxo de negócio. |
+| [`hexagonal-architecture`](skills/hexagonal-architecture/SKILL.md) | Isola dependências de infraestrutura com portas e adaptadores e valida o caso de uso pelo fluxo real. |
 | [`service-catalog-and-ownership`](skills/service-catalog-and-ownership/SKILL.md) | Cria catálogos em YAML e integra serviços, responsáveis e referências operacionais ao Backstage. |
 | [`distributed-transactions-and-sagas`](skills/distributed-transactions-and-sagas/SKILL.md) | Desenha, revisa, implementa e testa sagas e compensações entre serviços. |
 | [`event-schema-evolution`](skills/event-schema-evolution/SKILL.md) | Revisa, planeja, implementa e testa a evolução de esquemas de eventos e CDC. |
