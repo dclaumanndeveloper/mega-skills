@@ -66,8 +66,8 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | Dados | 22 |
 | Desenvolvimento e entrega | 62 |
 | Operação e desempenho | 10 |
-| IA e conteúdo | 44 |
-| **Total do repositório** | **158** |
+| IA e conteúdo | 45 |
+| **Total do repositório** | **159** |
 
 ### Segurança
 
@@ -249,6 +249,7 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | [`accessible-course-audit-and-remediation`](skills/accessible-course-audit-and-remediation/SKILL.md) | Audita a acessibilidade de cursos, corrige barreiras e valida jornadas de aluno no LMS. |
 | [`learning-assessment-design`](skills/learning-assessment-design/SKILL.md) | Cria e valida avaliações, gabaritos e rubricas alinhados aos objetivos de aprendizagem. |
 | [`learning-feedback-and-remediation`](skills/learning-feedback-and-remediation/SKILL.md) | Transforma evidências de avaliações em feedback, prática direcionada e reavaliação. |
+| [`ai-course-tutor-design`](skills/ai-course-tutor-design/SKILL.md) | Cria e valida tutores de IA com fontes do curso e regras de ajuda em avaliações. |
 | [`motion-graphics-and-animated-infographics`](skills/motion-graphics-and-animated-infographics/SKILL.md) | Produz e valida textos, elementos gráficos, gráficos de dados e diagramas animados. |
 | [`template-based-video-rendering`](skills/template-based-video-rendering/SKILL.md) | Cria templates reutilizáveis e renderiza vídeos em lote a partir de CSV, JSON ou API. |
 | [`media-asset-and-rights-management`](skills/media-asset-and-rights-management/SKILL.md) | Organiza e versiona ativos de mídia e verifica direitos, atribuições e restrições antes da publicação. |
