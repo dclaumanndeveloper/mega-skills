@@ -64,15 +64,15 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Área | Skills |
 | --- | ---: |
 | Segurança | 14 |
-| Arquitetura | 17 |
+| Arquitetura | 16 |
 | Dados | 15 |
 | Desenvolvimento | 49 |
 | Entrega e CI/CD | 13 |
 | Operação e desempenho | 12 |
-| IA e agentes | 18 |
+| IA e agentes | 16 |
 | Educação e treinamento | 10 |
 | Produção de conteúdo e mídia | 24 |
-| **Total do repositório** | **172** |
+| **Total do repositório** | **169** |
 
 ### Segurança
 
@@ -99,14 +99,13 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | --- | --- |
 | [`rabbitmq-implementation`](skills/rabbitmq-implementation/SKILL.md) | Implementa ou otimiza produtores, consumidores, filas, confirmações e retries. |
 | [`event-replay-and-dlq-recovery`](skills/event-replay-and-dlq-recovery/SKILL.md) | Diagnostica filas de falhas e planeja e executa reprocessamentos autorizados. |
-| [`incremental-legacy-modernization`](skills/incremental-legacy-modernization/SKILL.md) | Moderniza sistemas legados por modularização interna e extração gradual de serviços independentes. |
+| [`incremental-legacy-modernization`](skills/incremental-legacy-modernization/SKILL.md) | Moderniza legados por modularização ou extração gradual, com transferência de escrita e reversão. |
 | [`architecture-tests-and-module-boundaries`](skills/architecture-tests-and-module-boundaries/SKILL.md) | Verifica dependências, ciclos e fronteiras de módulos em monólitos modulares e monorepos com serviços. |
 | [`architecture-documentation-and-decisions`](skills/architecture-documentation-and-decisions/SKILL.md) | Documenta a arquitetura com diagramas C4 versionados e registros de decisões arquiteturais. |
 | [`domain-driven-architecture`](skills/domain-driven-architecture/SKILL.md) | Define contextos delimitados, donos de regras e contratos e valida os limites em um fluxo de negócio. |
 | [`hexagonal-architecture`](skills/hexagonal-architecture/SKILL.md) | Isola dependências de infraestrutura com portas e adaptadores e valida o caso de uso pelo fluxo real. |
 | [`architecture-tradeoff-analysis`](skills/architecture-tradeoff-analysis/SKILL.md) | Compara alternativas de arquitetura com critérios mensuráveis, experimentos e ADRs. |
 | [`modular-monolith-design`](skills/modular-monolith-design/SKILL.md) | Organiza módulos em um monólito, preservando interfaces, propriedade dos dados e transações. |
-| [`incremental-service-extraction`](skills/incremental-service-extraction/SKILL.md) | Extrai fluxos do monólito em etapas, com migração de consumidores, dados e reversão. |
 | [`service-catalog-and-ownership`](skills/service-catalog-and-ownership/SKILL.md) | Cria catálogos em YAML e integra serviços, responsáveis e referências operacionais ao Backstage. |
 | [`distributed-transactions-and-sagas`](skills/distributed-transactions-and-sagas/SKILL.md) | Desenha, revisa, implementa e testa sagas e compensações entre serviços. |
 | [`event-schema-evolution`](skills/event-schema-evolution/SKILL.md) | Revisa, planeja, implementa e testa a evolução de esquemas de eventos e CDC. |
@@ -238,11 +237,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`prompt-versioning-and-release`](skills/prompt-versioning-and-release/SKILL.md) | Versiona, avalia, publica e reverte prompts de aplicações, agentes e pipelines RAG. |
 | [`ai-progressive-delivery`](skills/ai-progressive-delivery/SKILL.md) | Implanta mudanças de IA em etapas, compara versões e testa a reversão. |
 | [`ai-incident-response`](skills/ai-incident-response/SKILL.md) | Diagnostica, contém e valida a recuperação de incidentes em aplicações de IA. |
-| [`ai-agent-action-approval`](skills/ai-agent-action-approval/SKILL.md) | Vincula a aprovação humana a ações sensíveis de agentes e valida a execução autorizada. |
-| [`ai-agent-memory-governance`](skills/ai-agent-memory-governance/SKILL.md) | Controla acesso, retenção, exclusão e restauração da memória persistente de agentes. |
+| [`ai-agent-action-approval`](skills/ai-agent-action-approval/SKILL.md) | Configura aprovação na conversa ou por fila e valida autorização e retomada de ações sensíveis. |
+| [`ai-agent-memory-governance`](skills/ai-agent-memory-governance/SKILL.md) | Gerencia contexto e retomada de sessões, com governança da memória persistente. |
 | [`ai-provider-migration`](skills/ai-provider-migration/SKILL.md) | Migra integrações de IA entre provedores com testes de contrato, reindexação e reversão. |
-| [`agent-memory-and-context-management`](skills/agent-memory-and-context-management/SKILL.md) | Gerencia contexto de sessão e memória persistente com retenção, correção e isolamento. |
-| [`human-in-the-loop-agent-workflows`](skills/human-in-the-loop-agent-workflows/SKILL.md) | Implementa aprovação humana na conversa ou por painel e fila, com retomada e deduplicação. |
 | [`llm-structured-outputs-and-tool-contracts`](skills/llm-structured-outputs-and-tool-contracts/SKILL.md) | Define e valida respostas JSON e contratos de entrada e saída de ferramentas de IA. |
 | [`durable-ai-workflows`](skills/durable-ai-workflows/SKILL.md) | Persiste e retoma pipelines de IA em lote e tarefas longas de agentes, com controle de falhas e duplicidade. |
 | [`llm-caching-and-invalidation`](skills/llm-caching-and-invalidation/SKILL.md) | Configura cache de prefixos e respostas de IA com invalidação, isolamento e medição de custo e latência. |

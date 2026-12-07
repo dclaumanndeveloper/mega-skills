@@ -22,5 +22,5 @@ description: "Use when designing, implementing, or testing structured JSON respo
 ## Referência e skills relacionadas
 
 - [OpenAI — Structured Outputs](https://platform.openai.com/docs/guides/structured-outputs) para diferenças entre respostas estruturadas e chamadas de ferramentas.
-- [human-in-the-loop-agent-workflows](../human-in-the-loop-agent-workflows/SKILL.md) para aprovação de ações com efeitos.
+- [ai-agent-action-approval](../ai-agent-action-approval/SKILL.md) para aprovação de ações com efeitos.
 - [api-contract-compatibility](../api-contract-compatibility/SKILL.md) para evolução e verificação de contratos.

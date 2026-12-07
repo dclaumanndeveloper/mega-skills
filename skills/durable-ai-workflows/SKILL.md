@@ -23,5 +23,5 @@ description: "Use when implementing or auditing resumable AI batch pipelines and
 
 - [Vercel — Workflow](https://useworkflow.dev/) para persistência e retomada de fluxos duráveis.
 - [scheduled-jobs-and-background-processing](../scheduled-jobs-and-background-processing/SKILL.md) para agendamento e workers.
-- [human-in-the-loop-agent-workflows](../human-in-the-loop-agent-workflows/SKILL.md) para etapas que aguardam aprovação.
+- [ai-agent-action-approval](../ai-agent-action-approval/SKILL.md) para etapas que aguardam aprovação.
 - [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md) para efeitos externos e resultados incertos.
