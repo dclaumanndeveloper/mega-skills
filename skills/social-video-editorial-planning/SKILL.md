@@ -1,0 +1,26 @@
+---
+name: social-video-editorial-planning
+description: "Use when planning videos for one channel or coordinating an editorial campaign across social platforms. Use ao planejar pautas, calendários e adaptações de vídeos para uma ou várias redes."
+---
+
+# Planejamento editorial para vídeos e redes sociais
+
+## Parte 1 — Leitura e planejamento
+
+1. Identifique objetivo editorial, público, canais, formatos e capacidade de produção. Leia os materiais e dados disponibilizados. Registre o período analisado e as lacunas de informação.
+2. Revise as pautas já publicadas e identifique assuntos promissores, lacunas e repetições. Use os dados de alcance, retenção ou conversão pertinentes ao objetivo. Quando faltarem dados, registre as hipóteses que a próxima rodada poderá testar.
+3. Para um canal, defina formatos recorrentes, frequência e uma ordem de produção viável. Para várias redes, defina o papel de cada canal e quais peças servirão de base para cortes e versões. Em pedidos de diagnóstico, entregue as pautas priorizadas e os motivos.
+
+## Parte 2 — Produção e validação
+
+1. Monte um calendário com objetivo, pauta, formato, canal, responsável, prazo, dependências e estado de cada peça. Identifique fontes, ativos e aprovações necessários antes da data planejada.
+2. Prepare um brief por peça com promessa editorial, abertura, pontos principais, referências e chamada para ação quando couber. Para um canal, verifique a variedade e a continuidade entre publicações.
+3. Em campanhas multicanal, vincule os cortes e as versões à peça de origem. Adapte enquadramento, duração, abertura, texto e legenda às condições de cada rede e público. Confira se as versões funcionam sozinhas e mantêm a mesma mensagem central.
+4. Revise o calendário com a capacidade da equipe e a disponibilidade dos materiais. Defina como medir cada peça após a publicação e compare resultados em janelas e formatos adequados. Use a análise para ajustar a rodada seguinte.
+5. Entregue o calendário, os briefs e o mapa de reaproveitamento conforme o escopo. Registre hipóteses, dependências pendentes e a data proposta para revisão de resultados.
+
+## Referência e skills relacionadas
+
+- [vidIQ — Next Video Planner](https://vidiq.com/) para planejamento de pautas e próximos vídeos.
+- [long-video-to-short-clips](../long-video-to-short-clips/SKILL.md) para preparar cortes a partir de um vídeo principal.
+- [social-content-publishing](../social-content-publishing/SKILL.md) para publicação autorizada das peças prontas.
