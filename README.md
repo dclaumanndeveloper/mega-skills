@@ -64,10 +64,10 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | Segurança | 13 |
 | Arquitetura | 7 |
 | Dados | 22 |
-| Desenvolvimento e entrega | 52 |
+| Desenvolvimento e entrega | 53 |
 | Operação e desempenho | 10 |
 | IA e conteúdo | 8 |
-| **Total do repositório** | **112** |
+| **Total do repositório** | **113** |
 
 ### Segurança
 
@@ -141,6 +141,7 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | [`react-nextjs-performance`](skills/react-nextjs-performance/SKILL.md) | Mede e corrige gargalos em React e Next.js com App Router e Pages Router. |
 | [`react-native-expo-performance`](skills/react-native-expo-performance/SKILL.md) | Mede e corrige gargalos em Expo e React Native com validação em dispositivos. |
 | [`mobile-end-to-end-testing`](skills/mobile-end-to-end-testing/SKILL.md) | Implementa testes de ponta a ponta em Android e iOS, localmente e no CI. |
+| [`mobile-release-and-distribution`](skills/mobile-release-and-distribution/SKILL.md) | Automatiza builds móveis assinados e valida a entrega pelo TestFlight e pelas faixas de teste do Google Play. |
 | [`technical-seo-and-indexing`](skills/technical-seo-and-indexing/SKILL.md) | Audita e implementa rastreamento, indexação, metadados e validação de migrações de sites. |
 | [`application-search-and-relevance`](skills/application-search-and-relevance/SKILL.md) | Implementa busca interna no banco ou em motor dedicado e avalia relevância, latência e permissões. |
 | [`transactional-notifications-and-delivery`](skills/transactional-notifications-and-delivery/SKILL.md) | Implementa e-mail transacional, push e avisos no aplicativo com filas, deduplicação e acompanhamento de entrega. |
