@@ -64,7 +64,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Área | Skills |
 | --- | ---: |
 | Segurança | 14 |
-| Arquitetura | 21 |
+| Arquitetura | 22 |
 | Dados | 15 |
 | Desenvolvimento | 49 |
 | Entrega e CI/CD | 13 |
@@ -72,7 +72,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | IA e agentes | 16 |
 | Educação e treinamento | 10 |
 | Produção de conteúdo e mídia | 24 |
-| **Total do repositório** | **174** |
+| **Total do repositório** | **175** |
 
 ### Segurança
 
@@ -111,6 +111,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`event-sourced-domain-state`](skills/event-sourced-domain-state/SKILL.md) | Usa eventos como fonte oficial do estado de domínio e valida gravação concorrente e reconstrução. |
 | [`plugin-extension-architecture`](skills/plugin-extension-architecture/SKILL.md) | Define pontos de extensão, compatibilidade e ciclo de vida de plugins na aplicação. |
 | [`database-sharding-architecture`](skills/database-sharding-architecture/SKILL.md) | Define chaves de distribuição, roteamento e rebalanceamento de shards de banco de dados. |
+| [`distributed-service-configuration`](skills/distributed-service-configuration/SKILL.md) | Valida e distribui configurações de execução entre serviços com versões diferentes. |
 | [`service-catalog-and-ownership`](skills/service-catalog-and-ownership/SKILL.md) | Cria catálogos em YAML e integra serviços, responsáveis e referências operacionais ao Backstage. |
 | [`distributed-transactions-and-sagas`](skills/distributed-transactions-and-sagas/SKILL.md) | Desenha, revisa, implementa e testa sagas e compensações entre serviços. |
 | [`event-schema-evolution`](skills/event-schema-evolution/SKILL.md) | Revisa, planeja, implementa e testa a evolução de esquemas de eventos e CDC. |
