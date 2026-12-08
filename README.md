@@ -65,14 +65,14 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | --- | ---: |
 | Segurança | 14 |
 | Arquitetura | 32 |
-| Dados | 31 |
+| Dados | 32 |
 | Desenvolvimento | 49 |
 | Entrega e CI/CD | 13 |
 | Operação e desempenho | 12 |
 | IA e agentes | 16 |
 | Educação e treinamento | 10 |
 | Produção de conteúdo e mídia | 24 |
-| **Total do repositório** | **201** |
+| **Total do repositório** | **202** |
 
 ### Segurança
 
@@ -155,6 +155,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`geospatial-data-modeling-and-queries`](skills/geospatial-data-modeling-and-queries/SKILL.md) | Modela pontos e áreas e valida consultas espaciais por distância e pertencimento. |
 | [`time-series-data-modeling`](skills/time-series-data-modeling/SKILL.md) | Modela séries temporais e valida agregações, retenção por resolução e medições atrasadas. |
 | [`graph-data-modeling-and-queries`](skills/graph-data-modeling-and-queries/SKILL.md) | Modela nós e relações e testa consultas em grafos com ciclos e múltiplos caminhos. |
+| [`document-database-modeling`](skills/document-database-modeling/SKILL.md) | Modela coleções e valida incorporação, referências e consistência em bancos de documentos. |
 | [`financial-ledger-and-audit-trail`](skills/financial-ledger-and-audit-trail/SKILL.md) | Modela e implementa partidas dobradas e trilha de auditoria para pagamentos, estornos e carteiras. |
 | [`data-lineage-catalog`](skills/data-lineage-catalog/SKILL.md) | Mapeia origens, transformações e consumidores e mantém catálogos de dados atualizados. |
 | [`change-data-capture`](skills/change-data-capture/SKILL.md) | Desenha, implementa e testa captura contínua de alterações com retomada e reconciliação. |
