@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="pt-BR">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>mega-skills · Uso</title>
+<style>
+:root{color-scheme:dark;background:#101714;color:#edf4ef;font:16px system-ui,sans-serif}
+body{margin:auto;padding:clamp(20px,5vw,72px);max-width:1120px}
+header{border-bottom:1px solid #38473f;padding-bottom:20px}
+header p{color:#a8bcb0}h1{font-size:clamp(32px,6vw,56px);margin:.15em 0;letter-spacing:-.05em}
+h2{font-size:1.3rem;margin:32px 0 14px}h3{margin:0;overflow-wrap:anywhere}
+#connection{color:#b7d980}#connection.error{color:#ffb39d}
+.metrics,.active{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
+article,.metric,.table-wrap{background:#18231d;border:1px solid #38473f;border-radius:14px;padding:16px}
+.metric strong{display:block;font-size:2rem;color:#b7e798;font-variant-numeric:tabular-nums}
+p,small{color:#c0d0c5}progress{width:100%;accent-color:#b7e798}button{cursor:pointer;border:1px solid #6d8976;background:#23362a;color:#edf4ef;border-radius:8px;padding:7px 12px;font:inherit}
+.table-wrap{overflow:auto;padding:0}table{width:100%;border-collapse:collapse;white-space:nowrap}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid #38473f}
+th{color:#b7e798}tbody tr:last-child td{border:0}li{padding:.25em 0}dialog{max-width:min(540px,85vw);border:1px solid #6d8976;background:#18231d;color:#edf4ef;border-radius:14px}
+</style>
+<header><h1>Uso das skills</h1><p>mega-skills <span aria-hidden="true">·</span> <span id="connection" role="status">Conectando</span></p></header>
+<main>
+<section aria-labelledby="summary-title"><h2 id="summary-title">Visão geral</h2><div id="metrics" class="metrics"></div></section>
+<section aria-labelledby="active-title"><h2 id="active-title">Em execução</h2><div id="active" class="active"></div></section>
+<section aria-labelledby="usage-title"><h2 id="usage-title">Uso por skill</h2><div class="table-wrap"><table><thead><tr><th scope="col">Skill</th><th scope="col">Total</th><th scope="col">Ativas</th><th scope="col">Concluídas</th><th scope="col">Falhas</th><th scope="col">Canceladas</th><th scope="col">Duração média</th></tr></thead><tbody id="usage"></tbody></table></div></section>
+<section aria-labelledby="recent-title"><h2 id="recent-title">Histórico recente</h2><div class="table-wrap"><table><thead><tr><th scope="col">Skill</th><th scope="col">Agente</th><th scope="col">Status</th><th scope="col">Duração</th><th scope="col">Progresso</th></tr></thead><tbody id="recent"></tbody></table></div></section>
+</main>
+<dialog id="details"><form method="dialog"><button>Fechar</button></form><h2 id="details-title"></h2><div id="timeline"></div></dialog>
+<script>
+const byId = id => document.getElementById(id)
+const statuses = { completed:'Concluída', failed:'Falhou', cancelled:'Cancelada' }
+const dateFormat = new Intl.DateTimeFormat('pt-BR', { dateStyle:'short', timeStyle:'medium' })
+let previous = ''
+function element(tag, text) {
+  const node = document.createElement(tag)
+  if (text !== undefined) node.textContent = text
+  return node
+}
+function duration(seconds) {
+  if (seconds === null) return '—'
+  const rounded = Math.max(0, Math.round(seconds))
+  if (rounded < 60) return rounded + ' s'
+  return Math.floor(rounded / 60) + ' min ' + rounded % 60 + ' s'
+}
+function detailButton(run) {
+  const button = element('button','Ver etapas')
+  button.onclick = () => showDetails(run)
+  return button
+}
+async function showDetails(run) {
+  const dialog = byId('details')
+  const timeline = byId('timeline')
+  byId('details-title').textContent = run.skill
+  timeline.replaceChildren(element('p','Carregando etapas…'))
+  dialog.showModal()
+  try {
+    const res = await fetch('/api/runs/' + encodeURIComponent(run.id))
+    if (!res.ok) throw Error()
+    const steps = await res.json()
+    const list = element('ol')
+    for (const step of steps) {
+      const count = step.done === null ? '' : ' (' + step.done + '/' + step.total + ')'
+      list.append(element('li', dateFormat.format(new Date(step.recorded_at)) + ' · ' + step.label + count))
+    }
+    timeline.replaceChildren(steps.length ? list : element('p','Nenhuma etapa registrada.'))
+  } catch {
+    timeline.replaceChildren(element('p','Não foi possível carregar as etapas.'))
+  }
+}
+function render(snapshot) {
+  const metrics = [['Execuções','total'],['Em andamento','running'],['Concluídas','completed'],['Falhas','failed']]
+  byId('metrics').replaceChildren(...metrics.map(([label,key]) => {
+    const card = element('div')
+    card.className = 'metric'
+    card.append(element('strong',snapshot.usage.reduce((sum,row) => sum + row[key],0)),element('span',label))
+    return card
+  }))
+  byId('active').replaceChildren(...(snapshot.active.length ? snapshot.active.map(run => {
+    const card = element('article')
+    card.append(element('h3',run.skill),element('small',run.agent + ' · ' + dateFormat.format(new Date(run.started_at))))
+    card.append(element('p',run.step || 'Aguardando a primeira etapa'))
+    if (run.done !== null && run.total !== null) {
+      const progress = element('progress')
+      progress.max = run.total
+      progress.value = run.done
+      progress.setAttribute('aria-label',run.done + ' de ' + run.total + ' etapas')
+      card.append(progress,element('p',run.done + ' de ' + run.total + ' etapas'))
+    }
+    card.append(detailButton(run))
+    return card
+  }) : [element('p','Nenhuma skill em execução.')]))
+  table('usage', snapshot.usage.map(row => [row.skill,row.total,row.running,row.completed,row.failed,row.cancelled,duration(row.avg_seconds)]), 7)
+  table('recent', snapshot.recent.map(run => [run.skill,run.agent,statuses[run.status],duration((Date.parse(run.finished_at)-Date.parse(run.started_at))/1000),detailButton(run)]), 5)
+}
+function table(id, rows, columns) {
+  const body = byId(id)
+  body.replaceChildren()
+  if (!rows.length) {
+    const cell = element('td','Nenhuma execução registrada.')
+    cell.colSpan = columns
+    body.insertRow().append(cell)
+  }
+  for (const values of rows) {
+    const row = body.insertRow()
+    for (const value of values) row.insertCell().append(value instanceof Node ? value : String(value))
+  }
+}
+async function refresh() {
+  const connection = byId('connection')
+  try {
+    const response = await fetch('/api/usage', { signal: AbortSignal.timeout(5000) })
+    if (!response.ok) throw Error()
+    const snapshot = await response.json()
+    const encoded = JSON.stringify(snapshot)
+    if (encoded !== previous) {
+      render(snapshot)
+      previous = encoded
+    }
+    connection.textContent = 'Atualização a cada 2 s'
+    connection.className = ''
+  } catch {
+    connection.textContent = 'Painel desconectado'
+    connection.className = 'error'
+  }
+  setTimeout(refresh, 2000)
+}
+refresh()
+</script>
+</html>
