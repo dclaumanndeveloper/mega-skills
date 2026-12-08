@@ -65,14 +65,14 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | --- | ---: |
 | Segurança | 14 |
 | Arquitetura | 32 |
-| Dados | 34 |
+| Dados | 35 |
 | Desenvolvimento | 49 |
 | Entrega e CI/CD | 13 |
 | Operação e desempenho | 12 |
 | IA e agentes | 16 |
 | Educação e treinamento | 10 |
 | Produção de conteúdo e mídia | 24 |
-| **Total do repositório** | **204** |
+| **Total do repositório** | **205** |
 
 ### Segurança
 
@@ -167,6 +167,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`orm-schema-validation`](skills/orm-schema-validation/SKILL.md) | Detecta ORMs, compara modelos, migrations e catálogo e gera um relatório. |
 | [`orm-schema-remediation`](skills/orm-schema-remediation/SKILL.md) | Implementa correções a partir do relatório de validação do ORM. |
 | [`backup-and-recovery`](skills/backup-and-recovery/SKILL.md) | Configura backups, testa restauração e conduz recuperações autorizadas. |
+| [`database-replication-and-failover`](skills/database-replication-and-failover/SKILL.md) | Configura replicação e ensaia a promoção segura, o roteamento e a reintegração do antigo primário. |
 | [`document-extraction-and-validation`](skills/document-extraction-and-validation/SKILL.md) | Extrai campos de PDFs, imagens e planilhas com referência à origem e validação de dados. |
 
 ### Desenvolvimento
