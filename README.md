@@ -90,7 +90,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 
 | Área | Skills |
 | --- | ---: |
-| Segurança | 33 |
+| Segurança | 34 |
 | Arquitetura | 32 |
 | Dados | 39 |
 | Desenvolvimento | 49 |
@@ -99,7 +99,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | IA e agentes | 16 |
 | Educação e treinamento | 10 |
 | Produção de conteúdo e mídia | 24 |
-| **Total do repositório** | **228** |
+| **Total do repositório** | **229** |
 
 ### Segurança
 
@@ -132,6 +132,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`ci-cd-workflow-hardening`](skills/ci-cd-workflow-hardening/SKILL.md) | Reforça permissões, isolamento de runners e identidades de deploy e valida a separação entre PRs e releases. |
 | [`infrastructure-security-policy-as-code`](skills/infrastructure-security-policy-as-code/SKILL.md) | Versiona controles de segurança e valida planos de infraestrutura e exceções antes da aplicação. |
 | [`security-audit-logging`](skills/security-audit-logging/SKILL.md) | Registra ações sensíveis e valida integridade, acesso e entrega das evidências de auditoria. |
+| [`incident-evidence-preservation`](skills/incident-evidence-preservation/SKILL.md) | Preserva evidências digitais e valida integridade, proveniência e cadeia de custódia. |
 | [`data-loss-prevention`](skills/data-loss-prevention/SKILL.md) | Classifica conteúdo e aplica políticas de saída por canal e destino em exportações e compartilhamentos. |
 | [`security-detection-engineering`](skills/security-detection-engineering/SKILL.md) | Versiona e testa regras que transformam eventos de segurança em alertas investigáveis. |
 | [`container-runtime-hardening`](skills/container-runtime-hardening/SKILL.md) | Restringe privilégios, montagens, identidades e rede de contêineres Docker e Kubernetes e valida os controles. |
