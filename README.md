@@ -65,14 +65,14 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | --- | ---: |
 | Segurança | 14 |
 | Arquitetura | 32 |
-| Dados | 35 |
+| Dados | 36 |
 | Desenvolvimento | 49 |
 | Entrega e CI/CD | 13 |
 | Operação e desempenho | 12 |
 | IA e agentes | 16 |
 | Educação e treinamento | 10 |
 | Produção de conteúdo e mídia | 24 |
-| **Total do repositório** | **205** |
+| **Total do repositório** | **206** |
 
 ### Segurança
 
@@ -149,6 +149,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`data-pipeline-orchestration`](skills/data-pipeline-orchestration/SKILL.md) | Orquestra pipelines pela prontidão das partições e valida a publicação das saídas. |
 | [`incremental-analytics-transformations`](skills/incremental-analytics-transformations/SKILL.md) | Aplica mudanças em tabelas analíticas e compara a carga incremental com uma reconstrução completa. |
 | [`analytics-data-access-governance`](skills/analytics-data-access-governance/SKILL.md) | Aplica e valida políticas de acesso em consultas, painéis, caches, exportações e relatórios. |
+| [`differential-privacy-for-analytics`](skills/differential-privacy-for-analytics/SKILL.md) | Protege divulgações de estatísticas e valida limites de contribuição, orçamento acumulado e utilidade. |
 | [`data-warehouse-cost-governance`](skills/data-warehouse-cost-governance/SKILL.md) | Atribui custos de warehouse por carga e valida otimizações sem comprometer metas de atualização. |
 | [`reproducible-data-sampling`](skills/reproducible-data-sampling/SKILL.md) | Seleciona amostras reproduzíveis e valida cobertura e estimativas de auditoria. |
 | [`data-incident-response`](skills/data-incident-response/SKILL.md) | Contém erros em dados publicados e verifica a correção nos consumidores afetados. |
