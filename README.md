@@ -57,6 +57,33 @@ Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão
 | **Aplicabilidade/Estado** | `Confirmado`, `Descartado`, `Mitigado` ou `Pendente de verificação` (com motivo). |
 | **Ação recomendada** | Correção objetiva ou próximo passo e critério para revalidar. |
 
+## Painel local de uso
+
+Em uma cópia deste repositório, com Node.js 22.13 ou superior, inicie o painel:
+
+```bash
+node monitor/usage.mjs serve
+```
+
+Acesse <http://127.0.0.1:4317>. O painel atualiza a cada dois segundos e exibe skills em execução, agente, etapa, histórico, contagens por status e duração média. Quando o agente conhece o total de etapas, o painel também mostra o progresso numérico.
+
+### Configurar seus agentes
+
+O painel recebe eventos explícitos de agentes com acesso ao terminal e à mesma pasta de dados. A instalação das skills com `skills add` não instala o painel ou ativa a coleta. Para acompanhar um projeto, copie a instrução abaixo para o arquivo de instruções que o agente carrega, como `AGENTS.md` no Codex ou `CLAUDE.md` no Claude Code. Substitua `/caminho/mega-skills` pelo caminho absoluto da cópia do repositório.
+
+> Quando iniciar a aplicação de uma skill do mega-skills, execute `node "/caminho/mega-skills/monitor/usage.mjs" start <skill> <agente> [total]` e guarde o ID retornado. Use o nome do agente em minúsculas, como `codex` ou `claude-code`. Ao mudar de etapa, execute `node "/caminho/mega-skills/monitor/usage.mjs" progress <id> "<etapa>" [concluídas] [total]`. Omita os números quando o total for desconhecido. Ao encerrar, execute `node "/caminho/mega-skills/monitor/usage.mjs" finish <id> <completed|failed|cancelled>` conforme o resultado real. Use um ID diferente para cada execução. Envie apenas rótulos curtos de etapas, sem prompts, segredos ou conteúdo de arquivos. Se o registro falhar, prossiga com a tarefa e sinalize a falha.
+
+Para verificar a integração pelo terminal, na raiz deste repositório:
+
+```bash
+run_id=$(node monitor/usage.mjs start database-modeling codex 2)
+node monitor/usage.mjs progress "$run_id" "Mapear entidades" 1
+node monitor/usage.mjs progress "$run_id" "Validar relacionamentos" 2
+node monitor/usage.mjs finish "$run_id" completed
+```
+
+O histórico fica em `~/.mega-skills/usage.sqlite`. Para usar outra pasta, configure `MEGA_SKILLS_DATA_DIR` com o mesmo caminho absoluto no painel e nos agentes. O servidor aceita apenas conexões pela interface local e não recebe eventos via HTTP. Uma execução interrompida sem evento final continua aberta. Use o ID listado em `/api/usage` para encerrá-la com `finish <id> cancelled`.
+
 ## Catálogo
 
 Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
