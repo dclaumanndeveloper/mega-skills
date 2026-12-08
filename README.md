@@ -90,7 +90,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 
 | Área | Skills |
 | --- | ---: |
-| Segurança | 31 |
+| Segurança | 32 |
 | Arquitetura | 32 |
 | Dados | 39 |
 | Desenvolvimento | 49 |
@@ -99,7 +99,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | IA e agentes | 16 |
 | Educação e treinamento | 10 |
 | Produção de conteúdo e mídia | 24 |
-| **Total do repositório** | **226** |
+| **Total do repositório** | **227** |
 
 ### Segurança
 
@@ -121,6 +121,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`sensitive-code-ownership`](skills/sensitive-code-ownership/SKILL.md) | Mapeia responsáveis por código sensível e corrige e valida a cobertura do CODEOWNERS. |
 | [`secure-mcp-server-development`](skills/secure-mcp-server-development/SKILL.md) | Cria ou reforça servidores MCP com autorização por operação, proteção de dados e testes de isolamento. |
 | [`agent-prompt-injection-defense`](skills/agent-prompt-injection-defense/SKILL.md) | Preserva a origem de dados externos e valida a autorização na passagem do agente para ferramentas. |
+| [`untrusted-code-execution-sandboxing`](skills/untrusted-code-execution-sandboxing/SKILL.md) | Isola a execução de código e valida limites de recursos, acessos e entrega de artefatos. |
 | [`post-quantum-api-security`](skills/post-quantum-api-security/SKILL.md) | Cria ou reforça APIs e avalia criptografia pós-quântica por componente. |
 | [`post-quantum-microservices`](skills/post-quantum-microservices/SKILL.md) | Cria ou extrai microserviços e verifica a proteção do tráfego entre eles. |
 | [`secure-redundant-apis`](skills/secure-redundant-apis/SKILL.md) | Implementa segurança e redundância na API, no banco e nas filas. |
