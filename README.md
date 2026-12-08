@@ -90,7 +90,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 
 | Área | Skills |
 | --- | ---: |
-| Segurança | 26 |
+| Segurança | 27 |
 | Arquitetura | 32 |
 | Dados | 39 |
 | Desenvolvimento | 49 |
@@ -99,7 +99,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | IA e agentes | 16 |
 | Educação e treinamento | 10 |
 | Produção de conteúdo e mídia | 24 |
-| **Total do repositório** | **221** |
+| **Total do repositório** | **222** |
 
 ### Segurança
 
@@ -111,6 +111,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`secrets-and-credential-management`](skills/secrets-and-credential-management/SKILL.md) | Audita segredos e permissões, configura armazenamento e conduz rotações autorizadas. |
 | [`cryptographic-key-lifecycle`](skills/cryptographic-key-lifecycle/SKILL.md) | Rotaciona chaves gerenciadas e valida leitura histórica, restauração e aposentadoria. |
 | [`tls-certificate-and-pki-management`](skills/tls-certificate-and-pki-management/SKILL.md) | Automatiza renovação TLS e valida a troca de autoridades e a confiança mútua entre serviços. |
+| [`dns-and-domain-security`](skills/dns-and-domain-security/SKILL.md) | Protege domínios e registradores e valida mudanças de zona, delegações e migrações DNS. |
 | [`cloud-iam-least-privilege`](skills/cloud-iam-least-privilege/SKILL.md) | Revisa o acesso efetivo na nuvem e reduz permissões com testes e reversão. |
 | [`authentication-and-session-management`](skills/authentication-and-session-management/SKILL.md) | Audita e implementa login, SSO, MFA, passkeys, recuperação de conta e revogação de sessões. |
 | [`authorization-and-tenant-isolation`](skills/authorization-and-tenant-isolation/SKILL.md) | Implementa RBAC, ABAC e isolamento de dados e operações entre organizações. |
