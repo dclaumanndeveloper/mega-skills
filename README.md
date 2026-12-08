@@ -90,7 +90,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 
 | Área | Skills |
 | --- | ---: |
-| Segurança | 32 |
+| Segurança | 33 |
 | Arquitetura | 32 |
 | Dados | 39 |
 | Desenvolvimento | 49 |
@@ -99,7 +99,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | IA e agentes | 16 |
 | Educação e treinamento | 10 |
 | Produção de conteúdo e mídia | 24 |
-| **Total do repositório** | **227** |
+| **Total do repositório** | **228** |
 
 ### Segurança
 
@@ -125,6 +125,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`post-quantum-api-security`](skills/post-quantum-api-security/SKILL.md) | Cria ou reforça APIs e avalia criptografia pós-quântica por componente. |
 | [`post-quantum-microservices`](skills/post-quantum-microservices/SKILL.md) | Cria ou extrai microserviços e verifica a proteção do tráfego entre eles. |
 | [`secure-redundant-apis`](skills/secure-redundant-apis/SKILL.md) | Implementa segurança e redundância na API, no banco e nas filas. |
+| [`business-flow-abuse-prevention`](skills/business-flow-abuse-prevention/SKILL.md) | Protege regras de negócio em cupons, indicações, reservas e créditos com validação e testes. |
 | [`sbom-and-artifact-provenance`](skills/sbom-and-artifact-provenance/SKILL.md) | Gera SBOMs, assina artefatos e verifica atestações de proveniência no fluxo de release. |
 | [`vulnerability-status-and-vex`](skills/vulnerability-status-and-vex/SKILL.md) | Classifica e comunica o status de vulnerabilidades por versão ou artefato usando VEX. |
 | [`coordinated-vulnerability-disclosure`](skills/coordinated-vulnerability-disclosure/SKILL.md) | Estrutura o recebimento privado de relatos e a coordenação de avisos de segurança aprovados. |
