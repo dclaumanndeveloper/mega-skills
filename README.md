@@ -90,7 +90,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 
 | Área | Skills |
 | --- | ---: |
-| Segurança | 24 |
+| Segurança | 25 |
 | Arquitetura | 32 |
 | Dados | 39 |
 | Desenvolvimento | 49 |
@@ -99,7 +99,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | IA e agentes | 16 |
 | Educação e treinamento | 10 |
 | Produção de conteúdo e mídia | 24 |
-| **Total do repositório** | **219** |
+| **Total do repositório** | **220** |
 
 ### Segurança
 
@@ -122,6 +122,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`secure-redundant-apis`](skills/secure-redundant-apis/SKILL.md) | Implementa segurança e redundância na API, no banco e nas filas. |
 | [`sbom-and-artifact-provenance`](skills/sbom-and-artifact-provenance/SKILL.md) | Gera SBOMs, assina artefatos e verifica atestações de proveniência no fluxo de release. |
 | [`vulnerability-status-and-vex`](skills/vulnerability-status-and-vex/SKILL.md) | Classifica e comunica o status de vulnerabilidades por versão ou artefato usando VEX. |
+| [`coordinated-vulnerability-disclosure`](skills/coordinated-vulnerability-disclosure/SKILL.md) | Estrutura o recebimento privado de relatos e a coordenação de avisos de segurança aprovados. |
 | [`ci-cd-workflow-hardening`](skills/ci-cd-workflow-hardening/SKILL.md) | Reforça permissões, isolamento de runners e identidades de deploy e valida a separação entre PRs e releases. |
 | [`security-audit-logging`](skills/security-audit-logging/SKILL.md) | Registra ações sensíveis e valida integridade, acesso e entrega das evidências de auditoria. |
 | [`security-detection-engineering`](skills/security-detection-engineering/SKILL.md) | Versiona e testa regras que transformam eventos de segurança em alertas investigáveis. |
