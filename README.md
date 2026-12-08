@@ -65,14 +65,14 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | --- | ---: |
 | Segurança | 14 |
 | Arquitetura | 32 |
-| Dados | 36 |
+| Dados | 37 |
 | Desenvolvimento | 49 |
 | Entrega e CI/CD | 13 |
 | Operação e desempenho | 12 |
 | IA e agentes | 16 |
 | Educação e treinamento | 10 |
 | Produção de conteúdo e mídia | 24 |
-| **Total do repositório** | **206** |
+| **Total do repositório** | **207** |
 
 ### Segurança
 
@@ -160,6 +160,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`document-database-modeling`](skills/document-database-modeling/SKILL.md) | Modela coleções e valida incorporação, referências e consistência em bancos de documentos. |
 | [`key-value-data-modeling`](skills/key-value-data-modeling/SKILL.md) | Modela chaves em bancos chave-valor persistentes e valida paginação, escritas condicionais e partições quentes. |
 | [`financial-ledger-and-audit-trail`](skills/financial-ledger-and-audit-trail/SKILL.md) | Modela e implementa partidas dobradas e trilha de auditoria para pagamentos, estornos e carteiras. |
+| [`monetary-data-and-currency-conversion`](skills/monetary-data-and-currency-conversion/SKILL.md) | Padroniza valores monetários, câmbio, arredondamento e rateios reproduzíveis entre sistemas. |
 | [`data-lineage-catalog`](skills/data-lineage-catalog/SKILL.md) | Mapeia origens, transformações e consumidores e mantém catálogos de dados atualizados. |
 | [`change-data-capture`](skills/change-data-capture/SKILL.md) | Desenha, implementa e testa captura contínua de alterações com retomada e reconciliação. |
 | [`data-retention-lifecycle`](skills/data-retention-lifecycle/SKILL.md) | Audita retenção e implementa rotinas de arquivamento, anonimização e exclusão aprovadas. |
