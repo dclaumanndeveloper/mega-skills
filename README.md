@@ -65,14 +65,14 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | --- | ---: |
 | Segurança | 14 |
 | Arquitetura | 32 |
-| Dados | 33 |
+| Dados | 34 |
 | Desenvolvimento | 49 |
 | Entrega e CI/CD | 13 |
 | Operação e desempenho | 12 |
 | IA e agentes | 16 |
 | Educação e treinamento | 10 |
 | Produção de conteúdo e mídia | 24 |
-| **Total do repositório** | **203** |
+| **Total do repositório** | **204** |
 
 ### Segurança
 
@@ -144,6 +144,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`analytics-semantic-layer`](skills/analytics-semantic-layer/SKILL.md) | Publica métricas versionadas e valida sua consistência entre relatórios. |
 | [`data-contract-design-and-validation`](skills/data-contract-design-and-validation/SKILL.md) | Versiona e valida garantias de esquema, significado e atualização de conjuntos de dados. |
 | [`historical-data-backfill`](skills/historical-data-backfill/SKILL.md) | Recalcula recortes históricos e valida sua publicação em paralelo à carga corrente. |
+| [`point-in-time-training-data`](skills/point-in-time-training-data/SKILL.md) | Reconstrói datasets históricos de ML e valida cortes temporais, dados atrasados e maturidade dos rótulos. |
 | [`lakehouse-table-maintenance`](skills/lakehouse-table-maintenance/SKILL.md) | Compacta tabelas lakehouse e valida a expiração de versões com ingestão e consultas ativas. |
 | [`data-pipeline-orchestration`](skills/data-pipeline-orchestration/SKILL.md) | Orquestra pipelines pela prontidão das partições e valida a publicação das saídas. |
 | [`incremental-analytics-transformations`](skills/incremental-analytics-transformations/SKILL.md) | Aplica mudanças em tabelas analíticas e compara a carga incremental com uma reconstrução completa. |
