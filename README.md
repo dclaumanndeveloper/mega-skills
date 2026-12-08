@@ -90,7 +90,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 
 | Área | Skills |
 | --- | ---: |
-| Segurança | 18 |
+| Segurança | 20 |
 | Arquitetura | 32 |
 | Dados | 39 |
 | Desenvolvimento | 49 |
@@ -99,7 +99,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | IA e agentes | 16 |
 | Educação e treinamento | 10 |
 | Produção de conteúdo e mídia | 24 |
-| **Total do repositório** | **213** |
+| **Total do repositório** | **215** |
 
 ### Segurança
 
@@ -109,6 +109,8 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`defensive-red-team`](skills/defensive-red-team/SKILL.md) | Revisa controles de aplicações e APIs e simula a resposta a incidentes de infraestrutura. |
 | [`cybersecurity-remediation`](skills/cybersecurity-remediation/SKILL.md) | Verifica os achados do relatório, aplica correções e registra a validação. |
 | [`secrets-and-credential-management`](skills/secrets-and-credential-management/SKILL.md) | Audita segredos e permissões, configura armazenamento e conduz rotações autorizadas. |
+| [`cryptographic-key-lifecycle`](skills/cryptographic-key-lifecycle/SKILL.md) | Rotaciona chaves gerenciadas e valida leitura histórica, restauração e aposentadoria. |
+| [`cloud-iam-least-privilege`](skills/cloud-iam-least-privilege/SKILL.md) | Revisa o acesso efetivo na nuvem e reduz permissões com testes e reversão. |
 | [`authentication-and-session-management`](skills/authentication-and-session-management/SKILL.md) | Audita e implementa login, SSO, MFA, passkeys, recuperação de conta e revogação de sessões. |
 | [`authorization-and-tenant-isolation`](skills/authorization-and-tenant-isolation/SKILL.md) | Implementa RBAC, ABAC e isolamento de dados e operações entre organizações. |
 | [`security-threat-modeling`](skills/security-threat-modeling/SKILL.md) | Modela ameaças com evidências do projeto e orienta a implementação e validação de controles defensivos. |
