@@ -90,7 +90,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 
 | Área | Skills |
 | --- | ---: |
-| Segurança | 21 |
+| Segurança | 22 |
 | Arquitetura | 32 |
 | Dados | 39 |
 | Desenvolvimento | 49 |
@@ -99,7 +99,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | IA e agentes | 16 |
 | Educação e treinamento | 10 |
 | Produção de conteúdo e mídia | 24 |
-| **Total do repositório** | **216** |
+| **Total do repositório** | **217** |
 
 ### Segurança
 
@@ -124,6 +124,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`ci-cd-workflow-hardening`](skills/ci-cd-workflow-hardening/SKILL.md) | Reforça permissões, isolamento de runners e identidades de deploy e valida a separação entre PRs e releases. |
 | [`security-audit-logging`](skills/security-audit-logging/SKILL.md) | Registra ações sensíveis e valida integridade, acesso e entrega das evidências de auditoria. |
 | [`container-runtime-hardening`](skills/container-runtime-hardening/SKILL.md) | Restringe privilégios, montagens, identidades e rede de contêineres Docker e Kubernetes e valida os controles. |
+| [`cloud-network-segmentation`](skills/cloud-network-segmentation/SKILL.md) | Restringe e valida fluxos entre redes, ambientes e contas ou projetos de nuvem. |
 | [`browser-security-headers`](skills/browser-security-headers/SKILL.md) | Configura e valida CSP, restrições de incorporação, HSTS e CORS na resposta final ao navegador. |
 | [`dependency-license-compliance`](skills/dependency-license-compliance/SKILL.md) | Audita licenças de dependências, gera avisos de terceiros e aplica verificações no CI e nos releases. |
 
