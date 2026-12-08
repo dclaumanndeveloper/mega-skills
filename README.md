@@ -64,7 +64,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Área | Skills |
 | --- | ---: |
 | Segurança | 14 |
-| Arquitetura | 31 |
+| Arquitetura | 32 |
 | Dados | 15 |
 | Desenvolvimento | 49 |
 | Entrega e CI/CD | 13 |
@@ -72,7 +72,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | IA e agentes | 16 |
 | Educação e treinamento | 10 |
 | Produção de conteúdo e mídia | 24 |
-| **Total do repositório** | **184** |
+| **Total do repositório** | **185** |
 
 ### Segurança
 
@@ -121,6 +121,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`microfrontend-architecture`](skills/microfrontend-architecture/SKILL.md) | Compõe microfrontends com contratos de navegação, deploy independente e reversão por rota. |
 | [`domain-state-machine-design`](skills/domain-state-machine-design/SKILL.md) | Define e valida estados, transições e invariantes de entidades de negócio. |
 | [`business-decision-table-design`](skills/business-decision-table-design/SKILL.md) | Modela e testa decisões de negócio com regras versionadas, precedência e vigência. |
+| [`temporal-data-modeling`](skills/temporal-data-modeling/SKILL.md) | Modela vigência e data de registro para consultas históricas e correções retroativas. |
 | [`service-catalog-and-ownership`](skills/service-catalog-and-ownership/SKILL.md) | Cria catálogos em YAML e integra serviços, responsáveis e referências operacionais ao Backstage. |
 | [`distributed-transactions-and-sagas`](skills/distributed-transactions-and-sagas/SKILL.md) | Desenha, revisa, implementa e testa sagas e compensações entre serviços. |
 | [`event-schema-evolution`](skills/event-schema-evolution/SKILL.md) | Revisa, planeja, implementa e testa a evolução de esquemas de eventos e CDC. |
