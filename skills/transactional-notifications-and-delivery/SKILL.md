@@ -1,0 +1,27 @@
+---
+name: transactional-notifications-and-delivery
+description: "Use when designing or implementing transactional email, push notifications, and in-app notification delivery. Use ao planejar ou implementar notificações transacionais e acompanhar sua entrega."
+---
+
+# Notificações transacionais e entrega multicanal
+
+## Parte 1 — Leitura e planejamento
+
+1. Leia os eventos de negócio, as filas, as integrações com provedores e as preferências dos usuários. Mapeie o evento, destinatário, canal, idioma, prazo de validade e regra de envio de cada mensagem.
+2. Defina quais mensagens são essenciais e quais dependem de preferência ou permissão. Descreva o comportamento para endereço inválido, token revogado, dispositivo compartilhado e troca de conta. Defina quando um canal alternativo pode ser usado.
+3. Documente os estados observáveis por canal, como pendente, aceito pelo provedor, entregue quando houver confirmação, rejeitado e lido dentro do aplicativo. Estabeleça critérios de aceite para atraso, repetição e recuperação.
+4. Entregue a matriz de eventos e canais, o inventário das lacunas e o plano de implementação. Encerre esta etapa para pedidos de auditoria.
+
+## Parte 2 — Implementação e testes
+
+1. Reutilize as filas e os modelos existentes. Registre o evento de notificação junto à mudança de negócio quando precisarem persistir de forma atômica. Use chave estável por evento, destinatário e canal, e aplique as regras de elegibilidade antes do envio.
+2. Versione templates e valide variáveis, idioma e fallback. Minimize dados pessoais no conteúdo, nos logs e nas prévias exibidas pelo sistema operacional. Use links de ação com escopo e validade adequados quando a mensagem autorizar uma operação.
+3. Para e-mail, valide o domínio do remetente e a configuração SPF, DKIM e DMARC de acordo com o provedor. Acompanhe rejeições definitivas e reclamações. Para push, gerencie a associação do token à conta e ao dispositivo, trate expiração e remova tokens inválidos. No aplicativo, persista a notificação e proteja a consulta e a marcação de leitura por destinatário.
+4. Limite retentativas a falhas recuperáveis e ao prazo de validade da mensagem. Em caso de timeout com resultado incerto, reutilize a chave do provedor quando houver suporte ou reconcilie o status antes de reenviar. Valide a autenticidade dos callbacks, deduplique eventos e preserve transições válidas diante de entregas fora de ordem.
+5. Teste em sandbox ou com provedores simulados. Cubra confirmação, rejeição, timeout, reprocessamento, alteração de preferência antes do envio, token expirado, troca de conta e isolamento de leitura.
+6. Entregue as alterações, as evidências de teste e os procedimentos para diagnosticar falhas. Acompanhe atraso das filas, falhas por canal, rejeições definitivas e entregas com estado incerto.
+
+## Skills relacionadas
+
+- [transactional-outbox](../transactional-outbox/SKILL.md) para persistir eventos junto a mudanças de negócio.
+- [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md) para reenvios e confirmação de operações incertas.

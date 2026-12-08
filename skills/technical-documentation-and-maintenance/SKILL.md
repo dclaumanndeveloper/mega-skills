@@ -1,0 +1,26 @@
+---
+name: technical-documentation-and-maintenance
+description: "Use when writing, auditing, or maintaining technical documentation for installation, contribution, and project maintenance. Use ao criar ou revisar documentação técnica e validar instruções com o projeto."
+---
+
+# Documentação técnica e guias de manutenção
+
+## Parte 1 — Leitura e diagnóstico
+
+1. Identifique o público, as tarefas que precisa realizar e as versões e plataformas cobertas. Leia os guias, scripts, manifests, arquivos de configuração e verificações do CI relevantes.
+2. Para documentação nova, mapeie o caminho do leitor desde os pré-requisitos até o resultado esperado. Para guias existentes, identifique comandos obsoletos, referências quebradas, passos implícitos e divergências com o código. Registre arquivo, evidência e impacto para cada achado.
+3. Defina a estrutura, a fonte de verdade de instruções repetidas e as verificações que podem ser executadas. Em pedidos de auditoria, encerre com o relatório e as correções propostas.
+
+## Parte 2 — Implementação e validação
+
+1. Crie ou atualize guias de instalação, contribuição e manutenção conforme o escopo. Organize por tarefa e explicite pré-requisitos, diretório de execução, configuração, comandos e resultado esperado.
+2. Reutilize scripts e convenções do projeto. Preserve instruções ainda válidas e a voz do autor ao editar guias existentes. Vincule a fonte de verdade para evitar duplicação. Use valores fictícios em exemplos de credenciais e dados.
+3. Valide instalação e primeiros passos em um clone limpo ou ambiente isolado, usando os comandos publicados. Confira exemplos, caminhos, âncoras, links e resultados. Registre as plataformas verificadas e os passos que dependem de acesso ou infraestrutura indisponível.
+4. Para manutenção, valide procedimentos rotineiros em ambiente apropriado e descreva pré-condições, efeitos e verificações de sucesso. Quando a tarefa incluir automação, integre verificações de referências e exemplos ao CI existente.
+5. Entregue os guias, o resumo das mudanças e as evidências por tarefa. Registre as limitações de verificação e onde atualizar instruções quando scripts ou versões mudarem.
+
+## Referência e skills relacionadas
+
+- [Anthropic Skills — Doc Coauthoring](https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring) para estruturar o conteúdo em torno das necessidades do leitor.
+- [reproducible-development-environments](../reproducible-development-environments/SKILL.md) para instalação reproduzível.
+- [architecture-documentation-and-decisions](../architecture-documentation-and-decisions/SKILL.md) para diagramas e decisões arquiteturais.

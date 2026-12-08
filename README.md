@@ -1,0 +1,350 @@
+# mega-skills
+
+Coleção de skills em português para agentes de IA. Os fluxos cobrem engenharia de software, segurança, bancos de dados, infraestrutura, operação, machine learning e produção de conteúdo.
+
+Cada skill fica em `skills/<nome>/SKILL.md` e define quando usar o fluxo, como executá-lo e o que verificar antes de entregar. Você pode usar uma skill isoladamente ou encadear várias no mesmo projeto.
+
+## Instalação em um comando
+
+Com Node.js, npm e Git disponíveis, execute no terminal:
+
+```bash
+npx --yes skills add dclaumanndeveloper/mega-skills --all -g
+```
+
+O comando instala todas as skills nos agentes suportados pelo instalador, sem pedir seleção. A opção `-g` deixa as skills disponíveis entre projetos. Para uma instalação limitada a um projeto, execute na raiz dele e remova `-g`.
+
+O repositório é privado. Configure no terminal o acesso de uma conta autorizada, pelo Git, GitHub CLI ou SSH. Se o seu acesso usa SSH, você pode passar `git@github.com:dclaumanndeveloper/mega-skills.git` como origem.
+
+Para instalar todas as skills só no Codex, Claude Code e Cursor:
+
+```bash
+npx --yes skills add dclaumanndeveloper/mega-skills --skill "*" --agent codex claude-code cursor -g -y
+```
+
+Para consultar o catálogo pelo instalador antes de instalar:
+
+```bash
+npx --yes skills add dclaumanndeveloper/mega-skills --list
+```
+
+[Agentes suportados e opções do instalador](https://github.com/vercel-labs/skills/blob/main/docs/commands.md)
+
+## Como usar
+
+Peça ao agente para aplicar uma skill pelo nome e informe o projeto, os arquivos de entrada, o objetivo e o ambiente de destino. Você também pode pedir que leia um `SKILL.md` diretamente. Para usar fluxos encadeados, instale as skills relacionadas junto com a escolhida.
+
+Exemplo de pedido
+
+> Use `skills/orm-schema-validation/SKILL.md` para comparar os modelos e as migrations deste projeto. Se houver acesso autorizado, compare também com o banco de homologação e gere o relatório de divergências.
+
+A execução depende das ferramentas, acessos e integrações disponíveis no ambiente. Deploys, publicações, envio de alertas e ações em produção seguem a autorização informada na tarefa.
+
+- **Modo auditoria vs. implementação:** nas skills mistas (diagnóstico e correção), pedidos de revisão ou auditoria mantêm o agente em **modo somente leitura** — sem editar arquivos, alterar CI, fazer deploy ou modificar o ambiente — entregando apenas diagnóstico e plano priorizado. O modo implementação só inicia quando autorizado explicitamente.
+- **Fallback em instalações parciais:** quando uma skill referenciar `` `../<outra-skill>/SKILL.md` `` e a skill irmã não estiver instalada localmente, o agente aplica a verificação mínima equivalente e registra o que ficou fora de escopo ou pendente em vez de falhar.
+
+### Esquema mínimo de achados
+
+Para consolidar relatórios multi-skill de forma uniforme, as skills de revisão e auditoria reportam cada achado no esquema:
+
+`Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`
+
+| Campo | Conteúdo esperado |
+| --- | --- |
+| **Severidade** | `Crítica`, `Alta`, `Média`, `Baixa` ou `Informativa`. |
+| **Origem** | Skill/etapa e origem no projeto (introduzido no PR, preexistente ou indeterminado). |
+| **Evidência** | Arquivo, linha, manifesto/lockfile, comando ou log sanitizado. |
+| **Aplicabilidade/Estado** | `Confirmado`, `Descartado`, `Mitigado` ou `Pendente de verificação` (com motivo). |
+| **Ação recomendada** | Correção objetiva ou próximo passo e critério para revalidar. |
+
+## Catálogo
+
+Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
+
+| Área | Skills |
+| --- | ---: |
+| Segurança | 14 |
+| Arquitetura | 32 |
+| Dados | 35 |
+| Desenvolvimento | 49 |
+| Entrega e CI/CD | 13 |
+| Operação e desempenho | 12 |
+| IA e agentes | 16 |
+| Educação e treinamento | 10 |
+| Produção de conteúdo e mídia | 24 |
+| **Total do repositório** | **205** |
+
+### Segurança
+
+| Skill | Quando usar |
+| --- | --- |
+| [`cybersecurity-review`](skills/cybersecurity-review/SKILL.md) | Revisa código, dependências e alertas de CVE e entrega um relatório priorizado. |
+| [`defensive-red-team`](skills/defensive-red-team/SKILL.md) | Revisa controles de aplicações e APIs e simula a resposta a incidentes de infraestrutura. |
+| [`cybersecurity-remediation`](skills/cybersecurity-remediation/SKILL.md) | Verifica os achados do relatório, aplica correções e registra a validação. |
+| [`secrets-and-credential-management`](skills/secrets-and-credential-management/SKILL.md) | Audita segredos e permissões, configura armazenamento e conduz rotações autorizadas. |
+| [`authentication-and-session-management`](skills/authentication-and-session-management/SKILL.md) | Audita e implementa login, SSO, MFA, passkeys, recuperação de conta e revogação de sessões. |
+| [`authorization-and-tenant-isolation`](skills/authorization-and-tenant-isolation/SKILL.md) | Implementa RBAC, ABAC e isolamento de dados e operações entre organizações. |
+| [`security-threat-modeling`](skills/security-threat-modeling/SKILL.md) | Modela ameaças com evidências do projeto e orienta a implementação e validação de controles defensivos. |
+| [`sensitive-code-ownership`](skills/sensitive-code-ownership/SKILL.md) | Mapeia responsáveis por código sensível e corrige e valida a cobertura do CODEOWNERS. |
+| [`secure-mcp-server-development`](skills/secure-mcp-server-development/SKILL.md) | Cria ou reforça servidores MCP com autorização por operação, proteção de dados e testes de isolamento. |
+| [`post-quantum-api-security`](skills/post-quantum-api-security/SKILL.md) | Cria ou reforça APIs e avalia criptografia pós-quântica por componente. |
+| [`post-quantum-microservices`](skills/post-quantum-microservices/SKILL.md) | Cria ou extrai microserviços e verifica a proteção do tráfego entre eles. |
+| [`secure-redundant-apis`](skills/secure-redundant-apis/SKILL.md) | Implementa segurança e redundância na API, no banco e nas filas. |
+| [`sbom-and-artifact-provenance`](skills/sbom-and-artifact-provenance/SKILL.md) | Gera SBOMs, assina artefatos e verifica atestações de proveniência no fluxo de release. |
+| [`dependency-license-compliance`](skills/dependency-license-compliance/SKILL.md) | Audita licenças de dependências, gera avisos de terceiros e aplica verificações no CI e nos releases. |
+
+### Arquitetura
+
+| Skill | Quando usar |
+| --- | --- |
+| [`rabbitmq-implementation`](skills/rabbitmq-implementation/SKILL.md) | Implementa ou otimiza produtores, consumidores, filas, confirmações e retries. |
+| [`event-replay-and-dlq-recovery`](skills/event-replay-and-dlq-recovery/SKILL.md) | Diagnostica filas de falhas e planeja e executa reprocessamentos autorizados. |
+| [`incremental-legacy-modernization`](skills/incremental-legacy-modernization/SKILL.md) | Moderniza legados por modularização ou extração gradual, com transferência de escrita e reversão. |
+| [`architecture-tests-and-module-boundaries`](skills/architecture-tests-and-module-boundaries/SKILL.md) | Verifica dependências, ciclos e fronteiras de módulos em monólitos modulares e monorepos com serviços. |
+| [`architecture-documentation-and-decisions`](skills/architecture-documentation-and-decisions/SKILL.md) | Documenta a arquitetura com diagramas C4 versionados e registros de decisões arquiteturais. |
+| [`domain-driven-architecture`](skills/domain-driven-architecture/SKILL.md) | Define contextos delimitados, donos de regras e contratos e valida os limites em um fluxo de negócio. |
+| [`hexagonal-architecture`](skills/hexagonal-architecture/SKILL.md) | Isola dependências de infraestrutura com portas e adaptadores e valida o caso de uso pelo fluxo real. |
+| [`architecture-tradeoff-analysis`](skills/architecture-tradeoff-analysis/SKILL.md) | Compara alternativas de arquitetura com critérios mensuráveis, experimentos e ADRs. |
+| [`modular-monolith-design`](skills/modular-monolith-design/SKILL.md) | Organiza módulos em um monólito, preservando interfaces, propriedade dos dados e transações. |
+| [`saas-tenant-placement-architecture`](skills/saas-tenant-placement-architecture/SKILL.md) | Define a alocação e o roteamento de clientes SaaS em ambientes compartilhados ou dedicados. |
+| [`api-composition-and-bff`](skills/api-composition-and-bff/SKILL.md) | Compõe respostas de vários serviços por canal, com limites de latência e regras para falhas parciais. |
+| [`event-sourced-domain-state`](skills/event-sourced-domain-state/SKILL.md) | Usa eventos como fonte oficial do estado de domínio e valida gravação concorrente e reconstrução. |
+| [`plugin-extension-architecture`](skills/plugin-extension-architecture/SKILL.md) | Define pontos de extensão, compatibilidade e ciclo de vida de plugins na aplicação. |
+| [`database-sharding-architecture`](skills/database-sharding-architecture/SKILL.md) | Define chaves de distribuição, roteamento e rebalanceamento de shards de banco de dados. |
+| [`distributed-service-configuration`](skills/distributed-service-configuration/SKILL.md) | Valida e distribui configurações de execução entre serviços com versões diferentes. |
+| [`service-discovery-architecture`](skills/service-discovery-architecture/SKILL.md) | Resolve e atualiza destinos de serviços em execução e valida sua retirada e substituição. |
+| [`workload-failure-isolation`](skills/workload-failure-isolation/SKILL.md) | Isola recursos entre cargas e verifica se fluxos críticos resistem à saturação. |
+| [`control-plane-reconciliation`](skills/control-plane-reconciliation/SKILL.md) | Provisiona recursos por estado desejado e valida a reconciliação do ciclo de vida. |
+| [`outbound-webhook-architecture`](skills/outbound-webhook-architecture/SKILL.md) | Define assinaturas, destinos e entrega confiável de webhooks de saída. |
+| [`migration-risk-classification`](skills/migration-risk-classification/SKILL.md) | Classifica migrações de banco, aplicações e infraestrutura por impacto, risco e reversibilidade. |
+| [`system-decommissioning`](skills/system-decommissioning/SKILL.md) | Desativa sistemas legados em etapas e valida dependências, retenção e baixa de recursos. |
+| [`microfrontend-architecture`](skills/microfrontend-architecture/SKILL.md) | Compõe microfrontends com contratos de navegação, deploy independente e reversão por rota. |
+| [`domain-state-machine-design`](skills/domain-state-machine-design/SKILL.md) | Define e valida estados, transições e invariantes de entidades de negócio. |
+| [`business-decision-table-design`](skills/business-decision-table-design/SKILL.md) | Modela e testa decisões de negócio com regras versionadas, precedência e vigência. |
+| [`temporal-data-modeling`](skills/temporal-data-modeling/SKILL.md) | Modela vigência e data de registro para consultas históricas e correções retroativas. |
+| [`service-catalog-and-ownership`](skills/service-catalog-and-ownership/SKILL.md) | Cria catálogos em YAML e integra serviços, responsáveis e referências operacionais ao Backstage. |
+| [`distributed-transactions-and-sagas`](skills/distributed-transactions-and-sagas/SKILL.md) | Desenha, revisa, implementa e testa sagas e compensações entre serviços. |
+| [`event-schema-evolution`](skills/event-schema-evolution/SKILL.md) | Revisa, planeja, implementa e testa a evolução de esquemas de eventos e CDC. |
+| [`kafka-stream-processing`](skills/kafka-stream-processing/SKILL.md) | Planeja, implementa e testa consumidores Kafka e topologias Kafka Streams. |
+| [`transactional-outbox`](skills/transactional-outbox/SKILL.md) | Revisa, implementa e testa publicação confiável de eventos por worker ou CDC com Kafka e RabbitMQ. |
+| [`transactional-inbox`](skills/transactional-inbox/SKILL.md) | Planeja, implementa e testa recebimento transacional e deduplicação em Kafka, RabbitMQ e webhooks. |
+| [`read-models-and-projections`](skills/read-models-and-projections/SKILL.md) | Avalia, implementa e testa modelos de leitura, projeções e reconstruções. |
+
+### Dados
+
+| Skill | Quando usar |
+| --- | --- |
+| [`database-modeling`](skills/database-modeling/SKILL.md) | Modela bancos relacionais ou documenta esquemas existentes com Mermaid, dicionário e SQL quando aplicável. |
+| [`database-migration`](skills/database-migration/SKILL.md) | Migra dados entre instâncias ou motores, valida a integridade e planeja a transferência de escritas. |
+| [`zero-downtime-schema-migrations`](skills/zero-downtime-schema-migrations/SKILL.md) | Revisa, implementa e ensaia mudanças de esquema com tráfego ativo. |
+| [`data-quality-validation`](skills/data-quality-validation/SKILL.md) | Diagnostica problemas de qualidade de dados e configura verificações contínuas com alertas. |
+| [`cross-system-data-reconciliation`](skills/cross-system-data-reconciliation/SKILL.md) | Diagnostica divergências entre sistemas e configura conciliação recorrente e reparos autorizados. |
+| [`entity-resolution-and-record-linkage`](skills/entity-resolution-and-record-linkage/SKILL.md) | Vincula registros que representam a mesma entidade e valida correspondências ambíguas. |
+| [`dimensional-data-modeling`](skills/dimensional-data-modeling/SKILL.md) | Modela fatos e dimensões para analytics e testa agregações sem dupla contagem. |
+| [`analytics-semantic-layer`](skills/analytics-semantic-layer/SKILL.md) | Publica métricas versionadas e valida sua consistência entre relatórios. |
+| [`data-contract-design-and-validation`](skills/data-contract-design-and-validation/SKILL.md) | Versiona e valida garantias de esquema, significado e atualização de conjuntos de dados. |
+| [`historical-data-backfill`](skills/historical-data-backfill/SKILL.md) | Recalcula recortes históricos e valida sua publicação em paralelo à carga corrente. |
+| [`point-in-time-training-data`](skills/point-in-time-training-data/SKILL.md) | Reconstrói datasets históricos de ML e valida cortes temporais, dados atrasados e maturidade dos rótulos. |
+| [`lakehouse-table-maintenance`](skills/lakehouse-table-maintenance/SKILL.md) | Compacta tabelas lakehouse e valida a expiração de versões com ingestão e consultas ativas. |
+| [`data-pipeline-orchestration`](skills/data-pipeline-orchestration/SKILL.md) | Orquestra pipelines pela prontidão das partições e valida a publicação das saídas. |
+| [`incremental-analytics-transformations`](skills/incremental-analytics-transformations/SKILL.md) | Aplica mudanças em tabelas analíticas e compara a carga incremental com uma reconstrução completa. |
+| [`analytics-data-access-governance`](skills/analytics-data-access-governance/SKILL.md) | Aplica e valida políticas de acesso em consultas, painéis, caches, exportações e relatórios. |
+| [`data-warehouse-cost-governance`](skills/data-warehouse-cost-governance/SKILL.md) | Atribui custos de warehouse por carga e valida otimizações sem comprometer metas de atualização. |
+| [`reproducible-data-sampling`](skills/reproducible-data-sampling/SKILL.md) | Seleciona amostras reproduzíveis e valida cobertura e estimativas de auditoria. |
+| [`data-incident-response`](skills/data-incident-response/SKILL.md) | Contém erros em dados publicados e verifica a correção nos consumidores afetados. |
+| [`federated-analytics-queries`](skills/federated-analytics-queries/SKILL.md) | Combina fontes em tempo de consulta e valida consistência, custo e impacto na origem. |
+| [`geospatial-data-modeling-and-queries`](skills/geospatial-data-modeling-and-queries/SKILL.md) | Modela pontos e áreas e valida consultas espaciais por distância e pertencimento. |
+| [`time-series-data-modeling`](skills/time-series-data-modeling/SKILL.md) | Modela séries temporais e valida agregações, retenção por resolução e medições atrasadas. |
+| [`graph-data-modeling-and-queries`](skills/graph-data-modeling-and-queries/SKILL.md) | Modela nós e relações e testa consultas em grafos com ciclos e múltiplos caminhos. |
+| [`document-database-modeling`](skills/document-database-modeling/SKILL.md) | Modela coleções e valida incorporação, referências e consistência em bancos de documentos. |
+| [`key-value-data-modeling`](skills/key-value-data-modeling/SKILL.md) | Modela chaves em bancos chave-valor persistentes e valida paginação, escritas condicionais e partições quentes. |
+| [`financial-ledger-and-audit-trail`](skills/financial-ledger-and-audit-trail/SKILL.md) | Modela e implementa partidas dobradas e trilha de auditoria para pagamentos, estornos e carteiras. |
+| [`data-lineage-catalog`](skills/data-lineage-catalog/SKILL.md) | Mapeia origens, transformações e consumidores e mantém catálogos de dados atualizados. |
+| [`change-data-capture`](skills/change-data-capture/SKILL.md) | Desenha, implementa e testa captura contínua de alterações com retomada e reconciliação. |
+| [`data-retention-lifecycle`](skills/data-retention-lifecycle/SKILL.md) | Audita retenção e implementa rotinas de arquivamento, anonimização e exclusão aprovadas. |
+| [`safe-test-data`](skills/safe-test-data/SKILL.md) | Gera dados sintéticos e mascara cópias autorizadas para testes e homologação. |
+| [`database-performance-optimization`](skills/database-performance-optimization/SKILL.md) | Diagnostica gargalos em bancos relacionais e NoSQL e compara o efeito de melhorias. |
+| [`orm-schema-validation`](skills/orm-schema-validation/SKILL.md) | Detecta ORMs, compara modelos, migrations e catálogo e gera um relatório. |
+| [`orm-schema-remediation`](skills/orm-schema-remediation/SKILL.md) | Implementa correções a partir do relatório de validação do ORM. |
+| [`backup-and-recovery`](skills/backup-and-recovery/SKILL.md) | Configura backups, testa restauração e conduz recuperações autorizadas. |
+| [`database-replication-and-failover`](skills/database-replication-and-failover/SKILL.md) | Configura replicação e ensaia a promoção segura, o roteamento e a reintegração do antigo primário. |
+| [`document-extraction-and-validation`](skills/document-extraction-and-validation/SKILL.md) | Extrai campos de PDFs, imagens e planilhas com referência à origem e validação de dados. |
+
+### Desenvolvimento
+
+| Skill | Quando usar |
+| --- | --- |
+| [`project-review-router`](skills/project-review-router/SKILL.md) | Detecta stack e fase do pedido e seleciona e ordena as skills para revisão encadeada. |
+| [`skill-catalog-validation-and-maintenance`](skills/skill-catalog-validation-and-maintenance/SKILL.md) | Verifica arquivos de skills, links, subtotais, instalação e correspondência com o catálogo remoto. |
+| [`frontend-design`](skills/frontend-design/SKILL.md) | Cria e refina interfaces com identidade visual, acessibilidade e responsividade. |
+| [`design-system-and-component-library`](skills/design-system-and-component-library/SKILL.md) | Cria ou consolida design systems com tokens, componentes acessíveis e testes de regressão visual. |
+| [`react-component-composition`](skills/react-component-composition/SKILL.md) | Cria e refatora APIs de componentes React com composição, slots, variantes e testes de interação. |
+| [`internationalization-and-localization`](skills/internationalization-and-localization/SKILL.md) | Planeja e implementa suporte a idiomas e formatos regionais em aplicações novas e existentes. |
+| [`accessibility-audit-and-remediation`](skills/accessibility-audit-and-remediation/SKILL.md) | Audita acessibilidade, prioriza achados e implementa correções com testes de regressão. |
+| [`frontend-performance-optimization`](skills/frontend-performance-optimization/SKILL.md) | Audita Core Web Vitals, corrige gargalos e configura limites de desempenho no CI. |
+| [`react-nextjs-performance`](skills/react-nextjs-performance/SKILL.md) | Mede e corrige gargalos em React e Next.js com App Router e Pages Router. |
+| [`react-native-expo-performance`](skills/react-native-expo-performance/SKILL.md) | Mede e corrige gargalos em Expo e React Native com validação em dispositivos. |
+| [`mobile-end-to-end-testing`](skills/mobile-end-to-end-testing/SKILL.md) | Implementa testes de ponta a ponta em Android e iOS, localmente e no CI. |
+| [`technical-seo-and-indexing`](skills/technical-seo-and-indexing/SKILL.md) | Audita e implementa rastreamento, indexação, metadados e validação de migrações de sites. |
+| [`application-search-and-relevance`](skills/application-search-and-relevance/SKILL.md) | Implementa busca interna no banco ou em motor dedicado e avalia relevância, latência e permissões. |
+| [`transactional-notifications-and-delivery`](skills/transactional-notifications-and-delivery/SKILL.md) | Implementa e-mail transacional, push e avisos no aplicativo com filas, deduplicação e acompanhamento de entrega. |
+| [`file-upload-and-object-storage`](skills/file-upload-and-object-storage/SKILL.md) | Implementa uploads pelo backend ou com URLs assinadas, validação de arquivos e downloads autorizados. |
+| [`bulk-data-import-and-export`](skills/bulk-data-import-and-export/SKILL.md) | Implementa importação e exportação de CSV e Excel com validação, reprocessamento e controle de acesso. |
+| [`realtime-updates-and-streaming`](skills/realtime-updates-and-streaming/SKILL.md) | Implementa atualizações em tempo real com WebSocket e SSE, reconexão e retomada de eventos. |
+| [`scheduled-jobs-and-background-processing`](skills/scheduled-jobs-and-background-processing/SKILL.md) | Implementa tarefas periódicas e processamento assíncrono com filas, workers e recuperação de falhas. |
+| [`cache-strategy-and-invalidation`](skills/cache-strategy-and-invalidation/SKILL.md) | Audita e implementa cache e invalidação no navegador, na CDN e no backend. |
+| [`offline-first-and-data-sync`](skills/offline-first-and-data-sync/SKILL.md) | Implementa consulta e edição offline, sincronização e resolução de conflitos em aplicações web. |
+| [`automated-regression-testing`](skills/automated-regression-testing/SKILL.md) | Cria ou amplia testes e configura checks obrigatórios de merge. |
+| [`test-driven-development`](skills/test-driven-development/SKILL.md) | Aplica o ciclo vermelho, verde e refatoração a funcionalidades novas e mudanças em código legado. |
+| [`mutation-testing-and-assertion-quality`](skills/mutation-testing-and-assertion-quality/SKILL.md) | Mede a qualidade das asserções com testes de mutação, orienta melhorias e integra a análise ao CI. |
+| [`property-based-testing`](skills/property-based-testing/SKILL.md) | Verifica invariantes de funções e fluxos com estado usando entradas geradas e contraexemplos reproduzíveis. |
+| [`differential-testing-and-migration-validation`](skills/differential-testing-and-migration-validation/SKILL.md) | Compara implementações e valida refatorações, trocas de bibliotecas e migrações entre serviços ou stacks. |
+| [`flaky-test-diagnosis-and-remediation`](skills/flaky-test-diagnosis-and-remediation/SKILL.md) | Diagnostica e corrige testes intermitentes unitários, de integração e de ponta a ponta no navegador. |
+| [`systematic-bug-diagnosis`](skills/systematic-bug-diagnosis/SKILL.md) | Investiga causas de bugs de aplicação e valida correções com testes de regressão. |
+| [`code-review-and-pr-feedback`](skills/code-review-and-pr-feedback/SKILL.md) | Revisa PRs, implementa feedback aplicável e valida correções por comentário. |
+| [`spec-to-implementation`](skills/spec-to-implementation/SKILL.md) | Transforma requisitos de funcionalidades novas ou existentes em alterações verificáveis. |
+| [`requirements-discovery-and-solution-design`](skills/requirements-discovery-and-solution-design/SKILL.md) | Define requisitos e valida soluções para funcionalidades novas e fluxos existentes. |
+| [`git-worktree-workflows`](skills/git-worktree-workflows/SKILL.md) | Cria e valida worktrees isoladas para funcionalidades, correções e revisão de PRs. |
+| [`integration-test-dependencies`](skills/integration-test-dependencies/SKILL.md) | Provisiona serviços descartáveis e simula APIs externas para testes de integração isolados. |
+| [`unused-code-and-data-cleanup`](skills/unused-code-and-data-cleanup/SKILL.md) | Identifica código e dados sem uso, verifica remoções de código e prepara operações de dados para aprovação. |
+| [`api-contract-compatibility`](skills/api-contract-compatibility/SKILL.md) | Verifica compatibilidade de APIs HTTP, eventos RabbitMQ e gRPC e integra a revisão ao CI. |
+| [`api-documentation-and-sdks`](skills/api-documentation-and-sdks/SKILL.md) | Documenta APIs HTTP com OpenAPI e exemplos executáveis e gera e valida SDKs de integração. |
+| [`cli-design-and-development`](skills/cli-design-and-development/SKILL.md) | Cria e moderniza CLIs para pessoas e automações com saídas previsíveis e testes de instalação. |
+| [`reproducible-development-environments`](skills/reproducible-development-environments/SKILL.md) | Padroniza ambientes nativos e em contêineres e valida a instalação a partir de um clone limpo. |
+| [`technical-documentation-and-maintenance`](skills/technical-documentation-and-maintenance/SKILL.md) | Cria e revisa guias técnicos de instalação, contribuição e manutenção com validação dos exemplos. |
+| [`agent-project-onboarding`](skills/agent-project-onboarding/SKILL.md) | Configura e migra instruções de projetos para agentes de IA e valida sua descoberta por escopo. |
+| [`load-and-capacity-testing`](skills/load-and-capacity-testing/SKILL.md) | Mede capacidade sob carga e configura verificações de regressão de desempenho no CI. |
+| [`service-resilience-testing`](skills/service-resilience-testing/SKILL.md) | Planeja e executa testes de falha controlados e verifica a recuperação dos serviços. |
+| [`ab-testing-experimentation`](skills/ab-testing-experimentation/SKILL.md) | Planeja, instrumenta e analisa testes A/B e conduz experimentos autorizados. |
+| [`product-analytics-instrumentation`](skills/product-analytics-instrumentation/SKILL.md) | Audita eventos de produto, implementa coleta e valida funis e painéis. |
+| [`rate-limiting-and-backpressure`](skills/rate-limiting-and-backpressure/SKILL.md) | Implementa limites de tráfego e proteção contra sobrecarga em APIs, filas e workers. |
+| [`idempotency-and-reconciliation`](skills/idempotency-and-reconciliation/SKILL.md) | Evita efeitos duplicados e reconcilia operações com resultado incerto em APIs, webhooks e filas. |
+| [`subscription-billing`](skills/subscription-billing/SKILL.md) | Planeja e implementa assinaturas de valor fixo e cobrança por consumo. |
+| [`payment-checkout-integration`](skills/payment-checkout-integration/SKILL.md) | Planeja e implementa checkout de pagamentos avulsos e assinaturas, confirmação e estornos. |
+| [`subscription-entitlements-and-quotas`](skills/subscription-entitlements-and-quotas/SKILL.md) | Define e aplica permissões, limites de assentos e cotas de consumo por plano. |
+| [`windows-wsl-setup`](skills/windows-wsl-setup/SKILL.md) | Instala e diagnostica WSL e configura Git, Docker e VS Code. |
+
+### Entrega e CI/CD
+
+| Skill | Quando usar |
+| --- | --- |
+| [`mobile-release-and-distribution`](skills/mobile-release-and-distribution/SKILL.md) | Automatiza builds móveis assinados e valida a entrega pelo TestFlight e pelas faixas de teste do Google Play. |
+| [`delivery-verification`](skills/delivery-verification/SKILL.md) | Confere requisitos de código, PRs, deploys e artefatos publicados com evidências por entrega. |
+| [`ci-failure-diagnosis-and-remediation`](skills/ci-failure-diagnosis-and-remediation/SKILL.md) | Diagnostica, corrige e valida falhas em GitHub Actions, GitLab CI e Azure Pipelines. |
+| [`development-branch-integration`](skills/development-branch-integration/SKILL.md) | Integra branches por PR ou localmente, valida o resultado e orienta a limpeza segura. |
+| [`monorepo-build-and-ci`](skills/monorepo-build-and-ci/SKILL.md) | Organiza monorepos JavaScript/TypeScript e híbridos e otimiza builds e testes no CI. |
+| [`release-readiness-review`](skills/release-readiness-review/SKILL.md) | Emite um parecer de release e integra o bloqueio de deploy ao CI. |
+| [`release-versioning-and-publishing`](skills/release-versioning-and-publishing/SKILL.md) | Automatiza versões, changelogs e publicação de aplicações, bibliotecas e SDKs. |
+| [`dependency-update-automation`](skills/dependency-update-automation/SKILL.md) | Automatiza atualizações de dependências e orienta migrações de versões principais com validação no CI. |
+| [`hostinger-auto-deploy`](skills/hostinger-auto-deploy/SKILL.md) | Configura deploy automático independente para hPanel ou VPS. |
+| [`vercel-auto-deploy`](skills/vercel-auto-deploy/SKILL.md) | Configura previews e deploy de produção pela integração Git ou pelo CI. |
+| [`preview-environments`](skills/preview-environments/SKILL.md) | Cria ambientes temporários por PR com Docker Compose no CI e previews remotos. |
+| [`progressive-delivery`](skills/progressive-delivery/SKILL.md) | Planeja e executa implantações canário ou blue-green com critérios de avanço e reversão. |
+| [`feature-flag-management`](skills/feature-flag-management/SKILL.md) | Implementa e testa feature flags e conduz liberações autorizadas por público. |
+
+### Operação e desempenho
+
+| Skill | Quando usar |
+| --- | --- |
+| [`microservices-observability`](skills/microservices-observability/SKILL.md) | Instrumenta métricas, logs e traces e configura painéis e alertas. |
+| [`slo-and-error-budget`](skills/slo-and-error-budget/SKILL.md) | Define metas de confiabilidade, mede o orçamento de falhas e integra alertas e revisão de release. |
+| [`incident-monitoring-setup`](skills/incident-monitoring-setup/SKILL.md) | Versiona regras de alerta e testa disparo, entrega e resolução. |
+| [`sentry-error-monitoring-and-triage`](skills/sentry-error-monitoring-and-triage/SKILL.md) | Configura captura e triagem de erros no Sentry para web, APIs e aplicativos móveis. |
+| [`incident-response`](skills/incident-response/SKILL.md) | Investiga incidentes, executa mitigações autorizadas e verifica a recuperação. |
+| [`browser-monitoring`](skills/browser-monitoring/SKILL.md) | Monitora jornadas de sites e diagnostica consumo de recursos do navegador local. |
+| [`docker-compose-performance`](skills/docker-compose-performance/SKILL.md) | Mede, melhora e monitora o desempenho de Docker e Docker Compose. |
+| [`windows-resource-management`](skills/windows-resource-management/SKILL.md) | Mede gargalos no Windows e aplica ajustes reversíveis. |
+| [`cross-platform-performance`](skills/cross-platform-performance/SKILL.md) | Diagnostica desempenho em diferentes sistemas e avalia upgrades de hardware. |
+| [`infrastructure-as-code`](skills/infrastructure-as-code/SKILL.md) | Provisiona ou importa infraestrutura com Terraform ou OpenTofu e revisa o plano antes de aplicar. |
+| [`cloud-cost-optimization`](skills/cloud-cost-optimization/SKILL.md) | Audita custos de infraestrutura, estima economia e valida ajustes autorizados. |
+| [`autoscaling-and-capacity-management`](skills/autoscaling-and-capacity-management/SKILL.md) | Dimensiona serviços e implementa e testa políticas de escalonamento automático. |
+
+### IA e agentes
+
+| Skill | Quando usar |
+| --- | --- |
+| [`multi-agent-engine`](skills/multi-agent-engine/SKILL.md) | Implementa coordenação de tarefas e colaboração entre agentes com decisões humanas. |
+| [`machine-learning-development`](skills/machine-learning-development/SKILL.md) | Treina, avalia, implanta e monitora modelos de machine learning. |
+| [`ai-system-improvement`](skills/ai-system-improvement/SKILL.md) | Diagnostica e melhora sistemas com LLMs, RAG, agentes ou ML tradicional. |
+| [`agent-evaluation-and-regression`](skills/agent-evaluation-and-regression/SKILL.md) | Avalia agentes de programação, atendimento e automação com cenários reproduzíveis e testes de regressão. |
+| [`rag-and-grounded-answers`](skills/rag-and-grounded-answers/SKILL.md) | Implementa busca em Git, Notion e Google Drive com respostas citadas e controle de acesso. |
+| [`llm-observability-and-cost-control`](skills/llm-observability-and-cost-control/SKILL.md) | Instrumenta chamadas a modelos, agentes e pipelines RAG com métricas, rastreamento e controle de custos. |
+| [`llm-routing-and-fallback`](skills/llm-routing-and-fallback/SKILL.md) | Configura seleção de modelos e fallback entre provedores com testes de compatibilidade e falhas. |
+| [`prompt-versioning-and-release`](skills/prompt-versioning-and-release/SKILL.md) | Versiona, avalia, publica e reverte prompts de aplicações, agentes e pipelines RAG. |
+| [`ai-progressive-delivery`](skills/ai-progressive-delivery/SKILL.md) | Implanta mudanças de IA em etapas, compara versões e testa a reversão. |
+| [`ai-incident-response`](skills/ai-incident-response/SKILL.md) | Diagnostica, contém e valida a recuperação de incidentes em aplicações de IA. |
+| [`ai-agent-action-approval`](skills/ai-agent-action-approval/SKILL.md) | Configura aprovação na conversa ou por fila e valida autorização e retomada de ações sensíveis. |
+| [`ai-agent-memory-governance`](skills/ai-agent-memory-governance/SKILL.md) | Gerencia contexto e retomada de sessões, com governança da memória persistente. |
+| [`ai-provider-migration`](skills/ai-provider-migration/SKILL.md) | Migra integrações de IA entre provedores com testes de contrato, reindexação e reversão. |
+| [`llm-structured-outputs-and-tool-contracts`](skills/llm-structured-outputs-and-tool-contracts/SKILL.md) | Define e valida respostas JSON e contratos de entrada e saída de ferramentas de IA. |
+| [`durable-ai-workflows`](skills/durable-ai-workflows/SKILL.md) | Persiste e retoma pipelines de IA em lote e tarefas longas de agentes, com controle de falhas e duplicidade. |
+| [`llm-caching-and-invalidation`](skills/llm-caching-and-invalidation/SKILL.md) | Configura cache de prefixos e respostas de IA com invalidação, isolamento e medição de custo e latência. |
+
+### Educação e treinamento
+
+| Skill | Quando usar |
+| --- | --- |
+| [`course-and-learning-path-design`](skills/course-and-learning-path-design/SKILL.md) | Cria cursos e reorganiza materiais em trilhas com objetivos, exercícios e critérios de avaliação. |
+| [`lms-course-publishing`](skills/lms-course-publishing/SKILL.md) | Publica e valida cursos em LMS, com checagem de importação, avaliações e conclusão. |
+| [`learning-analytics-and-course-improvement`](skills/learning-analytics-and-course-improvement/SKILL.md) | Diagnostica dificuldades de aprendizagem e valida melhorias com dados agregados do LMS. |
+| [`accessible-course-audit-and-remediation`](skills/accessible-course-audit-and-remediation/SKILL.md) | Audita a acessibilidade de cursos, corrige barreiras e valida jornadas de aluno no LMS. |
+| [`learning-assessment-design`](skills/learning-assessment-design/SKILL.md) | Cria e valida avaliações, gabaritos e rubricas alinhados aos objetivos de aprendizagem. |
+| [`learning-feedback-and-remediation`](skills/learning-feedback-and-remediation/SKILL.md) | Transforma evidências de avaliações em feedback, prática direcionada e reavaliação. |
+| [`ai-course-tutor-design`](skills/ai-course-tutor-design/SKILL.md) | Cria e valida tutores de IA com fontes do curso e regras de ajuda em avaliações. |
+| [`learning-credential-issuance`](skills/learning-credential-issuance/SKILL.md) | Emite e valida certificados de curso, incluindo verificação, reemissão e revogação. |
+| [`hands-on-learning-lab-design`](skills/hands-on-learning-lab-design/SKILL.md) | Cria e valida laboratórios reproduzíveis com dados de exemplo e reinicialização isolada. |
+| [`hands-on-lab-autograding`](skills/hands-on-lab-autograding/SKILL.md) | Automatiza a correção de código, SQL e notebooks com feedback por critério. |
+
+### Produção de conteúdo e mídia
+
+| Skill | Quando usar |
+| --- | --- |
+| [`audio-transcription-and-validation`](skills/audio-transcription-and-validation/SKILL.md) | Gera transcrições pesquisáveis e legendas SRT ou WebVTT, com revisão textual e de sincronismo. |
+| [`accessible-media-production`](skills/accessible-media-production/SKILL.md) | Produz e valida legendas descritivas e audiodescrição para mídia acessível. |
+| [`audio-cleanup-and-mixing`](skills/audio-cleanup-and-mixing/SKILL.md) | Restaura voz gravada e finaliza a mixagem de diálogo, música e efeitos para vídeo. |
+| [`video-localization-and-dubbing`](skills/video-localization-and-dubbing/SKILL.md) | Localiza vídeos com legendas traduzidas, dublagem autorizada e validação por idioma. |
+| [`authorized-voice-cloning`](skills/authorized-voice-cloning/SKILL.md) | Cria clones de voz autorizados e gera áudio com clones existentes. |
+| [`professional-video-editing`](skills/professional-video-editing/SKILL.md) | Monta ou refina vídeos, trata áudio e cor e exporta versões para redes sociais. |
+| [`video-quality-control-and-export`](skills/video-quality-control-and-export/SKILL.md) | Audita nitidez, movimento e sincronismo e valida exportações verticais e horizontais. |
+| [`video-color-correction-and-grading`](skills/video-color-correction-and-grading/SKILL.md) | Corrige diferenças de cor entre planos e valida o estilo visual na exportação de vídeos. |
+| [`long-video-to-short-clips`](skills/long-video-to-short-clips/SKILL.md) | Seleciona trechos com marcações de tempo e edita e exporta cortes curtos de vídeos longos. |
+| [`video-thumbnails-and-titles`](skills/video-thumbnails-and-titles/SKILL.md) | Cria e valida títulos, miniaturas e capas para YouTube, Shorts, Reels e TikTok. |
+| [`social-video-editorial-planning`](skills/social-video-editorial-planning/SKILL.md) | Planeja pautas, calendários e campanhas de vídeo para um canal ou várias redes. |
+| [`narrated-animated-video`](skills/narrated-animated-video/SKILL.md) | Produz vídeos animados originais com movimento em cena e narração autorizada. |
+| [`animated-video-script-and-storyboard`](skills/animated-video-script-and-storyboard/SKILL.md) | Cria roteiros, storyboards e animatics para vídeos animados curtos e explicativos mais longos. |
+| [`script-fact-checking-and-source-verification`](skills/script-fact-checking-and-source-verification/SKILL.md) | Verifica fontes e corrige afirmações em roteiros e vídeos já produzidos. |
+| [`video-privacy-and-redaction`](skills/video-privacy-and-redaction/SKILL.md) | Identifica e protege dados sensíveis na imagem, no áudio, nas legendas e nos metadados de vídeos. |
+| [`software-tutorial-video-production`](skills/software-tutorial-video-production/SKILL.md) | Produz videoaulas reproduzíveis de interfaces web e móveis, terminal, código e APIs. |
+| [`video-chapters-and-navigation`](skills/video-chapters-and-navigation/SKILL.md) | Cria capítulos para YouTube e índices temporizados para cursos e documentação. |
+| [`motion-graphics-and-animated-infographics`](skills/motion-graphics-and-animated-infographics/SKILL.md) | Produz e valida textos, elementos gráficos, gráficos de dados e diagramas animados. |
+| [`template-based-video-rendering`](skills/template-based-video-rendering/SKILL.md) | Cria templates reutilizáveis e renderiza vídeos em lote a partir de CSV, JSON ou API. |
+| [`media-asset-and-rights-management`](skills/media-asset-and-rights-management/SKILL.md) | Organiza e versiona ativos de mídia e verifica direitos, atribuições e restrições antes da publicação. |
+| [`synthetic-media-provenance`](skills/synthetic-media-provenance/SKILL.md) | Registra e verifica a proveniência de mídia sintética e prepara a divulgação por canal. |
+| [`animated-character-consistency`](skills/animated-character-consistency/SKILL.md) | Cria ou padroniza personagens animados e verifica identidade, figurino e escala entre planos. |
+| [`social-content-publishing`](skills/social-content-publishing/SKILL.md) | Publica ou agenda conteúdo pronto em redes sociais quando houver integração autorizada. |
+| [`social-content-performance`](skills/social-content-performance/SKILL.md) | Analisa retenção, alcance e engajamento e gera relatórios sob demanda ou periódicos. |
+
+## Fluxos combinados
+
+- **Segurança** — execute `cybersecurity-review`, use o relatório em `cybersecurity-remediation` e verifique as correções com `automated-regression-testing`.
+- **Banco de dados** — modele ou documente com `database-modeling`, valide o ORM com `orm-schema-validation` e implemente as correções com `orm-schema-remediation`.
+- **Entrega** — execute `automated-regression-testing` e `release-readiness-review`. Depois, use `hostinger-auto-deploy` ou `vercel-auto-deploy` conforme o destino.
+- **Operação** — instrumente com `microservices-observability`, configure alertas com `incident-monitoring-setup` e use `incident-response` quando houver falha. Acione `backup-and-recovery` quando a recuperação envolver dados.
+- **Conteúdo** — produza o vídeo com `narrated-animated-video` ou `professional-video-editing` e use `social-content-publishing` para os canais autorizados.
+
+### Perfis de revisão (`project-review-router`)
+
+Para projetos com múltiplas camadas, use [`project-review-router`](skills/project-review-router/SKILL.md) para detectar a stack e encadear o perfil adequado em modo somente leitura:
+
+| Perfil | Skills encadeadas |
+| --- | --- |
+| **Pré-PR** | `cybersecurity-review` -> `api-contract-compatibility` -> `orm-schema-validation` -> `automated-regression-testing` |
+| **Pré-release** | `cybersecurity-review` -> `secrets-and-credential-management` -> `zero-downtime-schema-migrations` -> `api-contract-compatibility` -> `release-readiness-review` |
+| **Auditoria de segurança e dados** | `cybersecurity-review` -> `defensive-red-team` -> `secrets-and-credential-management` -> `orm-schema-validation` -> `data-retention-lifecycle` |
+| **Monorepo híbrido** | Perfil da fase em todos os ecossistemas + skills dos componentes ativos (`idempotency-and-reconciliation`, `rate-limiting-and-backpressure`, `docker-compose-performance`, `accessibility-audit-and-remediation`, `frontend-performance-optimization`, `database-performance-optimization`, `cache-strategy-and-invalidation`, `ai-system-improvement`). |
+
+## Adicionar uma skill
+
+**Regra obrigatória de escopo.** Antes de criar uma skill, pesquise o catálogo e leia os `SKILL.md` das candidatas, inclusive em outras categorias. Compare quando cada uma é usada, seu objetivo, fluxo e entregáveis. Se a proposta duplicar ou sobrepor responsabilidades existentes, amplie a skill que já cobre o assunto ou consolide as relacionadas. Crie uma skill somente quando houver uma lacuna com escopo próprio. Registre no PR ou na entrega quais candidatas foram comparadas e qual lacuna justifica a criação.
+
+Crie `skills/<nome-em-kebab-case>/SKILL.md` (~30–55 linhas) com os campos `name` e `description` bilíngue (EN + PT) no cabeçalho YAML. Descreva entradas, fluxo, verificações, entrega e limites. Em skills mistas de auditoria e implementação, explicite o **modo somente leitura** para pedidos de revisão; em skills de revisão/auditoria, alinhe a entrega ao **esquema mínimo de achados** (`Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`). Use links relativos para skills relacionadas, documente o fallback para instalações parciais quando houver links `` `../<outra-skill>/SKILL.md` `` e atualize a contagem por área e o total do catálogo.

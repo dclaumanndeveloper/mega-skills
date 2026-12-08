@@ -1,0 +1,25 @@
+---
+name: course-and-learning-path-design
+description: "Use when designing a new course or reorganizing existing lessons into a learning path. Use ao criar cursos e trilhas de aprendizagem ou reorganizar materiais existentes."
+---
+
+# Criação de cursos e trilhas de aprendizagem
+
+## Parte 1 — Leitura e planejamento
+
+1. Identifique público, pré-requisitos, tempo disponível e formato. Defina o que o aluno deve demonstrar ao final em termos observáveis.
+2. Para um curso novo, organize as habilidades na ordem em que serão usadas. Para materiais existentes, inventarie aulas, vídeos, exercícios e referências. Mapeie duplicatas, conteúdo desatualizado e lacunas de pré-requisitos ou prática.
+3. Relacione cada objetivo aos módulos, às atividades e às evidências de aprendizagem. Escolha uma atividade final proporcional ao escopo. Em pedidos de planejamento, entregue o mapa da trilha e os critérios de avaliação.
+
+## Parte 2 — Produção e validação
+
+1. Prepare planos de aula com objetivo, exemplo, prática, materiais e duração estimada. Em cursos novos, produza os materiais prioritários. Em reorganizações, preserve os materiais aproveitáveis, ajuste a sequência e documente substituições e dependências.
+2. Crie exercícios com enunciados, entradas, resultados esperados e critérios de correção. Planeje feedback e um projeto ou tarefa final que reúna as habilidades ensinadas.
+3. Verifique se os pré-requisitos são apresentados antes de serem exigidos e se as aulas dão base para as atividades. Execute os passos de exemplos e exercícios em ambiente limpo quando houver dependência técnica. Confira acessibilidade, links e navegação dos materiais.
+4. Entregue a trilha, os planos de aula, as atividades, os critérios de avaliação e as evidências disponíveis. Registre quais módulos foram testados e quais dependem de revisão ou piloto com alunos.
+
+## Skills relacionadas
+
+- [software-tutorial-video-production](../software-tutorial-video-production/SKILL.md) para produzir videoaulas reproduzíveis.
+- [video-chapters-and-navigation](../video-chapters-and-navigation/SKILL.md) para organizar navegação nos vídeos.
+- [accessible-media-production](../accessible-media-production/SKILL.md) para acessibilidade de vídeo e áudio.

@@ -1,0 +1,26 @@
+---
+name: video-quality-control-and-export
+description: "Use when inspecting or exporting vertical and horizontal videos for social platforms or other delivery targets. Use ao revisar qualidade e exportar vídeos verticais e horizontais."
+---
+
+# Controle de qualidade e exportação de vídeos
+
+## Parte 1 — Leitura e diagnóstico
+
+1. Identifique o mestre, a linha do tempo e os destinos. Confira nas especificações atuais de cada canal proporção, resolução, taxa de quadros, codec, áudio e formatos de legenda. Registre as configurações aprovadas para cada entrega.
+2. Inspecione o arquivo com ffprobe ou ferramenta equivalente. Confira duração, resolução, proporção, rotação, taxa de quadros, espaço de cor e trilhas. Reproduza em velocidade normal e examine cenas com movimento, detalhes finos e cortes na escala de entrega.
+3. Registre problemas com marcação de tempo, incluindo pixelização, quadros congelados não previstos, cortes, legendas ilegíveis e desvios de sincronismo. Compare com o mestre para localizar a origem. Em pedidos de revisão, entregue os achados e as correções propostas.
+
+## Parte 2 — Exportação e validação
+
+1. Use o melhor mestre disponível. Corrija defeitos na origem ou na linha do tempo quando necessário. Evite recompressões sucessivas e só mude a taxa de quadros, a resolução ou o espaço de cor quando o destino ou a correção exigir.
+2. Para vídeos verticais de Shorts, Reels e TikTok, confira enquadramento, posição do assunto e áreas que a interface pode cobrir. Para versões horizontais de YouTube e outras entregas, valide a composição e a legibilidade na resolução de destino. Revise o reenquadramento plano a plano quando converter entre formatos.
+3. Exporte com parâmetros documentados por destino. Valide trilhas de áudio, picos, inteligibilidade e sincronismo, além de legendas incorporadas ou separadas conforme o pedido. Confira as marcações de tempo após cortes ou conversões.
+4. Inspecione e reproduza cada arquivo exportado. Confira o início, o meio, o fim e os trechos com falhas anteriores. Para animações, verifique se o movimento previsto aparece nas cenas. Se houver uma prévia autorizada na plataforma, compare a reprodução após o processamento e registre as diferenças.
+5. Entregue os arquivos por destino, os parâmetros de exportação e o resultado das verificações. Registre defeitos da fonte e verificações que ficaram pendentes.
+
+## Skills relacionadas
+
+- [professional-video-editing](../professional-video-editing/SKILL.md) para corrigir problemas na montagem.
+- [narrated-animated-video](../narrated-animated-video/SKILL.md) para revisar movimentos e cenas da animação.
+- [video-localization-and-dubbing](../video-localization-and-dubbing/SKILL.md) para revisar versões de áudio e legendas por idioma.
