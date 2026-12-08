@@ -65,14 +65,14 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | --- | ---: |
 | Segurança | 14 |
 | Arquitetura | 32 |
-| Dados | 27 |
+| Dados | 28 |
 | Desenvolvimento | 49 |
 | Entrega e CI/CD | 13 |
 | Operação e desempenho | 12 |
 | IA e agentes | 16 |
 | Educação e treinamento | 10 |
 | Produção de conteúdo e mídia | 24 |
-| **Total do repositório** | **197** |
+| **Total do repositório** | **198** |
 
 ### Segurança
 
@@ -151,6 +151,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`data-warehouse-cost-governance`](skills/data-warehouse-cost-governance/SKILL.md) | Atribui custos de warehouse por carga e valida otimizações sem comprometer metas de atualização. |
 | [`reproducible-data-sampling`](skills/reproducible-data-sampling/SKILL.md) | Seleciona amostras reproduzíveis e valida cobertura e estimativas de auditoria. |
 | [`data-incident-response`](skills/data-incident-response/SKILL.md) | Contém erros em dados publicados e verifica a correção nos consumidores afetados. |
+| [`federated-analytics-queries`](skills/federated-analytics-queries/SKILL.md) | Combina fontes em tempo de consulta e valida consistência, custo e impacto na origem. |
 | [`financial-ledger-and-audit-trail`](skills/financial-ledger-and-audit-trail/SKILL.md) | Modela e implementa partidas dobradas e trilha de auditoria para pagamentos, estornos e carteiras. |
 | [`data-lineage-catalog`](skills/data-lineage-catalog/SKILL.md) | Mapeia origens, transformações e consumidores e mantém catálogos de dados atualizados. |
 | [`change-data-capture`](skills/change-data-capture/SKILL.md) | Desenha, implementa e testa captura contínua de alterações com retomada e reconciliação. |
