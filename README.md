@@ -65,14 +65,14 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | --- | ---: |
 | Segurança | 14 |
 | Arquitetura | 32 |
-| Dados | 37 |
+| Dados | 38 |
 | Desenvolvimento | 49 |
 | Entrega e CI/CD | 13 |
 | Operação e desempenho | 12 |
 | IA e agentes | 16 |
 | Educação e treinamento | 10 |
 | Produção de conteúdo e mídia | 24 |
-| **Total do repositório** | **207** |
+| **Total do repositório** | **208** |
 
 ### Segurança
 
@@ -143,6 +143,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`dimensional-data-modeling`](skills/dimensional-data-modeling/SKILL.md) | Modela fatos e dimensões para analytics e testa agregações sem dupla contagem. |
 | [`analytics-semantic-layer`](skills/analytics-semantic-layer/SKILL.md) | Publica métricas versionadas e valida sua consistência entre relatórios. |
 | [`data-contract-design-and-validation`](skills/data-contract-design-and-validation/SKILL.md) | Versiona e valida garantias de esquema, significado e atualização de conjuntos de dados. |
+| [`reference-data-management`](skills/reference-data-management/SKILL.md) | Versiona códigos compartilhados e valida mapeamentos, leitura histórica e compatibilidade entre consumidores. |
 | [`historical-data-backfill`](skills/historical-data-backfill/SKILL.md) | Recalcula recortes históricos e valida sua publicação em paralelo à carga corrente. |
 | [`point-in-time-training-data`](skills/point-in-time-training-data/SKILL.md) | Reconstrói datasets históricos de ML e valida cortes temporais, dados atrasados e maturidade dos rótulos. |
 | [`lakehouse-table-maintenance`](skills/lakehouse-table-maintenance/SKILL.md) | Compacta tabelas lakehouse e valida a expiração de versões com ingestão e consultas ativas. |
