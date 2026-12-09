@@ -1,0 +1,33 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+.npmrc
+.netrc
+
+# Local data (the usage dashboard keeps its database in ~/.mega-skills)
+*.db
+*.sqlite
+*.sqlite3
+*.log
+
+# Dependencies and build output
+node_modules/
+__pycache__/
+*.pyc
+dist/
+build/
+
+# Editors and operating systems
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# Claude Code local settings
+.claude/settings.local.json
