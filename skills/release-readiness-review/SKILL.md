@@ -45,5 +45,6 @@ Se os testes passaram no commit anterior, mas o candidato atual altera uma migra
 ## Skills relacionadas
 
 - [engineering-metrics-and-delivery-performance](../engineering-metrics-and-delivery-performance/SKILL.md) para acompanhar o desempenho de entrega no longo prazo.
+- [on-call-and-operational-readiness](../on-call-and-operational-readiness/SKILL.md) para a prontidão operacional de um serviço.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

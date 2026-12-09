@@ -40,5 +40,6 @@ Para prever churn em 30 dias, gere atributos disponíveis até a data da previs�
 ## Skills relacionadas
 
 - [text-classification-and-nlp-pipelines](../text-classification-and-nlp-pipelines/SKILL.md) para modelos e pipelines sobre texto.
+- [ml-model-lifecycle-and-registry](../ml-model-lifecycle-and-registry/SKILL.md) para operar vários modelos ao longo do tempo.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

@@ -21,7 +21,7 @@ Verifique como a aplicação degrada e se recupera quando uma dependência fica 
 | Broker ou consumidor indisponível | Confirmações, durabilidade, atraso, retomada e deduplicação. |
 | Instância reiniciada durante processamento | Estado persistido, reconexão, retomada e continuidade do fluxo. |
 
-- Reutilize o framework e a infraestrutura de teste do projeto. Prefira dependências simuladas, proxies de teste ou controles do ambiente isolado. Versione configuração e parâmetros. Faça um ensaio curto para confirmar o alvo e a reversão antes de ampliar.
+- Para exercícios com pessoas (game day), formule uma hipótese de estado estável ("com um nó a menos, a taxa de erro continua abaixo de 1%"), comece com o menor alcance e aumente aos poucos, tenha um mediador com poder de interromper, avise as equipes afetadas e registre o que a equipe de plantão detectou e em quanto tempo, além do comportamento do sistema. Reutilize o framework e a infraestrutura de teste do projeto. Prefira dependências simuladas, proxies de teste ou controles do ambiente isolado. Versione configuração e parâmetros. Faça um ensaio curto para confirmar o alvo e a reversão antes de ampliar.
 - Execute uma falha por vez para atribuir efeitos. Registre horários antes, durante e depois. Observe o fluxo pelos pontos de entrada normais e correlacione métricas, logs e traces com [microservices-observability](../microservices-observability/SKILL.md). Interrompa ao atingir o limite, perder telemetria ou detectar efeito fora do escopo.
 - Remova a condição de falha, inclusive em caso de teste interrompido. Confirme a restauração da configuração, a retomada do tráfego, a drenagem da fila e os invariantes de dados. Quando o serviço continuar degradado, use [incident-response](../incident-response/SKILL.md) conforme o escopo autorizado.
 
@@ -33,5 +33,9 @@ Verifique como a aplicação degrada e se recupera quando uma dependência fica 
 ### Exemplo
 
 Em homologação isolada, interrompa temporariamente o broker de teste. Confira se pedidos aceitos foram persistidos e se a API respeitou o timeout esperado. Restaure o broker, observe a drenagem da fila e confirme que reentregas não duplicaram efeitos.
+
+## Skills relacionadas
+
+- [business-continuity-and-disaster-recovery-planning](../business-continuity-and-disaster-recovery-planning/SKILL.md) para exercícios de recuperação de desastres.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

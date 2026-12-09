@@ -28,5 +28,6 @@ Ao alterar o prompt de um assistente, versione-o com os parâmetros, valide em u
 - [agent-evaluation-and-regression](../agent-evaluation-and-regression/SKILL.md) para comparar versões com avaliações reproduzíveis.
 - [progressive-delivery](../progressive-delivery/SKILL.md) para critérios de promoção gradual.
 - [rag-and-grounded-answers](../rag-and-grounded-answers/SKILL.md) para validar o uso de documentos e citações.
+- [ml-model-lifecycle-and-registry](../ml-model-lifecycle-and-registry/SKILL.md) para o ciclo de vida equivalente em modelos de ML.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

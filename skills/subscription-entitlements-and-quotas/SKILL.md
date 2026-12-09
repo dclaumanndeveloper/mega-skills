@@ -32,5 +32,6 @@ Use [subscription-billing](../subscription-billing/SKILL.md) para regras de cobr
 ## Skills relacionadas
 
 - [api-product-and-developer-portal](../api-product-and-developer-portal/SKILL.md) para planos e cotas de uma API pública.
+- [product-pricing-and-packaging](../product-pricing-and-packaging/SKILL.md) para a estrutura de planos e limites.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

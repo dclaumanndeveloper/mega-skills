@@ -31,5 +31,6 @@ Para um novo checkout, atribua cada conta a uma variante estável e meça a prop
 ## Skills relacionadas
 
 - [exploratory-data-analysis-and-statistics](../exploratory-data-analysis-and-statistics/SKILL.md) para a análise exploratória que gera as hipóteses a testar.
+- [product-pricing-and-packaging](../product-pricing-and-packaging/SKILL.md) para testes de preço.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

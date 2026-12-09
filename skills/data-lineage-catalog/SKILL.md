@@ -35,4 +35,8 @@ Inclua mapa, inventário ou relatório de impacto, ambiente, fontes, revisão, d
 
 Antes de alterar `orders.total`, siga a coluna até o pipeline que a calcula, a API que a publica e os dashboards que a agregam. Se um dashboard estiver ligado à tabela, mas sem evidência de uso da coluna, registre a dependência no nível da tabela e indique a verificação que falta antes da mudança.
 
+## Skills relacionadas
+
+- [ml-model-lifecycle-and-registry](../ml-model-lifecycle-and-registry/SKILL.md) para a linhagem dos dados dos modelos registrados.
+
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
