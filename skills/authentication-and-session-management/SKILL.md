@@ -3,32 +3,32 @@ name: authentication-and-session-management
 description: "Use when auditing or implementing application login, account recovery, SSO, MFA, passkeys, or session lifecycle controls. Use ao diagnosticar ou implementar autenticação e gestão de sessões."
 ---
 
-# Autenticação e gestão de sessões
+# Authentication and session management
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Leia os pontos de entrada, provedores de identidade, middlewares e armazenamento de sessões. Mapeie login, registro, vinculação de contas, MFA, recuperação, renovação e logout por tipo de cliente e privilégio.
-2. Identifique quais controles valem para usuários comuns, administradores e contas de emergência. Confira expiração por inatividade e duração máxima, revogação, armazenamento de tokens e comportamento em troca de senha, perda de fator ou desativação de conta.
-3. Verifique o comportamento existente a partir de código, configurações e testes. Registre achados com evidência, aplicabilidade, prioridade e critério de aceite. Em pedidos de auditoria, entregue o relatório e encerre nesta etapa.
+1. Read the entry points, identity providers, middleware and session storage. Map login, registration, account linking, MFA, recovery, renewal and logout by client type and privilege.
+2. Identify which controls apply to regular users, administrators and emergency accounts. Check idle expiry and maximum lifetime, revocation, token storage and behavior on password change, lost factor or account deactivation.
+3. Verify the existing behavior from code, configuration and tests. Record findings with evidence, applicability, priority and an acceptance criterion. For audit requests, deliver the report and stop at this step.
 
-Em **modo somente leitura**, entregue fluxos de login, MFA, recuperação e sessões revisados no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem alterar o projeto.
+In **read-only mode**, deliver the reviewed login, MFA, recovery and session flows in the format `Severity | Origin | Evidence | Applicability/State | Recommended action`, without changing the project.
 
-## Parte 2 — Implementação e testes
+## Part 2 — Implementation and testing
 
-1. Reutilize provedores e bibliotecas mantidas. Para SSO via OIDC, use Authorization Code com PKCE conforme o cliente e valide emissor, audiência, expiração, assinatura e os parâmetros de correlação aplicáveis. Restrinja URLs de retorno às registradas e vincule contas pela identidade estável do provedor. Exija reautenticação para vinculações sensíveis.
-2. Proteja contas privilegiadas com MFA resistente a phishing quando disponível. Para passkeys, use uma biblioteca WebAuthn e valide desafio de uso único, origem e RP ID. Planeje cadastro, remoção e recuperação de fatores, com verificação adicional para mudanças sensíveis.
-3. Em aplicações web com cookies de sessão, use Secure, HttpOnly e SameSite compatível com o fluxo, com proteção contra CSRF nas operações que alteram estado. Renove o identificador após login ou elevação de privilégio. Aplique prazos no servidor e implemente logout e revogação compatíveis com o modelo de sessão e o provedor.
-4. Se houver renovação por tokens, use o mecanismo de rotação do provedor e documente o intervalo até a revogação efetiva. Proteja recuperação com verificadores de uso único e validade curta, respostas que preservem a privacidade da conta e limites de tentativas. Registre eventos relevantes sem guardar credenciais, códigos ou tokens.
-5. Teste em ambiente isolado login, MFA ou passkeys, recuperação, expiração, renovação, logout e revogação. Verifique que sessões expiradas ou revogadas perdem acesso dentro do prazo definido e que indisponibilidade do provedor não concede acesso. Valide clientes existentes e um plano de migração quando o fluxo estiver em produção.
-6. Entregue as alterações, os controles por tipo de conta, as evidências dos testes e as limitações do provedor. Documente como revogar sessões e recuperar acesso administrativo.
+1. Reuse maintained providers and libraries. For SSO over OIDC, use Authorization Code with PKCE as appropriate for the client and validate issuer, audience, expiry, signature and the applicable correlation parameters. Restrict redirect URLs to the registered ones and link accounts by the provider's stable identity. Require re-authentication for sensitive linking.
+2. Protect privileged accounts with phishing-resistant MFA where available. For passkeys, use a WebAuthn library and validate the single-use challenge, origin and RP ID. Plan factor enrollment, removal and recovery, with extra verification for sensitive changes.
+3. In web applications with session cookies, use Secure, HttpOnly and a SameSite value compatible with the flow, with CSRF protection on state-changing operations. Renew the identifier after login or privilege elevation. Enforce lifetimes on the server and implement logout and revocation compatible with the session model and the provider.
+4. If tokens are refreshed, use the provider's rotation mechanism and document the time until revocation takes effect. Protect recovery with single-use, short-lived verifiers, responses that preserve account privacy and attempt limits. Log relevant events without storing credentials, codes or tokens.
+5. In an isolated environment, test login, MFA or passkeys, recovery, expiry, renewal, logout and revocation. Verify that expired or revoked sessions lose access within the defined time and that a provider outage does not grant access. Validate existing clients and a migration plan when the flow is in production.
+6. Deliver the changes, the controls by account type, the test evidence and the provider's limitations. Document how to revoke sessions and recover administrative access.
 
-### Exemplo
+### Example
 
-Se a recuperação de senha envia um link que não expira, defina um prazo curto e uso único, invalide as sessões ao trocar a senha e teste o link expirado, reutilizado e de outra conta.
+If password recovery sends a link that never expires, set a short lifetime and single use, invalidate sessions when the password changes, and test the expired link, a reused link and a link for another account.
 
-## Skills relacionadas
+## Related skills
 
-- [secrets-and-credential-management](../secrets-and-credential-management/SKILL.md) para credenciais de integração e rotação.
-- [cybersecurity-review](../cybersecurity-review/SKILL.md) para revisão de segurança do projeto.
+- [secrets-and-credential-management](../secrets-and-credential-management/SKILL.md) for integration credentials and rotation.
+- [cybersecurity-review](../cybersecurity-review/SKILL.md) for the project's security review.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record what is pending.
