@@ -33,8 +33,8 @@ Quality and discoverability come before volume. Phases are ordered by what most 
 
 Decision: English becomes the canonical `SKILL.md` that installers read, and the Portuguese version stays next to it as `SKILL.pt-BR.md`. The convention check will require both. Translation is done in batches, most-used skills first.
 
-- [ ] Update `scripts/check-conventions.py` for the paired layout
-- [ ] Translate in batches by area
+- [x] Update `scripts/check-conventions.py` for the paired layout
+- [ ] Translate in batches by area. Done so far (8 of 312): `security-threat-modeling`, `authorization-and-tenant-isolation`, `sbom-and-artifact-provenance`, `cybersecurity-remediation`, `authentication-and-session-management`, `vulnerability-status-and-vex`, `security-audit-logging`, `ci-cd-workflow-hardening`. The security bundle still has 4 to go.
 - [ ] English README catalog
 
 ## 5. Coverage
