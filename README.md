@@ -46,17 +46,25 @@ Not sure where to begin? Install a focused bundle of 11 to 12 skills instead of 
 
 Each command prints a ready-to-run `npx skills add` line; copy and run it.
 
-### Claude Code plugin
+### Claude Code plugins
 
-The repository is also a Claude Code plugin marketplace with all skills in one plugin:
+The repository is also a Claude Code plugin marketplace. Add it once:
 
-```bash
-claude plugin marketplace add dclaumanndeveloper/mega-skills
+```text
+/plugin marketplace add dclaumanndeveloper/mega-skills
 ```
 
-```bash
-claude plugin install mega-skills@mega-skills
+Then install one bundle, or everything:
+
+```text
+/plugin install mega-skills-security@mega-skills
 ```
+
+```text
+/plugin install mega-skills@mega-skills
+```
+
+Bundle plugins are named `mega-skills-<bundle>` (`security`, `backend-and-data`, `architecture`, `delivery`, `operations`, `ai-engineering`, `data-analytics`, `content-and-media`). `.claude-plugin/marketplace.json` is generated from `bundles/bundles.json` with `python3 scripts/bundles.py --write-marketplace`, and CI fails if they drift apart.
 
 ## License
 

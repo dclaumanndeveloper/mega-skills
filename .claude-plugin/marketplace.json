@@ -3,14 +3,161 @@
   "owner": {
     "name": "dclaumanndeveloper"
   },
+  "metadata": {
+    "description": "Catalog of 300+ skills for AI coding agents (EN/PT)"
+  },
   "plugins": [
     {
       "name": "mega-skills",
       "source": "./",
       "description": "All skills from the mega-skills catalog"
+    },
+    {
+      "name": "mega-skills-security",
+      "source": "./",
+      "description": "Security: Threat modeling, secrets, auth, injection, supply chain and detection.",
+      "skills": [
+        "./skills/cybersecurity-review",
+        "./skills/security-threat-modeling",
+        "./skills/secrets-and-credential-management",
+        "./skills/authentication-and-session-management",
+        "./skills/authorization-and-tenant-isolation",
+        "./skills/injection-and-ssrf-prevention",
+        "./skills/ci-cd-workflow-hardening",
+        "./skills/sbom-and-artifact-provenance",
+        "./skills/vulnerability-status-and-vex",
+        "./skills/security-audit-logging",
+        "./skills/security-testing-automation",
+        "./skills/cybersecurity-remediation"
+      ]
+    },
+    {
+      "name": "mega-skills-backend-and-data",
+      "source": "./",
+      "description": "Backend and data: Schemas, migrations, performance, reliability and data quality.",
+      "skills": [
+        "./skills/database-modeling",
+        "./skills/zero-downtime-schema-migrations",
+        "./skills/database-performance-optimization",
+        "./skills/database-connection-pooling",
+        "./skills/backup-and-recovery",
+        "./skills/data-quality-validation",
+        "./skills/data-contract-design-and-validation",
+        "./skills/change-data-capture",
+        "./skills/transactional-outbox",
+        "./skills/idempotency-and-reconciliation",
+        "./skills/orm-schema-validation",
+        "./skills/cache-strategy-and-invalidation"
+      ]
+    },
+    {
+      "name": "mega-skills-architecture",
+      "source": "./",
+      "description": "Architecture: Boundaries, trade-offs, events and safe modernization.",
+      "skills": [
+        "./skills/architecture-tradeoff-analysis",
+        "./skills/architecture-documentation-and-decisions",
+        "./skills/domain-driven-architecture",
+        "./skills/hexagonal-architecture",
+        "./skills/modular-monolith-design",
+        "./skills/architecture-tests-and-module-boundaries",
+        "./skills/event-sourced-domain-state",
+        "./skills/distributed-transactions-and-sagas",
+        "./skills/read-models-and-projections",
+        "./skills/incremental-legacy-modernization",
+        "./skills/multi-region-architecture"
+      ]
+    },
+    {
+      "name": "mega-skills-delivery",
+      "source": "./",
+      "description": "Delivery and CI/CD: Pipelines, releases, flags and progressive rollout.",
+      "skills": [
+        "./skills/ci-failure-diagnosis-and-remediation",
+        "./skills/ci-cd-workflow-hardening",
+        "./skills/release-readiness-review",
+        "./skills/release-versioning-and-publishing",
+        "./skills/progressive-delivery",
+        "./skills/feature-flag-management",
+        "./skills/preview-environments",
+        "./skills/dependency-update-automation",
+        "./skills/monorepo-build-and-ci",
+        "./skills/delivery-verification",
+        "./skills/flaky-test-diagnosis-and-remediation"
+      ]
+    },
+    {
+      "name": "mega-skills-operations",
+      "source": "./",
+      "description": "Operations and reliability: Observability, incidents, SLOs, capacity and recovery.",
+      "skills": [
+        "./skills/microservices-observability",
+        "./skills/slo-and-error-budget",
+        "./skills/incident-monitoring-setup",
+        "./skills/incident-response",
+        "./skills/on-call-and-operational-readiness",
+        "./skills/business-continuity-and-disaster-recovery-planning",
+        "./skills/autoscaling-and-capacity-management",
+        "./skills/kubernetes-operations",
+        "./skills/infrastructure-as-code",
+        "./skills/application-profiling",
+        "./skills/cloud-cost-optimization"
+      ]
+    },
+    {
+      "name": "mega-skills-ai-engineering",
+      "source": "./",
+      "description": "AI engineering: RAG, agents, evaluation, guardrails and LLM operations.",
+      "skills": [
+        "./skills/rag-and-grounded-answers",
+        "./skills/agent-evaluation-and-regression",
+        "./skills/llm-structured-outputs-and-tool-contracts",
+        "./skills/llm-output-safety-guardrails",
+        "./skills/agent-prompt-injection-defense",
+        "./skills/ai-agent-action-approval",
+        "./skills/llm-observability-and-cost-control",
+        "./skills/llm-routing-and-fallback",
+        "./skills/prompt-versioning-and-release",
+        "./skills/ai-governance-and-risk-management",
+        "./skills/vector-search-and-embedding-indexes"
+      ]
+    },
+    {
+      "name": "mega-skills-data-analytics",
+      "source": "./",
+      "description": "Data and analytics: Pipelines, lineage, governance and trustworthy analysis.",
+      "skills": [
+        "./skills/data-pipeline-orchestration",
+        "./skills/incremental-analytics-transformations",
+        "./skills/data-lineage-catalog",
+        "./skills/analytics-semantic-layer",
+        "./skills/dimensional-data-modeling",
+        "./skills/data-visualization-and-dashboards",
+        "./skills/exploratory-data-analysis-and-statistics",
+        "./skills/data-incident-response",
+        "./skills/analytics-data-access-governance",
+        "./skills/data-retention-lifecycle",
+        "./skills/product-analytics-instrumentation"
+      ]
+    },
+    {
+      "name": "mega-skills-content-and-media",
+      "source": "./",
+      "description": "Content and media: Video, audio, editorial and social production.",
+      "skills": [
+        "./skills/editorial-content-production",
+        "./skills/script-fact-checking-and-source-verification",
+        "./skills/professional-video-editing",
+        "./skills/video-quality-control-and-export",
+        "./skills/long-video-to-short-clips",
+        "./skills/video-thumbnails-and-titles",
+        "./skills/audio-cleanup-and-mixing",
+        "./skills/podcast-production-and-distribution",
+        "./skills/accessible-media-production",
+        "./skills/social-content-publishing",
+        "./skills/social-content-performance",
+        "./skills/presentation-and-slide-deck-design"
+      ]
     }
-  ],
-  "metadata": {
-    "description": "Catalog of 300+ skills for AI coding agents (EN/PT)"
-  }
+  ]
 }
