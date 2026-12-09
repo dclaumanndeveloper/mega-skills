@@ -36,3 +36,9 @@ Entregue um pipeline reproduzível de dados, treinamento, avaliação e inferên
 ### Exemplo
 
 Para prever churn em 30 dias, gere atributos disponíveis até a data da previsão e use coortes cuja janela de 30 dias já terminou. Compare com a regra atual e o modelo implantado nas mesmas coortes. Enquanto os rótulos recentes estão pendentes, acompanhe falhas, latência e distribuição das previsões. Calcule o desempenho real assim que os resultados estiverem maduros.
+
+## Skills relacionadas
+
+- [text-classification-and-nlp-pipelines](../text-classification-and-nlp-pipelines/SKILL.md) para modelos e pipelines sobre texto.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

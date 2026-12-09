@@ -97,16 +97,16 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 
 | Área | Skills |
 | --- | ---: |
-| Segurança | 40 |
+| Segurança | 41 |
 | Arquitetura | 36 |
 | Dados | 43 |
-| Desenvolvimento | 68 |
+| Desenvolvimento | 70 |
 | Entrega e CI/CD | 13 |
 | Operação e desempenho | 16 |
-| IA e agentes | 20 |
+| IA e agentes | 21 |
 | Educação e treinamento | 13 |
 | Produção de conteúdo e mídia | 26 |
-| **Total do repositório** | **275** |
+| **Total do repositório** | **279** |
 
 ### Segurança
 
@@ -148,6 +148,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`security-detection-engineering`](skills/security-detection-engineering/SKILL.md) | Versiona e testa regras que transformam eventos de segurança em alertas investigáveis. |
 | [`security-testing-automation`](skills/security-testing-automation/SKILL.md) | Configura SAST, DAST, varredura de segredos e fuzzing no CI, com linha de base, triagem de falsos positivos e bloqueio de merge. |
 | [`container-runtime-hardening`](skills/container-runtime-hardening/SKILL.md) | Restringe privilégios, montagens, identidades e rede de contêineres Docker e Kubernetes e valida os controles. |
+| [`linux-server-hardening-and-administration`](skills/linux-server-hardening-and-administration/SKILL.md) | Protege e opera servidores Linux: SSH, privilégios, firewall, serviços, logs e verificação de linha de base. |
 | [`cloud-network-segmentation`](skills/cloud-network-segmentation/SKILL.md) | Restringe e valida fluxos entre redes, ambientes e contas ou projetos de nuvem. |
 | [`browser-security-headers`](skills/browser-security-headers/SKILL.md) | Configura e valida CSP, restrições de incorporação, HSTS e CORS na resposta final ao navegador. |
 | [`mobile-app-security`](skills/mobile-app-security/SKILL.md) | Audita e reforça apps Android e iOS quanto a armazenamento local, confiança na rede, deep links, integridade e proteção do binário. |
@@ -251,6 +252,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`frontend-design`](skills/frontend-design/SKILL.md) | Cria e refina interfaces com identidade visual, acessibilidade e responsividade. |
 | [`design-system-and-component-library`](skills/design-system-and-component-library/SKILL.md) | Cria ou consolida design systems com tokens, componentes acessíveis e testes de regressão visual. |
 | [`react-component-composition`](skills/react-component-composition/SKILL.md) | Cria e refatora APIs de componentes React com composição, slots, variantes e testes de interação. |
+| [`frontend-state-and-data-fetching`](skills/frontend-state-and-data-fetching/SKILL.md) | Organiza estado e busca de dados no frontend: cache do servidor, carregamento e erro, mutações e formulários. |
 | [`internationalization-and-localization`](skills/internationalization-and-localization/SKILL.md) | Planeja e implementa suporte a idiomas e formatos regionais em aplicações novas e existentes. |
 | [`accessibility-audit-and-remediation`](skills/accessibility-audit-and-remediation/SKILL.md) | Audita acessibilidade, prioriza achados e implementa correções com testes de regressão. |
 | [`frontend-performance-optimization`](skills/frontend-performance-optimization/SKILL.md) | Audita Core Web Vitals, corrige gargalos e configura limites de desempenho no CI. |
@@ -300,6 +302,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`api-contract-compatibility`](skills/api-contract-compatibility/SKILL.md) | Verifica compatibilidade de APIs HTTP, eventos RabbitMQ e gRPC e integra a revisão ao CI. |
 | [`api-documentation-and-sdks`](skills/api-documentation-and-sdks/SKILL.md) | Documenta APIs HTTP com OpenAPI e exemplos executáveis e gera e valida SDKs de integração. |
 | [`graphql-api-design-and-security`](skills/graphql-api-design-and-security/SKILL.md) | Projeta e protege APIs GraphQL com esquema, desempenho de resolvers, limites de custo, autorização por campo e persisted queries. |
+| [`rest-api-design`](skills/rest-api-design/SKILL.md) | Projeta e revisa APIs HTTP/REST: recursos, métodos, erros, paginação, filtros, idempotência e convenções. |
 | [`cli-design-and-development`](skills/cli-design-and-development/SKILL.md) | Cria e moderniza CLIs para pessoas e automações com saídas previsíveis e testes de instalação. |
 | [`reproducible-development-environments`](skills/reproducible-development-environments/SKILL.md) | Padroniza ambientes nativos e em contêineres e valida a instalação a partir de um clone limpo. |
 | [`technical-documentation-and-maintenance`](skills/technical-documentation-and-maintenance/SKILL.md) | Cria e revisa guias técnicos de instalação, contribuição e manutenção, inclusive governança de projetos abertos, com validação dos exemplos. |
@@ -360,6 +363,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | --- | --- |
 | [`multi-agent-engine`](skills/multi-agent-engine/SKILL.md) | Implementa coordenação de tarefas e colaboração entre agentes com decisões humanas. |
 | [`machine-learning-development`](skills/machine-learning-development/SKILL.md) | Treina, avalia, implanta e monitora modelos de machine learning. |
+| [`text-classification-and-nlp-pipelines`](skills/text-classification-and-nlp-pipelines/SKILL.md) | Constrói e avalia classificação de texto e pipelines de PLN, comparando modelos clássicos, embeddings e LLMs. |
 | [`annotation-and-label-quality`](skills/annotation-and-label-quality/SKILL.md) | Cria e audita conjuntos rotulados com guias de anotação, concordância entre anotadores, amostragem de qualidade e correção de ruído. |
 | [`ai-system-improvement`](skills/ai-system-improvement/SKILL.md) | Diagnostica e melhora sistemas com LLMs, RAG, agentes ou ML tradicional. |
 | [`agent-evaluation-and-regression`](skills/agent-evaluation-and-regression/SKILL.md) | Avalia agentes de programação, atendimento e automação com cenários reproduzíveis e testes de regressão. |
