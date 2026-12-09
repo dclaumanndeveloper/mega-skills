@@ -1,6 +1,6 @@
 ---
 name: hexagonal-architecture
-description: "Use when application rules are tightly coupled to frameworks, databases, queues, or external APIs, or when a use case needs ports and adapters. Use ao aplicar ou revisar arquitetura hexagonal."
+description: "Use when application rules are tightly coupled to frameworks, databases, queues, or external APIs, or when a use case needs ports and adapters (e.g. ports and adapters, business logic coupled to the framework or ORM, testable domain with fakes). Use ao aplicar ou revisar arquitetura hexagonal (p. ex.: portas e adaptadores, regra de negócio acoplada ao framework ou ORM, domínio testável com dublês)."
 ---
 
 # Arquitetura hexagonal com portas e adaptadores

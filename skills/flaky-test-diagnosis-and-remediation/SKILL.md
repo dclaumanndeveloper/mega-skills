@@ -1,6 +1,6 @@
 ---
 name: flaky-test-diagnosis-and-remediation
-description: "Use when diagnosing or fixing intermittent unit, integration, or browser end-to-end tests. Use ao diagnosticar e corrigir testes intermitentes no ambiente local ou no CI."
+description: "Use when diagnosing or fixing intermittent unit, integration, or browser end-to-end tests (e.g. flaky test, intermittent failures, fails only in CI, passes on rerun). Use ao diagnosticar e corrigir testes intermitentes no ambiente local ou no CI (p. ex.: teste instável, falhas intermitentes, falha só no CI, passa ao reexecutar)."
 ---
 
 # Diagnóstico e correção de testes intermitentes

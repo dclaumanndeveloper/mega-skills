@@ -1,6 +1,6 @@
 ---
 name: data-incident-response
-description: "Use when published datasets contain incorrect, incomplete, duplicated, or stale data and downstream consumers may already be affected. Use na resposta a incidentes de dados publicados."
+description: "Use when published datasets contain incorrect, incomplete, duplicated, or stale data and downstream consumers may already be affected (e.g. bad or corrupted data reached production or customers, trace wrong records to the source, repair and reprocess). Use na resposta a incidentes de dados publicados (p. ex.: dados errados ou corrompidos em produção ou nos clientes, rastrear registros incorretos até a origem, reparar e reprocessar)."
 ---
 
 # Resposta a incidentes de dados

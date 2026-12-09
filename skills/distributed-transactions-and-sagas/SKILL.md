@@ -1,6 +1,6 @@
 ---
 name: distributed-transactions-and-sagas
-description: Use when designing, reviewing, implementing, or testing sagas for multi-service business transactions and compensating actions. Use também para desenhar, revisar, implementar ou testar sagas, transações distribuídas e ações de compensação.
+description: "Use when designing, reviewing, implementing, or testing sagas for multi-service business transactions and compensating actions (e.g. saga pattern, compensating actions, one step fails across services). Use também para desenhar, revisar, implementar ou testar sagas, transações distribuídas e ações de compensação (p. ex.: padrão saga, ações de compensação, falha em uma etapa entre serviços)."
 ---
 
 # Transações distribuídas e compensação

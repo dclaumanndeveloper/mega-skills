@@ -1,6 +1,6 @@
 ---
 name: service-resilience-testing
-description: Use when planning, implementing, or running controlled service resilience tests in authorized environments and verifying recovery after dependency failures. Use também para planejar e executar testes controlados de resiliência e recuperação a falhas.
+description: "Use when planning, implementing, or running controlled service resilience tests in authorized environments and verifying recovery after dependency failures (e.g. what happens when a dependency goes down, broker or database outage, timeouts, retries and circuit breakers). Use também para planejar e executar testes controlados de resiliência e recuperação a falhas (p. ex.: o que acontece se uma dependência cair, queda de fila ou banco, timeouts, retentativas e circuit breaker)."
 ---
 
 # Resiliência de serviços e testes de falha

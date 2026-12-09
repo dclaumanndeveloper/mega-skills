@@ -1,6 +1,6 @@
 ---
 name: frontend-performance-optimization
-description: Use when auditing frontend performance and Core Web Vitals, fixing web performance bottlenecks, or configuring performance budgets in CI. Use também para auditar Core Web Vitals e desempenho de frontend, corrigir gargalos e configurar orçamentos no CI.
+description: "Use when auditing frontend performance and Core Web Vitals, fixing web performance bottlenecks, or configuring performance budgets in CI (e.g. slow website, Lighthouse and Core Web Vitals, LCP and layout shift, bundle size, performance budget). Use também para auditar Core Web Vitals e desempenho de frontend, corrigir gargalos e configurar orçamentos no CI (p. ex.: site lento, Lighthouse e Core Web Vitals, LCP e deslocamento de layout, tamanho do bundle, orçamento de desempenho)."
 ---
 
 # Desempenho de frontend e Core Web Vitals

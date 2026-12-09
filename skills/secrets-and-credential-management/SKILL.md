@@ -1,6 +1,6 @@
 ---
 name: secrets-and-credential-management
-description: Use when auditing secret storage and access, configuring a secret manager, or planning and executing authorized credential and certificate rotation. Use também para auditar segredos e permissões, configurar cofre de segredos e rotacionar credenciais ou certificados.
+description: "Use when auditing secret storage and access, configuring a secret manager, or planning and executing authorized credential and certificate rotation (e.g. leaked API key, store passwords and tokens safely, vault, rotate credentials and certificates). Use também para auditar segredos e permissões, configurar cofre de segredos e rotacionar credenciais ou certificados (p. ex.: chave de API vazada, guardar senhas e tokens com segurança, cofre de segredos, rotacionar credenciais)."
 ---
 
 # Gestão de segredos e credenciais
