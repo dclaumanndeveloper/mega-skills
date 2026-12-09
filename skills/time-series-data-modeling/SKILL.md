@@ -19,3 +19,7 @@ description: "Use when storing timestamped measurements or rolling up time serie
 4. Compare a saída com os dados brutos em um recorte equivalente. Teste janelas com contagens desiguais, limites de intervalo, reenvio, atraso, lacunas, zero observado e reinício de contador quando aplicável. Meça custo e desempenho por resolução e confira o resultado depois de expirar dados brutos em teste.
 
 Entregue o esquema, as regras de agregação e atraso, a retenção por resolução e as evidências de exatidão e desempenho.
+
+## Skills relacionadas
+
+- [iot-and-embedded-systems](../iot-and-embedded-systems/SKILL.md) para dados de sensores e dispositivos IoT.

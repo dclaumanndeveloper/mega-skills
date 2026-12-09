@@ -36,3 +36,7 @@ Inclua relatório priorizado, alterações implementadas, testes executados, evi
 Em um checkout, envie o formulário com um erro usando apenas teclado. Verifique se o usuário consegue localizar e corrigir o campo, se a mensagem está associada a ele e se o leitor de tela anuncia a informação quando aplicável. Corrija o componente e teste também a confirmação do pedido.
 
 [WCAG 2.2](https://www.w3.org/TR/WCAG22/)
+
+## Skills relacionadas
+
+- [mobile-accessibility](../mobile-accessibility/SKILL.md) para auditar acessibilidade em apps móveis.

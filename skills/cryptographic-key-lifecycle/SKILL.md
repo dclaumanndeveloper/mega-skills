@@ -26,3 +26,7 @@ Em **modo somente leitura**, entregue o inventário, o mapa de dependências e o
 Entregue configurações versionadas, evidências de leitura, escrita e restauração, plano de reversão e critérios de aposentadoria. Registre dependências e restaurações pendentes.
 
 Consulte `../secrets-and-credential-management/SKILL.md` para credenciais e `../backup-and-recovery/SKILL.md` para fluxos de restauração. Em instalação parcial, use os procedimentos do provedor e os ensaios equivalentes do projeto.
+
+## Skills relacionadas
+
+- [iot-and-embedded-systems](../iot-and-embedded-systems/SKILL.md) para identidade e chaves por dispositivo em frotas IoT.
