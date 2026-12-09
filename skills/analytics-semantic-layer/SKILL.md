@@ -24,3 +24,4 @@ Entregue as definições versionadas, a origem dos dados, o registro dos consumi
 
 - [dimensional-data-modeling](../dimensional-data-modeling/SKILL.md) para modelar fatos e dimensões.
 - [federated-analytics-queries](../federated-analytics-queries/SKILL.md) para consultar várias fontes sem copiá-las.
+- [data-visualization-and-dashboards](../data-visualization-and-dashboards/SKILL.md) para apresentar as métricas em gráficos e dashboards.

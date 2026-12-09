@@ -27,3 +27,5 @@ description: "Use when building or reviewing bulk CSV and XLSX data import and e
 - [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md) para recuperação e reprocessamento sem duplicidade.
 - [document-extraction-and-validation](../document-extraction-and-validation/SKILL.md) para extrair dados de documentos.
 - [entity-resolution-and-record-linkage](../entity-resolution-and-record-linkage/SKILL.md) para vincular registros duplicados.
+- [web-scraping-and-data-collection](../web-scraping-and-data-collection/SKILL.md) para coletar dados de sites e APIs públicas.
+- [pdf-and-report-generation](../pdf-and-report-generation/SKILL.md) para gerar PDFs e relatórios a partir dos dados.

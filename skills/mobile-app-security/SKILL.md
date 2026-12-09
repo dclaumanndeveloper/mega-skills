@@ -31,3 +31,7 @@ Entregue a matriz de superfícies, as configurações por plataforma, as evidên
 Em um app com login por token, confirme que o token fica no Keychain e no Keystore e que o backup do sistema não o inclui. Teste um deep link de redefinição com parâmetros adulterados e verifique que o servidor recusa o token depois do logout.
 
 Consulte `../authentication-and-session-management/SKILL.md` para sessões e `../mobile-release-and-distribution/SKILL.md` para assinatura e distribuição. Use `../mobile-end-to-end-testing/SKILL.md` para automatizar os testes. Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+
+## Skills relacionadas
+
+- [native-ios-android-development](../native-ios-android-development/SKILL.md) para desenvolver o app nativo com boa arquitetura.

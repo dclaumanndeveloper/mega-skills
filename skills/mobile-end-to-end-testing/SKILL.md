@@ -24,3 +24,4 @@ description: "Use when designing or running mobile end-to-end tests on Android a
 
 - [Anthropic Skills — Webapp Testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing) para automação de jornadas e coleta de evidências. Esta skill adapta o fluxo a builds móveis, emuladores, simuladores e CI Android e iOS.
 - [flaky-test-diagnosis-and-remediation](../flaky-test-diagnosis-and-remediation/SKILL.md) para investigar falhas intermitentes.
+- [mobile-accessibility](../mobile-accessibility/SKILL.md) para testar acessibilidade com VoiceOver e TalkBack.
