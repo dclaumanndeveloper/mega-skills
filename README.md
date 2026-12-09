@@ -174,14 +174,14 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Segurança | 47 |
 | Arquitetura | 36 |
 | Dados | 46 |
-| Desenvolvimento | 75 |
+| Desenvolvimento | 78 |
 | Entrega e CI/CD | 13 |
 | Operação e desempenho | 19 |
 | IA e agentes | 25 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 31 |
 | Produto e gestão de engenharia | 10 |
-| **Total do repositório** | **316** |
+| **Total do repositório** | **319** |
 
 ### Segurança
 
@@ -378,6 +378,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`webassembly-development-and-integration`](skills/webassembly-development-and-integration/SKILL.md) | Compila e integra módulos WebAssembly: toolchain, fronteira com JS, desempenho, tamanho e segurança. |
 | [`shell-scripting-and-automation`](skills/shell-scripting-and-automation/SKILL.md) | Escreve e reforça scripts de shell: aspas, erros, portabilidade, idempotência e testes. |
 | [`technical-debt-assessment-and-prioritization`](skills/technical-debt-assessment-and-prioritization/SKILL.md) | Identifica, mede e prioriza dívida técnica e define um plano de pagamento justificado. |
+| [`code-refactoring-and-safe-restructuring`](skills/code-refactoring-and-safe-restructuring/SKILL.md) | Reestrutura código sem mudar o comportamento: passos pequenos, testes de caracterização, codemods e separação da mudança de funcionalidade. |
+| [`chat-bot-and-messaging-app-development`](skills/chat-bot-and-messaging-app-development/SKILL.md) | Cria bots e apps para Slack, Teams, Discord, Telegram e WhatsApp: eventos, assinatura, permissões, limites e entrega confiável. |
+| [`spreadsheet-modeling-and-automation`](skills/spreadsheet-modeling-and-automation/SKILL.md) | Projeta, audita e automatiza planilhas no Excel e no Google Sheets: estrutura, fórmulas, validação, proteção e scripts. |
 | [`application-error-handling`](skills/application-error-handling/SKILL.md) | Projeta e audita a classificação, a propagação, a retentativa, o registro e a comunicação de erros da aplicação. |
 | [`code-review-and-pr-feedback`](skills/code-review-and-pr-feedback/SKILL.md) | Revisa PRs, implementa feedback aplicável e valida correções por comentário. |
 | [`spec-to-implementation`](skills/spec-to-implementation/SKILL.md) | Transforma requisitos de funcionalidades novas ou existentes em alterações verificáveis. |

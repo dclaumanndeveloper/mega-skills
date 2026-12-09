@@ -38,5 +38,6 @@ Para criar uma tarefa no rastreador a cada pedido pago, use um webhook com assin
 - [scheduled-jobs-and-background-processing](../scheduled-jobs-and-background-processing/SKILL.md) para jobs agendados dentro da aplicação.
 - [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md) para reenvios e conferência entre sistemas.
 - [secrets-and-credential-management](../secrets-and-credential-management/SKILL.md) para guardar as credenciais das integrações.
+- [chat-bot-and-messaging-app-development](../chat-bot-and-messaging-app-development/SKILL.md) para bots e apps de plataformas de mensagens.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

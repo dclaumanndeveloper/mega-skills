@@ -33,5 +33,6 @@ Para importar clientes por CSV, mostre uma prévia com as linhas inválidas e o 
 - [entity-resolution-and-record-linkage](../entity-resolution-and-record-linkage/SKILL.md) para vincular registros duplicados.
 - [web-scraping-and-data-collection](../web-scraping-and-data-collection/SKILL.md) para coletar dados de sites e APIs públicas.
 - [pdf-and-report-generation](../pdf-and-report-generation/SKILL.md) para gerar PDFs e relatórios a partir dos dados.
+- [spreadsheet-modeling-and-automation](../spreadsheet-modeling-and-automation/SKILL.md) para modelos e automação dentro da planilha.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
