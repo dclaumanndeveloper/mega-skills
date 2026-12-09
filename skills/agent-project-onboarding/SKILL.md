@@ -27,5 +27,6 @@ Em um repositório que só tem instruções para um agente, crie as instruções
 - [OpenAI Skills — Migrate to Codex](https://github.com/openai/skills/tree/main/skills/.curated/migrate-to-codex) para migração de instruções e configurações de agentes.
 - [technical-documentation-and-maintenance](../technical-documentation-and-maintenance/SKILL.md) para guias técnicos validados.
 - [skill-catalog-validation-and-maintenance](../skill-catalog-validation-and-maintenance/SKILL.md) para validar instalação e uso de skills.
+- [developer-onboarding-and-knowledge-transfer](../developer-onboarding-and-knowledge-transfer/SKILL.md) para onboarding de pessoas, além de agentes.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

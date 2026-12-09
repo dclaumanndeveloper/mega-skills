@@ -42,4 +42,8 @@ Resuma o parecer, o candidato, o ambiente, as evidências e as pendências, repo
 
 Se os testes passaram no commit anterior, mas o candidato atual altera uma migration, registre o parecer como pendente até obter testes da revisão atual e evidência sobre a compatibilidade da migration. O CI bloqueia a implantação desse candidato até os critérios obrigatórios serem satisfeitos.
 
+## Skills relacionadas
+
+- [engineering-metrics-and-delivery-performance](../engineering-metrics-and-delivery-performance/SKILL.md) para acompanhar o desempenho de entrega no longo prazo.
+
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

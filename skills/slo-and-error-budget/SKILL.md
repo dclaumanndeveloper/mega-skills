@@ -31,4 +31,8 @@ Defina indicadores a partir de jornadas críticas e implemente verificações qu
 
 Para concluir 99,9% dos checkouts elegíveis em até dois segundos em uma janela móvel de 30 dias, conte como bom apenas o checkout confirmado dentro do prazo. Com 100 mil eventos elegíveis, o orçamento é de 100 falhas. Se houver 50 resultados ruins, metade do orçamento foi consumida. Use as janelas de alerta para distinguir um pico breve de uma degradação sustentada.
 
+## Skills relacionadas
+
+- [engineering-metrics-and-delivery-performance](../engineering-metrics-and-delivery-performance/SKILL.md) para combinar metas de confiabilidade com métricas de entrega.
+
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

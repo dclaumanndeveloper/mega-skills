@@ -33,4 +33,8 @@ Entregue o inventário, a classificação por estratégia, o plano de ondas, os 
 
 Para uma aplicação web com banco e um job agendado em um servidor próprio, classifique como replatform, mapeie as dependências observadas no tráfego, ensaie a onda com uma cópia dos dados, reduza o TTL do DNS e faça a virada com o servidor antigo mantido para reversão.
 
+## Skills relacionadas
+
+- [build-vs-buy-and-vendor-evaluation](../build-vs-buy-and-vendor-evaluation/SKILL.md) para a escolha de serviços e fornecedores da migração.
+
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

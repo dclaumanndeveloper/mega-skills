@@ -45,5 +45,6 @@ Se erros aumentarem após um deploy, compare as versões e valide se uma migrati
 ## Skills relacionadas
 
 - [data-incident-response](../data-incident-response/SKILL.md) para tratar incidentes com dados publicados.
+- [stakeholder-communication-and-status-reporting](../stakeholder-communication-and-status-reporting/SKILL.md) para a comunicação com partes interessadas fora de incidentes.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

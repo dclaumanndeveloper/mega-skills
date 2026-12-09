@@ -20,3 +20,10 @@ description: "Use when a team must choose between software architecture options,
 4. Registre a decisão em um ADR com contexto, opções, evidências, consequências, responsável e gatilhos observáveis de revisão. Use `architecture-documentation-and-decisions` para o registro e `load-and-capacity-testing` quando o experimento envolver carga.
 
 Entregue a matriz de comparação, os resultados reproduzíveis, o ADR e as etapas de adoção ou revisão acordadas.
+
+## Skills relacionadas
+
+- [build-vs-buy-and-vendor-evaluation](../build-vs-buy-and-vendor-evaluation/SKILL.md) para decidir entre construir e comprar.
+- [stakeholder-communication-and-status-reporting](../stakeholder-communication-and-status-reporting/SKILL.md) para levar a decisão técnica às partes interessadas.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

@@ -29,5 +29,6 @@ Para inventariar os serviços, crie um arquivo de catálogo por serviço no Git 
 
 - [architecture-documentation-and-decisions](../architecture-documentation-and-decisions/SKILL.md) para vincular diagramas e decisões ao catálogo.
 - [architecture-tests-and-module-boundaries](../architecture-tests-and-module-boundaries/SKILL.md) para verificar relações entre módulos e serviços.
+- [developer-onboarding-and-knowledge-transfer](../developer-onboarding-and-knowledge-transfer/SKILL.md) para transferir a responsabilidade pelos sistemas.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

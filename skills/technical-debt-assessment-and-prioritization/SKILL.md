@@ -33,4 +33,8 @@ Entregue o inventário com evidências, a priorização com custos e premissas, 
 
 Se um módulo de pagamentos concentra metade dos bugs e quase ninguém quer alterá-lo, cubra seu comportamento atual com testes de caracterização, extraia a parte mais confusa em pequenos passos ligados às próximas funcionalidades e confirme que os incidentes nessa área diminuem ao longo dos meses.
 
+## Skills relacionadas
+
+- [agile-planning-and-estimation](../agile-planning-and-estimation/SKILL.md) para incluir a dívida técnica no backlog e no roadmap.
+
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
