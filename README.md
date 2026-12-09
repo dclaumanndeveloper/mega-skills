@@ -95,11 +95,11 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Dados | 39 |
 | Desenvolvimento | 50 |
 | Entrega e CI/CD | 13 |
-| Operação e desempenho | 12 |
+| Operação e desempenho | 14 |
 | IA e agentes | 17 |
 | Educação e treinamento | 10 |
 | Produção de conteúdo e mídia | 24 |
-| **Total do repositório** | **237** |
+| **Total do repositório** | **239** |
 
 ### Segurança
 
@@ -313,9 +313,11 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`docker-compose-performance`](skills/docker-compose-performance/SKILL.md) | Mede, melhora e monitora o desempenho de Docker e Docker Compose. |
 | [`windows-resource-management`](skills/windows-resource-management/SKILL.md) | Mede gargalos no Windows e aplica ajustes reversíveis. |
 | [`cross-platform-performance`](skills/cross-platform-performance/SKILL.md) | Diagnostica desempenho em diferentes sistemas e avalia upgrades de hardware. |
+| [`application-profiling`](skills/application-profiling/SKILL.md) | Diagnostica gargalos de CPU, memória, bloqueios e I/O de aplicações no servidor com profilers e flame graphs. |
 | [`infrastructure-as-code`](skills/infrastructure-as-code/SKILL.md) | Provisiona ou importa infraestrutura com Terraform ou OpenTofu e revisa o plano antes de aplicar. |
 | [`cloud-cost-optimization`](skills/cloud-cost-optimization/SKILL.md) | Audita custos de infraestrutura, estima economia e valida ajustes autorizados. |
 | [`autoscaling-and-capacity-management`](skills/autoscaling-and-capacity-management/SKILL.md) | Dimensiona serviços e implementa e testa políticas de escalonamento automático. |
+| [`host-and-runtime-patch-management`](skills/host-and-runtime-patch-management/SKILL.md) | Planeja e executa a atualização de sistemas operacionais, runtimes e imagens base, com inventário, fim de suporte, janelas e reversão. |
 
 ### IA e agentes
 
