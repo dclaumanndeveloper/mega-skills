@@ -3,29 +3,29 @@ name: data-contract-design-and-validation
 description: "Use when a published dataset needs producer and consumer guarantees for schema, meaning, freshness, or compatible changes. Use ao definir, versionar ou validar contratos de dados."
 ---
 
-# Contratos de dados entre produtores e consumidores
+# Data contracts between producers and consumers
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Identifique o conjunto de dados publicado, o responsável, os consumidores e seus usos críticos. Mapeie os canais de publicação, o esquema observado, a granularidade, as chaves e as garantias implícitas. Use a linhagem e confirme com os consumidores quais propriedades sustentam suas consultas ou pipelines.
-2. Especifique tipos, nulabilidade, valores permitidos, unidades, significado de campos, restrições e exemplos. Registre escopo de acesso, retenção e finalidade quando aplicáveis. Defina o intervalo esperado de publicação, como medir atraso, o fuso ou corte lógico e o comportamento para ausência, publicação parcial e correções.
-3. Compare a versão candidata com a existente. Avalie alterações de esquema e mudanças semânticas, como trocar centavos por unidades inteiras mantendo o tipo. Registre consumidores afetados, o plano de convivência e as condições de retirada. Em modo somente leitura, entregue o contrato proposto e o parecer de impacto.
+1. Identify the published dataset, the owner, the consumers and their critical uses. Map the publication channels, the observed schema, the granularity, the keys and the implicit guarantees. Use lineage and confirm with the consumers which properties their queries or pipelines rely on.
+2. Specify types, nullability, allowed values, units, the meaning of fields, constraints and examples. Record the access scope, retention and purpose when applicable. Define the expected publication interval, how to measure lateness, the timezone or logical cutoff and the behavior for absence, partial publication and corrections.
+3. Compare the candidate version with the existing one. Assess schema changes and semantic changes, such as switching from cents to whole units while keeping the type. Record the consumers affected, the coexistence plan and the conditions for retirement. In read-only mode, deliver the proposed contract and an impact opinion.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Versione o contrato perto do produtor e vincule a revisão à versão publicada. Use o formato existente na stack e mantenha verificáveis as propriedades que podem ser automatizadas. Para mudanças incompatíveis, preserve as garantias do canal anterior durante a transição e disponibilize um caminho explicitamente versionado para o consumidor migrado.
-2. Valide em CI a compatibilidade do esquema e use exemplos representativos para testar significado, granularidade e unidades. Execute consultas ou transformações de consumidores representativos contra dados de teste. Verifique remoção de campo, tipo preservado com unidade alterada, chave duplicada e lote incompleto.
-3. Aplique em execução as verificações que dependem dos dados publicados. Meça atualização pela referência acordada e registre atraso, dados parciais e última versão válida como estados distintos. Configure o comportamento conforme o contrato, como bloquear a publicação inválida ou sinalizar atraso aos consumidores. Use `data-quality-validation` para implementar os controles recorrentes.
-4. Ensaie a transição com consumidores de versões distintas. Confirme que um consumidor antigo não recebe silenciosamente a unidade nova e que o consumidor atualizado lê a versão prevista. Após a mudança, verifique o contrato efetivo e o atraso no caminho real. Use `event-schema-evolution` quando a mudança envolver eventos publicados e `data-lineage-catalog` para registrar dependências.
+1. Version the contract close to the producer and tie the revision to the published version. Use the format already in the stack and keep verifiable the properties that can be automated. For breaking changes, preserve the guarantees of the previous channel during the transition and provide an explicitly versioned path for the migrated consumer.
+2. Validate schema compatibility in CI and use representative examples to test meaning, granularity and units. Run queries or transformations of representative consumers against test data. Verify field removal, a preserved type with a changed unit, a duplicate key and an incomplete batch.
+3. Apply at runtime the checks that depend on the published data. Measure freshness against the agreed reference and record lateness, partial data and the last valid version as distinct states. Configure the behavior according to the contract, such as blocking the invalid publication or signaling lateness to consumers. Use `data-quality-validation` to implement the recurring controls.
+4. Rehearse the transition with consumers of different versions. Confirm that an old consumer does not silently receive the new unit and that the updated consumer reads the intended version. After the change, verify the effective contract and the lateness on the real path. Use `event-schema-evolution` when the change involves published events and `data-lineage-catalog` to record dependencies.
 
-Entregue o contrato versionado, o mapa de consumidores, os resultados de compatibilidade e a estratégia de publicação e retirada.
+Deliver the versioned contract, the consumer map, the compatibility results and the publication and retirement strategy.
 
-### Exemplo
+### Example
 
-Para a tabela de pedidos consumida por financeiro e marketing, publique o contrato com tipos, nulabilidade, unidade do valor em centavos e atualização diária até as 6h, valide cada publicação contra ele e trate a mudança de centavos para reais como incompatível, com período de convivência.
+For the orders table consumed by finance and marketing, publish the contract with types, nullability, the value unit in cents and a daily update by 6 a.m., validate each publication against it and treat the change from cents to whole currency units as breaking, with a coexistence period.
 
-## Skills relacionadas
+## Related skills
 
-- [data-product-ownership-and-data-mesh](../data-product-ownership-and-data-mesh/SKILL.md) para donos e níveis de serviço dos produtos de dados.
+- [data-product-ownership-and-data-mesh](../data-product-ownership-and-data-mesh/SKILL.md) for owners and service levels of data products.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

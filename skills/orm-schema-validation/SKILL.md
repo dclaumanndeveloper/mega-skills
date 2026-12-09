@@ -3,42 +3,42 @@ name: orm-schema-validation
 description: Use when validating ORM models, checking database migrations, or investigating schema drift between an application and a relational database. Use também para validar modelos ORM, conferir migrations e auditar divergências de esquema no banco.
 ---
 
-# Validação de esquema com ORM
+# ORM schema validation
 
-Detecte os ORMs e valide o esquema de cada serviço ou módulo. Entregue um relatório com evidências, impacto e limitações. Use operações de leitura e verificações locais adequadas à versão instalada.
+Detect the ORMs and validate the schema of each service or module. Deliver a report with evidence, impact and limitations. Use read operations and local checks appropriate to the installed version.
 
-## 1. Detectar ORM e escopo
+## 1. Detect the ORM and scope
 
-- Inspecione manifestos, lockfiles, configurações, modelos e diretórios de migrations. Cruze dependências com a configuração e o uso no código para confirmar quais ORMs estão ativos. Identifique as versões resolvidas quando disponíveis.
-- Em monorepos, repita a detecção por serviço. Inclua todos os schemas, datasources ou aliases de banco dentro do escopo. Vincule cada um aos modelos, ao histórico de migrations, ao dialeto e ao ambiente correspondentes. Registre vínculos ambíguos.
-- Para ORMs com convenções diferentes, siga a documentação da versão detectada. Preserve credenciais e registre somente identificadores de ambiente e de conexão que possam ser divulgados.
+- Inspect manifests, lockfiles, configurations, models and migration directories. Cross-check dependencies with the configuration and the use in code to confirm which ORMs are active. Identify the resolved versions when available.
+- In monorepos, repeat the detection per service. Include all schemas, datasources or database aliases within scope. Tie each to the corresponding models, migration history, dialect and environment. Record ambiguous links.
+- For ORMs with different conventions, follow the documentation for the detected version. Protect credentials and record only environment and connection identifiers that can be disclosed.
 
-| ORM ou integração | Evidências comuns |
+| ORM or integration | Common evidence |
 | --- | --- |
-| Prisma | Dependências Prisma, `prisma.config.*`, arquivos de schema e migrations configuradas |
-| TypeORM | Dependência `typeorm`, DataSources, entidades e migrations |
-| Django | Dependência Django, apps instalados, modelos, migrations e aliases de banco |
-| SQLAlchemy e Alembic | Modelos mapeados, metadados, configuração Alembic e revisões |
-| Eloquent | Dependências Laravel ou Illuminate, modelos, configuração de banco e migrations |
-| Entity Framework Core | Referências EF Core, classes DbContext, migrations e snapshots |
+| Prisma | Prisma dependencies, `prisma.config.*`, schema files and configured migrations |
+| TypeORM | The `typeorm` dependency, DataSources, entities and migrations |
+| Django | The Django dependency, installed apps, models, migrations and database aliases |
+| SQLAlchemy and Alembic | Mapped models, metadata, Alembic configuration and revisions |
+| Eloquent | Laravel or Illuminate dependencies, models, database configuration and migrations |
+| Entity Framework Core | EF Core references, DbContext classes, migrations and snapshots |
 
-## 2. Comparar as fontes
+## 2. Compare the sources
 
-1. Valide a configuração e o mapeamento com os recursos locais do ORM. Compare modelos com o estado esperado após as migrations, incluindo SQL manual e objetos gerenciados fora do ORM. Diferencie restrições físicas, regras do ORM e valores padrão aplicados pela aplicação. Um validador de modelos ou um detector de migrations faltantes verifica apenas a etapa correspondente.
-2. Quando houver acesso autorizado, consulte o catálogo e o histórico de migrations em leitura. Compare o catálogo com o estado esperado para as migrations efetivamente aplicadas. Trate migrations pendentes como diferenças de versão. Registre alterações no catálogo que o histórico aplicado não explica como divergências físicas. Se o histórico estiver incompleto, indique a incerteza.
-3. Compare nomes físicos mapeados, tabelas, colunas, tipos, precisão, nulabilidade, valores padrão, chaves, ações referenciais, unicidade e índices. Considere equivalências do dialeto. Classifique diferenças intencionais quando houver evidência da decisão.
-4. Quando só houver um dump, vincule a comparação à data e ao ambiente do dump. Se o esquema físico estiver indisponível, conclua a comparação local e marque a verificação do banco como pendente. Mantenha a validação em modo de leitura. Ferramentas que sincronizam o esquema, aplicam migrations ou precisam escrever em um banco auxiliar ficam fora desse fluxo.
+1. Validate the configuration and the mapping with the ORM's local features. Compare the models with the state expected after the migrations, including manual SQL and objects managed outside the ORM. Distinguish physical constraints, ORM rules and default values applied by the application. A model validator or a missing-migration detector checks only the corresponding step.
+2. When there is authorized access, query the catalog and the migration history in read mode. Compare the catalog with the state expected for the migrations actually applied. Treat pending migrations as version differences. Record catalog changes that the applied history does not explain as physical divergences. If the history is incomplete, state the uncertainty.
+3. Compare mapped physical names, tables, columns, types, precision, nullability, default values, keys, referential actions, uniqueness and indexes. Consider dialect equivalences. Classify differences as intentional when there is evidence of the decision.
+4. When only a dump is available, tie the comparison to the dump's date and environment. If the physical schema is unavailable, complete the local comparison and mark the database verification as pending. Keep the validation in read mode. Tools that sync the schema, apply migrations or need to write to a helper database are outside this flow.
 
-## 3. Entregar o relatório
+## 3. Deliver the report
 
-Comece com a revisão do código, os ORMs detectados, o escopo por serviço e as fontes verificadas. Reporte cada divergência no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, detalhando serviço, ambiente, schema, objeto, valor esperado e observado. Informe as verificações executadas e o que ficou pendente, sem alterar modelos ou gerar migrations.
+Start with the code revision, the ORMs detected, the scope per service and the sources verified. Report each divergence in the minimal schema `Severity | Origin | Evidence | Applicability/State | Recommended action`, detailing the service, environment, schema, object, expected value and observed value. State the checks run and what remained pending, without changing models or generating migrations.
 
-### Exemplo
+### Example
 
-Um serviço Prisma tem dois schemas e o dump homologado mostra uma coluna ausente. Verifique qual arquivo e histórico correspondem ao schema da coluna. Se a migration que adiciona a coluna está pendente, registre a diferença como migration pendente. Se o histórico indica que ela foi aplicada e o catálogo continua sem a coluna, registre a divergência física e cite as duas evidências. Sem evidência do ambiente de produção, registre a comparação apenas para homologação.
+A Prisma service has two schemas and the staging dump shows a missing column. Verify which file and history correspond to the column's schema. If the migration that adds the column is pending, record the difference as a pending migration. If the history indicates it was applied and the catalog still lacks the column, record the physical divergence and cite both pieces of evidence. Without evidence from the production environment, record the comparison for staging only.
 
-## Skills relacionadas
+## Related skills
 
-- [database-modeling](../database-modeling/SKILL.md) para modelar o banco antes de validar o ORM.
+- [database-modeling](../database-modeling/SKILL.md) to model the database before validating the ORM.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.
