@@ -16,8 +16,10 @@ Quality and discoverability come before volume. Phases are ordered by what most 
 - [x] Description similarity check in CI (`scripts/check-overlap.py`, fails at 0.70; today the closest pair is 0.51 and they are intentional siblings)
 - [x] Every skill has a `### Exemplo` section, enforced in CI (44 older skills had none and now have specific examples)
 - [x] Retrieval diagnostic (`scripts/retrieval-test.py`). Finding: as a lexical proxy it is weak (top-1 about 45%, top-3 about 62%) because real requests use everyday words while descriptions use technical terms. Use it to compare descriptions, not as a target.
-- [ ] A hand-written gold set of realistic requests per skill (in English and Portuguese), so retrieval can be measured against what people actually ask
-- [ ] Add everyday-language trigger phrases to the weakest descriptions, guided by that gold set
+- [x] Gold set of realistic requests (`evals/retrieval-queries.tsv`, `scripts/retrieval-eval.py`): 4 requests for each of the 36 weakest skills, 2 English and 2 Portuguese, split into `dev` (guided the edits) and `test` (kept aside). CI fails if top-3 drops below 90%.
+- [x] Everyday-language trigger phrases added to those 36 descriptions. Held-out `test` split: top-3 61% to 90%, top-1 40% to 81%; Portuguese top-3 39% to about 83%. Caveats: the requests were written by the same author as the edits, so the test split is not fully independent; and the other 272 skills lost about 2 points of top-3 on the lexical example proxy, because added vocabulary shifts rankings. That cost should fade as more descriptions are enriched.
+- [ ] Extend the gold set to the remaining 273 skills in batches of about 40, weakest first, and enrich their descriptions the same way
+- [ ] Have requests written by people other than the author of the descriptions
 - [ ] Consolidate overlapping pairs found by the audit
 
 ## 3. Discovery and installation

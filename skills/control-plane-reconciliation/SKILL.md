@@ -1,6 +1,6 @@
 ---
 name: control-plane-reconciliation
-description: "Use when a control plane must provision and manage resources asynchronously from declared desired state. Use ao projetar provisionamento declarativo e reconciliação do ciclo de vida de recursos."
+description: "Use when a control plane must provision and manage resources asynchronously from declared desired state (e.g. reconciliation loop, controller or operator, desired state and actual state, converge to declared configuration). Use ao projetar provisionamento declarativo e reconciliação do ciclo de vida de recursos (p. ex.: laço de reconciliação, controlador ou operador, estado desejado e estado real, convergir para a configuração declarada)."
 ---
 
 # Arquitetura de plano de controle para provisionamento

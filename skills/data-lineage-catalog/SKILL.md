@@ -1,6 +1,6 @@
 ---
 name: data-lineage-catalog
-description: Use when mapping data lineage, assessing upstream or downstream impact, or building and refreshing a data catalog from project metadata. Use também para mapear linhagem de dados, analisar impacto e auditar ou atualizar catálogos de dados.
+description: "Use when mapping data lineage, assessing upstream or downstream impact, or building and refreshing a data catalog from project metadata (e.g. who uses this column or table, upstream and downstream impact, data catalog, document where data comes from). Use também para mapear linhagem de dados, analisar impacto e auditar ou atualizar catálogos de dados (p. ex.: quem usa esta coluna ou tabela, impacto a montante e a jusante, catálogo de dados, documentar a origem dos dados)."
 ---
 
 # Linhagem e catálogo de dados

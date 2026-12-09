@@ -1,6 +1,6 @@
 ---
 name: docker-compose-performance
-description: Use when measuring, monitoring, or improving Docker containers, Dockerfiles, or Docker Compose workloads in development or production. Use também para auditar, medir e otimizar desempenho de Docker, Dockerfiles e Docker Compose.
+description: "Use when measuring, monitoring, or improving Docker containers, Dockerfiles, or Docker Compose workloads in development or production (e.g. slow or memory-hungry containers, huge Docker images, Dockerfile optimization, Compose on WSL). Use também para auditar, medir e otimizar desempenho de Docker, Dockerfiles e Docker Compose (p. ex.: contêineres lentos ou que estouram a memória, imagem Docker enorme, otimizar Dockerfile, Compose no WSL)."
 ---
 
 # Desempenho de Docker e Docker Compose

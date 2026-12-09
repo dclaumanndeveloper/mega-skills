@@ -1,6 +1,6 @@
 ---
 name: product-analytics-instrumentation
-description: Use when auditing product analytics, designing a tracking plan, instrumenting product events, or building and validating funnels and dashboards. Use também para auditar analytics de produto, definir plano de eventos e validar funis e painéis.
+description: "Use when auditing product analytics, designing a tracking plan, instrumenting product events, or building and validating funnels and dashboards (e.g. event tracking plan, funnel analysis, analytics numbers that do not match the database). Use também para auditar analytics de produto, definir plano de eventos e validar funis e painéis (p. ex.: plano de eventos, análise de funil, métricas do produto que não batem com o banco)."
 ---
 
 # Instrumentação de analytics de produto

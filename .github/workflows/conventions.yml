@@ -7,6 +7,8 @@ on:
       - 'README.md'
       - 'scripts/check-conventions.py'
       - 'scripts/check-overlap.py'
+      - 'scripts/retrieval-eval.py'
+      - 'evals/**'
   push:
     branches: [main]
     paths:
@@ -14,6 +16,8 @@ on:
       - 'README.md'
       - 'scripts/check-conventions.py'
       - 'scripts/check-overlap.py'
+      - 'scripts/retrieval-eval.py'
+      - 'evals/**'
 
 permissions:
   contents: read
@@ -27,3 +31,5 @@ jobs:
         run: python3 scripts/check-conventions.py
       - name: Verificar sobreposição entre descrições
         run: python3 scripts/check-overlap.py
+      - name: Verificar recuperação das skills por pedidos realistas
+        run: python3 scripts/retrieval-eval.py --min-top3 0.90

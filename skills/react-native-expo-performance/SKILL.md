@@ -1,6 +1,6 @@
 ---
 name: react-native-expo-performance
-description: "Use when diagnosing or improving performance in Expo or React Native projects with maintained native configuration. Use ao medir e corrigir gargalos de desempenho em Expo e React Native."
+description: "Use when diagnosing or improving performance in Expo or React Native projects with maintained native configuration (e.g. slow Expo or React Native app, janky list scrolling, startup time, battery and bundle size). Use ao medir e corrigir gargalos de desempenho em Expo e React Native (p. ex.: app Expo ou React Native lento, lista que trava ao rolar, tempo de inicialização, bateria e tamanho do bundle)."
 ---
 
 # Desempenho em React Native e Expo
