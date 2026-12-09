@@ -3,30 +3,30 @@ name: llm-structured-outputs-and-tool-contracts
 description: "Use when designing, implementing, or testing structured JSON responses and agent tool input or output contracts. Use ao definir e validar saídas JSON e contratos de ferramentas de IA."
 ---
 
-# Saídas estruturadas e contratos para ferramentas de IA
+# Structured outputs and contracts for AI tools
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Mapeie modelos, SDKs, consumidores, ferramentas e esquemas existentes. Para cada resposta ou chamada, identifique os campos, tipos, valores aceitos, regras de negócio e efeitos externos.
-2. Defina a fonte de verdade e a política de evolução do contrato. Distinga campos ausentes de valores nulos e registre como lidar com campos desconhecidos e mudanças incompatíveis. Confira o subconjunto de JSON Schema aceito por cada modelo ou provedor.
-3. Planeje o comportamento quando houver recusa, truncamento, saída inválida ou falha de ferramenta. Defina quais ações exigem autorização ou confirmação e quais tentativas podem ser repetidas com segurança. Em pedidos de auditoria, entregue o mapa dos contratos, os achados e os critérios de aceite.
+1. Map the models, SDKs, consumers, tools and existing schemas. For each response or call, identify the fields, types, accepted values, business rules and external effects.
+2. Define the source of truth and the contract evolution policy. Distinguish missing fields from null values and record how to handle unknown fields and breaking changes. Check the JSON Schema subset accepted by each model or provider.
+3. Plan the behavior for refusal, truncation, invalid output or tool failure. Define which actions require authorization or confirmation and which attempts can be safely repeated. For audit requests, deliver the contract map, the findings and the acceptance criteria.
 
-## Parte 2 — Implementação e testes
+## Part 2 — Implementation and testing
 
-1. Reutilize tipos, esquemas e validadores do projeto. Para respostas JSON, use a saída estruturada do provedor quando suportada e valide no servidor antes de consumir. Separe falhas de leitura, validação do esquema, regras de negócio e estados explícitos do provedor. Em streaming, aguarde o objeto completo antes de usá-lo em decisões ou ações.
-2. Para ferramentas, valide o nome, os argumentos e o resultado nas fronteiras da aplicação. Obtenha identidade e permissões de fontes confiáveis. Verifique recurso, escopo e confirmação antes de executar. Proteja dados sensíveis nos resultados entregues ao modelo e nos registros.
-3. Trate recusa, saída incompleta, chamadas inválidas e falhas conforme o contrato. Limite retentativas e preserve a idempotência das operações com efeitos. Registre a versão do esquema, o modelo efetivo e a categoria da falha com metadados sanitizados.
-4. Teste respostas válidas, campos ausentes ou extras, tipos incorretos, violações de regras de negócio, recusa, streaming interrompido e versões suportadas. Para ferramentas, teste argumentos e resultados inválidos, acesso negado e repetição sem efeito duplicado.
-5. Entregue os esquemas, exemplos, evidências e instruções de migração para consumidores afetados. Registre modelos, versões e cenários que ficaram sem verificação.
+1. Reuse the project's types, schemas and validators. For JSON responses, use the provider's structured output when supported and validate on the server before consuming. Separate parse failures, schema validation, business rules and explicit provider states. In streaming, wait for the complete object before using it in decisions or actions.
+2. For tools, validate the name, arguments and result at the application's boundaries. Obtain identity and permissions from trusted sources. Verify resource, scope and confirmation before executing. Protect sensitive data in the results handed to the model and in the logs.
+3. Handle refusal, incomplete output, invalid calls and failures according to the contract. Limit retries and preserve the idempotency of operations with effects. Record the schema version, the model actually used and the failure category with sanitized metadata.
+4. Test valid responses, missing or extra fields, wrong types, violations of business rules, refusal, interrupted streaming and supported versions. For tools, test invalid arguments and results, denied access and repetition without a duplicate effect.
+5. Deliver the schemas, examples, evidence and migration instructions for the affected consumers. Record the models, versions and scenarios that went unverified.
 
-### Exemplo
+### Example
 
-Para uma ferramenta que cria tickets, defina o esquema JSON com campos obrigatórios e valores permitidos, valide a saída do modelo antes de executar, trate recusa, truncamento e JSON inválido com uma nova tentativa limitada e exija confirmação para a ação que altera dados.
+For a tool that creates tickets, define the JSON schema with required fields and allowed values, validate the model's output before executing, handle refusal, truncation and invalid JSON with a bounded retry and require confirmation for the action that changes data.
 
-## Referência e skills relacionadas
+## Reference and related skills
 
-- [OpenAI — Structured Outputs](https://platform.openai.com/docs/guides/structured-outputs) para diferenças entre respostas estruturadas e chamadas de ferramentas.
-- [ai-agent-action-approval](../ai-agent-action-approval/SKILL.md) para aprovação de ações com efeitos.
-- [api-contract-compatibility](../api-contract-compatibility/SKILL.md) para evolução e verificação de contratos.
+- [OpenAI — Structured Outputs](https://platform.openai.com/docs/guides/structured-outputs) for differences between structured responses and tool calls.
+- [ai-agent-action-approval](../ai-agent-action-approval/SKILL.md) for approval of actions with effects.
+- [api-contract-compatibility](../api-contract-compatibility/SKILL.md) for contract evolution and verification.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

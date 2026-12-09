@@ -3,40 +3,40 @@ name: ai-governance-and-risk-management
 description: "Use when classifying the risk of an AI system, documenting models and data, defining human oversight, or setting change-control and accountability rules for AI in production. Use para classificar o risco de sistemas de IA, documentar modelos e dados, definir supervisão humana e regras de mudança e responsabilidade em produção."
 ---
 
-# Governança e gestão de risco de sistemas de IA
+# AI system governance and risk management
 
-Esta skill trata das **decisões e da documentação** que cercam um sistema de IA. Os controles técnicos ficam em [llm-output-safety-guardrails](../llm-output-safety-guardrails/SKILL.md) e [ai-agent-action-approval](../ai-agent-action-approval/SKILL.md), a resposta a incidentes em [ai-incident-response](../ai-incident-response/SKILL.md) e as bases legais de dados pessoais em [privacy-rights-and-consent-management](../privacy-rights-and-consent-management/SKILL.md). Não oferece parecer jurídico: aponte onde a revisão jurídica é necessária.
+This skill covers the **decisions and documentation** around an AI system. The technical controls are in [llm-output-safety-guardrails](../llm-output-safety-guardrails/SKILL.md) and [ai-agent-action-approval](../ai-agent-action-approval/SKILL.md), incident response is in [ai-incident-response](../ai-incident-response/SKILL.md) and the legal bases for personal data are in [privacy-rights-and-consent-management](../privacy-rights-and-consent-management/SKILL.md). It does not offer legal advice: point out where legal review is needed.
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Inventarie os sistemas de IA em uso ou previstos: finalidade, decisão que apoiam, quem é afetado, modelo e provedor, fontes de dados, nível de automação e responsável por cada um. Inclua IA embutida em ferramentas de terceiros e usos informais.
-2. Classifique o risco de cada sistema por impacto e reversibilidade da decisão (acesso a crédito, emprego, saúde, educação e segurança pesam mais que recomendação de conteúdo), uso de dados pessoais ou sensíveis, autonomia e grupos vulneráveis. Registre o critério usado e qual regulação aplicável precisa de revisão jurídica.
-3. Verifique a documentação existente: finalidade e limites de uso, dados de treino e avaliação, métricas por subgrupo, limitações conhecidas, versão e data de cada modelo e prompt. Compare com o que o sistema realmente faz em produção.
-4. Avalie a supervisão humana: quem pode revisar, contestar ou desligar uma decisão, em quanto tempo, com que informação e com que autoridade. Confira se a revisão é real ou apenas formal.
+1. Inventory the AI systems in use or planned: purpose, the decision they support, who is affected, model and provider, data sources, level of automation and the owner of each. Include AI embedded in third-party tools and informal uses.
+2. Classify the risk of each system by the impact and reversibility of the decision (access to credit, employment, health, education and safety weigh more than content recommendation), use of personal or sensitive data, autonomy and vulnerable groups. Record the criterion used and which applicable regulation needs legal review.
+3. Check the existing documentation: purpose and limits of use, training and evaluation data, metrics per subgroup, known limitations, and the version and date of each model and prompt. Compare it with what the system actually does in production.
+4. Assess human oversight: who can review, contest or turn off a decision, in how long, with what information and with what authority. Check whether the review is real or merely formal.
 
-Em **modo somente leitura**, entregue o inventário e os achados no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem alterar o projeto.
+In **read-only mode**, deliver the inventory and the findings in the format `Severity | Origin | Evidence | Applicability/State | Recommended action`, without changing the project.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Crie para cada sistema uma ficha de modelo e de sistema versionada: finalidade, usos proibidos, dados, avaliação, limites, riscos residuais, responsável e data da última revisão.
-2. Defina, por nível de risco, os controles exigidos: avaliação antes do lançamento, revisão humana, registro de decisões, canal de contestação, monitoramento de qualidade e viés e critério de desligamento.
-3. Exija revisão formal para mudar modelo, provedor, prompt de sistema, fonte de dados ou finalidade, usando [prompt-versioning-and-release](../prompt-versioning-and-release/SKILL.md) e [ai-provider-migration](../ai-provider-migration/SKILL.md) para o processo técnico.
-4. Registre decisões e exceções com data e aprovador, e defina o que dispara uma reavaliação: incidente, queda de métrica, mudança regulatória ou novo público.
-5. Valide com um caso real: escolha um sistema de risco alto, percorra o ciclo de classificação, documentação, revisão e desligamento e corrija as lacunas encontradas.
+1. Create a versioned model and system card for each system: purpose, prohibited uses, data, evaluation, limits, residual risks, owner and date of the last review.
+2. Define, per risk level, the required controls: evaluation before launch, human review, decision logging, a channel for contesting, quality and bias monitoring and a shutdown criterion.
+3. Require formal review to change the model, provider, system prompt, data source or purpose, using [prompt-versioning-and-release](../prompt-versioning-and-release/SKILL.md) and [ai-provider-migration](../ai-provider-migration/SKILL.md) for the technical process.
+4. Record decisions and exceptions with date and approver, and define what triggers a reassessment: an incident, a drop in a metric, a regulatory change or a new audience.
+5. Validate with a real case: choose a high-risk system, walk through the cycle of classification, documentation, review and shutdown and fix the gaps found.
 
-## Entrega
+## Delivery
 
-Entregue o inventário, a classificação com o critério, as fichas, os controles exigidos por nível, as pendências com responsável e as questões que exigem revisão jurídica.
+Deliver the inventory, the classification with its criterion, the cards, the controls required per level, the pending items with owners and the questions that need legal review.
 
-### Exemplo
+### Example
 
-Para um assistente que pré-seleciona candidatos a vagas, classifique-o como risco alto, documente os dados e as métricas por grupo, exija revisão humana de toda recusa, ofereça canal de contestação e reavalie a cada troca de modelo.
+For an assistant that pre-selects candidates for job openings, classify it as high risk, document the data and the metrics per group, require human review of every rejection, offer a channel for contesting and reassess on each model change.
 
-## Skills relacionadas
+## Related skills
 
-- [llm-output-safety-guardrails](../llm-output-safety-guardrails/SKILL.md) para os controles técnicos de entrada e saída.
-- [agent-evaluation-and-regression](../agent-evaluation-and-regression/SKILL.md) para avaliação contínua com conjuntos de teste.
-- [ai-incident-response](../ai-incident-response/SKILL.md) para contenção e investigação quando algo falha.
-- [privacy-impact-assessment-and-privacy-by-design](../privacy-impact-assessment-and-privacy-by-design/SKILL.md) para a avaliação de impacto à privacidade de sistemas de IA.
+- [llm-output-safety-guardrails](../llm-output-safety-guardrails/SKILL.md) for the technical input and output controls.
+- [agent-evaluation-and-regression](../agent-evaluation-and-regression/SKILL.md) for continuous evaluation with test sets.
+- [ai-incident-response](../ai-incident-response/SKILL.md) for containment and investigation when something fails.
+- [privacy-impact-assessment-and-privacy-by-design](../privacy-impact-assessment-and-privacy-by-design/SKILL.md) for the privacy impact assessment of AI systems.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

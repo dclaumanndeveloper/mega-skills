@@ -3,30 +3,30 @@ name: llm-routing-and-fallback
 description: "Use when routing LLM requests across models or adding fallback across providers. Use ao selecionar modelos de um provedor ou configurar fallback entre provedores."
 ---
 
-# Roteamento de modelos e fallback entre provedores
+# Model routing and fallback across providers
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Mapeie os fluxos, os modelos e as integrações existentes. Para cada fluxo, registre requisitos de qualidade, latência, orçamento, tamanho de contexto, modalidades, streaming, chamada de ferramentas e saída estruturada.
-2. Defina os destinos elegíveis por fluxo, incluindo requisitos de região, retenção e tratamento de dados. Compare versões de modelos com cenários representativos e registre quais sequências de fallback preservam os contratos da aplicação.
-3. Classifique falhas recuperáveis, como indisponibilidade transitória e certos limites de requisições. Defina o prazo total, o orçamento máximo de tentativas e o comportamento após saída parcial ou efeito externo incerto. Em pedidos de diagnóstico, entregue a matriz de roteamento e os critérios de aceite.
+1. Map the flows, models and existing integrations. For each flow, record requirements for quality, latency, budget, context size, modalities, streaming, tool calls and structured output.
+2. Define the eligible targets per flow, including requirements for region, retention and data handling. Compare model versions with representative scenarios and record which fallback sequences preserve the application's contracts.
+3. Classify recoverable failures, such as transient unavailability and certain rate limits. Define the total deadline, the maximum attempt budget and the behavior after partial output or an uncertain external effect. For diagnosis requests, deliver the routing matrix and the acceptance criteria.
 
-## Parte 2 — Implementação e testes
+## Part 2 — Implementation and testing
 
-1. Reutilize o gateway ou SDK adotado. Aplique os critérios de elegibilidade antes da seleção. Dentro do mesmo provedor, escolha o modelo conforme as capacidades e métricas do fluxo. Entre provedores, adapte diferenças de mensagens, eventos de streaming e chamadas de ferramentas e valide o resultado pelo contrato da aplicação.
-2. Acione fallback apenas nas falhas previstas pela política. Respeite prazos, limites de tentativas e intervalos indicados pelo provedor. Trate erros de autenticação, entradas inválidas, recusas de segurança e destinos fora da política como encerramento da tentativa, sem desviar para contornar o controle.
-3. Quando houver streaming já entregue, preserve o estado visível e sinalize interrupção ou reinício explícito ao cliente. Para agentes, persista o progresso e deduplique efeitos externos. Reconcilie execuções de resultado incerto antes de repetir uma ação com efeito.
-4. Registre rota escolhida, modelo efetivo, motivo da troca, tentativas, latência e uso. Teste roteamento entre modelos, fallback entre provedores, timeout, limite de requisições, incompatibilidade de resposta, restrições de dados e deduplicação de ações.
-5. Entregue a política, a configuração, os resultados por cenário e as limitações. Documente como desativar uma rota e restaurar a configuração anterior.
+1. Reuse the adopted gateway or SDK. Apply the eligibility criteria before selection. Within the same provider, choose the model according to the flow's capabilities and metrics. Across providers, adapt differences in messages, streaming events and tool calls and validate the result against the application's contract.
+2. Trigger fallback only on the failures the policy provides for. Respect deadlines, attempt limits and the intervals the provider indicates. Treat authentication errors, invalid inputs, safety refusals and out-of-policy destinations as the end of the attempt, without diverting to get around the control.
+3. When streaming has already been delivered, preserve the visible state and signal an interruption or an explicit restart to the client. For agents, persist progress and deduplicate external effects. Reconcile executions with an uncertain outcome before repeating an action with an effect.
+4. Record the route chosen, the model actually used, the reason for the switch, attempts, latency and usage. Test routing between models, fallback between providers, timeout, rate limit, response incompatibility, data restrictions and deduplication of actions.
+5. Deliver the policy, the configuration, the results per scenario and the limitations. Document how to disable a route and restore the previous configuration.
 
-### Exemplo
+### Example
 
-Para reduzir custo, envie perguntas simples a um modelo menor, deixe as complexas para o maior e, se um provedor falhar, use um segundo provedor, comparando a qualidade em um conjunto de avaliação.
+To reduce cost, send simple questions to a smaller model, leave complex ones to the larger one and, if one provider fails, use a second provider, comparing quality on an evaluation set.
 
-## Referência e skills relacionadas
+## Reference and related skills
 
-- [Vercel AI Gateway](https://vercel.com/docs/ai-gateway) para roteamento e fallback de modelos.
-- [llm-observability-and-cost-control](../llm-observability-and-cost-control/SKILL.md) para métricas e contabilização de tentativas.
-- [agent-evaluation-and-regression](../agent-evaluation-and-regression/SKILL.md) para validar qualidade e compatibilidade.
+- [Vercel AI Gateway](https://vercel.com/docs/ai-gateway) for model routing and fallback.
+- [llm-observability-and-cost-control](../llm-observability-and-cost-control/SKILL.md) for metrics and accounting of attempts.
+- [agent-evaluation-and-regression](../agent-evaluation-and-regression/SKILL.md) to validate quality and compatibility.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

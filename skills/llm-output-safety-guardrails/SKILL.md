@@ -3,36 +3,36 @@ name: llm-output-safety-guardrails
 description: "Use when adding or auditing input and output safeguards for LLM applications, including personal data in prompts, disallowed content, refusal behavior, and per-tenant policy. Use para projetar e validar proteções de entrada e saída em aplicações com LLM: dados pessoais em prompts, conteúdo proibido, recusas e políticas por tenant."
 ---
 
-# Proteções de entrada e saída em aplicações com LLM
+# Input and output safeguards in LLM applications
 
-Esta skill trata do **conteúdo** que entra e sai do modelo. Injeção de prompt e autorização de ferramentas ficam em `../agent-prompt-injection-defense/SKILL.md` e formatos de resposta em `../llm-structured-outputs-and-tool-contracts/SKILL.md`.
+This skill covers the **content** going into and out of the model. Prompt injection and tool authorization are in `../agent-prompt-injection-defense/SKILL.md` and response formats in `../llm-structured-outputs-and-tool-contracts/SKILL.md`.
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Mapeie o fluxo completo: entradas do usuário, contexto recuperado, memória, chamada ao modelo, pós-processamento, streaming, cache e destino da resposta. Registre onde há dados pessoais, segredos e conteúdo de outros tenants, e quais provedores recebem cada dado.
-2. Defina com os responsáveis a política do produto: categorias de conteúdo proibido ou restrito, público-alvo, idiomas, comportamento de recusa, exceções legítimas (por exemplo, conteúdo médico informativo) e diferenças por tenant ou plano. Registre quem aprova mudanças na política.
-3. Inspecione os controles existentes: filtros antes e depois do modelo, redação de dados pessoais, limites de tamanho, mensagens de recusa, registro de decisões e revisão humana. Identifique caminhos que contornam os filtros, como streaming, respostas em cache, ferramentas, fallback para outro modelo e saídas renderizadas como HTML ou Markdown.
+1. Map the full flow: user inputs, retrieved context, memory, the model call, post-processing, streaming, cache and the response's destination. Record where there is personal data, secrets and content from other tenants, and which providers receive each piece of data.
+2. Define the product policy with the owners: categories of prohibited or restricted content, target audience, languages, refusal behavior, legitimate exceptions (for example, informational medical content) and differences per tenant or plan. Record who approves policy changes.
+3. Inspect the existing controls: filters before and after the model, redaction of personal data, size limits, refusal messages, logging of decisions and human review. Identify paths that bypass the filters, such as streaming, cached responses, tools, fallback to another model and outputs rendered as HTML or Markdown.
 
-Em **modo somente leitura**, entregue a matriz `ponto do fluxo | risco | controle existente | lacuna` e registre os achados em `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`.
+In **read-only mode**, deliver the matrix `point in the flow | risk | existing control | gap` and record the findings in `Severity | Origin | Evidence | Applicability/State | Recommended action`.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Aplique os controles em camadas e fora do modelo, no código da aplicação. Minimize e redija dados pessoais antes de enviá-los ao provedor, classifique a entrada e a saída com regras e classificadores, e trate o classificador como sinal sujeito a erro, com decisão final e ação por política.
-2. Aplique a verificação da saída antes de entregá-la, inclusive em streaming, com buffer ou cortes seguros. Garanta que respostas em cache e do fallback passam pelo mesmo filtro e que a saída é codificada para o contexto de exibição.
-3. Projete a recusa e a degradação: mensagem útil e não reveladora, alternativa segura quando houver e escalonamento para revisão humana nos casos de alto risco. Registre decisões com categoria, versão da política e identificador da solicitação, sem guardar o conteúdo sensível além do necessário.
-4. Avalie com um conjunto versionado e sintético, que inclua casos proibidos, casos legítimos próximos da fronteira, idiomas diferentes e entradas adversariais. Meça separadamente o conteúdo proibido bloqueado e o conteúdo legítimo recusado indevidamente, por categoria e por tenant, e use `../agent-evaluation-and-regression/SKILL.md` para repetir a avaliação quando o modelo, o prompt ou a política mudar.
-5. Implante em etapas com `../ai-progressive-delivery/SKILL.md`, com modo de observação antes do bloqueio e reversão definida. Monitore recusas indevidas, bloqueios, latência, custo e reclamações. Encaminhe incidentes a `../ai-incident-response/SKILL.md`.
+1. Apply the controls in layers and outside the model, in the application code. Minimize and redact personal data before sending it to the provider, classify input and output with rules and classifiers, and treat the classifier as an error-prone signal, with the final decision and action set by policy.
+2. Apply output verification before delivering it, including in streaming, with buffering or safe cut points. Ensure that cached and fallback responses go through the same filter and that the output is encoded for the display context.
+3. Design the refusal and the degradation: a useful, non-revealing message, a safe alternative when there is one and escalation to human review in high-risk cases. Record decisions with category, policy version and request identifier, without keeping sensitive content longer than needed.
+4. Evaluate with a versioned, synthetic set that includes prohibited cases, legitimate cases close to the boundary, different languages and adversarial inputs. Measure separately the prohibited content blocked and the legitimate content refused improperly, per category and per tenant, and use `../agent-evaluation-and-regression/SKILL.md` to repeat the evaluation when the model, prompt or policy changes.
+5. Roll out in stages with `../ai-progressive-delivery/SKILL.md`, with an observation mode before blocking and a defined rollback. Monitor improper refusals, blocks, latency, cost and complaints. Route incidents to `../ai-incident-response/SKILL.md`.
 
-## Entrega
+## Delivery
 
-Entregue a política versionada, os controles e seus pontos de aplicação, o conjunto de avaliação, as métricas de bloqueio e de recusa indevida e o plano de implantação e reversão. Registre categorias, idiomas e caminhos ainda não cobertos. Esta skill não substitui a decisão do responsável jurídico ou de conformidade sobre a política.
+Deliver the versioned policy, the controls and their points of application, the evaluation set, the metrics for blocking and improper refusal and the rollout and rollback plan. Record the categories, languages and paths not yet covered. This skill does not replace the decision of the legal or compliance owner about the policy.
 
-### Exemplo
+### Example
 
-Em um assistente de atendimento, redija CPFs e e-mails antes de enviar o prompt ao provedor, verifique a resposta antes de exibi-la e use a mesma verificação nas respostas em cache. Compare, em um conjunto sintético, os bloqueios corretos e as recusas indevidas antes de ativar o bloqueio.
+In a customer-support assistant, redact tax IDs and emails before sending the prompt to the provider, check the response before displaying it and use the same check on cached responses. Compare, on a synthetic set, the correct blocks and the improper refusals before enabling blocking.
 
-## Skills relacionadas
+## Related skills
 
-- [ai-governance-and-risk-management](../ai-governance-and-risk-management/SKILL.md) para classificação de risco, documentação e supervisão humana.
+- [ai-governance-and-risk-management](../ai-governance-and-risk-management/SKILL.md) for risk classification, documentation and human oversight.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

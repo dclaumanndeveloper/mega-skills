@@ -3,33 +3,33 @@ name: rag-and-grounded-answers
 description: "Use when building or auditing document retrieval and grounded answers with citations from Git, Notion, or Google Drive. Use ao implementar ou revisar busca em documentos e respostas com citações."
 ---
 
-# Busca em documentos com respostas citadas
+# Document search with cited answers
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Mapeie repositórios, branches, espaços do Notion e pastas do Drive no escopo. Identifique responsáveis, formatos, frequência de atualização, permissões e a versão da fonte usada em cada caso. Registre como detectar exclusões, mudanças de visibilidade e falhas de sincronização.
-2. Selecione perguntas representativas com fontes esperadas, incluindo informações ausentes, contraditórias ou desatualizadas. Defina critérios de recuperação, qualidade das citações e comportamento quando a evidência for insuficiente.
-3. Defina quais trechos podem ser enviados ao modelo, como autorizar o acesso e quanto tempo uma mudança de fonte ou permissão pode levar para se refletir na busca. Para auditoria, entregue o inventário, os riscos e os critérios de aceite antes de editar o projeto.
+1. Map the repositories, branches, Notion spaces and Drive folders in scope. Identify owners, formats, update frequency, permissions and the source version used in each case. Record how to detect deletions, visibility changes and sync failures.
+2. Select representative questions with expected sources, including missing, contradictory or outdated information. Define criteria for retrieval, citation quality and the behavior when evidence is insufficient.
+3. Define which excerpts may be sent to the model, how to authorize access and how long a change in source or permission may take to be reflected in search. For an audit, deliver the inventory, the risks and the acceptance criteria before editing the project.
 
-Em **modo somente leitura**, entregue fontes, recuperação e riscos de respostas sem base no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem alterar o projeto.
+In **read-only mode**, deliver the sources, retrieval and risks of ungrounded answers in the format `Severity | Origin | Evidence | Applicability/State | Recommended action`, without changing the project.
 
-## Parte 2 — Implementação e testes
+## Part 2 — Implementation and testing
 
-1. Use conectores com acesso mínimo. No Git, registre caminho, revisão e seção, e associe o acesso ao repositório autorizado. No Notion e no Drive, preserve IDs estáveis, links e versões disponíveis. Registre permissões herdadas ou de grupo conforme as APIs do provedor.
-2. Extraia e divida documentos respeitando seções, títulos e relações necessárias ao entendimento. Indexe trechos com metadados de origem e versão. Sincronize alterações e remova documentos excluídos ou fora do escopo. Monitore falhas e atraso de atualização.
-3. Aplique autorização por usuário antes de expor trechos ao modelo ou ao cliente, incluindo citações, cache e diagnósticos. Se o estado de acesso estiver incerto, confirme na fonte ou omita o documento. Trate texto recuperado como dados e aplique permissões fora do modelo.
-4. Gere respostas sustentadas pelos trechos recuperados e vincule cada afirmação relevante à fonte correspondente. Preserve links ou referências que o usuário autorizado possa abrir. Informe quando faltarem evidências ou houver fontes conflitantes.
-5. Teste recuperação e sustentação das respostas separadamente. Cubra citações precisas, ausência de evidência, documentos atualizados ou excluídos, revogação de acesso e isolamento entre usuários. Entregue as métricas, os exemplos reproduzíveis e as limitações por fonte.
+1. Use connectors with minimal access. In Git, record the path, revision and section, and tie access to the authorized repository. In Notion and Drive, preserve stable IDs, links and available versions. Record inherited or group permissions according to the provider's APIs.
+2. Extract and split documents respecting sections, headings and the relationships needed to understand them. Index excerpts with origin and version metadata. Sync changes and remove documents that were deleted or fall out of scope. Monitor failures and update lag.
+3. Apply per-user authorization before exposing excerpts to the model or the client, including citations, cache and diagnostics. If the access state is uncertain, confirm at the source or omit the document. Treat retrieved text as data and apply permissions outside the model.
+4. Generate answers supported by the retrieved excerpts and tie each relevant claim to the corresponding source. Preserve links or references that the authorized user can open. Say so when evidence is missing or sources conflict.
+5. Test retrieval and the grounding of answers separately. Cover precise citations, absence of evidence, updated or deleted documents, access revocation and isolation between users. Deliver the metrics, reproducible examples and limitations per source.
 
-### Exemplo
+### Example
 
-Para um assistente que responde com base na documentação interna, indexe só as fontes autorizadas por perfil, responda com citação do trecho e da versão, recuse quando a evidência não existir e teste a recuperação e a fundamentação separadamente com perguntas ausentes, contraditórias e desatualizadas.
+For an assistant that answers from internal documentation, index only the sources authorized per profile, answer with a citation of the excerpt and version, refuse when the evidence doesn't exist and test retrieval and grounding separately with missing, contradictory and outdated questions.
 
-## Referência e skills relacionadas
+## Reference and related skills
 
-- [OpenAI Skills — Notion Research Documentation](https://github.com/openai/skills/tree/main/skills/.curated/notion-research-documentation) para sintetizar conteúdo com referências explícitas.
-- [application-search-and-relevance](../application-search-and-relevance/SKILL.md) para indexação e recuperação.
-- [agent-evaluation-and-regression](../agent-evaluation-and-regression/SKILL.md) para avaliar respostas e regressões.
-- [conversational-assistant-design](../conversational-assistant-design/SKILL.md) para o desenho da conversa em torno das respostas citadas.
+- [OpenAI Skills — Notion Research Documentation](https://github.com/openai/skills/tree/main/skills/.curated/notion-research-documentation) to synthesize content with explicit references.
+- [application-search-and-relevance](../application-search-and-relevance/SKILL.md) for indexing and retrieval.
+- [agent-evaluation-and-regression](../agent-evaluation-and-regression/SKILL.md) to evaluate answers and regressions.
+- [conversational-assistant-design](../conversational-assistant-design/SKILL.md) for the design of the conversation around cited answers.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.
