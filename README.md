@@ -90,7 +90,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 
 | Área | Skills |
 | --- | ---: |
-| Segurança | 35 |
+| Segurança | 36 |
 | Arquitetura | 32 |
 | Dados | 39 |
 | Desenvolvimento | 49 |
@@ -99,7 +99,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | IA e agentes | 16 |
 | Educação e treinamento | 10 |
 | Produção de conteúdo e mídia | 24 |
-| **Total do repositório** | **230** |
+| **Total do repositório** | **231** |
 
 ### Segurança
 
@@ -135,6 +135,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`security-audit-logging`](skills/security-audit-logging/SKILL.md) | Registra ações sensíveis e valida integridade, acesso e entrega das evidências de auditoria. |
 | [`incident-evidence-preservation`](skills/incident-evidence-preservation/SKILL.md) | Preserva evidências digitais e valida integridade, proveniência e cadeia de custódia. |
 | [`data-loss-prevention`](skills/data-loss-prevention/SKILL.md) | Classifica conteúdo e aplica políticas de saída por canal e destino em exportações e compartilhamentos. |
+| [`privacy-rights-and-consent-management`](skills/privacy-rights-and-consent-management/SKILL.md) | Atende pedidos de acesso, correção, portabilidade e eliminação de titulares e registra e propaga consentimentos e revogações. |
 | [`security-detection-engineering`](skills/security-detection-engineering/SKILL.md) | Versiona e testa regras que transformam eventos de segurança em alertas investigáveis. |
 | [`container-runtime-hardening`](skills/container-runtime-hardening/SKILL.md) | Restringe privilégios, montagens, identidades e rede de contêineres Docker e Kubernetes e valida os controles. |
 | [`cloud-network-segmentation`](skills/cloud-network-segmentation/SKILL.md) | Restringe e valida fluxos entre redes, ambientes e contas ou projetos de nuvem. |
