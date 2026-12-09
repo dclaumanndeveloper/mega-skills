@@ -3,29 +3,29 @@ name: security-threat-modeling
 description: "Use when producing a repository-grounded threat model or implementing and validating its defensive controls. Use ao mapear ameaças e validar controles de segurança."
 ---
 
-# Modelagem de ameaças e validação de controles
+# Threat modeling and control validation
 
-## Parte 1 — Leitura e modelagem
+## Part 1 — Reading and modeling
 
-1. Defina o sistema, ambiente e fluxos no escopo. Leia código, rotas, contratos e configurações de deploy. Use diagramas C4 existentes como ponto de partida e confronte-os com as fontes do projeto.
-2. Mapeie ativos, entradas, atores, fluxos de dados e fronteiras de confiança. Vincule cada fluxo à evidência e registre o que depende de configuração ou permanece incerto.
-3. Para cada ameaça, descreva o ativo, a fronteira, a condição necessária, a consequência e os controles existentes. Priorize impacto e probabilidade com justificativa e atribua confiança às conclusões. Use cenários conceituais e evidências de arquitetura.
-4. Entregue o diagrama atualizado e uma tabela com ameaça, evidência, prioridade, controle proposto, responsável e critério de aceite. Em pedidos de diagnóstico, encerre com o relatório.
+1. Define the system, environment and data flows in scope. Read code, routes, contracts and deploy configuration. Use existing C4 diagrams as a starting point and check them against the project sources.
+2. Map assets, entry points, actors, data flows and trust boundaries. Tie each flow to evidence and record what depends on configuration or remains uncertain.
+3. For each threat, describe the asset, the boundary, the required condition, the consequence and the existing controls. Prioritize by impact and likelihood with a justification and attach a confidence level to each conclusion. Use conceptual scenarios and architecture evidence.
+4. Deliver the updated diagram and a table with threat, evidence, priority, proposed control, owner and acceptance criterion. For diagnosis requests, finish with the report.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Converta as prioridades em controles verificáveis. Reutilize a autenticação, a autorização e a gestão de segredos do projeto. Priorize medidas que reduzam exposição e acesso a dados sensíveis.
-2. Implemente os controles no escopo autorizado. Verifique os requisitos por testes de política e regressão com contas e dados fictícios. Cubra decisões permitidas e negadas, isolamento e falhas seguras nas integrações relevantes.
-3. Atualize o modelo com evidências de validação, controles pendentes e risco residual. Vincule decisões arquiteturais e indique quando revisar o modelo, como na abertura de uma interface pública ou mudança de fronteira de confiança.
+1. Turn the priorities into verifiable controls. Reuse the project's authentication, authorization and secrets management. Prefer measures that reduce exposure and access to sensitive data.
+2. Implement the controls within the authorized scope. Verify the requirements with policy and regression tests using fictitious accounts and data. Cover allowed and denied decisions, isolation and safe failure in the relevant integrations.
+3. Update the model with validation evidence, pending controls and residual risk. Link architectural decisions and state when to review the model, such as when a public interface is opened or a trust boundary changes.
 
-### Exemplo
+### Example
 
-Para um serviço de upload, desenhe o fluxo de dados e as fronteiras de confiança, liste as ameaças por categoria, priorize e verifique no código se os controles correspondentes existem.
+For an upload service, draw the data flow and trust boundaries, list the threats by category, prioritize them and check in the code that the matching controls exist.
 
-## Referência e skills relacionadas
+## Reference and related skills
 
-- [OpenAI Skills — security-threat-model](https://github.com/openai/skills/blob/main/skills/.curated/security-threat-model/SKILL.md), referência para escopo, evidências e priorização. Esta skill acrescenta integração com C4 e acompanhamento dos controles até a validação.
-- [architecture-documentation-and-decisions](../architecture-documentation-and-decisions/SKILL.md) para diagramas e ADRs.
-- [cybersecurity-remediation](../cybersecurity-remediation/SKILL.md) para correções com evidências.
+- [OpenAI Skills — security-threat-model](https://github.com/openai/skills/blob/main/skills/.curated/security-threat-model/SKILL.md), a reference for scope, evidence and prioritization. This skill adds C4 integration and tracks controls through to validation.
+- [architecture-documentation-and-decisions](../architecture-documentation-and-decisions/SKILL.md) for diagrams and ADRs.
+- [cybersecurity-remediation](../cybersecurity-remediation/SKILL.md) for fixes backed by evidence.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record what is pending.

@@ -3,35 +3,35 @@ name: cybersecurity-remediation
 description: Use when implementing and verifying fixes from a cybersecurity-review report covering code, vulnerable dependencies, or CVE findings. Use também para corrigir e verificar vulnerabilidades de código, dependências e CVEs apontadas em revisão de segurança.
 ---
 
-# Correção de vulnerabilidades
+# Vulnerability remediation
 
-Use o relatório de `cybersecurity-review` como entrada. Verifique cada achado na revisão atual, corrija os que se aplicam e registre o resultado por achado.
+Use the `cybersecurity-review` report as input. Verify each finding against the current revision, fix the ones that apply and record the outcome per finding.
 
-## 1. Confirmar os achados
+## 1. Confirm the findings
 
-- Identifique o relatório, a revisão analisada e o SHA atual. Confira cada evidência no código, na configuração ou no lockfile atual. Preserve mudanças locais do usuário.
-- Siga a prioridade do relatório. Revise a prioridade se a exposição ou o impacto no checkout atual forem diferentes e explique o motivo.
-- Registre como já corrigido o achado cuja correção esteja presente e verificada. Quando faltar evidência, identifique o dado ou artefato específico que permitiria confirmar a aplicabilidade e prossiga com as correções independentes.
+- Identify the report, the analyzed revision and the current SHA. Check each piece of evidence against the current code, configuration or lockfile. Preserve the user's local changes.
+- Follow the report's priority. Revise the priority if the exposure or impact in the current checkout is different, and explain why.
+- Record a finding as already fixed when its fix is present and verified. When evidence is missing, name the specific data or artifact that would confirm applicability and carry on with the independent fixes.
 
-## 2. Aplicar as correções
+## 2. Apply the fixes
 
-- Para achados de código, corrija a causa no ponto em que a regra de segurança deve ser aplicada. Preserve o comportamento legítimo e cubra a regra com testes locais que verifiquem os resultados esperados.
-- Para dependências, use a faixa corrigida publicada pelo mantenedor para o produto e ecossistema correspondentes. Use o gerenciador do projeto para atualizar o manifesto e o lockfile conforme necessário. Para uma transitiva, identifique todas as cadeias relevantes e prefira atualizar as dependências diretas que a introduzem. Confira todas as instâncias resolvidas do pacote.
-- Quando a correção estiver bloqueada, registre o impedimento. Se houver mitigação aplicável, registre o risco residual e a condição para concluir a correção definitiva.
+- For code findings, fix the cause at the point where the security rule must be enforced. Preserve legitimate behavior and cover the rule with local tests that check the expected results.
+- For dependencies, use the fixed range published by the maintainer for the matching product and ecosystem. Use the project's package manager to update the manifest and lockfile as needed. For a transitive dependency, identify every relevant chain and prefer updating the direct dependencies that introduce it. Check all resolved instances of the package.
+- When a fix is blocked, record the blocker. If a mitigation applies, record the residual risk and the condition to complete the definitive fix.
 
-## 3. Verificar e entregar
+## 3. Verify and deliver
 
-- Execute os testes relevantes e as verificações de segurança disponíveis. Para dependências, compare as versões resolvidas antes e depois com a faixa afetada e confira o lockfile gerado. Revise o diff final para confirmar o escopo da alteração.
-- Entregue um resumo por achado com identificador, estado, arquivos alterados, evidência e resultado da verificação. Para dependências, inclua as versões anterior e nova. Indique verificações que ficaram pendentes.
+- Run the relevant tests and the available security checks. For dependencies, compare the resolved versions before and after against the affected range and check the generated lockfile. Review the final diff to confirm the scope of the change.
+- Deliver a summary per finding with identifier, state, changed files, evidence and verification result. For dependencies, include the previous and new versions. State any checks that remain pending.
 
-| Estado | Critério |
+| State | Criterion |
 | --- | --- |
-| Corrigido | Mudança aplicada e verificada |
-| Já corrigido | Correção presente antes das edições e verificada |
-| Aplicabilidade descartada | Evidência atual demonstra que o achado está fora do escopo afetado |
-| Mitigado | Exposição reduzida e risco residual registrado |
-| Pendente | Evidência, correção ou verificação ainda necessária |
+| Fixed | Change applied and verified |
+| Already fixed | Fix present before the edits and verified |
+| Applicability ruled out | Current evidence shows the finding is outside the affected scope |
+| Mitigated | Exposure reduced and residual risk recorded |
+| Pending | Evidence, fix or verification still needed |
 
-### Exemplo
+### Example
 
-Se uma dependência transitiva afetada aparecer em duas cadeias, atualize as dependências diretas correspondentes conforme necessário. Confira no lockfile que cada resolução saiu da faixa afetada, rode os testes relevantes e registre as versões anterior e nova. Se uma cadeia continuar afetada, registre o achado como pendente e identifique a cadeia restante.
+If an affected transitive dependency appears in two chains, update the matching direct dependencies as needed. Check in the lockfile that each resolution left the affected range, run the relevant tests and record the previous and new versions. If one chain is still affected, record the finding as pending and identify the remaining chain.

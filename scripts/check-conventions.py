@@ -23,56 +23,93 @@ def err(skill, msg):
 
 incoming = collections.Counter()
 docs = {}
-for name in dirs:
-    path = f'skills/{name}/SKILL.md'
-    if not os.path.isfile(path):
-        err(name, 'sem SKILL.md')
-        continue
+PT = {
+    'example': r'^### Exemplo',
+    'example_msg': 'sem seção "### Exemplo"',
+    'deliver': r'[Ee]ntreg',
+    'deliver_msg': 'sem orientação de entrega',
+    'partial': 'instalação parcial',
+}
+EN = {
+    'example': r'^### Example',
+    'example_msg': 'sem seção "### Example" (SKILL.md em inglês)',
+    'deliver': r'[Dd]eliver',
+    'deliver_msg': 'sem orientação de entrega em inglês (Deliver/Delivery)',
+    'partial': 'In a partial installation',
+}
+
+
+def check_file(name, path, lang, expected_desc=None):
+    """lang: PT (corpo em português) ou EN (corpo em inglês)."""
     text = open(path, encoding='utf8').read()
-    docs[name] = text
+    label = name if path.endswith('/SKILL.md') else f'{name} ({os.path.basename(path)})'
     m = re.match(r'---\n(.*?)\n---\n', text, re.S)
     if not m:
-        err(name, 'sem frontmatter')
-        continue
+        err(label, 'sem frontmatter')
+        return None
     fm_text = m.group(1)
     keys = re.findall(r'^([A-Za-z_-]+):', fm_text, re.M)
     if sorted(keys) != ['description', 'name']:
-        err(name, f'frontmatter deve ter só name e description (tem {keys})')
+        err(label, f'frontmatter deve ter só name e description (tem {keys})')
     nm = re.search(r'^name: *(.+?) *$', fm_text, re.M)
     if not nm or nm.group(1) != name:
-        err(name, 'name diferente do diretório')
+        err(label, 'name diferente do diretório')
     desc = re.search(r'^description: *(.+)$', fm_text, re.M | re.S)
     d = desc.group(1) if desc else ''
+    if expected_desc is not None and d != expected_desc:
+        err(label, 'descrição diferente da de SKILL.md')
     if not re.search(r'\bUse (when|for)\b', d):
-        err(name, 'descrição sem "Use when/for" em inglês')
+        err(label, 'descrição sem "Use when/for" em inglês')
     if not re.search(r'\bUse (para|ao|também|quando|em|na|no|a|o)\b', d):
-        err(name, 'descrição sem "Use ..." em português')
+        err(label, 'descrição sem "Use ..." em português')
     if len(d) > 1024:
-        err(name, 'descrição acima de 1024 caracteres')
+        err(label, 'descrição acima de 1024 caracteres')
     body = text[m.end():]
     if not re.search(r'^# \S', body, re.M):
-        err(name, 'sem título H1')
+        err(label, 'sem título H1')
     if '\t' in text:
-        err(name, 'contém tabulação')
+        err(label, 'contém tabulação')
     if re.search(r'[ ]+$', text, re.M):
-        err(name, 'espaço no fim de linha')
+        err(label, 'espaço no fim de linha')
     if not text.endswith('\n') or text.endswith('\n\n'):
-        err(name, 'o arquivo deve terminar com exatamente uma quebra de linha')
-    if not re.search(r'^### Exemplo', text, re.M):
-        err(name, 'sem seção "### Exemplo"')
-    if not re.search(r'[Ee]ntreg', text):
-        err(name, 'sem orientação de entrega')
+        err(label, 'o arquivo deve terminar com exatamente uma quebra de linha')
+    if not re.search(lang['example'], text, re.M):
+        err(label, lang['example_msg'])
+    if not re.search(lang['deliver'], text):
+        err(label, lang['deliver_msg'])
     refs = set(re.findall(r'\]\(\.\./([^/)]+)/SKILL\.md\)', text))
     refs |= set(re.findall(r'`\.\./([^/`]+)/SKILL\.md`', text))
     for r in refs:
         if r not in dirs:
-            err(name, f'link para skill inexistente: {r}')
+            err(label, f'link para skill inexistente: {r}')
         elif r == name:
-            err(name, 'referência a si mesma')
-        else:
+            err(label, 'referência a si mesma')
+    if refs and lang['partial'] not in text:
+        err(label, 'referencia outras skills mas não tem a linha de instalação parcial')
+    return text, d, refs
+
+
+paired = []
+for name in dirs:
+    path = f'skills/{name}/SKILL.md'
+    pt_path = f'skills/{name}/SKILL.pt-BR.md'
+    if not os.path.isfile(path):
+        err(name, 'sem SKILL.md')
+        continue
+    is_paired = os.path.isfile(pt_path)
+    res = check_file(name, path, EN if is_paired else PT)
+    if not res:
+        continue
+    text, desc, refs = res
+    docs[name] = text
+    for r in refs:
+        if r in dirs and r != name:
             incoming[r] += 1
-    if refs and 'instalação parcial' not in text:
-        err(name, 'referencia outras skills mas não tem a linha de instalação parcial')
+    if is_paired:
+        paired.append(name)
+        pt = check_file(name, pt_path, PT, expected_desc=desc)
+        if pt and pt[2] != refs:
+            err(name, 'SKILL.md e SKILL.pt-BR.md devem apontar para as mesmas skills relacionadas')
 
 for name in dirs:
     if name in docs and incoming[name] == 0 and name != 'project-review-router':
@@ -113,4 +150,4 @@ if errors:
     for e in errors:
         print(f' - {e}')
     sys.exit(1)
-print(f'ok: {len(dirs)} skills conferidas')
+print(f'ok: {len(dirs)} skills conferidas ({len(paired)} com SKILL.md em inglês e SKILL.pt-BR.md)')
