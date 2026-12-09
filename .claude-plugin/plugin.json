@@ -1,0 +1,16 @@
+{
+  "name": "mega-skills",
+  "description": "300+ skills for AI coding agents: security, architecture, data, development, delivery, operations, AI, education, content and engineering management (EN/PT)",
+  "version": "0.1.0",
+  "author": {
+    "name": "dclaumanndeveloper"
+  },
+  "homepage": "https://github.com/dclaumanndeveloper/mega-skills",
+  "repository": "https://github.com/dclaumanndeveloper/mega-skills",
+  "license": "MIT",
+  "keywords": [
+    "skills",
+    "agents",
+    "engineering"
+  ]
+}
