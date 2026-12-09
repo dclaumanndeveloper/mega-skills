@@ -390,7 +390,7 @@ Para projetos com múltiplas camadas, use [`project-review-router`](skills/proje
 | Perfil | Skills encadeadas |
 | --- | --- |
 | **Pré-PR** | `cybersecurity-review` -> `api-contract-compatibility` -> `orm-schema-validation` -> `automated-regression-testing` |
-| **Pré-release** | `cybersecurity-review` -> `secrets-and-credential-management` -> `ci-cd-workflow-hardening` -> `sbom-and-artifact-provenance` -> `vulnerability-status-and-vex` -> `zero-downtime-schema-migrations` -> `api-contract-compatibility` -> `release-readiness-review` |
+| **Pré-release** | `cybersecurity-review` -> `secrets-and-credential-management` -> `ci-cd-workflow-hardening` -> `sbom-and-artifact-provenance` -> `vulnerability-status-and-vex` -> `dependency-license-compliance` -> `zero-downtime-schema-migrations` -> `api-contract-compatibility` -> `release-readiness-review` |
 | **Auditoria de segurança e dados** | `cybersecurity-review` -> `defensive-red-team` -> `secrets-and-credential-management` -> `orm-schema-validation` -> `data-retention-lifecycle` |
 | **Monorepo híbrido** | Perfil da fase em todos os ecossistemas + skills dos componentes ativos (`idempotency-and-reconciliation`, `rate-limiting-and-backpressure`, `docker-compose-performance`, `accessibility-audit-and-remediation`, `frontend-performance-optimization`, `database-performance-optimization`, `cache-strategy-and-invalidation`, `ai-system-improvement`). |
 
