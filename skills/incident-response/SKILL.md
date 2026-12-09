@@ -1,6 +1,6 @@
 ---
 name: incident-response
-description: Use when triaging service alerts, investigating operational or security incidents, recommending or executing authorized mitigations, and verifying recovery. Use também para triar alertas, investigar incidentes operacionais ou de segurança, mitigar e validar recuperação.
+description: "Use when triaging service alerts, investigating operational or security incidents, recommending or executing authorized mitigations, verifying recovery, or running the post-incident review and runbooks. Use também para triar alertas, investigar incidentes operacionais ou de segurança, mitigar, validar recuperação, conduzir a revisão pós-incidente sem culpados e escrever runbooks de plantão."
 ---
 
 # Resposta a incidentes
@@ -29,6 +29,14 @@ Compare erros, latência e sucesso do fluxo principal com as condições anterio
 
 Inclua resumo, impacto, linha do tempo, hipóteses, ações recomendadas e executadas, verificação e estado final, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Registre a causa confirmada quando houver evidência, deixe perguntas em aberto explícitas e vincule ações aos responsáveis quando conhecidos. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
+## 5. Revisão pós-incidente e runbooks
+
+Execute esta etapa depois da recuperação, com os envolvidos e o responsável do serviço. Em pedidos de revisão ou auditoria, entregue apenas o rascunho e o diagnóstico dos runbooks, em modo somente leitura.
+
+- Reconstrua a linha do tempo com os fatos verificados, as hipóteses e as lacunas, e meça o tempo até detectar, responder e recuperar. Analise os fatores contribuintes (detecção, alertas, runbooks, mudanças, dependências, comunicação e decisões tomadas com a informação da hora) em linguagem sobre sistemas e processos, sem atribuir culpa a pessoas. Marque como causa confirmada somente o que tiver evidência e registre o que funcionou e o que foi sorte. Use [slo-and-error-budget](../slo-and-error-budget/SKILL.md) para o impacto no orçamento de erros e [incident-evidence-preservation](../incident-evidence-preservation/SKILL.md) em incidentes de segurança.
+- Transforme as conclusões em ações verificáveis, cada uma com responsável, prazo, critério de conclusão e o risco que reduz. Prefira ações que removam a classe de falha, como automação, limites e testes. Registre-as no rastreador do projeto, acompanhe até a conclusão e confirme o efeito com evidência, como um teste que reproduz a falha ou um alerta que dispara no cenário.
+- Escreva ou corrija runbooks para os cenários expostos: sintomas e alertas associados, verificações iniciais, ações seguras e reversíveis em ordem, critérios de escalonamento e como confirmar a recuperação, com identificação das etapas que exigem autorização. Peça a alguém que não os escreveu para executá-los em ambiente isolado, corrija o que confundiu ou falhou e vincule cada alerta acionável ao seu runbook ([incident-monitoring-setup](../incident-monitoring-setup/SKILL.md)).
+
 ### Exemplo
 
-Se erros aumentarem após um deploy, compare as versões e valide se uma migration tornou a anterior incompatível. Se a reversão for compatível e autorizada, execute-a e confirme o fluxo principal, a taxa de erros e o processamento da fila. Se a causa ainda estiver em investigação, registre a recuperação do serviço e a hipótese separadamente.
+Se erros aumentarem após um deploy, compare as versões e valide se uma migration tornou a anterior incompatível. Se a reversão for compatível e autorizada, execute-a e confirme o fluxo principal, a taxa de erros e o processamento da fila. Se a causa ainda estiver em investigação, registre a recuperação do serviço e a hipótese separadamente. Depois da recuperação, registre por que o alerta disparou tarde, crie a ação de ajustar o limite e um teste de carga e escreva um runbook para esvaziar a fila com segurança.
