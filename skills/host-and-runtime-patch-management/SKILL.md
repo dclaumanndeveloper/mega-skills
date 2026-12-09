@@ -31,4 +31,8 @@ Entregue o inventário, a política, o plano por etapas com janelas, as evidênc
 
 Em uma imagem base de runtime com fim de suporte em dois meses, reconstrua a imagem na versão mantida, rode os testes em homologação, implante em uma réplica em produção, confirme a saúde e só então atualize as demais, mantendo a imagem anterior para reversão.
 
+## Skills relacionadas
+
+- [linux-server-hardening-and-administration](../linux-server-hardening-and-administration/SKILL.md) para a configuração segura do host além das atualizações.
+
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

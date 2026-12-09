@@ -40,4 +40,8 @@ Apresente referências comparadas, resultado por contrato, estratégia de migra�
 
 Se um produtor passar a exigir um campo novo no schema de um evento, teste o consumidor novo com uma mensagem antiga. Se houver falha, planeje uma etapa em que o consumidor aceite as duas versões antes de tornar o campo obrigatório.
 
+## Skills relacionadas
+
+- [rest-api-design](../rest-api-design/SKILL.md) para o desenho das rotas, erros e paginação antes de versionar.
+
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
