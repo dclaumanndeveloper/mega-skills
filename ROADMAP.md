@@ -22,9 +22,10 @@ Quality and discoverability come before volume. Phases are ordered by what most 
 
 ## 3. Discovery and installation
 
-- [ ] Showcase README: categories, search, "start here" paths by role
-- [ ] Thematic bundles (security, data, delivery, content) installable on their own
-- [ ] Plugin manifests for agents that support them
+- [x] "Start here" bundles by role in the README
+- [ ] Showcase README: search and per-category landing pages
+- [x] Thematic bundles installable on their own: 8 bundles in `bundles/bundles.json`, validated in CI by `scripts/bundles.py`
+- [x] Claude Code plugin manifest and marketplace (`.claude-plugin/`). Passes `claude plugin validate`; per-bundle plugins are still open.
 
 ## 4. Bilingual content
 
