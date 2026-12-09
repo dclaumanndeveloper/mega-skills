@@ -29,5 +29,6 @@ Para um app de anotações que funciona sem conexão, grave as alterações loca
 
 - [cache-strategy-and-invalidation](../cache-strategy-and-invalidation/SKILL.md) para políticas de cache e invalidação.
 - [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md) para reenvios e confirmação de operações incertas.
+- [real-time-collaborative-editing](../real-time-collaborative-editing/SKILL.md) para edição simultânea por vários usuários.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

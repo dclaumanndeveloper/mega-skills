@@ -24,7 +24,7 @@ Diagnostique o comportamento atual, implemente mudanças sustentadas por evidên
 | Agentes | Inspecione passos, decisões de ferramenta, estados, falhas, reprises e efeitos externos. Teste permissões, limites de execução, entradas não confiáveis e recuperação segura. Preserve ações que exigem autorização humana. |
 | ML tradicional | Use [machine-learning-development](../machine-learning-development/SKILL.md). Investigue qualidade dos dados, vazamento, drift, atributos, calibração e limiares. Compare por coorte e reporte tamanho e incerteza, especialmente em grupos pequenos. |
 
-- Priorize a menor mudança que resolve a causa observada. Compare candidatos com orçamento e condições equivalentes. Use ajuste fino quando houver exemplos adequados e evidência de que a mudança proposta atende à necessidade.
+- Priorize a menor mudança que resolve a causa observada. Compare candidatos com orçamento e condições equivalentes. Antes de recorrer a ajuste fino, esgote prompt, contexto e RAG: ele serve melhor a estilo, formato e comportamento estáveis que a conhecimento que muda. Use-o quando houver exemplos adequados, revisados e separados do conjunto de avaliação, e evidência de que o ganho compensa o custo de treino, de versionamento e de reavaliação a cada troca do modelo-base.
 - Preserve contratos e integre a mudança pelo ponto de entrada normal. Registre diffs, versões de artefatos e configurações, incluindo como reverter.
 
 ## 3. Avaliar e entregar

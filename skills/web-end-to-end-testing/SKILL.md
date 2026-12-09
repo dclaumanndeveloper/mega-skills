@@ -31,4 +31,8 @@ Entregue a suíte, a configuração do CI, a política de dados e de isolamento,
 
 Para o fluxo de compra, crie o produto e a conta por API, simule o provedor de pagamento, faça o teste pela interface com seletores por papel e confirme o pedido concluído. Rode a suíte dez vezes no CI antes de torná-la obrigatória.
 
+## Skills relacionadas
+
+- [cross-browser-and-device-compatibility](../cross-browser-and-device-compatibility/SKILL.md) para a política e a matriz de navegadores e dispositivos.
+
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

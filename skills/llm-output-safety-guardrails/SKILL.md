@@ -31,4 +31,8 @@ Entregue a política versionada, os controles e seus pontos de aplicação, o co
 
 Em um assistente de atendimento, redija CPFs e e-mails antes de enviar o prompt ao provedor, verifique a resposta antes de exibi-la e use a mesma verificação nas respostas em cache. Compare, em um conjunto sintético, os bloqueios corretos e as recusas indevidas antes de ativar o bloqueio.
 
+## Skills relacionadas
+
+- [ai-governance-and-risk-management](../ai-governance-and-risk-management/SKILL.md) para classificação de risco, documentação e supervisão humana.
+
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

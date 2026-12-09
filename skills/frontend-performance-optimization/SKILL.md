@@ -24,7 +24,7 @@ Meça jornadas representativas, corrija gargalos comprovados e configure verific
 ## 2. Corrigir e verificar
 
 - Use traces, cascata de rede e análise do bundle para vincular cada sugestão ao gargalo. Priorize por impacto na jornada. Aplique alterações no ponto de entrada normal e preserve acessibilidade, funcionalidade e comportamento do cache.
-- Conforme a evidência, reduza JavaScript e tarefas longas, antecipe a descoberta de recursos críticos, otimize mídia ou reserve espaço para conteúdo dinâmico. Verifique efeitos sobre outras rotas e dispositivos.
+- Conforme a evidência, reduza JavaScript e tarefas longas, antecipe a descoberta de recursos críticos, otimize mídia ou reserve espaço para conteúdo dinâmico. Para imagens, sirva formatos modernos com alternativa, tamanhos responsivos (`srcset` e `sizes`) e dimensões declaradas, carregue sob demanda as que ficam fora da primeira dobra, priorize a imagem do LCP e comprima conforme o uso, sem degradar o que o usuário precisa ver. Verifique efeitos sobre outras rotas e dispositivos.
 - Repita a linha de base sob condições comparáveis. Registre métricas antes e depois, amostra e variabilidade. Após um deploy autorizado, acompanhe as métricas de campo em uma janela suficiente antes de declarar melhora para usuários reais.
 
 ## 3. Configurar limites no CI
@@ -43,5 +43,6 @@ Se a imagem principal for o elemento LCP e aparecer tarde na cascata, confirme q
 - [react-native-expo-performance](../react-native-expo-performance/SKILL.md) para otimizar aplicações React Native e Expo.
 - [technical-seo-and-indexing](../technical-seo-and-indexing/SKILL.md) para garantir rastreamento e indexação.
 - [webassembly-development-and-integration](../webassembly-development-and-integration/SKILL.md) para cálculo intenso com WebAssembly.
+- [cross-browser-and-device-compatibility](../cross-browser-and-device-compatibility/SKILL.md) para o custo de polyfills e a compatibilidade por ambiente.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
