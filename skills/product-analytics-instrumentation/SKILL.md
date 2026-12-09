@@ -34,3 +34,7 @@ Inclua inventário, plano de eventos, alterações na coleta, consultas ou pain�
 ### Exemplo
 
 Para checkout, registre a abertura no cliente e a conclusão após a confirmação do pedido no servidor. Use um identificador estável da conclusão para deduplicar retries. Compare o funil com os pedidos confirmados no mesmo período e na mesma população antes de usar a métrica em um teste A/B.
+
+## Skills relacionadas
+
+- [data-visualization-and-dashboards](../data-visualization-and-dashboards/SKILL.md) para projetar painéis legíveis e corretos.

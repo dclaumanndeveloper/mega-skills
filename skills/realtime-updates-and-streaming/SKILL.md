@@ -25,3 +25,4 @@ description: "Use when designing or implementing real-time application updates w
 
 - [rate-limiting-and-backpressure](../rate-limiting-and-backpressure/SKILL.md) para limitação e controle de sobrecarga.
 - [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md) para reenvios e recuperação de estado.
+- [game-development](../game-development/SKILL.md) para jogos com multiplayer e tempo real.

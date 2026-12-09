@@ -92,14 +92,14 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | --- | ---: |
 | Segurança | 40 |
 | Arquitetura | 36 |
-| Dados | 40 |
-| Desenvolvimento | 58 |
+| Dados | 42 |
+| Desenvolvimento | 63 |
 | Entrega e CI/CD | 13 |
 | Operação e desempenho | 16 |
 | IA e agentes | 18 |
 | Educação e treinamento | 13 |
 | Produção de conteúdo e mídia | 26 |
-| **Total do repositório** | **260** |
+| **Total do repositório** | **267** |
 
 ### Segurança
 
@@ -195,10 +195,12 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`database-migration`](skills/database-migration/SKILL.md) | Migra dados entre instâncias ou motores, valida a integridade e planeja a transferência de escritas. |
 | [`zero-downtime-schema-migrations`](skills/zero-downtime-schema-migrations/SKILL.md) | Revisa, implementa e ensaia mudanças de esquema com tráfego ativo. |
 | [`data-quality-validation`](skills/data-quality-validation/SKILL.md) | Diagnostica problemas de qualidade de dados e configura verificações contínuas com alertas. |
+| [`web-scraping-and-data-collection`](skills/web-scraping-and-data-collection/SKILL.md) | Coleta dados da web com limites legais e éticos, robots.txt, limite de taxa, parsing resiliente e proveniência. |
 | [`cross-system-data-reconciliation`](skills/cross-system-data-reconciliation/SKILL.md) | Diagnostica divergências entre sistemas e configura conciliação recorrente e reparos autorizados. |
 | [`entity-resolution-and-record-linkage`](skills/entity-resolution-and-record-linkage/SKILL.md) | Vincula registros que representam a mesma entidade e valida correspondências ambíguas. |
 | [`dimensional-data-modeling`](skills/dimensional-data-modeling/SKILL.md) | Modela fatos e dimensões para analytics e testa agregações sem dupla contagem. |
 | [`analytics-semantic-layer`](skills/analytics-semantic-layer/SKILL.md) | Publica métricas versionadas e valida sua consistência entre relatórios. |
+| [`data-visualization-and-dashboards`](skills/data-visualization-and-dashboards/SKILL.md) | Projeta e revisa gráficos e dashboards: tipo de gráfico, leitura honesta, acessibilidade, desempenho e correção dos números. |
 | [`data-contract-design-and-validation`](skills/data-contract-design-and-validation/SKILL.md) | Versiona e valida garantias de esquema, significado e atualização de conjuntos de dados. |
 | [`reference-data-management`](skills/reference-data-management/SKILL.md) | Versiona códigos compartilhados e valida mapeamentos, leitura histórica e compatibilidade entre consumidores. |
 | [`historical-data-backfill`](skills/historical-data-backfill/SKILL.md) | Recalcula recortes históricos e valida sua publicação em paralelo à carga corrente. |
@@ -247,6 +249,10 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`react-nextjs-performance`](skills/react-nextjs-performance/SKILL.md) | Mede e corrige gargalos em React e Next.js com App Router e Pages Router. |
 | [`react-native-expo-performance`](skills/react-native-expo-performance/SKILL.md) | Mede e corrige gargalos em Expo e React Native com validação em dispositivos. |
 | [`mobile-end-to-end-testing`](skills/mobile-end-to-end-testing/SKILL.md) | Implementa testes de ponta a ponta em Android e iOS, localmente e no CI. |
+| [`native-ios-android-development`](skills/native-ios-android-development/SKILL.md) | Constrói e revisa apps nativos Swift/SwiftUI e Kotlin/Compose: arquitetura, ciclo de vida, concorrência e permissões. |
+| [`mobile-accessibility`](skills/mobile-accessibility/SKILL.md) | Audita e corrige acessibilidade em apps móveis com VoiceOver, TalkBack, texto dinâmico e alvos de toque. |
+| [`game-development`](skills/game-development/SKILL.md) | Projeta e revisa jogos em Unity, Unreal ou Godot: game loop, desempenho, dados salvos, multiplayer e playtests. |
+| [`iot-and-embedded-systems`](skills/iot-and-embedded-systems/SKILL.md) | Projeta e revisa IoT e firmware: restrições de energia e memória, identidade, atualização segura e operação de frotas. |
 | [`web-end-to-end-testing`](skills/web-end-to-end-testing/SKILL.md) | Projeta, estabiliza e executa testes de ponta a ponta de aplicações web no navegador, localmente e no CI. |
 | [`desktop-and-browser-extension-development`](skills/desktop-and-browser-extension-development/SKILL.md) | Desenvolve e revisa apps desktop e extensões de navegador: isolamento, permissões, IPC, assinatura e atualização. |
 | [`technical-seo-and-indexing`](skills/technical-seo-and-indexing/SKILL.md) | Audita e implementa rastreamento, indexação, metadados e validação de migrações de sites. |
@@ -254,6 +260,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`transactional-notifications-and-delivery`](skills/transactional-notifications-and-delivery/SKILL.md) | Implementa e-mail transacional, push e avisos no aplicativo com filas, deduplicação e acompanhamento de entrega. |
 | [`file-upload-and-object-storage`](skills/file-upload-and-object-storage/SKILL.md) | Implementa uploads pelo backend ou com URLs assinadas, validação de arquivos e downloads autorizados. |
 | [`bulk-data-import-and-export`](skills/bulk-data-import-and-export/SKILL.md) | Implementa importação e exportação de CSV e Excel com validação, reprocessamento e controle de acesso. |
+| [`pdf-and-report-generation`](skills/pdf-and-report-generation/SKILL.md) | Gera PDFs e relatórios a partir de dados: modelos, paginação, acessibilidade, segurança do renderizador e testes. |
 | [`realtime-updates-and-streaming`](skills/realtime-updates-and-streaming/SKILL.md) | Implementa atualizações em tempo real com WebSocket e SSE, reconexão e retomada de eventos. |
 | [`scheduled-jobs-and-background-processing`](skills/scheduled-jobs-and-background-processing/SKILL.md) | Implementa tarefas periódicas e processamento assíncrono com filas, workers e recuperação de falhas. |
 | [`cache-strategy-and-invalidation`](skills/cache-strategy-and-invalidation/SKILL.md) | Audita e implementa cache e invalidação no navegador, na CDN e no backend. |
