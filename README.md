@@ -65,7 +65,14 @@ Em uma cópia deste repositório, com Node.js 22.13 ou superior, inicie o painel
 node monitor/usage.mjs serve
 ```
 
-Acesse <http://127.0.0.1:4317>. O painel atualiza a cada dois segundos e exibe skills em execução, agente, etapa, histórico, contagens por status e duração média. Quando o agente conhece o total de etapas, o painel também mostra o progresso numérico.
+Acesse <http://127.0.0.1:4317>. O painel atualiza a cada dois segundos e exibe:
+
+- **Visão geral**, com execuções, taxa de sucesso, duração média e quantas skills do catálogo já foram usadas, filtrada por período (7, 30, 90 dias ou todo o histórico).
+- **Execuções por dia**, nos últimos 30 dias, com alternativa em tabela.
+- **Em execução**, com agente, etapa, progresso numérico quando o agente conhece o total de etapas e um aviso quando a execução está sem atualização há mais de 30 minutos.
+- **Uso por skill**, com busca e ordenação por qualquer coluna, taxa de sucesso e data da última execução, além do uso **por agente**.
+- **Cobertura do catálogo**, com a lista de skills que nunca foram usadas.
+- **Histórico recente**, com filtro por status e a linha do tempo de cada execução, incluindo o tempo entre as etapas.
 
 ### Configurar seus agentes
 
@@ -82,7 +89,7 @@ node monitor/usage.mjs progress "$run_id" "Validar relacionamentos" 2
 node monitor/usage.mjs finish "$run_id" completed
 ```
 
-O histórico fica em `~/.mega-skills/usage.sqlite`. Para usar outra pasta, configure `MEGA_SKILLS_DATA_DIR` com o mesmo caminho absoluto no painel e nos agentes. O servidor aceita apenas conexões pela interface local e não recebe eventos via HTTP. Uma execução interrompida sem evento final continua aberta. Use o ID listado em `/api/usage` para encerrá-la com `finish <id> cancelled`.
+O histórico fica em `~/.mega-skills/usage.sqlite`. Para usar outra pasta, configure `MEGA_SKILLS_DATA_DIR` com o mesmo caminho absoluto no painel e nos agentes. O servidor aceita apenas conexões pela interface local e não recebe eventos via HTTP. Uma execução interrompida sem evento final continua aberta. Use o ID listado em `/api/usage` para encerrá-la com `finish <id> cancelled`, ou cancele de uma vez todas as que estão sem atualização há mais de 2 horas com `node monitor/usage.mjs cancel-stale`. Informe outro prazo, em minutos, como argumento, por exemplo `cancel-stale 30`.
 
 ## Catálogo
 

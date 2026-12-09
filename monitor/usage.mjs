@@ -1,6 +1,6 @@
 import { createServer } from 'node:http'
 import { randomUUID } from 'node:crypto'
-import { mkdirSync, readFileSync } from 'node:fs'
+import { existsSync, mkdirSync, readdirSync, readFileSync } from 'node:fs'
 import { homedir } from 'node:os'
 import { join, resolve } from 'node:path'
 import { DatabaseSync } from 'node:sqlite'
@@ -9,7 +9,9 @@ const [command, first, second, third, fourth, fifth, ...extra] = process.argv.sl
 const statuses = ['running', 'completed', 'failed', 'cancelled']
 const slug = /^[a-z0-9][a-z0-9-]{0,79}$/
 const validId = /^[0-9a-f-]{36}$/
-const usage = 'Comandos: serve [porta] | start <skill> <agente> [total] | progress <id> <etapa> [concluídas] [total] | finish <id> <completed|failed|cancelled>'
+const usage = 'Comandos: serve [porta] | start <skill> <agente> [total] | progress <id> <etapa> [concluídas] [total] | finish <id> <completed|failed|cancelled> | cancel-stale [minutos]'
+const periods = { 7: 7, 30: 30, 90: 90, all: null }
+const staleMinutes = 30
 const success = value => console.log(value)
 const now = () => new Date().toISOString()
 
@@ -51,12 +53,22 @@ try {
         response.writeHead(405, { ...headers, Allow: 'GET' }).end()
         return
       }
-      if (request.url === '/') {
+      const url = new URL(request.url ?? '/', 'http://' + expectedHost)
+      if (url.pathname === '/') {
         response.writeHead(200, { ...headers, 'Content-Type': 'text/html; charset=utf-8' }).end(html)
         return
       }
       try {
-        if (request.url === '/api/usage') {
+        if (url.pathname === '/api/usage') {
+          const period = url.searchParams.get('days') ?? 'all'
+          if (!Object.hasOwn(periods, period)) {
+            response.writeHead(400, headers).end()
+            return
+          }
+          const days = periods[period]
+          const since = days === null ? '' : new Date(Date.now() - days * 86400000).toISOString()
+          const where = since ? 'WHERE started_at >= ?' : ''
+          const args = since ? [since] : []
           const usage = db.prepare(`
             SELECT skill, count(*) AS total,
               sum(status = 'completed') AS completed,
@@ -64,16 +76,29 @@ try {
               sum(status = 'cancelled') AS cancelled,
               sum(status = 'running') AS running,
               round(avg(CASE WHEN finished_at IS NOT NULL THEN
-                (julianday(finished_at) - julianday(started_at)) * 86400 END), 1) AS avg_seconds
-            FROM runs GROUP BY skill ORDER BY total DESC, skill
-          `).all()
+                (julianday(finished_at) - julianday(started_at)) * 86400 END), 1) AS avg_seconds,
+              max(started_at) AS last_used
+            FROM runs ${where} GROUP BY skill ORDER BY total DESC, skill
+          `).all(...args)
+          const agents = db.prepare(`
+            SELECT agent, count(*) AS total, sum(status = 'completed') AS completed,
+              sum(status = 'failed') AS failed
+            FROM runs ${where} GROUP BY agent ORDER BY total DESC, agent
+          `).all(...args)
+          const daily = db.prepare(`
+            SELECT date(started_at, 'localtime') AS day, count(*) AS total,
+              sum(status = 'completed') AS completed, sum(status = 'failed') AS failed
+            FROM runs WHERE started_at >= ? GROUP BY day ORDER BY day
+          `).all(new Date(Date.now() - 29 * 86400000).toISOString())
+          const cutoff = Date.now() - staleMinutes * 60000
           const active = db.prepare("SELECT * FROM runs WHERE status = 'running' ORDER BY started_at DESC").all()
-          const recent = db.prepare("SELECT * FROM runs WHERE status != 'running' ORDER BY finished_at DESC LIMIT 30").all()
+            .map(run => ({ ...run, stale: Date.parse(run.updated_at) < cutoff }))
+          const recent = db.prepare("SELECT * FROM runs WHERE status != 'running' ORDER BY finished_at DESC LIMIT 50").all()
           response.writeHead(200, { ...headers, 'Content-Type': 'application/json; charset=utf-8' })
-            .end(JSON.stringify({ usage, active, recent }))
+            .end(JSON.stringify({ period, usage, agents, daily, active, recent, catalog: catalog(db), staleMinutes }))
           return
         }
-        const id = request.url?.match(/^\/api\/runs\/([0-9a-f-]{36})$/)?.[1]
+        const id = url.pathname.match(/^\/api\/runs\/([0-9a-f-]{36})$/)?.[1]
         if (id) {
           const run = db.prepare('SELECT id FROM runs WHERE id = ?').get(id)
           if (run) {
@@ -131,6 +156,15 @@ try {
     if (!result.changes && db.prepare('SELECT status FROM runs WHERE id = ?').get(first)?.status !== second) {
       throw Error('Execução ativa não encontrada.')
     }
+  } else if (command === 'cancel-stale' && !second) {
+    const minutes = first === undefined ? 120 : counter(first, 1)
+    const limit = new Date(Date.now() - minutes * 60000).toISOString()
+    const timestamp = now()
+    const result = db.prepare(`
+      UPDATE runs SET status = 'cancelled', updated_at = ?, finished_at = ?
+      WHERE status = 'running' AND updated_at < ?
+    `).run(timestamp, timestamp, limit)
+    success(String(result.changes))
   } else {
     throw Error(usage)
   }
@@ -145,4 +179,15 @@ function counter(value, minimum) {
     throw Error('Quantidade de etapas inválida.')
   }
   return number
+}
+
+function catalog(db) {
+  const root = new URL('../skills/', import.meta.url)
+  if (!existsSync(root)) return null
+  const names = readdirSync(root, { withFileTypes: true })
+    .filter(entry => entry.isDirectory() && existsSync(new URL(entry.name + '/SKILL.md', root)))
+    .map(entry => entry.name)
+    .sort()
+  const used = new Set(db.prepare('SELECT DISTINCT skill FROM runs').all().map(row => row.skill))
+  return { total: names.length, used: names.filter(name => used.has(name)).length, unused: names.filter(name => !used.has(name)) }
 }
