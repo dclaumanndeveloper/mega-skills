@@ -34,4 +34,8 @@ Entregue a arquitetura, a fatia jogável ou as correções, as medições de des
 
 Se um jogo mobile cai para 30 quadros por segundo em uma batalha, perfile em um dispositivo de entrada, identifique alocações a cada disparo, introduza um pool de projéteis e confirme que a taxa de quadros se mantém estável e sem picos de coleta de lixo.
 
+## Skills relacionadas
+
+- [web-canvas-and-3d-graphics](../web-canvas-and-3d-graphics/SKILL.md) para gráficos interativos na web fora de um motor de jogo.
+
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

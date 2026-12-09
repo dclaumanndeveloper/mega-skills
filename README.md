@@ -99,14 +99,14 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | --- | ---: |
 | Segurança | 40 |
 | Arquitetura | 36 |
-| Dados | 42 |
-| Desenvolvimento | 66 |
+| Dados | 43 |
+| Desenvolvimento | 68 |
 | Entrega e CI/CD | 13 |
 | Operação e desempenho | 16 |
 | IA e agentes | 20 |
 | Educação e treinamento | 13 |
 | Produção de conteúdo e mídia | 26 |
-| **Total do repositório** | **272** |
+| **Total do repositório** | **275** |
 
 ### Segurança
 
@@ -227,6 +227,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`document-database-modeling`](skills/document-database-modeling/SKILL.md) | Modela coleções e valida incorporação, referências e consistência em bancos de documentos. |
 | [`key-value-data-modeling`](skills/key-value-data-modeling/SKILL.md) | Modela chaves em bancos chave-valor persistentes e valida paginação, escritas condicionais e partições quentes. |
 | [`financial-ledger-and-audit-trail`](skills/financial-ledger-and-audit-trail/SKILL.md) | Modela e implementa partidas dobradas e trilha de auditoria para pagamentos, estornos e carteiras. |
+| [`electronic-invoicing-and-tax-compliance`](skills/electronic-invoicing-and-tax-compliance/SKILL.md) | Implementa emissão de documentos fiscais eletrônicos e cálculo de impostos com regras versionadas, idempotência e guarda. |
 | [`monetary-data-and-currency-conversion`](skills/monetary-data-and-currency-conversion/SKILL.md) | Padroniza valores monetários, câmbio, arredondamento e rateios reproduzíveis entre sistemas. |
 | [`data-lineage-catalog`](skills/data-lineage-catalog/SKILL.md) | Mapeia origens, transformações e consumidores e mantém catálogos de dados atualizados. |
 | [`vector-search-and-embedding-indexes`](skills/vector-search-and-embedding-indexes/SKILL.md) | Projeta, opera e ajusta índices vetoriais de busca semântica e híbrida, com ciclo dos embeddings, filtros por metadados e reindexação. |
@@ -259,6 +260,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`native-ios-android-development`](skills/native-ios-android-development/SKILL.md) | Constrói e revisa apps nativos Swift/SwiftUI e Kotlin/Compose: arquitetura, ciclo de vida, concorrência e permissões. |
 | [`mobile-accessibility`](skills/mobile-accessibility/SKILL.md) | Audita e corrige acessibilidade em apps móveis com VoiceOver, TalkBack, texto dinâmico e alvos de toque. |
 | [`game-development`](skills/game-development/SKILL.md) | Projeta e revisa jogos em Unity, Unreal ou Godot: game loop, desempenho, dados salvos, multiplayer e playtests. |
+| [`web-canvas-and-3d-graphics`](skills/web-canvas-and-3d-graphics/SKILL.md) | Constrói e revisa gráficos 2D e 3D no navegador com Canvas, WebGL e WebGPU, com desempenho e acessibilidade. |
 | [`iot-and-embedded-systems`](skills/iot-and-embedded-systems/SKILL.md) | Projeta e revisa IoT e firmware: restrições de energia e memória, identidade, atualização segura e operação de frotas. |
 | [`web-end-to-end-testing`](skills/web-end-to-end-testing/SKILL.md) | Projeta, estabiliza e executa testes de ponta a ponta de aplicações web no navegador, localmente e no CI. |
 | [`cross-browser-and-device-compatibility`](skills/cross-browser-and-device-compatibility/SKILL.md) | Define e audita o suporte a navegadores e dispositivos com detecção de recursos, polyfills e melhoria progressiva. |
@@ -270,6 +272,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`bulk-data-import-and-export`](skills/bulk-data-import-and-export/SKILL.md) | Implementa importação e exportação de CSV e Excel com validação, reprocessamento e controle de acesso. |
 | [`pdf-and-report-generation`](skills/pdf-and-report-generation/SKILL.md) | Gera PDFs e relatórios a partir de dados: modelos, paginação, acessibilidade, segurança do renderizador e testes. |
 | [`realtime-updates-and-streaming`](skills/realtime-updates-and-streaming/SKILL.md) | Implementa atualizações em tempo real com WebSocket e SSE, reconexão e retomada de eventos. |
+| [`webrtc-and-video-calls`](skills/webrtc-and-video-calls/SKILL.md) | Constrói chamadas de áudio e vídeo com WebRTC: sinalização, STUN/TURN, topologia SFU, qualidade e segurança. |
 | [`real-time-collaborative-editing`](skills/real-time-collaborative-editing/SKILL.md) | Projeta edição simultânea por vários usuários com CRDT ou OT, presença, desfazer e testes de convergência. |
 | [`scheduled-jobs-and-background-processing`](skills/scheduled-jobs-and-background-processing/SKILL.md) | Implementa tarefas periódicas e processamento assíncrono com filas, workers e recuperação de falhas. |
 | [`cache-strategy-and-invalidation`](skills/cache-strategy-and-invalidation/SKILL.md) | Audita e implementa cache e invalidação no navegador, na CDN e no backend. |

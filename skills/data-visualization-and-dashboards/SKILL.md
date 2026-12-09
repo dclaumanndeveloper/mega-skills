@@ -33,4 +33,8 @@ Entregue o painel ou as recomendações, as definições das métricas, as evid�
 
 Em um painel de vendas com um gráfico de pizza de dez regiões e eixo truncado, troque por barras ordenadas com eixo iniciado em zero, mostre a meta como linha de referência, adicione uma tabela alternativa e confirme que o total bate com a consulta da fonte.
 
+## Skills relacionadas
+
+- [web-canvas-and-3d-graphics](../web-canvas-and-3d-graphics/SKILL.md) para visualizações 3D ou com muitos elementos em Canvas e WebGL.
+
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
