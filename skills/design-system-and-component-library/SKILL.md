@@ -26,5 +26,6 @@ description: "Use when building a design system, consolidating existing interfac
 - [accessibility-audit-and-remediation](../accessibility-audit-and-remediation/SKILL.md) para auditar comportamento acessível.
 - [automated-regression-testing](../automated-regression-testing/SKILL.md) para integrar verificações ao CI.
 - [microfrontend-architecture](../microfrontend-architecture/SKILL.md) para dividir interfaces em microfrontends.
+- [ui-prototyping-and-design-handoff](../ui-prototyping-and-design-handoff/SKILL.md) para entregar designs com componentes e variáveis do sistema.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

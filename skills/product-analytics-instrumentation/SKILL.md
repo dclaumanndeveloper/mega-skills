@@ -39,5 +39,6 @@ Para checkout, registre a abertura no cliente e a conclusão após a confirmaç�
 
 - [data-visualization-and-dashboards](../data-visualization-and-dashboards/SKILL.md) para projetar painéis legíveis e corretos.
 - [recommendation-and-ranking-systems](../recommendation-and-ranking-systems/SKILL.md) para os eventos que alimentam as recomendações.
+- [customer-feedback-and-voice-of-customer](../customer-feedback-and-voice-of-customer/SKILL.md) para combinar feedback com dados de uso.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

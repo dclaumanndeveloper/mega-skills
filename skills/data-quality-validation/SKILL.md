@@ -39,5 +39,6 @@ Após a carga de pedidos, confira se cada pedido aponta para um cliente válido 
 
 - [data-incident-response](../data-incident-response/SKILL.md) para responder a dados publicados incorretos.
 - [product-analytics-instrumentation](../product-analytics-instrumentation/SKILL.md) para instrumentar eventos de produto com qualidade.
+- [exploratory-data-analysis-and-statistics](../exploratory-data-analysis-and-statistics/SKILL.md) para a análise estatística depois de validar os dados.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

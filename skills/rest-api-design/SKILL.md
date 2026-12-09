@@ -38,5 +38,6 @@ Para um recurso de pedidos, use `POST /orders` com chave de idempotência e resp
 - [api-contract-compatibility](../api-contract-compatibility/SKILL.md) para detectar mudanças que quebram consumidores.
 - [api-documentation-and-sdks](../api-documentation-and-sdks/SKILL.md) para documentar e gerar clientes a partir do contrato.
 - [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md) para repetição segura de operações.
+- [api-product-and-developer-portal](../api-product-and-developer-portal/SKILL.md) para oferecer a API como produto.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
