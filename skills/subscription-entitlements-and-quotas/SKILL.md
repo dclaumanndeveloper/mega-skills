@@ -1,6 +1,6 @@
 ---
 name: subscription-entitlements-and-quotas
-description: Use when designing or implementing plan-based feature access, seat limits, or usage quotas for subscription products.
+description: "Use when designing or implementing plan-based feature access, seat limits, or usage quotas for subscription products. Use também para projetar ou implementar acesso a funcionalidades por plano, limites de assentos e cotas de uso em produtos por assinatura."
 ---
 
 # Controle de acesso e cotas por plano

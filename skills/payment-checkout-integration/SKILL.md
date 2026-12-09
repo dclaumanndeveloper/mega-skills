@@ -1,6 +1,6 @@
 ---
 name: payment-checkout-integration
-description: Use when designing, implementing, or testing provider-backed checkout for one-time payments and subscriptions.
+description: "Use when designing, implementing, or testing provider-backed checkout for one-time payments and subscriptions. Use também para projetar, implementar e testar checkout com provedor de pagamento para cobranças únicas e assinaturas."
 ---
 
 # Checkout e integração de pagamentos

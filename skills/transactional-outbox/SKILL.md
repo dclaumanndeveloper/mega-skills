@@ -1,6 +1,6 @@
 ---
 name: transactional-outbox
-description: Use when reviewing or implementing reliable event publication with a transactional outbox, using a polling worker or change data capture with Kafka or RabbitMQ.
+description: "Use when reviewing or implementing reliable event publication with a transactional outbox, using a polling worker or change data capture with Kafka or RabbitMQ. Use também para revisar ou implementar a publicação confiável de eventos com outbox transacional, por worker de polling ou CDC com Kafka ou RabbitMQ."
 ---
 
 # Publicação confiável com Transactional Outbox
