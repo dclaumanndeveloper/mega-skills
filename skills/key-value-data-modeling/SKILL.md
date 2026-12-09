@@ -1,6 +1,6 @@
 ---
 name: key-value-data-modeling
-description: "Design and validate durable key-value data models from access patterns, including partition and sort keys, pagination, and conditional writes. Modele e valide bancos chave-valor persistentes com chaves de partição e ordenação, paginação e escritas condicionais."
+description: "Use when designing or reviewing durable key-value data models from access patterns, including partition and sort keys, pagination, and conditional writes. Use também para modelar e validar bancos chave-valor persistentes com chaves de partição e ordenação, paginação e escritas condicionais."
 ---
 
 # Modelagem de bancos chave-valor persistentes
