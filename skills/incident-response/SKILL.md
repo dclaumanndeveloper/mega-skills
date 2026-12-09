@@ -1,6 +1,6 @@
 ---
 name: incident-response
-description: "Use when triaging service alerts, investigating operational or security incidents, recommending or executing authorized mitigations, verifying recovery, or running the post-incident review and runbooks. Use também para triar alertas, investigar incidentes operacionais ou de segurança, mitigar, validar recuperação, conduzir a revisão pós-incidente sem culpados e escrever runbooks de plantão."
+description: "Use when triaging service alerts, investigating operational or security incidents, recommending or executing authorized mitigations, verifying recovery, or running the post-incident review and runbooks. Use também para triar alertas, investigar incidentes operacionais ou de segurança, mitigar, comunicar o andamento, validar recuperação, conduzir a revisão pós-incidente sem culpados e escrever runbooks de plantão."
 ---
 
 # Resposta a incidentes
@@ -19,6 +19,7 @@ Investigue o alerta, reduza o impacto dentro do escopo autorizado e confirme a r
 - Escolha a menor ação reversível que reduza o impacto. Informe alvo, efeito esperado, riscos para dados, critérios de sucesso e condições de retorno. Verifique a autorização existente e registre quem autorizou ações que mudem produção. Quando faltar autorização, prossiga com a investigação e deixe a ação indicada como pendente.
 - Antes de reverter um deploy, confirme o artefato anterior e a compatibilidade com o banco e os eventos atuais. Use a skill de deploy da plataforma, [Hostinger](../hostinger-auto-deploy/SKILL.md) ou [Vercel](../vercel-auto-deploy/SKILL.md).
 - Se for necessário recuperar dados, use [backup-and-recovery](../backup-and-recovery/SKILL.md) para confirmar ambiente, ponto de recuperação, impacto em escritas e validações antes da troca. Se houver vulnerabilidade confirmada no código, use [cybersecurity-remediation](../cybersecurity-remediation/SKILL.md) para preparar e verificar a correção defensiva.
+- Mantenha a comunicação do incidente: um responsável pelas atualizações, cadência definida (por exemplo, a cada 30 minutos enquanto houver impacto), mensagem com o que se sabe, o impacto, o que está sendo feito e a próxima atualização, sem especular sobre a causa nem expor dados. Prepare o texto para a página de status e para clientes, e publique somente com autorização explícita, registrando horário e responsável. Encerre com uma mensagem de resolução.
 - Execute ações autorizadas em etapas. Registre horário, alvo, resultado e próxima verificação. Se uma operação retornar resultado indeterminado, consulte o estado antes de repetir. Envie comunicações externas somente com autorização explícita.
 
 ## 3. Confirmar recuperação

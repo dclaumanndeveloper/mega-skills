@@ -1,6 +1,6 @@
 ---
 name: api-contract-compatibility
-description: Use when reviewing HTTP APIs, RabbitMQ events, or gRPC contracts for breaking changes, planning compatible migrations, or configuring contract checks in CI. Use também para revisar compatibilidade de contratos de API HTTP, eventos RabbitMQ ou gRPC e checagens no CI.
+description: Use when reviewing HTTP APIs, RabbitMQ events, or gRPC contracts for breaking changes, planning compatible migrations, or configuring contract checks in CI. Use também para revisar compatibilidade de contratos de API HTTP, eventos RabbitMQ ou gRPC, checagens no CI e a descontinuação e desativação de versões antigas.
 ---
 
 # Contratos e compatibilidade de APIs e eventos
@@ -28,6 +28,7 @@ Compare o candidato com os contratos publicados que ainda têm consumidores. Ava
 ## 3. Planejar migração e integrar ao CI
 
 - Prefira mudanças aditivas quando forem compatíveis com os clientes suportados. Para mudanças incompatíveis, proponha versionamento ou coexistência, com ordem de atualização, verificação de adoção e critério de desativação. Preserve a possibilidade de reprocessar mensagens dentro da retenção definida.
+- Para descontinuar uma versão ou um campo, siga um ciclo explícito: anuncie com data de desligamento e caminho de migração, sinalize a descontinuação na própria resposta (por exemplo, cabeçalhos `Deprecation` e `Sunset` ou campos marcados como descontinuados na documentação), meça o uso por consumidor, avise os que ainda usam, estenda o prazo só com justificativa e desative primeiro de forma reversível (por exemplo, erro controlado em janela) antes da remoção definitiva. Só remova após o uso chegar a zero ou a exceção ser aprovada.
 - Use no CI uma referência publicada identificável, versões fixas das ferramentas e um check com nome estável. Quando a política exigir bloqueio, falhe em caso de incompatibilidade sem exceção autorizada ou verificação obrigatória indisponível. Registre exceções com responsável, escopo, justificativa e prazo.
 - Teste um caso que passa e outro que deve bloquear. Vincule o resultado à [revisão de release](../release-readiness-review/SKILL.md) quando fizer parte do processo. Informe se o check foi executado e se o bloqueio foi efetivamente verificado no projeto.
 

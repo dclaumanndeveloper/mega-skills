@@ -1,6 +1,6 @@
 ---
 name: infrastructure-as-code
-description: Use when provisioning, importing, or reviewing infrastructure with Terraform or OpenTofu across Hostinger VPS, Vercel, AWS, Azure, or Google Cloud. Use também para provisionar, importar ou revisar infraestrutura como código com Terraform ou OpenTofu.
+description: Use when provisioning, importing, or reviewing infrastructure with Terraform or OpenTofu across Hostinger VPS, Vercel, AWS, Azure, or Google Cloud. Use também para provisionar, importar, revisar e detectar desvios de infraestrutura como código com Terraform ou OpenTofu.
 ---
 
 # Infraestrutura como código
@@ -35,6 +35,7 @@ Para capacidade indisponível no provider, documente a dependência ou use uma i
 
 - Execute formatação, inicialização adequada ao ambiente, validação e plano. Relate criações, alterações, substituições e remoções, com impacto, custo relevante e dependências. Trate mudança inesperada de identidade, região ou destino como motivo para interromper.
 - Em CI, separe validação de aplicação, proteja credenciais e serialize operações no mesmo estado. Vincule a execução ao commit, backend, ambiente e plano revisados. Regenere o plano se o estado, a configuração ou o alvo mudar. Proteja planos e logs de acesso indevido.
+- Detecte desvio (drift) entre o código e o ambiente real com planos periódicos somente de leitura (por exemplo, `plan -detailed-exitcode` em CI agendado), classifique cada diferença como alteração manual indevida, mudança legítima a incorporar ao código ou recurso fora do controle e alerte quem for responsável. Não reaplique para "corrigir" o desvio sem revisar o plano e a autorização, e restrinja mudanças manuais ao que for emergência registrada.
 - Aplique apenas dentro da autorização para aquele ambiente e mudança. Confirme explicitamente remoções ou substituições destrutivas. Verifique estado observado, saúde e conectividade dos recursos após aplicar. Se houver falha parcial, consulte estado e provedor e gere um novo plano antes de repetir.
 - Entregue código, instruções de execução, evidências do plano e estado da aplicação por ambiente, reportando desvios e riscos no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Para reversão, descreva mudanças compensatórias e a recuperação de dados quando necessária. Use [backup-and-recovery](../backup-and-recovery/SKILL.md) para restaurar dados. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
