@@ -23,3 +23,9 @@ Entregue a linha do tempo, o alcance confirmado e estimado, as ações tomadas, 
 ### Exemplo
 
 Quando um assistente passa a expor trechos de documentos de outro cliente, contenha desativando a fonte afetada, preserve os registros, identifique a causa na camada de recuperação e confirme a correção com consultas de teste antes de reabrir.
+
+## Skills relacionadas
+
+- [ai-governance-and-risk-management](../ai-governance-and-risk-management/SKILL.md) para critérios de desligamento e revisão após incidentes.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

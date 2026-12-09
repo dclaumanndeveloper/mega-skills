@@ -100,13 +100,13 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Segurança | 40 |
 | Arquitetura | 36 |
 | Dados | 42 |
-| Desenvolvimento | 63 |
+| Desenvolvimento | 66 |
 | Entrega e CI/CD | 13 |
 | Operação e desempenho | 16 |
-| IA e agentes | 18 |
+| IA e agentes | 20 |
 | Educação e treinamento | 13 |
 | Produção de conteúdo e mídia | 26 |
-| **Total do repositório** | **267** |
+| **Total do repositório** | **272** |
 
 ### Segurança
 
@@ -261,6 +261,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`game-development`](skills/game-development/SKILL.md) | Projeta e revisa jogos em Unity, Unreal ou Godot: game loop, desempenho, dados salvos, multiplayer e playtests. |
 | [`iot-and-embedded-systems`](skills/iot-and-embedded-systems/SKILL.md) | Projeta e revisa IoT e firmware: restrições de energia e memória, identidade, atualização segura e operação de frotas. |
 | [`web-end-to-end-testing`](skills/web-end-to-end-testing/SKILL.md) | Projeta, estabiliza e executa testes de ponta a ponta de aplicações web no navegador, localmente e no CI. |
+| [`cross-browser-and-device-compatibility`](skills/cross-browser-and-device-compatibility/SKILL.md) | Define e audita o suporte a navegadores e dispositivos com detecção de recursos, polyfills e melhoria progressiva. |
 | [`desktop-and-browser-extension-development`](skills/desktop-and-browser-extension-development/SKILL.md) | Desenvolve e revisa apps desktop e extensões de navegador: isolamento, permissões, IPC, assinatura e atualização. |
 | [`technical-seo-and-indexing`](skills/technical-seo-and-indexing/SKILL.md) | Audita e implementa rastreamento, indexação, metadados e validação de migrações de sites. |
 | [`application-search-and-relevance`](skills/application-search-and-relevance/SKILL.md) | Implementa busca interna no banco ou em motor dedicado e avalia relevância, latência e permissões. |
@@ -269,6 +270,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`bulk-data-import-and-export`](skills/bulk-data-import-and-export/SKILL.md) | Implementa importação e exportação de CSV e Excel com validação, reprocessamento e controle de acesso. |
 | [`pdf-and-report-generation`](skills/pdf-and-report-generation/SKILL.md) | Gera PDFs e relatórios a partir de dados: modelos, paginação, acessibilidade, segurança do renderizador e testes. |
 | [`realtime-updates-and-streaming`](skills/realtime-updates-and-streaming/SKILL.md) | Implementa atualizações em tempo real com WebSocket e SSE, reconexão e retomada de eventos. |
+| [`real-time-collaborative-editing`](skills/real-time-collaborative-editing/SKILL.md) | Projeta edição simultânea por vários usuários com CRDT ou OT, presença, desfazer e testes de convergência. |
 | [`scheduled-jobs-and-background-processing`](skills/scheduled-jobs-and-background-processing/SKILL.md) | Implementa tarefas periódicas e processamento assíncrono com filas, workers e recuperação de falhas. |
 | [`cache-strategy-and-invalidation`](skills/cache-strategy-and-invalidation/SKILL.md) | Audita e implementa cache e invalidação no navegador, na CDN e no backend. |
 | [`offline-first-and-data-sync`](skills/offline-first-and-data-sync/SKILL.md) | Implementa consulta e edição offline, sincronização e resolução de conflitos em aplicações web. |
@@ -288,6 +290,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`code-review-and-pr-feedback`](skills/code-review-and-pr-feedback/SKILL.md) | Revisa PRs, implementa feedback aplicável e valida correções por comentário. |
 | [`spec-to-implementation`](skills/spec-to-implementation/SKILL.md) | Transforma requisitos de funcionalidades novas ou existentes em alterações verificáveis. |
 | [`requirements-discovery-and-solution-design`](skills/requirements-discovery-and-solution-design/SKILL.md) | Define requisitos e valida soluções para funcionalidades novas e fluxos existentes. |
+| [`usability-testing-and-ux-research`](skills/usability-testing-and-ux-research/SKILL.md) | Planeja e conduz testes de usabilidade e pesquisa com usuários e prioriza correções com evidência. |
 | [`git-worktree-workflows`](skills/git-worktree-workflows/SKILL.md) | Cria e valida worktrees isoladas para funcionalidades, correções e revisão de PRs. |
 | [`integration-test-dependencies`](skills/integration-test-dependencies/SKILL.md) | Provisiona serviços descartáveis e simula APIs externas para testes de integração isolados. |
 | [`unused-code-and-data-cleanup`](skills/unused-code-and-data-cleanup/SKILL.md) | Identifica código e dados sem uso, verifica remoções de código e prepara operações de dados para aprovação. |
@@ -367,7 +370,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`ai-agent-memory-governance`](skills/ai-agent-memory-governance/SKILL.md) | Gerencia contexto e retomada de sessões, com governança da memória persistente. |
 | [`ai-provider-migration`](skills/ai-provider-migration/SKILL.md) | Migra integrações de IA entre provedores com testes de contrato, reindexação e reversão. |
 | [`llm-structured-outputs-and-tool-contracts`](skills/llm-structured-outputs-and-tool-contracts/SKILL.md) | Define e valida respostas JSON e contratos de entrada e saída de ferramentas de IA. |
+| [`conversational-assistant-design`](skills/conversational-assistant-design/SKILL.md) | Desenha assistentes conversacionais: fluxos de diálogo, memória, limites de canal e repasse a atendente humano. |
 | [`llm-output-safety-guardrails`](skills/llm-output-safety-guardrails/SKILL.md) | Projeta e valida filtros de entrada e saída de aplicações com LLM para dados pessoais, conteúdo proibido, recusas e políticas por tenant. |
+| [`ai-governance-and-risk-management`](skills/ai-governance-and-risk-management/SKILL.md) | Classifica o risco de sistemas de IA, documenta modelos e dados, define supervisão humana e controle de mudanças. |
 | [`durable-ai-workflows`](skills/durable-ai-workflows/SKILL.md) | Persiste e retoma pipelines de IA em lote e tarefas longas de agentes, com controle de falhas e duplicidade. |
 | [`llm-caching-and-invalidation`](skills/llm-caching-and-invalidation/SKILL.md) | Configura cache de prefixos e respostas de IA com invalidação, isolamento e medição de custo e latência. |
 

@@ -27,5 +27,6 @@ Antes de construir um fluxo de aprovação, entreviste quem o usa, registre requ
 - [Superpowers — Brainstorming](https://github.com/obra/superpowers/tree/main/skills/brainstorming) para explorar necessidades e comparar abordagens.
 - [spec-to-implementation](../spec-to-implementation/SKILL.md) para transformar a especificação em etapas verificáveis.
 - [architecture-documentation-and-decisions](../architecture-documentation-and-decisions/SKILL.md) para registrar decisões arquiteturais duráveis.
+- [usability-testing-and-ux-research](../usability-testing-and-ux-research/SKILL.md) para validar a solução com pessoas reais.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

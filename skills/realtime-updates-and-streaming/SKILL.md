@@ -30,5 +30,6 @@ Para notificações em tempo real, escolha SSE quando só o servidor envia, trat
 - [rate-limiting-and-backpressure](../rate-limiting-and-backpressure/SKILL.md) para limitação e controle de sobrecarga.
 - [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md) para reenvios e recuperação de estado.
 - [game-development](../game-development/SKILL.md) para jogos com multiplayer e tempo real.
+- [real-time-collaborative-editing](../real-time-collaborative-editing/SKILL.md) para a semântica de edição simultânea sobre este transporte.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

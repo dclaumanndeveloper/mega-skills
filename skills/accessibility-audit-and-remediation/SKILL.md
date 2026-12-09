@@ -40,5 +40,6 @@ Em um checkout, envie o formulário com um erro usando apenas teclado. Verifique
 ## Skills relacionadas
 
 - [mobile-accessibility](../mobile-accessibility/SKILL.md) para auditar acessibilidade em apps móveis.
+- [usability-testing-and-ux-research](../usability-testing-and-ux-research/SKILL.md) para incluir usuários de tecnologia assistiva em testes de usabilidade.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
