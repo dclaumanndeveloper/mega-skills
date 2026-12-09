@@ -90,7 +90,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 
 | Área | Skills |
 | --- | ---: |
-| Segurança | 34 |
+| Segurança | 35 |
 | Arquitetura | 32 |
 | Dados | 39 |
 | Desenvolvimento | 49 |
@@ -99,7 +99,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | IA e agentes | 16 |
 | Educação e treinamento | 10 |
 | Produção de conteúdo e mídia | 24 |
-| **Total do repositório** | **229** |
+| **Total do repositório** | **230** |
 
 ### Segurança
 
@@ -126,6 +126,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`post-quantum-microservices`](skills/post-quantum-microservices/SKILL.md) | Cria ou extrai microserviços e verifica a proteção do tráfego entre eles. |
 | [`secure-redundant-apis`](skills/secure-redundant-apis/SKILL.md) | Implementa segurança e redundância na API, no banco e nas filas. |
 | [`business-flow-abuse-prevention`](skills/business-flow-abuse-prevention/SKILL.md) | Protege regras de negócio em cupons, indicações, reservas e créditos com validação e testes. |
+| [`injection-and-ssrf-prevention`](skills/injection-and-ssrf-prevention/SKILL.md) | Protege entradas contra injeções, XSS, path traversal, desserialização insegura e SSRF e valida os controles com testes de regressão. |
 | [`sbom-and-artifact-provenance`](skills/sbom-and-artifact-provenance/SKILL.md) | Gera SBOMs, assina artefatos e verifica atestações de proveniência no fluxo de release. |
 | [`vulnerability-status-and-vex`](skills/vulnerability-status-and-vex/SKILL.md) | Classifica e comunica o status de vulnerabilidades por versão ou artefato usando VEX. |
 | [`coordinated-vulnerability-disclosure`](skills/coordinated-vulnerability-disclosure/SKILL.md) | Estrutura o recebimento privado de relatos e a coordenação de avisos de segurança aprovados. |
@@ -391,7 +392,7 @@ Para projetos com múltiplas camadas, use [`project-review-router`](skills/proje
 | --- | --- |
 | **Pré-PR** | `cybersecurity-review` -> `api-contract-compatibility` -> `orm-schema-validation` -> `automated-regression-testing` |
 | **Pré-release** | `cybersecurity-review` -> `secrets-and-credential-management` -> `ci-cd-workflow-hardening` -> `sbom-and-artifact-provenance` -> `vulnerability-status-and-vex` -> `dependency-license-compliance` -> `zero-downtime-schema-migrations` -> `api-contract-compatibility` -> `release-readiness-review` |
-| **Auditoria de segurança e dados** | `cybersecurity-review` -> `defensive-red-team` -> `secrets-and-credential-management` -> `orm-schema-validation` -> `data-retention-lifecycle` |
+| **Auditoria de segurança e dados** | `cybersecurity-review` -> `injection-and-ssrf-prevention` -> `defensive-red-team` -> `secrets-and-credential-management` -> `orm-schema-validation` -> `data-retention-lifecycle` |
 | **Monorepo híbrido** | Perfil da fase em todos os ecossistemas + skills dos componentes ativos (`idempotency-and-reconciliation`, `rate-limiting-and-backpressure`, `docker-compose-performance`, `accessibility-audit-and-remediation`, `frontend-performance-optimization`, `database-performance-optimization`, `cache-strategy-and-invalidation`, `ai-system-improvement`). |
 
 ## Adicionar uma skill
