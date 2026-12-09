@@ -19,3 +19,9 @@ description: "Use when designing or reviewing an AI tutor that answers questions
 4. Registre casos aprovados e pendentes, com respostas de exemplo e as versões do tutor e das fontes. Corrija e reteste falhas antes de disponibilizar o tutor para alunos. Quando houver acesso indevido a fontes ou divulgação de respostas de avaliações ativas, mantenha a publicação pendente até corrigir e retestar o fluxo.
 
 Entregue o mapa de fontes, a política de ajuda, a configuração ou proposta do tutor e o resultado dos testes. Use `learning-feedback-and-remediation` para planejar práticas adicionais quando houver evidência suficiente de dificuldade.
+
+## Skills relacionadas
+
+- [conversational-assistant-design](../conversational-assistant-design/SKILL.md) para fluxos de diálogo e repasse a humano.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

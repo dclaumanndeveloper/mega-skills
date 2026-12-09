@@ -26,5 +26,6 @@ Em **modo somente leitura**, entregue fontes, recuperação e riscos de resposta
 - [OpenAI Skills — Notion Research Documentation](https://github.com/openai/skills/tree/main/skills/.curated/notion-research-documentation) para sintetizar conteúdo com referências explícitas.
 - [application-search-and-relevance](../application-search-and-relevance/SKILL.md) para indexação e recuperação.
 - [agent-evaluation-and-regression](../agent-evaluation-and-regression/SKILL.md) para avaliar respostas e regressões.
+- [conversational-assistant-design](../conversational-assistant-design/SKILL.md) para o desenho da conversa em torno das respostas citadas.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
