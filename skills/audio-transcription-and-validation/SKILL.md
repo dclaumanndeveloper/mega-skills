@@ -19,7 +19,13 @@ description: "Use when transcribing audio or video, validating searchable transc
 4. Para vídeo, gere SRT ou WebVTT conforme o player de destino. Confira ordem, intervalos, duração, quebras e legibilidade. Reproduza trechos do início, meio e fim, incluindo cortes e falas sobrepostas, para detectar atraso ou deriva.
 5. Teste com amostras ruidosas, múltiplos falantes e mudanças de idioma quando estiverem no escopo. Entregue os arquivos solicitados, resultados da revisão e intervalos que exigem conferência humana.
 
+### Exemplo
+
+Ao transcrever uma entrevista, gere o texto, corrija nomes e termos técnicos a partir de um glossário, exporte as legendas em SRT e WebVTT e confirme a sincronia nos pontos de início, meio e fim.
+
 ## Referências e skills relacionadas
 
 - [OpenAI Skills — Transcribe](https://github.com/openai/skills/tree/main/skills/.curated/transcribe) para transcrição e diarização.
 - [professional-video-editing](../professional-video-editing/SKILL.md) para revisão das legendas na edição final.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

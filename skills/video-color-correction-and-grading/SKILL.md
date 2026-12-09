@@ -19,8 +19,14 @@ description: "Use when correcting exposure and color continuity across video sho
 4. Exporte com os parâmetros de cor e metadados exigidos pelo destino. Reabra o arquivo exportado e confira cortes, sombras, altas luzes, tons de pele e consistência com a linha do tempo. Se houver versões SDR e HDR no escopo, valide cada uma no ambiente de reprodução apropriado.
 5. Entregue a versão final, os parâmetros de cor do projeto e da exportação e as evidências de revisão. Registre limitações de fonte, monitor ou reprodução.
 
+### Exemplo
+
+Para uma entrevista gravada em duas câmeras, corrija exposição e balanço de branco para igualar os planos, aplique o estilo visual escolhido e confira o resultado nos monitores de forma de onda.
+
 ## Referência e skills relacionadas
 
 - [Magnific](https://www.magnific.com/) para a referência de finalização de vídeo.
 - [professional-video-editing](../professional-video-editing/SKILL.md) para montagem e revisão dos planos.
 - [video-quality-control-and-export](../video-quality-control-and-export/SKILL.md) para conferir a exportação no destino.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

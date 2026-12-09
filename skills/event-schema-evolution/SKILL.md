@@ -13,6 +13,8 @@ Use a etapa de leitura para revisar contratos e entregar um plano. Use a impleme
 - Compare o candidato com as versões que coexistirão ou que ainda podem ser reprocessadas. No sentido backward, verifique se o consumidor novo lê eventos antigos. No sentido forward, verifique se consumidores antigos leem eventos novos. Quando a política for transitiva, confira todas as versões exigidas. Use o comparador do formato e valide semântica, defaults, precisão, enums e chaves com exemplos.
 - Classifique as mudanças. Para as incompatíveis, proponha coexistência de campos, leitores compatíveis, adaptação no consumidor ou uma nova versão de evento. Defina ordem de atualização, métricas de adoção, critérios de retirada e rollback. Entregue matriz produtor × consumidor, evidências, pendências e plano.
 
+Em **modo somente leitura**, entregue contratos de eventos e riscos de compatibilidade no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem alterar o projeto.
+
 ## Parte 2 — Implementação e testes
 
 - Implemente a transição no código e nos schemas versionados. Preserve os contratos publicados. Atualize schemas, serializadores, leitores e fixtures. Se coexistirem campos, defina fonte de verdade, precedência e tratamento de divergências. Se coexistirem envelopes, preserve a identidade lógica para evitar efeitos duplicados.
@@ -23,3 +25,5 @@ Use a etapa de leitura para revisar contratos e entregar um plano. Use a impleme
 ### Exemplo
 
 Para trocar um identificador numérico por texto, preserve o campo existente durante a transição e introduza um campo de texto compatível com o formato. Teste consumidores novos com eventos antigos e consumidores antigos com eventos novos antes de liberar. Só retire o caminho antigo após confirmar a adoção e o tratamento dos eventos retidos.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

@@ -13,6 +13,8 @@ Use a primeira parte para revisar e planejar. Use a segunda quando o pedido incl
 - Registre requisitos de ordem por chave, atraso aceitável, recuperação e reprocessamento. Meça lag por partição, idade dos eventos, distribuição de chaves e duração do processamento quando a telemetria estiver disponível. Avalie impacto de aumentar partições sobre a ordem por chave.
 - Escolha consumidor convencional para efeitos simples ou Kafka Streams para transformações, joins e agregações com estado, conforme o projeto. Para janelas, defina tempo do evento, duração, atraso permitido e comportamento para registros tardios. Entregue plano, garantias, riscos, critérios de aceitação e lacunas.
 
+Em **modo somente leitura**, entregue tópicos, produtores, consumidores e riscos de entrega no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem alterar o projeto.
+
 ## Parte 2 — Implementação e testes
 
 ### Consumidores convencionais
@@ -35,3 +37,5 @@ Use a primeira parte para revisar e planejar. Use a segunda quando o pedido incl
 ### Exemplo
 
 Para atualizar um índice de pedidos, use a chave do pedido e rejeite atualizações mais antigas que a versão indexada. Para contar pedidos por minuto, use uma janela baseada no horário do evento, teste chegadas tardias e confirme que o estado é restaurado após reiniciar a aplicação.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

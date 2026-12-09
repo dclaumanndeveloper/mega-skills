@@ -21,8 +21,14 @@ description: "Use when designing or implementing recurring schedules and asynchr
 5. Teste viradas de horário quando aplicável, janelas perdidas, sobreposição, disparos duplicados, aumento de fila, timeout, queda do worker após um efeito e recuperação sem duplicidade. Valide a pausa de agendamentos e o reprocessamento controlado.
 6. Entregue as alterações, as evidências dos testes e instruções operacionais. Acompanhe atraso de disparo, idade das mensagens, duração, falhas definitivas e tarefas que excedem o prazo.
 
+### Exemplo
+
+Para um job que envia um relatório toda manhã, defina o fuso e o tratamento de janelas perdidas, impeça execuções duplicadas entre réplicas e teste a queda do worker no meio do processamento.
+
 ## Skills relacionadas
 
 - [transactional-outbox](../transactional-outbox/SKILL.md) para publicação vinculada a mudanças de negócio.
 - [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md) para reprocessamento e resultados incertos.
 - [durable-ai-workflows](../durable-ai-workflows/SKILL.md) para executar fluxos de IA duráveis.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

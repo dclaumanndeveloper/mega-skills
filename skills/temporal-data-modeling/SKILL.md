@@ -24,3 +24,5 @@ Entregue o modelo, os contratos de escrita e consulta, o período coberto e as e
 
 - [time-series-data-modeling](../time-series-data-modeling/SKILL.md) para modelar séries temporais.
 - [reference-data-management](../reference-data-management/SKILL.md) para gerir dados de referência com vigência.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

@@ -21,7 +21,13 @@ description: "Use when designing a modular monolith or untangling in-process mod
 
 Entregue o mapa de módulos e dados, os contratos do fluxo, a estratégia de transação e os resultados dos testes.
 
+### Exemplo
+
+Se módulos acessam as tabelas uns dos outros, defina uma interface pública por módulo, mova o acesso a dados para dentro de cada um e verifique as fronteiras com um teste de arquitetura.
+
 ## Skills relacionadas
 
 - [domain-driven-architecture](../domain-driven-architecture/SKILL.md) para modelar o domínio por contextos.
 - [hexagonal-architecture](../hexagonal-architecture/SKILL.md) para isolar o domínio com portas e adaptadores.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

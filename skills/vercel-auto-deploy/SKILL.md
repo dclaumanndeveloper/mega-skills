@@ -34,3 +34,5 @@ Em um monorepo com Git integrado para `apps/web`, mantenha um único publicador 
 ## Skills relacionadas
 
 - [preview-environments](../preview-environments/SKILL.md) para criar ambientes de preview por PR.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

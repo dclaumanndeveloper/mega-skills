@@ -35,6 +35,10 @@ Se a conversão falhar, conserve a distribuição e o backup. Investigue a causa
 
 Confirme que a distro inicia com a versão e o usuário esperados. Verifique Git, Docker e VS Code quando incluídos no escopo. Rode um comando de desenvolvimento do projeto quando disponível. Registre distribuição, versão, ferramentas verificadas e pendências de reinício, permissão ou política, reportando problemas no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`.
 
+### Exemplo
+
+Para configurar um ambiente de desenvolvimento no Windows, instale o WSL 2 com uma distribuição, mantenha os projetos no sistema de arquivos do Linux, configure Git, Docker e VS Code e confirme que o projeto compila lá.
+
 ### Referências oficiais
 
 - [Instalação do WSL](https://learn.microsoft.com/windows/wsl/install)

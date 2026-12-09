@@ -19,3 +19,7 @@ description: "Use when runtime configuration changes must propagate safely acros
 4. Teste com versões mistas de API e worker, configuração inválida, fonte indisponível, entrega fora de ordem, reinício durante a mudança e reversão após uso da nova configuração. Verifique tanto a revisão efetiva quanto o comportamento pelos pontos de entrada reais.
 
 Entregue o esquema, a matriz de compatibilidade, a política de distribuição e reversão e as evidências dos testes.
+
+### Exemplo
+
+Ao alterar um limite de configuração usado por vários serviços, publique primeiro uma versão que aceite o formato antigo e o novo, valide a propagação entre réplicas e só depois remova o formato antigo.

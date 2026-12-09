@@ -21,7 +21,13 @@ description: "Use when adding offline reads, offline edits, or data synchronizat
 5. Teste primeira visita sem internet, consulta após visita online, edição offline, fechamento e reabertura, perda de conexão durante envio, repetição sem duplicidade, edição concorrente, exclusão remota, troca de conta e atualização da aplicação com fila pendente.
 6. Entregue as alterações, os resultados dos testes e os limites observados por navegador. Documente como identificar operações pendentes e recuperar a sincronização.
 
+### Exemplo
+
+Para um app de anotações que funciona sem conexão, grave as alterações localmente, sincronize quando a rede voltar, defina a regra de conflito e teste a edição simultânea do mesmo item em dois dispositivos.
+
 ## Skills relacionadas
 
 - [cache-strategy-and-invalidation](../cache-strategy-and-invalidation/SKILL.md) para políticas de cache e invalidação.
 - [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md) para reenvios e confirmação de operações incertas.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

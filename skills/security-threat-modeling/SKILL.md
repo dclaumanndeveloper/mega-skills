@@ -18,8 +18,14 @@ description: "Use when producing a repository-grounded threat model or implement
 2. Implemente os controles no escopo autorizado. Verifique os requisitos por testes de política e regressão com contas e dados fictícios. Cubra decisões permitidas e negadas, isolamento e falhas seguras nas integrações relevantes.
 3. Atualize o modelo com evidências de validação, controles pendentes e risco residual. Vincule decisões arquiteturais e indique quando revisar o modelo, como na abertura de uma interface pública ou mudança de fronteira de confiança.
 
+### Exemplo
+
+Para um serviço de upload, desenhe o fluxo de dados e as fronteiras de confiança, liste as ameaças por categoria, priorize e verifique no código se os controles correspondentes existem.
+
 ## Referência e skills relacionadas
 
 - [OpenAI Skills — security-threat-model](https://github.com/openai/skills/blob/main/skills/.curated/security-threat-model/SKILL.md), referência para escopo, evidências e priorização. Esta skill acrescenta integração com C4 e acompanhamento dos controles até a validação.
 - [architecture-documentation-and-decisions](../architecture-documentation-and-decisions/SKILL.md) para diagramas e ADRs.
 - [cybersecurity-remediation](../cybersecurity-remediation/SKILL.md) para correções com evidências.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

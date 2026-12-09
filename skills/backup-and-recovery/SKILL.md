@@ -33,6 +33,10 @@ Detecte os dados que precisam ser protegidos, automatize cópias, teste a recupe
 - Prefira restaurar em destino paralelo. Confira a origem do backup, integridade e chave. Verifique os dados, a aplicação e jobs dependentes antes de redirecionar tráfego. Quando houver escritas posteriores ao corte escolhido, use o procedimento autorizado para reconciliá-las. Se a validação falhar, mantenha o incidente aberto e siga o plano de retorno.
 - Após o corte, verifique o fluxo crítico, monitore erros e retome consumidores e tarefas na ordem definida. Registre perda observada, duração, evidências, pendências e versão efetivamente restaurada, reportando achados e lacunas no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`.
 
+## Entrega
+
+Entregue o inventário protegido, a política de retenção, a automação configurada, o resultado do teste de restauração com tempos medidos e as lacunas que permanecem abertas.
+
 ### Exemplo
 
 Se uma migration afetar o banco e os uploads estiverem em um volume Docker, restaure primeiro em um banco e volume isolados de um ponto coerente. Valide um registro com seu arquivo associado. Só redirecione o tráfego após validar o estado restaurado e confirmar a autorização para a troca.

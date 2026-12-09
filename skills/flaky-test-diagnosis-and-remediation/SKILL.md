@@ -12,6 +12,8 @@ description: "Use when diagnosing or fixing intermittent unit, integration, or b
 3. Investigue compartilhamento de estado, relógio, aleatoriedade, corridas, dependências externas e diferenças de ambiente. Classifique a causa provável entre código da aplicação, teste e infraestrutura e registre a evidência disponível.
 4. Entregue um relatório com passos de reprodução, frequência observada e correções priorizadas. Para pedidos de revisão, encerre nesta etapa.
 
+Em **modo somente leitura**, entregue testes intermitentes, causas prováveis e evidências de reprodução no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem alterar o projeto.
+
 ## Parte 2 — Implementação e testes
 
 1. Em testes unitários, isole estado global e restaure mocks, timers e alterações de ambiente. Controle relógio ou aleatoriedade quando fizerem parte do cenário. Em testes de integração, isole registros e recursos por execução e espere a prontidão real das dependências.
@@ -20,7 +22,13 @@ description: "Use when diagnosing or fixing intermittent unit, integration, or b
 4. Execute o cenário isolado, a suíte relevante e repetições em série e em paralelo nas condições em que a falha aparecia. Compare os resultados com a referência, indicando episódios observados e número de execuções. Registre condições que ficaram sem validação.
 5. Entregue as alterações, a evidência anterior e posterior e os comandos de reprodução. Se houver isolamento temporário autorizado de um teste, registre responsável, prazo e condição de retorno à suíte.
 
+### Exemplo
+
+Se um teste de integração falha uma vez em dez, rode-o em repetição registrando semente e ordem, encontre a dependência de tempo ou de estado compartilhado, corrija a causa e confirme com várias execuções.
+
 ## Skills relacionadas
 
 - [automated-regression-testing](../automated-regression-testing/SKILL.md) para estruturar a suíte e as verificações de CI.
 - [reproducible-development-environments](../reproducible-development-environments/SKILL.md) para alinhar ambientes e dependências.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

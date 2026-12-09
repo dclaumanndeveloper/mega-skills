@@ -21,7 +21,13 @@ description: "Use when designing, implementing, or testing provider-backed check
 5. Teste no sandbox pagamentos aprovados, recusados, pendentes e expirados, checkouts abandonados, notificações repetidas ou fora de ordem, assinatura inicial e falha de renovação, além de estornos parciais e totais. Verifique isolamento entre contas e recuperação após timeout sem cobranças duplicadas.
 6. Entregue as alterações e as evidências de validação. Documente como acompanhar pagamentos pendentes, falhas de webhook e divergências de conciliação.
 
+### Exemplo
+
+Para um checkout com provedor de pagamento, crie a sessão no servidor, confirme o pagamento pelo webhook assinado e não pela página de retorno, trate eventos duplicados e teste no ambiente de teste do provedor.
+
 ## Skills relacionadas
 
 - [subscription-billing](../subscription-billing/SKILL.md) para renovação, cobrança por consumo e inadimplência.
 - [financial-ledger-and-audit-trail](../financial-ledger-and-audit-trail/SKILL.md) para registros contábeis e trilha de auditoria.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

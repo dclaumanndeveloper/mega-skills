@@ -26,3 +26,7 @@ Em **modo somente leitura**, entregue a matriz `controle | recurso | fonte de ev
 Entregue regras, casos de teste, integração de CI, registro de exceções e evidências da proteção antes do deploy. Informe recursos, provedores e caminhos de alteração ainda não cobertos.
 
 Consulte `../infrastructure-as-code/SKILL.md` para o fluxo de plano e aplicação e `../ci-cd-workflow-hardening/SKILL.md` para permissões do pipeline. Em instalação parcial, use os mecanismos equivalentes do projeto.
+
+### Exemplo
+
+Para impedir buckets públicos, escreva uma política que avalia o plano do Terraform, teste com um plano que viola a regra e outro que a cumpre e bloqueie a aplicação quando a política falhar.

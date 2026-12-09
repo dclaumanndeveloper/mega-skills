@@ -25,3 +25,7 @@ Em **modo somente leitura**, entregue inventário, matriz de consumidores e plan
 Entregue a fonte versionada, os mapeamentos, o histórico de alterações, a matriz de compatibilidade, as evidências de teste e o procedimento de publicação e reversão.
 
 Consulte `../data-contract-design-and-validation/SKILL.md` para garantias entre sistemas e `../temporal-data-modeling/SKILL.md` para vigência e correções retroativas. Em instalação parcial, use os contratos e mecanismos históricos disponíveis no projeto.
+
+### Exemplo
+
+Ao mudar a tabela de códigos de status, versione o mapeamento, preserve a interpretação dos registros históricos e coordene a publicação entre os sistemas que usam os códigos.

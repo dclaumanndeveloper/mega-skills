@@ -20,7 +20,13 @@ description: "Use when diagnosing or improving performance in Expo or React Nati
 4. Compare a versão anterior e a candidata com os mesmos dispositivos e condições, incluindo inicialização a frio e a quente quando pertinente. Repita medições, registre a variação e teste rolagem, gestos, navegação e estados de erro nas jornadas afetadas.
 5. Entregue as alterações, os resultados por dispositivo e plataforma, o procedimento de reprodução e o que ficou sem verificação.
 
+### Exemplo
+
+Se uma lista rola com travamentos, meça com o perfilador, troque por uma lista virtualizada com itens memorizados, evite renderizações desnecessárias e compare a taxa de quadros antes e depois em um aparelho de entrada.
+
 ## Referência e skills relacionadas
 
 - [Vercel Agent Skills — React Native Skills](https://github.com/vercel-labs/agent-skills/tree/main/skills/react-native-skills) para práticas de desempenho e composição móvel. Esta skill acrescenta comparação reproduzível em dispositivos e orientações para Expo e configuração nativa mantida.
 - [react-component-composition](../react-component-composition/SKILL.md) para refatorações de APIs de componentes.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

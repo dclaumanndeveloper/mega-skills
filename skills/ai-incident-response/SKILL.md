@@ -19,3 +19,7 @@ description: "Use when an AI application in production has unsafe or incorrect o
 4. Use `ai-progressive-delivery` para restaurar o tráfego em etapas, com critérios de interrupção e acompanhamento por versão e grupo. Registre a decisão de recuperação, o impacto residual e as ações de acompanhamento. Adicione casos a `agent-evaluation-and-regression` quando houver um cenário reproduzível.
 
 Entregue a linha do tempo, o alcance confirmado e estimado, as ações tomadas, as evidências de recuperação e as pendências com responsáveis.
+
+### Exemplo
+
+Quando um assistente passa a expor trechos de documentos de outro cliente, contenha desativando a fonte afetada, preserve os registros, identifique a causa na camada de recuperação e confirme a correção com consultas de teste antes de reabrir.

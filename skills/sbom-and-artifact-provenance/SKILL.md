@@ -21,6 +21,12 @@ description: "Use when generating release SBOMs, signing artifacts, or producing
 5. Valide um artefato correto e, com amostras descartáveis, confirme a rejeição de artefatos alterados, assinaturas ausentes, identidade fora da política e atestação vinculada a outro digest. Verifique que todas as variantes publicadas têm a documentação e as evidências exigidas.
 6. Entregue as configurações, a política de confiança e os resultados dos testes, com comandos de verificação e limitações observadas.
 
+### Exemplo
+
+Para cada release, gere o SBOM, assine o artefato, publique a proveniência do build e verifique a assinatura e a origem antes de promover o artefato para produção.
+
 ## Skill relacionada
 
 - [release-versioning-and-publishing](../release-versioning-and-publishing/SKILL.md) para versionamento, empacotamento e publicação de releases.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

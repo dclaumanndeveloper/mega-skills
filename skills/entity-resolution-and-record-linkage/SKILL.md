@@ -19,3 +19,7 @@ description: "Use when records across data sources lack a common reliable identi
 4. Compare o mapa candidato com o anterior antes de disponibilizá-lo. Revise grupos que cresceram ou se dividiram e verifique o impacto nos consumidores. Use `data-lineage-catalog` para registrar a procedência e `cross-system-data-reconciliation` para comparar valores quando o vínculo já estiver estabelecido.
 
 Entregue o contrato de identidade, as regras e limites, o mapa versionado ou proposto, os casos pendentes de revisão e as métricas da validação.
+
+### Exemplo
+
+Para unir cadastros de dois sistemas sem identificador comum, compare nome, data e endereço normalizados, classifique os pares como certos, prováveis ou ambíguos e envie os ambíguos para revisão manual.

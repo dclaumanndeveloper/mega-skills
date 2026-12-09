@@ -20,8 +20,14 @@ description: "Use when building an MCP server or auditing and hardening an exist
 5. Teste com clientes e dados fictícios. Cubra descoberta e chamada de ferramentas, entradas inválidas, acessos permitidos e negados, isolamento entre usuários, perda de autorização, confirmação e falha de dependências. Em servidores existentes, inclua regressões para os clientes já suportados.
 6. Entregue o inventário de ferramentas, a matriz de permissões, as mudanças, as evidências dos testes e as limitações dos clientes e transportes verificados.
 
+### Exemplo
+
+Ao criar um servidor MCP que acessa arquivos, exija autenticação, limite cada ferramenta aos diretórios permitidos, valide as entradas e teste que um pedido fora do escopo é recusado.
+
 ## Referência e skills relacionadas
 
 - [Anthropic Skills — MCP Builder](https://github.com/anthropics/skills/tree/main/skills/mcp-builder) para planejamento, desenvolvimento e avaliação de servidores MCP. Esta skill acrescenta auditoria de servidores existentes e validação de controles por operação.
 - [authorization-and-tenant-isolation](../authorization-and-tenant-isolation/SKILL.md) para permissões por recurso e isolamento entre organizações.
 - [secrets-and-credential-management](../secrets-and-credential-management/SKILL.md) para credenciais de integração.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

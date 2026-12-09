@@ -19,8 +19,14 @@ description: "Use when localizing a video with translated captions or dubbed aud
 4. Revise o início, o meio e o fim e confira logo após cortes, alterações de ritmo e falas sobrepostas. Confira as trilhas e legendas selecionáveis no arquivo final, se aplicável. Peça revisão por falante fluente quando a validação de qualidade depender dela e registre os idiomas ainda pendentes.
 5. Entregue as legendas, as faixas de áudio e as versões de vídeo solicitadas, com identificação de idioma e resultados da revisão.
 
+### Exemplo
+
+Para um tutorial em português, traduza as legendas respeitando o tempo de leitura, grave ou gere a dublagem em outro idioma com sincronia e revise a terminologia com um falante nativo.
+
 ## Skills relacionadas
 
 - [audio-transcription-and-validation](../audio-transcription-and-validation/SKILL.md) para transcrição e sincronização da fonte.
 - [authorized-voice-cloning](../authorized-voice-cloning/SKILL.md) quando houver clonagem autorizada.
 - [professional-video-editing](../professional-video-editing/SKILL.md) para edição e conferência da exportação.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

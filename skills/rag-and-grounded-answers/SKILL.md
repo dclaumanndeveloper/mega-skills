@@ -11,6 +11,8 @@ description: "Use when building or auditing document retrieval and grounded answ
 2. Selecione perguntas representativas com fontes esperadas, incluindo informações ausentes, contraditórias ou desatualizadas. Defina critérios de recuperação, qualidade das citações e comportamento quando a evidência for insuficiente.
 3. Defina quais trechos podem ser enviados ao modelo, como autorizar o acesso e quanto tempo uma mudança de fonte ou permissão pode levar para se refletir na busca. Para auditoria, entregue o inventário, os riscos e os critérios de aceite antes de editar o projeto.
 
+Em **modo somente leitura**, entregue fontes, recuperação e riscos de respostas sem base no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem alterar o projeto.
+
 ## Parte 2 — Implementação e testes
 
 1. Use conectores com acesso mínimo. No Git, registre caminho, revisão e seção, e associe o acesso ao repositório autorizado. No Notion e no Drive, preserve IDs estáveis, links e versões disponíveis. Registre permissões herdadas ou de grupo conforme as APIs do provedor.
@@ -24,3 +26,5 @@ description: "Use when building or auditing document retrieval and grounded answ
 - [OpenAI Skills — Notion Research Documentation](https://github.com/openai/skills/tree/main/skills/.curated/notion-research-documentation) para sintetizar conteúdo com referências explícitas.
 - [application-search-and-relevance](../application-search-and-relevance/SKILL.md) para indexação e recuperação.
 - [agent-evaluation-and-regression](../agent-evaluation-and-regression/SKILL.md) para avaliar respostas e regressões.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

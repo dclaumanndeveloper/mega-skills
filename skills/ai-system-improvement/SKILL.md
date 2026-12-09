@@ -36,3 +36,5 @@ Diagnostique o comportamento atual, implemente mudanças sustentadas por evidên
 ### Exemplo
 
 Se as citações do RAG piorarem e o custo subir, fixe o corpus e os casos de avaliação. Verifique se a fonte correta já estava entre os trechos recuperados. Quando estava presente, teste seleção de contexto e geração com os mesmos documentos. Quando estava ausente, teste recuperação. Compare a sustentação das citações, o custo e a latência antes de promover uma alteração.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

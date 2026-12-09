@@ -19,3 +19,7 @@ description: "Use when maintaining lakehouse tables with small files, compaction
 4. Registre versões, partições e resultados. Verifique novamente as consultas e os checkpoints protegidos após as etapas autorizadas. Documente o que pode ser revertido enquanto os arquivos existem e como recuperar dados quando a remoção física inviabilizar essa reversão.
 
 Entregue o diagnóstico, a política de compactação e expiração, os resultados dos ensaios e as operações pendentes ou realizadas.
+
+### Exemplo
+
+Se uma tabela acumulou milhares de arquivos pequenos, agende a compactação fora do horário de pico e a expiração de snapshots respeitando a retenção, e confirme que leituras e o histórico necessário continuam íntegros.

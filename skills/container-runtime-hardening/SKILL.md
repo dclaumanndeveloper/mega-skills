@@ -27,6 +27,10 @@ Entregue as configurações versionadas, a matriz revisada, as evidências dos t
 
 Consulte `../docker-compose-performance/SKILL.md` para desempenho e `../sbom-and-artifact-provenance/SKILL.md` para origem e assinatura da imagem. Em instalação parcial, use a documentação do runtime e os controles equivalentes do projeto.
 
+### Exemplo
+
+Para um contêiner que roda como root com o socket do Docker montado, rode como usuário sem privilégios, remova a montagem e as capacidades extras e confirme que a aplicação inicia e passa nos testes.
+
 ## Skills relacionadas
 
 - [untrusted-code-execution-sandboxing](../untrusted-code-execution-sandboxing/SKILL.md) para executar código não confiável em sandbox.

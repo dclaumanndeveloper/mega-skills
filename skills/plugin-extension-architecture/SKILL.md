@@ -20,3 +20,7 @@ description: "Use when an application needs host-managed plugin extension points
 4. Teste registro, ativação, atualização e desativação. Inclua versão incompatível, capacidade negada, falha durante inicialização, timeout durante execução, tarefa antiga após desativação e reversão com estado migrado. Use `architecture-tests-and-module-boundaries` para verificar dependências internas e `release-versioning-and-publishing` para a publicação dos artefatos.
 
 Entregue o contrato de extensão, o manifesto, a matriz de compatibilidade, o plugin de referência ou o plano de implementação e os resultados dos testes.
+
+### Exemplo
+
+Para permitir plugins, defina os pontos de extensão e o manifesto com versão do contrato, o ciclo de instalar, ativar, atualizar e desativar, e teste um plugin incompatível sendo recusado.

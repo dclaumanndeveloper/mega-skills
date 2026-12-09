@@ -33,3 +33,5 @@ Para liberar um novo cálculo de preço, habilite primeiro para contas internas 
 ## Skills relacionadas
 
 - [distributed-service-configuration](../distributed-service-configuration/SKILL.md) para distribuir configuração entre serviços.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

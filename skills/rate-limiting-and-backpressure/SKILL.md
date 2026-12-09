@@ -37,3 +37,5 @@ Aplique um limite por conta em uma API que cria pedidos e limite separadamente o
 ## Skills relacionadas
 
 - [business-flow-abuse-prevention](../business-flow-abuse-prevention/SKILL.md) para prevenir abuso de fluxos de negócio.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

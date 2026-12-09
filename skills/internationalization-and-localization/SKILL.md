@@ -20,8 +20,14 @@ description: "Use when adding or auditing internationalization and localization 
 4. Teste seleção e troca de idioma, fallback, chaves ausentes, paridade de variáveis, regras de plural, textos longos, moeda, fuso e viradas de data. Confira páginas, mensagens de erro e notificações nos idiomas suportados. Use pseudolocalização para revelar textos fixos e problemas de layout.
 5. Entregue as alterações, os resultados dos testes e a lista de traduções pendentes, com instruções para adicionar um idioma e verificar sua cobertura.
 
+### Exemplo
+
+Para internacionalizar uma tela, extraia os textos para arquivos de tradução, use formatação de datas, números e moedas por localidade e teste um idioma com textos mais longos e outro com escrita da direita para a esquerda.
+
 ## Skills relacionadas
 
 - [frontend-design](../frontend-design/SKILL.md) para ajustes de interface e responsividade.
 - [accessibility-audit-and-remediation](../accessibility-audit-and-remediation/SKILL.md) para revisar idioma do documento e conteúdo acessível.
 - [course-content-localization](../course-content-localization/SKILL.md) para localizar conteúdo de cursos.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

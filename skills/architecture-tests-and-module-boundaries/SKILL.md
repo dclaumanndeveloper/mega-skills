@@ -25,3 +25,5 @@ description: "Use when auditing or enforcing module boundaries in modular monoli
 - [incremental-legacy-modernization](../incremental-legacy-modernization/SKILL.md) para migrar módulos e serviços gradualmente.
 - [monorepo-build-and-ci](../monorepo-build-and-ci/SKILL.md) para mapear builds e dependências em monorepos.
 - [modular-monolith-design](../modular-monolith-design/SKILL.md) para desenhar os módulos cujas fronteiras essas regras protegem.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

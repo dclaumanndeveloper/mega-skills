@@ -48,3 +48,5 @@ O aviso oficial lista a versão resolvida no lockfile como afetada. A faixa da N
 ## Skills relacionadas
 
 - [smart-contract-development-and-security](../smart-contract-development-and-security/SKILL.md) para revisar smart contracts.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

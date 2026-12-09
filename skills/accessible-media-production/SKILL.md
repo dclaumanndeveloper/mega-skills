@@ -19,8 +19,14 @@ description: "Use when auditing or producing descriptive captions or audio descr
 4. Valide as legendas com o áudio silenciado e confira a audiodescrição ouvindo sem depender da imagem. No player de destino, verifique seleção, sincronismo e legibilidade. Registre trechos e condições ainda pendentes de revisão.
 5. Entregue os arquivos, o roteiro de audiodescrição e as evidências de validação conforme o escopo.
 
+### Exemplo
+
+Para um vídeo de demonstração em que informações aparecem só na tela, escreva a audiodescrição dos trechos sem fala, sincronize as legendas descritivas e confira se um espectador sem imagem entende o conteúdo.
+
 ## Referência e skills relacionadas
 
 - [W3C WAI — Making Audio and Video Media Accessible](https://www.w3.org/WAI/media/av/) para legendas, audiodescrição e acessibilidade do player.
 - [audio-transcription-and-validation](../audio-transcription-and-validation/SKILL.md) para transcrição e marcações de tempo.
 - [video-quality-control-and-export](../video-quality-control-and-export/SKILL.md) para revisar os arquivos finais.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

@@ -20,7 +20,13 @@ description: "Use when instrumenting or triaging Sentry errors for web, API, or 
 4. Restrinja credenciais de upload ao CI e aplique filtragem de dados antes do envio. Defina alertas por impacto, ambiente e volume, respeitando canais e permissões autorizados.
 5. Em homologação autorizada, gere um erro sintético por plataforma disponível. Confira ambiente, release, agrupamento, pilha resolvida e ausência de dados sensíveis. Registre alterações, evidências e plataformas sem validação.
 
+### Exemplo
+
+Para um app web, configure a captura de erros com a versão do release e os mapas de fonte, remova dados pessoais dos eventos e triagem os erros por frequência e impacto nos usuários.
+
 ## Referência e skill relacionada
 
 - [OpenAI Skills — Sentry](https://github.com/openai/skills/tree/main/skills/.curated/sentry) para consulta e triagem. Esta skill acrescenta instrumentação e validação de builds web e móveis.
 - [incident-monitoring-setup](../incident-monitoring-setup/SKILL.md) para integrar alertas aos fluxos de incidentes.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

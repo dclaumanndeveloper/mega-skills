@@ -25,3 +25,5 @@ description: "Use when designing a new course or reorganizing existing lessons i
 - [accessible-media-production](../accessible-media-production/SKILL.md) para acessibilidade de vídeo e áudio.
 - [hands-on-learning-lab-design](../hands-on-learning-lab-design/SKILL.md) para projetar laboratórios práticos.
 - [course-gamification-design](../course-gamification-design/SKILL.md) para adicionar gamificação a serviço da aprendizagem.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

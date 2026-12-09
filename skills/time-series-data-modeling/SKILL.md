@@ -20,6 +20,12 @@ description: "Use when storing timestamped measurements or rolling up time serie
 
 Entregue o esquema, as regras de agregação e atraso, a retenção por resolução e as evidências de exatidão e desempenho.
 
+### Exemplo
+
+Para medições de sensores, grave o instante do evento e o da chegada, aceite dados atrasados, agregue por janelas de tempo e mantenha uma resolução menor para o histórico antigo.
+
 ## Skills relacionadas
 
 - [iot-and-embedded-systems](../iot-and-embedded-systems/SKILL.md) para dados de sensores e dispositivos IoT.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

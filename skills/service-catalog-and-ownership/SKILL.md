@@ -21,7 +21,13 @@ description: "Use when creating a Git-based service catalog or integrating servi
 5. Valide um conjunto representativo, incluindo serviço novo, transferência de responsabilidade, dependência removida e entidade retirada. Confira se as atualizações do Git aparecem no Backstage quando integrado.
 6. Entregue os descritores, a configuração e as evidências. Documente como adicionar um serviço, corrigir metadados e acompanhar pendências de responsabilidade.
 
+### Exemplo
+
+Para inventariar os serviços, crie um arquivo de catálogo por serviço no Git com o responsável e as dependências, valide o formato no CI e confirme que cada serviço tem um dono.
+
 ## Skills relacionadas
 
 - [architecture-documentation-and-decisions](../architecture-documentation-and-decisions/SKILL.md) para vincular diagramas e decisões ao catálogo.
 - [architecture-tests-and-module-boundaries](../architecture-tests-and-module-boundaries/SKILL.md) para verificar relações entre módulos e serviços.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

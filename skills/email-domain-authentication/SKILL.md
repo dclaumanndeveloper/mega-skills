@@ -26,3 +26,7 @@ Em **modo somente leitura**, entregue a matriz `fluxo | provedor | From | envelo
 Entregue inventário de remetentes, registros versionados, resultados sanitizados dos testes e plano de avanço, monitoramento e reversão. Registre origens não identificadas e fluxos ainda pendentes.
 
 Consulte `../dns-and-domain-security/SKILL.md` para gestão de zonas e `../transactional-notifications-and-delivery/SKILL.md` para fluxos de envio. Em instalação parcial, use os controles equivalentes dos provedores.
+
+### Exemplo
+
+Para um domínio que envia e-mails por dois provedores, liste os remetentes autorizados, configure SPF e DKIM para cada um e inicie o DMARC em modo de monitoramento antes de passar para quarentena.

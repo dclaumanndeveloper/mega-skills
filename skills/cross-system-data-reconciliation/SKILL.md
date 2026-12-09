@@ -20,6 +20,12 @@ Use a primeira parte para diagnóstico em leitura e planejamento. Use a segunda 
 - Antes de aplicar, releia as versões dos registros. Use escrita condicional para preservar atualizações concorrentes. Prefira a operação de domínio autorizada e preserve a identidade do reparo nas tentativas conforme [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md). Se houver resultado indeterminado, consulte a fonte de verdade antes de repetir.
 - Teste em isolamento consistência, atraso, extração incompleta, chave ambígua, divergência confirmada, alteração concorrente e repetição do reparo. Após uma execução autorizada, compare o recorte novamente, registre os efeitos e mantenha pendentes os casos ainda inconclusivos.
 
+## Entrega
+
+Entregue os critérios de correspondência, o relatório de diferenças por categoria, os reparos autorizados aplicados com evidência de antes e depois e as divergências que ficaram pendentes.
+
 ### Exemplo
 
 Se o provedor informar um pagamento confirmado e o pedido ainda estiver pendente, compare pela referência da transação, verifique valor e moeda e aguarde a janela de atraso acordada. Se persistir a divergência, simule a atualização local. Após aprovação, aplique a transição de estado com uma chave estável, conferindo que o pedido não mudou desde o diagnóstico. O reparo da projeção local preserva a cobrança já confirmada.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

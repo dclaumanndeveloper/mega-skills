@@ -23,7 +23,13 @@ description: "Use when an AI agent needs to manage session history, restore task
 
 Entregue o mapa de armazenamento, as regras de acesso e retenção, o fluxo de correção e exclusão e os resultados dos testes de isolamento e restauração.
 
+### Exemplo
+
+Se um agente guarda preferências do usuário entre sessões, defina o escopo e o prazo de retenção, permita corrigir e apagar itens e teste que um item apagado não reaparece em uma nova sessão.
+
 ## Referências
 
 - [OpenAI Agents SDK — Sessions](https://openai.github.io/openai-agents-python/sessions/) para histórico e continuidade.
 - [authorization-and-tenant-isolation](../authorization-and-tenant-isolation/SKILL.md) e [agent-evaluation-and-regression](../agent-evaluation-and-regression/SKILL.md) para isolamento e testes de continuidade.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

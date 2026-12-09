@@ -26,3 +26,5 @@ description: "Use when extracting and validating structured data from PDFs, scan
 - [llm-structured-outputs-and-tool-contracts](../llm-structured-outputs-and-tool-contracts/SKILL.md) para validar a estrutura das saídas.
 - [bulk-data-import-and-export](../bulk-data-import-and-export/SKILL.md) para importar em lote os registros já validados.
 - [pdf-and-report-generation](../pdf-and-report-generation/SKILL.md) para gerar documentos a partir de dados estruturados.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

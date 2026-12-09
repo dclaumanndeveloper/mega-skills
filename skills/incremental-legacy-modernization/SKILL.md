@@ -23,8 +23,14 @@ Execute testes de caracterização pelo ponto de entrada real. Na modularizaçã
 
 Entregue o mapa de dependências, o plano de migração, o controle de propriedade dos dados, os resultados dos testes e as condições para a próxima etapa.
 
+### Exemplo
+
+Para extrair o módulo de faturamento de um monólito, defina o contrato e a posse dos dados, rode o novo serviço em paralelo, migre o tráfego por etapas e mantenha o caminho de reversão.
+
 ## Skills relacionadas
 
 - [differential-testing-and-migration-validation](../differential-testing-and-migration-validation/SKILL.md) para comparar fluxos.
 - [progressive-delivery](../progressive-delivery/SKILL.md) para ampliar a exposição gradualmente.
 - [technical-debt-assessment-and-prioritization](../technical-debt-assessment-and-prioritization/SKILL.md) para priorizar o que pagar antes de modernizar.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

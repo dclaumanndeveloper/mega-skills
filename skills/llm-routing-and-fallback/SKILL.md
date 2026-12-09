@@ -19,8 +19,14 @@ description: "Use when routing LLM requests across models or adding fallback acr
 4. Registre rota escolhida, modelo efetivo, motivo da troca, tentativas, latência e uso. Teste roteamento entre modelos, fallback entre provedores, timeout, limite de requisições, incompatibilidade de resposta, restrições de dados e deduplicação de ações.
 5. Entregue a política, a configuração, os resultados por cenário e as limitações. Documente como desativar uma rota e restaurar a configuração anterior.
 
+### Exemplo
+
+Para reduzir custo, envie perguntas simples a um modelo menor, deixe as complexas para o maior e, se um provedor falhar, use um segundo provedor, comparando a qualidade em um conjunto de avaliação.
+
 ## Referência e skills relacionadas
 
 - [Vercel AI Gateway](https://vercel.com/docs/ai-gateway) para roteamento e fallback de modelos.
 - [llm-observability-and-cost-control](../llm-observability-and-cost-control/SKILL.md) para métricas e contabilização de tentativas.
 - [agent-evaluation-and-regression](../agent-evaluation-and-regression/SKILL.md) para validar qualidade e compatibilidade.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

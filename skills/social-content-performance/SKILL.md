@@ -36,3 +36,5 @@ Inclua período, fontes, cobertura, métricas com definições, comparação, ac
 ### Exemplo
 
 Compare Shorts da mesma conta nas primeiras 48 horas. Se vídeos com uma demonstração nos três primeiros segundos mantiverem mais espectadores nessa janela, proponha testar a abertura no próximo roteiro. Registre o tamanho da amostra e confira a mesma métrica após publicar.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

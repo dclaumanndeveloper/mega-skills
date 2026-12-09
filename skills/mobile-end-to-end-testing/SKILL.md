@@ -20,8 +20,14 @@ description: "Use when designing or running mobile end-to-end tests on Android a
 4. No CI, use runners compatíveis com cada plataforma, incluindo macOS com Xcode para simuladores iOS. Fixe versões de ferramentas e imagens, aguarde a inicialização dos ambientes e isole o estado de cada job. Separe instalação, execução e coleta de evidências.
 5. Capture logs, relatórios e screenshots nas falhas, protegendo dados sensíveis. Registre falhas de infraestrutura separadamente. Verifique pelo menos uma jornada crítica por plataforma nos ambientes disponíveis e registre o que ficou sem validação.
 
+### Exemplo
+
+Para o fluxo de login e compra de um app, escreva um teste de ponta a ponta para Android e iOS, rode em emuladores no CI com dados controlados e colete capturas de tela nas falhas.
+
 ## Referência e skills relacionadas
 
 - [Anthropic Skills — Webapp Testing](https://github.com/anthropics/skills/tree/main/skills/webapp-testing) para automação de jornadas e coleta de evidências. Esta skill adapta o fluxo a builds móveis, emuladores, simuladores e CI Android e iOS.
 - [flaky-test-diagnosis-and-remediation](../flaky-test-diagnosis-and-remediation/SKILL.md) para investigar falhas intermitentes.
 - [mobile-accessibility](../mobile-accessibility/SKILL.md) para testar acessibilidade com VoiceOver e TalkBack.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

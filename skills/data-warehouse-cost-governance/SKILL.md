@@ -19,3 +19,7 @@ description: "Use when attributing or controlling warehouse costs for queries, d
 4. Verifique se a economia aparece no faturamento após a conciliação da janela. Registre custos deslocados, limites de atribuição e condições de reversão. Se o custo observado cair mas a meta de atualização falhar, revise ou reverta o ajuste. Use `cloud-cost-optimization` para despesas mais amplas de infraestrutura.
 
 Entregue a matriz de atribuição, a referência de custo e desempenho, os controles adotados, os resultados comparados e as pendências de faturamento.
+
+### Exemplo
+
+Se uma consulta de dashboard consome metade do orçamento, atribua o custo à equipe e ao painel, reduza o volume lido com partição e agregação e defina um limite com alerta por equipe.

@@ -19,7 +19,13 @@ description: "Use when reviewing a pull request or implementing and validating r
 3. Prepare respostas curtas por comentário com a mudança, evidência ou justificativa. Publique respostas, resolva conversas ou envie commits ao PR somente conforme a autorização. Antes de resolver uma conversa, verifique se o comentário está tratado no commit relevante.
 4. Entregue um resumo por ponto, com estado, arquivos, testes e pendências. Quando houver uma revisão posterior, confirme seu estado antes de declarar o PR aprovado ou pronto para merge.
 
+### Exemplo
+
+Ao revisar um PR, leia a descrição e o diff, classifique cada comentário por severidade, aponte a evidência no código e, ao receber feedback, aplique cada pedido, rode os testes e responda com o resultado.
+
 ## Referência e skills relacionadas
 
 - [OpenAI Skills — GH Address Comments](https://github.com/openai/skills/tree/main/skills/.curated/gh-address-comments) para identificar e responder ao feedback. Esta skill acrescenta revisão inicial e validação por comentário.
 - [ci-failure-diagnosis-and-remediation](../ci-failure-diagnosis-and-remediation/SKILL.md) para falhas nas verificações do PR.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

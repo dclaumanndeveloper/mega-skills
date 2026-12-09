@@ -20,6 +20,10 @@ description: "Use when instrumenting or auditing LLM calls, agent runs, or RAG p
 4. Configure painéis e alertas de orçamento, com responsáveis e ação definida. Quando houver limite obrigatório, considere concorrência, atraso da contabilização e comportamento quando a verificação estiver indisponível. Valide a degradação do fluxo com a política adotada.
 5. Teste sucesso, retentativa, fallback, cancelamento, métricas de uso ausentes e filtragem de dados. Para agentes e RAG, confira a correlação entre etapas e a soma do custo sem duplicidade. Entregue resultados, painéis ou configuração e limites observados.
 
+### Exemplo
+
+Para entender por que o custo subiu, registre tokens, latência e erros por rota, agrupe por versão de prompt, identifique a chamada mais cara e defina um orçamento com alerta.
+
 ## Referência e skills relacionadas
 
 - [Vercel AI Gateway](https://vercel.com/docs/ai-gateway) para observabilidade e acompanhamento de uso por modelo.
@@ -27,3 +31,5 @@ description: "Use when instrumenting or auditing LLM calls, agent runs, or RAG p
 - [rag-and-grounded-answers](../rag-and-grounded-answers/SKILL.md) para recuperação e respostas citadas.
 - [llm-caching-and-invalidation](../llm-caching-and-invalidation/SKILL.md) para reduzir custo com cache de LLM.
 - [llm-routing-and-fallback](../llm-routing-and-fallback/SKILL.md) para rotear entre modelos com fallback.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

@@ -18,8 +18,14 @@ description: "Use when fact-checking video scripts or auditing and correcting pr
 2. Em vídeos produzidos, preserve o mestre e mapeie as correções por trecho e faixa. Ajuste e confira voz, textos em tela, gráficos, legendas e respectivas referências. Para vídeos publicados, prepare a nota de correção ou a versão substituta conforme o caso. Atualize a publicação quando autorizado.
 3. Revise o roteiro final ou reproduza a exportação. Compare os trechos corrigidos com as fontes e verifique consistência de datas, números, unidades e citações entre as faixas. Entregue a versão revisada, o registro das mudanças e as questões ainda inconclusivas.
 
+### Exemplo
+
+Em um roteiro com estatísticas, verifique cada afirmação em uma fonte primária, registre o link e a data, corrija o que estiver errado ou sem fonte e revise o vídeo pronto para o mesmo problema.
+
 ## Skills relacionadas
 
 - [animated-video-script-and-storyboard](../animated-video-script-and-storyboard/SKILL.md) para incorporar correções antes da produção.
 - [audio-transcription-and-validation](../audio-transcription-and-validation/SKILL.md) para localizar afirmações na gravação.
 - [video-quality-control-and-export](../video-quality-control-and-export/SKILL.md) para conferir o vídeo corrigido.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

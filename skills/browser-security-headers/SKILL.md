@@ -26,3 +26,7 @@ Em **modo somente leitura**, entregue a matriz `rota | política efetiva | depen
 Entregue as configurações versionadas, a matriz por rota, evidências dos testes no navegador e um plano de implantação e reversão. Registre navegadores e fluxos pendentes.
 
 Consulte `../authentication-and-session-management/SKILL.md` para sessões e `../secure-redundant-apis/SKILL.md` para controles de API. Em instalação parcial, use as políticas e os testes equivalentes do projeto.
+
+### Exemplo
+
+Para um site sem CSP, comece em modo de relatório, observe as violações reais, ajuste a política, ative a imposição por etapas e confirme na resposta final entregue pelo CDN que os cabeçalhos chegam ao navegador.

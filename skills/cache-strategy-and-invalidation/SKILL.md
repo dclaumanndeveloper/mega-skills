@@ -35,3 +35,5 @@ Ao atualizar um preço, confirme a gravação e invalide o produto e as listagen
 ## Skills relacionadas
 
 - [offline-first-and-data-sync](../offline-first-and-data-sync/SKILL.md) para sincronizar dados com uso offline.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

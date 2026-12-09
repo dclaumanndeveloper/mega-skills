@@ -34,3 +34,5 @@ Se o checkout reservar estoque e confirmar o pagamento, mas a criação do envio
 ## Skills relacionadas
 
 - [domain-state-machine-design](../domain-state-machine-design/SKILL.md) para modelar estados e transições do domínio.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

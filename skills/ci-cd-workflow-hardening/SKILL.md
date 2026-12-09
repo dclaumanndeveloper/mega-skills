@@ -28,3 +28,7 @@ Em **modo somente leitura**, entregue a matriz `gatilho | código executado | id
 Entregue a matriz revisada, as mudanças no pipeline, evidências de validação e um plano de reversão. Marque configurações externas à versão do código e controles ainda não verificados.
 
 Consulte `../secrets-and-credential-management/SKILL.md` para rotação e `../sbom-and-artifact-provenance/SKILL.md` para assinatura e atestações. Em instalação parcial, use os controles equivalentes do projeto e a documentação da plataforma.
+
+### Exemplo
+
+Se um workflow executa código de um PR de fork com acesso a segredos, separe a validação sem segredos da publicação, restrinja as permissões do token ao mínimo e fixe as ações de terceiros por versão imutável.
