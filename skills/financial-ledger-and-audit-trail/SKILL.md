@@ -1,6 +1,6 @@
 ---
 name: financial-ledger-and-audit-trail
-description: Use when reviewing or implementing a double-entry financial ledger for payments, partial refunds, fees, settlements, or internal wallets and balances.
+description: "Use when reviewing or implementing a double-entry financial ledger for payments, partial refunds, fees, settlements, or internal wallets and balances. Use também para revisar ou implementar um livro-razão de partidas dobradas para pagamentos, estornos parciais, taxas, liquidações ou carteiras e saldos internos."
 ---
 
 # Ledger financeiro e trilha de auditoria

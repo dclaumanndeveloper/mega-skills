@@ -1,6 +1,6 @@
 ---
 name: kafka-stream-processing
-description: Use when reviewing, planning, implementing, or testing conventional Kafka consumers or Kafka Streams topologies with windows and aggregations.
+description: "Use when reviewing, planning, implementing, or testing conventional Kafka consumers or Kafka Streams topologies with windows and aggregations. Use também para revisar, planejar, implementar e testar consumidores Kafka convencionais ou topologias Kafka Streams com janelas e agregações."
 ---
 
 # Kafka e processamento de eventos em tempo real
