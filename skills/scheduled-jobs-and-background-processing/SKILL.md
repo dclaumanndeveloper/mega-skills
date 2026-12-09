@@ -31,5 +31,6 @@ Para um job que envia um relatório toda manhã, defina o fuso e o tratamento de
 - [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md) para reprocessamento e resultados incertos.
 - [durable-ai-workflows](../durable-ai-workflows/SKILL.md) para executar fluxos de IA duráveis.
 - [workflow-automation-and-integrations](../workflow-automation-and-integrations/SKILL.md) para fluxos entre sistemas com ferramentas low-code.
+- [date-time-and-timezone-handling](../date-time-and-timezone-handling/SKILL.md) para fusos, horário de verão e recorrência.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

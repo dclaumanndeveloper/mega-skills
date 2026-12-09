@@ -28,5 +28,6 @@ Para a tabela de preços, guarde a vigência do preço e o instante em que ele f
 
 - [time-series-data-modeling](../time-series-data-modeling/SKILL.md) para modelar séries temporais.
 - [reference-data-management](../reference-data-management/SKILL.md) para gerir dados de referência com vigência.
+- [date-time-and-timezone-handling](../date-time-and-timezone-handling/SKILL.md) para fusos e horário de parede.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

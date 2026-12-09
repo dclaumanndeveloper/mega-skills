@@ -1,6 +1,6 @@
 ---
 name: customer-feedback-and-voice-of-customer
-description: "Use when collecting and analyzing customer feedback (surveys, NPS, support tickets, reviews) and turning it into prioritized product and engineering decisions. Use para coletar e analisar o feedback de clientes (pesquisas, NPS, tickets de suporte, avaliações) e transformá-lo em decisões priorizadas de produto e engenharia."
+description: "Use when collecting and analyzing customer feedback (surveys, NPS, support tickets, reviews) and turning it into prioritized product and engineering decisions, and organizing the support operation (triage, knowledge base, escalation to engineering). Use para coletar e analisar o feedback de clientes (pesquisas, NPS, tickets de suporte, avaliações) e transformá-lo em decisões priorizadas de produto e engenharia, e para organizar a operação de suporte (triagem, base de conhecimento, escalonamento)."
 ---
 
 # Feedback de clientes e voz do cliente
@@ -23,11 +23,12 @@ Em **modo somente leitura**, entregue os achados sobre o processo atual de feedb
 3. Quantifique o impacto: quantos clientes, qual receita ou risco de cancelamento, frequência e gravidade. Dê mais peso a problemas que bloqueiam o uso e a clientes do público-alvo do produto, e não ao pedido mais barulhento.
 4. Transforme os temas em itens do backlog com a evidência anexada (citações representativas e números), o problema do cliente descrito sem presumir a solução e a métrica que mostrará a melhora.
 5. Feche o ciclo: avise clientes que pediram algo quando for entregue, responda detratores com um contato real e publique o que mudou por causa do feedback.
-6. Acompanhe tendências ao longo do tempo (por tema e segmento), o efeito das mudanças na satisfação e no cancelamento, e revise o próprio processo e as perguntas a cada trimestre.
+6. Organize o suporte que gera esse feedback: defina categorias e prioridades de ticket com tempo de resposta por gravidade, scripts de triagem e critérios para escalar a engenharia (reprodução, versão, impacto e logs anexados, sem dados pessoais desnecessários). Transforme as perguntas repetidas em artigos de uma base de conhecimento com dono e data de revisão, e meça resolução no primeiro contato, tempo de resolução e tickets evitados pelos artigos.
+7. Acompanhe tendências ao longo do tempo (por tema e segmento), o efeito das mudanças na satisfação e no cancelamento, e revise o próprio processo e as perguntas a cada trimestre.
 
 ## Entrega
 
-Entregue as fontes e o viés de cada uma, o instrumento de coleta, o esquema de categorias, o relatório por tema e segmento com impacto, os itens priorizados no backlog com evidência e o plano de fechamento do ciclo com clientes.
+Entregue as fontes e o viés de cada uma, o instrumento de coleta, o esquema de categorias, o relatório por tema e segmento com impacto, os itens priorizados no backlog com evidência e o plano de fechamento do ciclo com clientes e, quando o suporte estiver no escopo, as regras de triagem e escalonamento e a base de conhecimento.
 
 ### Exemplo
 
