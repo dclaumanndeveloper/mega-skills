@@ -19,6 +19,10 @@ description: "Use when designing or refactoring reusable React component APIs wi
 4. Teste pela interface pública. Cubra composição padrão e personalizada, seleção de variantes, estado controlado e não controlado quando oferecidos, interação por teclado e retorno de foco. Em refatorações, execute fluxos representativos dos consumidores existentes.
 5. Entregue exemplos de uso, resultados dos testes e instruções de migração. Registre variantes e ambientes que ficaram sem validação.
 
+### Exemplo
+
+Ao refatorar um componente `Card` com 14 props booleanas, use componentes compostos (`Card.Header`, `Card.Body`) e variantes explícitas, mantenha o foco e o nome acessível, migre os usos por etapas e escreva testes para os casos de uso reais, e não para todas as combinações.
+
 ## Referência e skills relacionadas
 
 - [Vercel Agent Skills — Composition Patterns](https://github.com/vercel-labs/agent-skills/tree/main/skills/composition-patterns) para padrões de composição e estado. Esta skill acrescenta diagnóstico de consumidores existentes, migração e regressão de interações.

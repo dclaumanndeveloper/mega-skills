@@ -20,6 +20,10 @@ description: "Use when a published dataset needs producer and consumer guarantee
 
 Entregue o contrato versionado, o mapa de consumidores, os resultados de compatibilidade e a estratégia de publicação e retirada.
 
+### Exemplo
+
+Para a tabela de pedidos consumida por financeiro e marketing, publique o contrato com tipos, nulabilidade, unidade do valor em centavos e atualização diária até as 6h, valide cada publicação contra ele e trate a mudança de centavos para reais como incompatível, com período de convivência.
+
 ## Skills relacionadas
 
 - [data-product-ownership-and-data-mesh](../data-product-ownership-and-data-mesh/SKILL.md) para donos e níveis de serviço dos produtos de dados.

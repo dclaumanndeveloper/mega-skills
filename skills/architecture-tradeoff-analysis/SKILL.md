@@ -21,6 +21,10 @@ description: "Use when a team must choose between software architecture options,
 
 Entregue a matriz de comparação, os resultados reproduzíveis, o ADR e as etapas de adoção ou revisão acordadas.
 
+### Exemplo
+
+Para decidir entre fila gerenciada e broker próprio, escreva cenários mensuráveis (pico de 5 mil mensagens por segundo, perda zero, recuperação em 10 minutos), pontue as duas opções contra cada cenário, valide a mais incerta com um protótipo medido e registre a decisão com o custo de reverter.
+
 ## Skills relacionadas
 
 - [build-vs-buy-and-vendor-evaluation](../build-vs-buy-and-vendor-evaluation/SKILL.md) para decidir entre construir e comprar.

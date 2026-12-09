@@ -19,3 +19,7 @@ description: "Use when a data audit or validation requires a reproducible sample
 4. Valide com um conjunto pequeno de resultado conhecido. Confira que a inclusão adicional de um grupo raro não desloca a estimativa global por causa de sua participação na amostra. Quando a unidade for o pedido e a seleção partir de seus itens, teste se pedidos maiores não ganham probabilidade indevida. Use `data-quality-validation` para as regras verificadas e registre as limitações de inferência.
 
 Entregue o plano, o manifesto reproduzível, a cobertura, os pesos e as estimativas com suas limitações.
+
+### Exemplo
+
+Para auditar 2 milhões de transações, defina a população e o período, use uma amostra estratificada com semente registrada, inclua os grupos raros por estrato, calcule o intervalo de confiança da taxa de erro e salve a lista dos identificadores sorteados para que outra pessoa reproduza a amostra.

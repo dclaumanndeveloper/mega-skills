@@ -19,3 +19,7 @@ description: "Use when a database, application, infrastructure, or mixed migrati
 4. Exemplo de migração mista. Se a remoção de uma coluna ainda usada por um worker coincidir com a substituição de um recurso de infraestrutura, classifique a remoção como alto risco e bloqueie esse passo até retirar o consumidor. Mantenha como pendente a evidência de recuperação do recurso até o ensaio. Reavalie após dividir a migração em passos e verificar a compatibilidade.
 
 Entregue a matriz, o parecer de prontidão, a ordem das etapas, as evidências e os próximos testes. Use `release-readiness-review` para aplicar o parecer à decisão de release.
+
+### Exemplo
+
+Em uma migração que remove uma coluna e preenche outra, classifique a remoção como irreversível enquanto houver leitores da versão antiga, o preenchimento como reversível, e a troca de tráfego como reversível por roteamento. Recomende expandir, migrar e só depois contrair, com ponto de decisão antes de cada fase.

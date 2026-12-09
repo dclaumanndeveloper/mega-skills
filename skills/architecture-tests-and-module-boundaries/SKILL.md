@@ -20,6 +20,10 @@ description: "Use when auditing or enforcing module boundaries in modular monoli
 4. Teste um exemplo permitido e um proibido para cada regra prioritária. Confira que a análise resolve aliases e detecta ciclos e dependências indiretas no escopo definido. Combine análise estática com testes de integração ou evidências operacionais para regras que dependam do runtime.
 5. Execute as verificações localmente e no CI quando disponível. Entregue a configuração, os resultados, as exceções registradas e as instruções para reproduzir cada falha.
 
+### Exemplo
+
+Em um monólito modular, declare que o módulo de faturamento só pode depender da interface pública de pedidos, escreva um teste de arquitetura que falha ao importar classes internas, registre as violações atuais como linha de base e passe a bloquear no CI apenas as novas.
+
 ## Skills relacionadas
 
 - [incremental-legacy-modernization](../incremental-legacy-modernization/SKILL.md) para migrar módulos e serviços gradualmente.

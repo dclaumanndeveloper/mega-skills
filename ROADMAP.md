@@ -13,9 +13,11 @@ Quality and discoverability come before volume. Phases are ordered by what most 
 
 ## 2. Proven quality
 
-- [ ] Retrieval test: for every skill, sample realistic requests and check that its description is the best match among all skills (catches overlaps and weak triggers)
-- [ ] Similarity and description checks in CI (fail on near-duplicate descriptions)
-- [ ] Review of the oldest skills against the current format, with worked examples that are specific rather than generic
+- [x] Description similarity check in CI (`scripts/check-overlap.py`, fails at 0.70; today the closest pair is 0.51 and they are intentional siblings)
+- [x] Every skill has a `### Exemplo` section, enforced in CI (44 older skills had none and now have specific examples)
+- [x] Retrieval diagnostic (`scripts/retrieval-test.py`). Finding: as a lexical proxy it is weak (top-1 about 45%, top-3 about 62%) because real requests use everyday words while descriptions use technical terms. Use it to compare descriptions, not as a target.
+- [ ] A hand-written gold set of realistic requests per skill (in English and Portuguese), so retrieval can be measured against what people actually ask
+- [ ] Add everyday-language trigger phrases to the weakest descriptions, guided by that gold set
 - [ ] Consolidate overlapping pairs found by the audit
 
 ## 3. Discovery and installation

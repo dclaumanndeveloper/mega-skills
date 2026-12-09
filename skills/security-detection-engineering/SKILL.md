@@ -25,4 +25,10 @@ Em **modo somente leitura**, entregue a matriz `hipótese | telemetria | lógica
 
 Entregue regras, fixtures sintéticas, resultados dos testes, métricas observadas, cobertura e procedimento de implantação e reversão. Registre fontes ausentes e cenários ainda não validados.
 
-Consulte `../security-audit-logging/SKILL.md` para produzir evidências e `../incident-monitoring-setup/SKILL.md` para roteamento de alertas. Em instalação parcial, use a coleta e o roteamento equivalentes do projeto.
+Consulte `../security-audit-logging/SKILL.md` para produzir evidências e `../incident-monitoring-setup/SKILL.md` para roteamento de alertas. ### Exemplo
+
+### Exemplo
+
+Para detectar uma concessão de privilégio administrativo sem mudança aprovada vinculada, mapeie os campos de ator e alvo, correlacione com os pedidos de mudança, teste com eventos reais e simulados, meça falsos positivos por duas semanas e documente a triagem de cada alerta.
+
+Em instalação parcial, use a coleta e o roteamento equivalentes do projeto.

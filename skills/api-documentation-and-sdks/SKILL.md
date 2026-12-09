@@ -21,6 +21,10 @@ description: "Use when documenting HTTP APIs, validating OpenAPI examples, or ge
 5. Documente versões compatíveis da API e dos SDKs, mudanças incompatíveis e passos de migração. Verifique a instalação do pacote gerado em um projeto limpo e publique somente quando a publicação estiver autorizada.
 6. Entregue a especificação, a referência, os exemplos e os SDKs dentro do escopo, com evidências de validação e instruções para regenerar os clientes.
 
+### Exemplo
+
+Ao documentar a API de pedidos, gere a referência a partir do contrato OpenAPI, execute cada exemplo contra o ambiente de teste na CI, publique um SDK em TypeScript gerado do mesmo contrato e acompanhe uma mudança incompatível com uma nota de migração e uma nova versão principal.
+
 ## Skill relacionada
 
 - [api-contract-compatibility](../api-contract-compatibility/SKILL.md) para identificar alterações incompatíveis antes do release.

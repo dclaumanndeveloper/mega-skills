@@ -20,6 +20,10 @@ description: "Use when building a design system, consolidating existing interfac
 4. Execute testes de interação usando os pontos de entrada reais dos componentes. Cubra foco, teclado, estados de erro e desabilitado, responsividade, temas e conteúdo longo. Configure regressão visual com fontes, viewport e dados previsíveis. Revise as diferenças antes de aceitar novas referências.
 5. Entregue os componentes e tokens, exemplos de adoção, resultados dos testes e instruções de migração. Se a biblioteca for distribuída, registre a política de versionamento e as mudanças incompatíveis.
 
+### Exemplo
+
+Ao consolidar três botões diferentes de um produto, defina tokens semânticos de cor e espaçamento, crie um único componente com estados de foco, desabilitado e carregando, migre uma tela por vez e cubra o teclado e a regressão visual antes de remover os botões antigos.
+
 ## Skills relacionadas
 
 - [frontend-design](../frontend-design/SKILL.md) para decisões de identidade visual e composição.

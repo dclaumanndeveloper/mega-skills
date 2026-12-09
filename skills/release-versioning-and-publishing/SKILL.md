@@ -21,6 +21,10 @@ description: "Use when automating application releases or publishing libraries a
 5. Teste incremento de versão, geração de notas, pré-lançamento, empacotamento, falha parcial e reexecução em modo de simulação ou ambiente autorizado. Faça a publicação externa somente com autorização e verifique versões, artefatos e canais em cada destino após publicar.
 6. Entregue as alterações, evidências dos testes e instruções para retomar um release, publicar uma versão corretiva ou reverter a promoção.
 
+### Exemplo
+
+Para publicar uma biblioteca, derive a versão semântica dos commits, gere o changelog, publique a partir da CI com credencial de curto prazo, verifique o pacote em um projeto limpo e tenha um procedimento para identificar e corrigir uma publicação parcial em um dos registros.
+
 ## Skills relacionadas
 
 - [release-readiness-review](../release-readiness-review/SKILL.md) para critérios de prontidão antes de publicar.

@@ -19,6 +19,10 @@ description: "Use when designing, implementing, or testing structured JSON respo
 4. Teste respostas válidas, campos ausentes ou extras, tipos incorretos, violações de regras de negócio, recusa, streaming interrompido e versões suportadas. Para ferramentas, teste argumentos e resultados inválidos, acesso negado e repetição sem efeito duplicado.
 5. Entregue os esquemas, exemplos, evidências e instruções de migração para consumidores afetados. Registre modelos, versões e cenários que ficaram sem verificação.
 
+### Exemplo
+
+Para uma ferramenta que cria tickets, defina o esquema JSON com campos obrigatórios e valores permitidos, valide a saída do modelo antes de executar, trate recusa, truncamento e JSON inválido com uma nova tentativa limitada e exija confirmação para a ação que altera dados.
+
 ## Referência e skills relacionadas
 
 - [OpenAI — Structured Outputs](https://platform.openai.com/docs/guides/structured-outputs) para diferenças entre respostas estruturadas e chamadas de ferramentas.

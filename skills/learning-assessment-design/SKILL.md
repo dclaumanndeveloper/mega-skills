@@ -20,6 +20,10 @@ description: "Use when creating or reviewing quizzes, practical assessments, que
 
 Entregue a matriz de avaliação, a versão do aluno, o gabarito ou rubrica versionada, a regra de aprovação e os resultados dos testes. Se a avaliação decidir aprovação, mantenha a aplicação pendente enquanto houver divergências de aprovação sem resolução ou verificações de pontuação e acessibilidade incompletas. Entregue a versão preliminar com essas pendências registradas.
 
+### Exemplo
+
+Para uma prova de um módulo de segurança, monte uma matriz que liga cada objetivo à evidência e ao peso, use um cenário prático para o objetivo "diagnosticar" em vez de uma questão de memorização, defina antes a nota mínima e os critérios essenciais e teste a prova com duas pessoas antes de aplicá-la.
+
 ## Skills relacionadas
 
 - [assessment-integrity-and-academic-honesty](../assessment-integrity-and-academic-honesty/SKILL.md) para proteger a integridade das avaliações.
