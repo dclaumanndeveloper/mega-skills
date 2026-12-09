@@ -8,7 +8,7 @@ description: "Use when building a design system, consolidating existing interfac
 ## Parte 1 — Leitura e planejamento
 
 1. Leia a stack, a estrutura dos pacotes, as convenções de estilo e a identidade visual disponível. Em projetos novos, use as primeiras jornadas para definir os componentes prioritários. Em interfaces existentes, inventarie componentes, estilos, variantes, estados e consumidores, com exemplos das diferenças que precisam ser preservadas.
-2. Defina a origem dos tokens e organize valores básicos e nomes semânticos para cor, tipografia, espaçamento e outros atributos em uso. Mapeie temas e contrastes, com critérios de acessibilidade e responsividade.
+2. Para temas (como o modo escuro), separe tokens básicos de tokens semânticos e troque apenas o mapeamento entre eles por tema, respeitando a preferência do sistema com uma escolha explícita do usuário, verificando o contraste em cada tema e evitando cores fixas nos componentes. Defina a origem dos tokens e organize valores básicos e nomes semânticos para cor, tipografia, espaçamento e outros atributos em uso. Mapeie temas e contrastes, com critérios de acessibilidade e responsividade.
 3. Para cada componente prioritário, documente estados, variantes, comportamento por teclado, gerenciamento de foco e contratos públicos. Planeje a migração por fluxo, com critérios para compatibilidade, descontinuação e reversão.
 4. Entregue o inventário, as decisões, a ordem de adoção e os critérios de aceite. Para pedidos de auditoria, encerre após o relatório.
 

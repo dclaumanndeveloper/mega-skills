@@ -19,3 +19,9 @@ description: "Use when a published dataset needs producer and consumer guarantee
 4. Ensaie a transição com consumidores de versões distintas. Confirme que um consumidor antigo não recebe silenciosamente a unidade nova e que o consumidor atualizado lê a versão prevista. Após a mudança, verifique o contrato efetivo e o atraso no caminho real. Use `event-schema-evolution` quando a mudança envolver eventos publicados e `data-lineage-catalog` para registrar dependências.
 
 Entregue o contrato versionado, o mapa de consumidores, os resultados de compatibilidade e a estratégia de publicação e retirada.
+
+## Skills relacionadas
+
+- [data-product-ownership-and-data-mesh](../data-product-ownership-and-data-mesh/SKILL.md) para donos e níveis de serviço dos produtos de dados.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

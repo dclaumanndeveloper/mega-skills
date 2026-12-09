@@ -97,17 +97,17 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 
 | Área | Skills |
 | --- | ---: |
-| Segurança | 43 |
+| Segurança | 44 |
 | Arquitetura | 36 |
-| Dados | 45 |
+| Dados | 46 |
 | Desenvolvimento | 73 |
 | Entrega e CI/CD | 13 |
-| Operação e desempenho | 18 |
+| Operação e desempenho | 19 |
 | IA e agentes | 25 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 31 |
 | Produto e gestão de engenharia | 8 |
-| **Total do repositório** | **306** |
+| **Total do repositório** | **309** |
 
 ### Segurança
 
@@ -135,6 +135,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`post-quantum-microservices`](skills/post-quantum-microservices/SKILL.md) | Cria ou extrai microserviços e verifica a proteção do tráfego entre eles. |
 | [`secure-redundant-apis`](skills/secure-redundant-apis/SKILL.md) | Implementa segurança e redundância na API, no banco e nas filas. |
 | [`business-flow-abuse-prevention`](skills/business-flow-abuse-prevention/SKILL.md) | Protege regras de negócio em cupons, indicações, reservas e créditos com validação e testes. |
+| [`ddos-waf-and-bot-protection`](skills/ddos-waf-and-bot-protection/SKILL.md) | Protege a borda contra DDoS, bots e explorações web: WAF em camadas, desafios a bots, credential stuffing e resposta a ataques. |
 | [`injection-and-ssrf-prevention`](skills/injection-and-ssrf-prevention/SKILL.md) | Protege entradas contra injeções, XSS, path traversal, desserialização insegura e SSRF e valida os controles com testes de regressão. |
 | [`sbom-and-artifact-provenance`](skills/sbom-and-artifact-provenance/SKILL.md) | Gera SBOMs, assina artefatos e verifica atestações de proveniência no fluxo de release. |
 | [`vulnerability-status-and-vex`](skills/vulnerability-status-and-vex/SKILL.md) | Classifica e comunica o status de vulnerabilidades por versão ou artefato usando VEX. |
@@ -215,6 +216,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`analytics-semantic-layer`](skills/analytics-semantic-layer/SKILL.md) | Publica métricas versionadas e valida sua consistência entre relatórios. |
 | [`data-visualization-and-dashboards`](skills/data-visualization-and-dashboards/SKILL.md) | Projeta e revisa gráficos e dashboards: tipo de gráfico, leitura honesta, acessibilidade, desempenho e correção dos números. |
 | [`data-contract-design-and-validation`](skills/data-contract-design-and-validation/SKILL.md) | Versiona e valida garantias de esquema, significado e atualização de conjuntos de dados. |
+| [`data-product-ownership-and-data-mesh`](skills/data-product-ownership-and-data-mesh/SKILL.md) | Trata dados como produtos com dono, consumidores, níveis de serviço, catálogo, versões e governança federada. |
 | [`reference-data-management`](skills/reference-data-management/SKILL.md) | Versiona códigos compartilhados e valida mapeamentos, leitura histórica e compatibilidade entre consumidores. |
 | [`historical-data-backfill`](skills/historical-data-backfill/SKILL.md) | Recalcula recortes históricos e valida sua publicação em paralelo à carga corrente. |
 | [`point-in-time-training-data`](skills/point-in-time-training-data/SKILL.md) | Reconstrói datasets históricos de ML e valida cortes temporais, dados atrasados e maturidade dos rótulos. |
@@ -363,6 +365,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`application-profiling`](skills/application-profiling/SKILL.md) | Diagnostica gargalos de CPU, memória, bloqueios e I/O de aplicações no servidor com profilers e flame graphs. |
 | [`infrastructure-as-code`](skills/infrastructure-as-code/SKILL.md) | Provisiona ou importa infraestrutura com Terraform ou OpenTofu e revisa o plano antes de aplicar. |
 | [`cloud-cost-optimization`](skills/cloud-cost-optimization/SKILL.md) | Audita custos de infraestrutura, estima economia e valida ajustes autorizados. |
+| [`sustainable-software-and-carbon-aware-computing`](skills/sustainable-software-and-carbon-aware-computing/SKILL.md) | Mede e reduz energia e emissões de software e infraestrutura: desperdício, eficiência, região e horário, relato honesto. |
 | [`autoscaling-and-capacity-management`](skills/autoscaling-and-capacity-management/SKILL.md) | Dimensiona serviços e implementa e testa políticas de escalonamento automático. |
 | [`kubernetes-operations`](skills/kubernetes-operations/SKILL.md) | Revisa e opera cargas no Kubernetes: manifestos, probes, recursos, rollouts, disponibilidade e diagnóstico de falhas. |
 | [`host-and-runtime-patch-management`](skills/host-and-runtime-patch-management/SKILL.md) | Planeja e executa a atualização de sistemas operacionais, runtimes e imagens base, com inventário, fim de suporte, janelas e reversão. |

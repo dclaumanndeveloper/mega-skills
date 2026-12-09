@@ -11,7 +11,7 @@ Inspecione manifestos, lockfiles, comandos, suítes e configuração de CI. Reut
 
 ## Criar e verificar testes
 
-- Use o nível mais simples que cubra o comportamento. Use testes unitários para regras isoladas, integração para fronteiras como bancos e filas, e ponta a ponta para jornadas que precisam passar pelos pontos de entrada reais.
+- Planeje a estratégia pela pirâmide: muitos testes unitários rápidos para regras isoladas (um comportamento por teste, nomes que descrevem o cenário, sem depender de ordem ou de relógio real), menos testes de integração para fronteiras e poucos de ponta a ponta para as jornadas críticas. Para interfaces, use regressão visual com capturas comparadas a uma referência aprovada, fixando fontes, dados e animações e revisando cada diferença antes de atualizar a referência. Use o nível mais simples que cubra o comportamento. Use testes unitários para regras isoladas, integração para fronteiras como bancos e filas, e ponta a ponta para jornadas que precisam passar pelos pontos de entrada reais.
 - Para regressões, registre a entrada e o comportamento esperado. Quando possível, confirme que o teste falha pelo motivo esperado na revisão com defeito e passa na revisão corrigida. Registre quando a revisão anterior estiver indisponível.
 - Cubra os casos de sucesso, erro e limite pertinentes. Use dados de teste, dependências isoladas, relógio controlável e limpeza de estado. Preserve o isolamento em execução paralela.
 - Rode os testes focados e as suítes afetadas. Para falhas intermitentes, preserve o primeiro resultado mesmo quando um retry passar e investigue ordem, concorrência e dependências. Se houver quarentena prevista pelo projeto, registre o responsável e o critério de retorno à suíte.
