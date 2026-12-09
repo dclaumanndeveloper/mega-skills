@@ -21,6 +21,10 @@ description: "Use when standardizing native or containerized development environ
 5. Valide a partir de um clone limpo. Execute a configuração inicial e repita-a, inicie a aplicação, verifique a conexão com os serviços e execute os testes básicos. Confira portas ocupadas e dependências ausentes. Registre quais plataformas foram testadas e quais ficaram pendentes.
 6. Documente o caminho do clone à primeira execução, como atualizar dependências e como parar os serviços. Explique quais comandos de limpeza removem dados locais antes de indicar seu uso.
 
+### Exemplo
+
+Para um projeto que "só roda na minha máquina", fixe as versões no lockfile e no `.tool-versions`, descreva um contêiner de desenvolvimento com o banco e as migrações, documente um único comando para configurar, rodar e testar e valide em um sistema limpo e na CI.
+
 ## Skills relacionadas
 
 - [monorepo-build-and-ci](../monorepo-build-and-ci/SKILL.md) para configuração de workspaces e alinhamento com CI.

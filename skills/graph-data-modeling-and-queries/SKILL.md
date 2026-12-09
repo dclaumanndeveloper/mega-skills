@@ -19,3 +19,7 @@ description: "Use when designing graph data models or validating multi-hop queri
 4. Confira o plano e as métricas em dados representativos, incluindo fan-out, latência e linhas intermediárias. Meça o efeito de índices, filtros e limites. Use `entity-resolution-and-record-linkage` para definir identidades entre fontes e `database-performance-optimization` para aprofundar o diagnóstico de desempenho.
 
 Entregue o modelo de nós e arestas, o contrato de travessia, as consultas piloto ou propostas e os resultados dos testes funcionais e de desempenho.
+
+### Exemplo
+
+Para recomendar produtos comprados por quem comprou o mesmo item, modele clientes, produtos e compras como nós e arestas, parta de um cliente específico, limite a profundidade a dois saltos, trate nós muito conectados e compare o resultado com uma amostra conhecida e com a consulta relacional.

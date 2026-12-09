@@ -20,6 +20,10 @@ description: "Use when facts have business validity periods and historical queri
 
 Entregue o modelo, os contratos de escrita e consulta, o período coberto e as evidências de correção retroativa e reprodução histórica.
 
+### Exemplo
+
+Para a tabela de preços, guarde a vigência do preço e o instante em que ele foi registrado, de modo que a pergunta "qual preço valia em 10 de março, segundo o que sabíamos em 15 de março?" tenha resposta, e que uma correção retroativa crie uma nova versão em vez de apagar a anterior.
+
 ## Skills relacionadas
 
 - [time-series-data-modeling](../time-series-data-modeling/SKILL.md) para modelar séries temporais.

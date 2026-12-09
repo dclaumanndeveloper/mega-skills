@@ -29,4 +29,8 @@ Consulte `../idempotency-and-reconciliation/SKILL.md` para repetição segura e 
 
 - [ddos-waf-and-bot-protection](../ddos-waf-and-bot-protection/SKILL.md) para o abuso de tráfego e bots antes das regras de negócio.
 
+### Exemplo
+
+Para um cupom de primeira compra, garanta no servidor que cada conta resgata uma vez, mesmo com duas requisições simultâneas, que o cancelamento do pedido não libera o cupom para reuso indevido e que a regra vale também para o painel administrativo e para o worker de reembolso.
+
 Em instalação parcial, use as garantias equivalentes do armazenamento e das integrações.

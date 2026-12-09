@@ -21,6 +21,10 @@ description: "Use when validating or maintaining an Agent Skills repository, its
 4. Se a skill usar material externo, escreva o fluxo em linguagem própria, registre a referência e verifique a licença antes de reutilizar conteúdo ou código. Preserve as atribuições exigidas.
 5. Após uma publicação autorizada, confirme a branch, releia o README e compare novamente o inventário remoto com o catálogo. Entregue as alterações, as contagens, as verificações executadas e o que ficou pendente.
 
+### Exemplo
+
+Antes de aceitar um PR que adiciona uma skill, confira que a pasta e o `name` coincidem, que a descrição diz quando usar, que os links relativos existem, que a linha do catálogo e as contagens batem com os arquivos e que a skill não duplica o escopo de outra já existente.
+
 ## Referência e skills relacionadas
 
 - [Anthropic Skills — skill-creator](https://github.com/anthropics/skills/tree/main/skills/skill-creator) para desenho, avaliação e refinamento de skills. O fluxo deste catálogo acrescenta conferência de inventário, subtotais e instalação.

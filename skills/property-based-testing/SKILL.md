@@ -20,6 +20,10 @@ description: "Use when testing business invariants with generated inputs or mode
 4. Execute os testes de exemplo existentes e a nova suíte. Configure limites de casos, tempo e comprimento de sequências no CI. Valide que contraexemplos conhecidos continuam reproduzíveis e registre os cenários fora do escopo.
 5. Entregue as propriedades cobertas, os geradores, as evidências dos testes e as instruções para reproduzir e investigar falhas.
 
+### Exemplo
+
+Para uma função que converte moedas, defina propriedades como "converter e voltar preserva o valor dentro da tolerância" e "o total de uma lista não depende da ordem", gere entradas com valores de fronteira, deixe a ferramenta reduzir uma falha ao menor caso e salve esse caso como teste de regressão.
+
 ## Skills relacionadas
 
 - [automated-regression-testing](../automated-regression-testing/SKILL.md) para integrar as verificações à suíte de regressão.

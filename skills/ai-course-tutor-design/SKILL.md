@@ -20,6 +20,10 @@ description: "Use when designing or reviewing an AI tutor that answers questions
 
 Entregue o mapa de fontes, a política de ajuda, a configuração ou proposta do tutor e o resultado dos testes. Use `learning-feedback-and-remediation` para planejar práticas adicionais quando houver evidência suficiente de dificuldade.
 
+### Exemplo
+
+Para um curso de SQL, limite o tutor às fontes aprovadas do módulo atual, separe o gabarito dos índices consultados pelos alunos, faça-o dar dicas graduais em vez da resposta nas atividades avaliadas e teste com perguntas ambíguas, fora do conteúdo e tentativas de pedir o gabarito.
+
 ## Skills relacionadas
 
 - [conversational-assistant-design](../conversational-assistant-design/SKILL.md) para fluxos de diálogo e repasse a humano.

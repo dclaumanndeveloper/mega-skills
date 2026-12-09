@@ -19,3 +19,7 @@ description: "Use when web or mobile needs a Backend for Frontend or request-tim
 4. Teste o caminho real em web e mobile quando aplicáveis. Cubra resposta completa, timeout opcional, falha obrigatória, cancelamento, acesso entre contas e alteração de permissões durante a validade do cache. Verifique quantidade de chamadas, latência de cauda, sucesso parcial e carga no serviço de origem. Use `api-contract-compatibility` para validar clientes existentes.
 
 Entregue o mapa de chamadas, o contrato por canal, a matriz de falhas, a implementação ou proposta e os resultados comparados com a referência.
+
+### Exemplo
+
+Para a tela inicial do aplicativo, que hoje faz cinco chamadas em sequência, crie um BFF que chama perfil, pedidos e recomendações em paralelo com orçamento de 800 ms, devolve a tela sem as recomendações se esse serviço falhar e marca o campo como indisponível em vez de omiti-lo.

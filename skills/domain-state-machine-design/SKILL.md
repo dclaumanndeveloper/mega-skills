@@ -19,3 +19,7 @@ description: "Use when a business entity needs explicit lifecycle states, guarde
 4. Registre a tabela e as evidências junto ao código. Use `domain-driven-architecture` para estabelecer propriedade entre módulos e `event-sourced-domain-state` quando o histórico de eventos for a fonte oficial do estado.
 
 Entregue a tabela ou diagrama de estados, as invariantes, o fluxo piloto ou plano, os resultados dos testes e as pendências de compatibilidade.
+
+### Exemplo
+
+Para pedidos, liste os estados (criado, pago, enviado, entregue, cancelado), a tabela de transições com condição e ator, trate um segundo comando de pagar como idempotente, proíba cancelar um pedido entregue e proteja a transição contra dois comandos concorrentes com uma atualização condicional.

@@ -21,6 +21,10 @@ description: "Use when a software system needs domain boundaries, bounded contex
 
 Entregue o glossário por contexto, o mapa de contextos e dados, os contratos do fluxo implementado e os resultados dos testes.
 
+### Exemplo
+
+Em uma loja em que "cliente" significa coisas diferentes em vendas e em suporte, separe os dois contextos, defina quem é dono de cada dado, comunique-os por um evento com contrato e extraia primeiro o contexto com menos dependências, mantendo o restante no monólito.
+
 ## Skills relacionadas
 
 - [business-decision-table-design](../business-decision-table-design/SKILL.md) para modelar regras de decisão em tabelas.

@@ -58,8 +58,8 @@ for name in dirs:
         err(name, 'espaço no fim de linha')
     if not text.endswith('\n') or text.endswith('\n\n'):
         err(name, 'o arquivo deve terminar com exatamente uma quebra de linha')
-    if not re.search(r'[Ee]xemplo', text):
-        err(name, 'sem exemplo')
+    if not re.search(r'^### Exemplo', text, re.M):
+        err(name, 'sem seção "### Exemplo"')
     if not re.search(r'[Ee]ntreg', text):
         err(name, 'sem orientação de entrega')
     refs = set(re.findall(r'\]\(\.\./([^/)]+)/SKILL\.md\)', text))

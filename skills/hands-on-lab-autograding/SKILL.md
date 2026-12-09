@@ -20,3 +20,7 @@ description: "Use when a hands-on lab needs automated grading or feedback for co
 5. Teste com entregas sintéticas corretas, equivalentes, parciais e inválidas. Inclua casos de borda que distingam uma solução aparentemente correta, além de timeout técnico, duplicação e reavaliação. Confirme o isolamento em ambiente de teste, o cálculo dos pontos, o feedback de aluno e a separação entre notas pendentes e definitivas. Use `learning-assessment-design` para revisar a rubrica e `lms-course-publishing` para validar a entrega no LMS.
 
 Entregue o mapa entre critérios e verificações, a configuração do avaliador, os casos de teste e os resultados. Identifique integrações pendentes e os casos encaminhados para revisão humana.
+
+### Exemplo
+
+Para um laboratório de SQL, avalie a saída das consultas com casos públicos e reservados, dê crédito parcial por critério da rubrica, execute em um ambiente isolado com limite de tempo, registre a versão do enunciado e do avaliador em cada tentativa e permita reavaliação manual de uma nota.

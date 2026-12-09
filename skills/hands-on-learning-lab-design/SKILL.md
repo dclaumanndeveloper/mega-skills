@@ -20,6 +20,10 @@ description: "Use when a course needs a hands-on lab with a reproducible starter
 
 Entregue as instruções do aluno, o ambiente ou arquivos iniciais, os dados de exemplo, os critérios de validação e os passos de reinicialização. Registre os testes realizados e os cenários ainda pendentes.
 
+### Exemplo
+
+Para um laboratório de API REST, entregue um projeto inicial que sobe com um comando, um banco local com dados fictícios, o objetivo observável ("crie e liste um pedido"), o tempo estimado de 40 minutos, as instruções de reinício e um teste que a pessoa roda para verificar o próprio resultado.
+
 ## Skills relacionadas
 
 - [workshop-and-live-training-facilitation](../workshop-and-live-training-facilitation/SKILL.md) para conduzir os laboratórios em uma sessão ao vivo.
