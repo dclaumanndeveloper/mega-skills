@@ -38,5 +38,6 @@ Em um projeto atrasado, publique um relatório amarelo com o critério explícit
 - [agile-planning-and-estimation](../agile-planning-and-estimation/SKILL.md) para a previsão e o roadmap que sustentam o relatório.
 - [architecture-tradeoff-analysis](../architecture-tradeoff-analysis/SKILL.md) para comparar opções técnicas em um pedido de decisão.
 - [presentation-and-slide-deck-design](../presentation-and-slide-deck-design/SKILL.md) para apresentar o status e as decisões em reuniões.
+- [business-case-and-proposal-writing](../business-case-and-proposal-writing/SKILL.md) para acompanhar os benefícios prometidos nas propostas.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

@@ -18,7 +18,8 @@ description: "Use when writing, auditing, or maintaining technical documentation
 3. Valide instalação e primeiros passos em um clone limpo ou ambiente isolado, usando os comandos publicados. Confira exemplos, caminhos, âncoras, links e resultados. Registre as plataformas verificadas e os passos que dependem de acesso ou infraestrutura indisponível.
 4. Em projetos de código aberto, confirme os arquivos de governança: licença do próprio projeto (escolhida com os requisitos de dependências, conforme `../dependency-license-compliance/SKILL.md`), `CONTRIBUTING`, código de conduta, política de segurança (`SECURITY`, conforme `../coordinated-vulnerability-disclosure/SKILL.md`), modelos de issue e de PR, `CODEOWNERS` (conforme `../sensitive-code-ownership/SKILL.md`) e o processo de triagem, de revisão e de lançamento. Não escolha licença nem assuma direitos autorais pelo usuário: apresente as opções e decisões a confirmar.
 5. Para manutenção, valide procedimentos rotineiros em ambiente apropriado e descreva pré-condições, efeitos e verificações de sucesso. Quando a tarefa incluir automação, integre verificações de referências e exemplos ao CI existente.
-6. Entregue os guias, o resumo das mudanças e as evidências por tarefa. Registre as limitações de verificação e onde atualizar instruções quando scripts ou versões mudarem.
+6. Para artigos técnicos ou científicos, estruture o texto em problema, método, resultados e limitações, cite as fontes de forma verificável, forneça dados, código e versões para reprodução, separe o que foi medido do que é opinião e peça revisão a alguém que não participou do trabalho.
+7. Entregue os guias, o resumo das mudanças e as evidências por tarefa. Registre as limitações de verificação e onde atualizar instruções quando scripts ou versões mudarem.
 
 ## Referência e skills relacionadas
 
