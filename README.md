@@ -95,11 +95,11 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Dados | 40 |
 | Desenvolvimento | 52 |
 | Entrega e CI/CD | 13 |
-| Operação e desempenho | 14 |
+| Operação e desempenho | 15 |
 | IA e agentes | 18 |
 | Educação e treinamento | 12 |
 | Produção de conteúdo e mídia | 26 |
-| **Total do repositório** | **247** |
+| **Total do repositório** | **248** |
 
 ### Segurança
 
@@ -316,6 +316,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`docker-compose-performance`](skills/docker-compose-performance/SKILL.md) | Mede, melhora e monitora o desempenho de Docker e Docker Compose. |
 | [`windows-resource-management`](skills/windows-resource-management/SKILL.md) | Mede gargalos no Windows e aplica ajustes reversíveis. |
 | [`cross-platform-performance`](skills/cross-platform-performance/SKILL.md) | Diagnostica desempenho em diferentes sistemas e avalia upgrades de hardware. |
+| [`home-and-office-network-optimization`](skills/home-and-office-network-optimization/SKILL.md) | Diagnostica e melhora a internet doméstica ou de escritório: Wi-Fi, roteador, latência, DNS e QoS. |
 | [`application-profiling`](skills/application-profiling/SKILL.md) | Diagnostica gargalos de CPU, memória, bloqueios e I/O de aplicações no servidor com profilers e flame graphs. |
 | [`infrastructure-as-code`](skills/infrastructure-as-code/SKILL.md) | Provisiona ou importa infraestrutura com Terraform ou OpenTofu e revisa o plano antes de aplicar. |
 | [`cloud-cost-optimization`](skills/cloud-cost-optimization/SKILL.md) | Audita custos de infraestrutura, estima economia e valida ajustes autorizados. |
