@@ -3,35 +3,35 @@ name: preview-environments
 description: Use when creating temporary pull request environments with Docker Compose in CI or deploying isolated remote previews with test data and automatic cleanup. Use também para criar ambientes de preview por PR com Docker Compose no CI ou previews remotos isolados.
 ---
 
-# Ambientes temporários por pull request
+# Temporary environments per pull request
 
-Implemente um ambiente reproduzível para validar o commit de um PR. Use Docker Compose no CI, um preview remoto ou ambos, conforme o projeto.
+Implement a reproducible environment to validate a PR's commit. Use Docker Compose in CI, a remote preview or both, depending on the project.
 
-## 1. Definir escopo e isolamento
+## 1. Define scope and isolation
 
-- Detecte stack, serviços, comandos de build, provedor de CI, mecanismo de deploy e dependências persistentes. Identifique repositório, PR e SHA. Use um identificador estável por PR e registre o SHA efetivamente implantado.
-- Separe redes, bancos, filas, volumes, credenciais e nomes de recursos por execução ou PR, conforme o modo. Use dados de [safe-test-data](../safe-test-data/SKILL.md) e sandboxes para pagamentos, notificações e webhooks. Mantenha acesso de produção fora do ambiente temporário.
-- Execute PRs de forks ou código não confiável sem segredos privilegiados. Para previews remotos que precisem de credenciais, reutilize o fluxo de autorização do projeto para o SHA revisado. Separe build não confiável de etapas privilegiadas e valide a origem dos artefatos consumidos.
+- Detect the stack, services, build commands, CI provider, deploy mechanism and persistent dependencies. Identify the repository, PR and SHA. Use a stable identifier per PR and record the SHA actually deployed.
+- Separate networks, databases, queues, volumes, credentials and resource names per run or PR, depending on the mode. Use data from [safe-test-data](../safe-test-data/SKILL.md) and sandboxes for payments, notifications and webhooks. Keep production access out of the temporary environment.
+- Run PRs from forks or untrusted code without privileged secrets. For remote previews that need credentials, reuse the project's authorization flow for the reviewed SHA. Separate untrusted builds from privileged steps and validate the origin of the artifacts consumed.
 
-## 2. Executar no CI com Docker Compose
+## 2. Run in CI with Docker Compose
 
-- Reutilize os arquivos Compose do projeto com overrides de teste quando necessário. Use um nome de projeto exclusivo por execução e evite portas fixas quando houver concorrência.
-- Valide a configuração, suba os serviços, espere pela prontidão com timeout, aplique migrations e carregue fixtures no banco temporário. Execute smoke tests e testes de integração pelo ponto de entrada normal. Colete logs sanitizados e resultados antes da limpeza.
-- Configure limpeza mesmo após falha ou cancelamento quando o runner permitir. Remova somente recursos identificados como pertencentes à execução. Preserve volumes externos e recursos compartilhados. Em runners persistentes, configure reconciliação dos ambientes órfãos identificados.
+- Reuse the project's Compose files with test overrides when necessary. Use a unique project name per run and avoid fixed ports when runs are concurrent.
+- Validate the configuration, bring the services up, wait for readiness with a timeout, apply migrations and load fixtures into the temporary database. Run smoke tests and integration tests through the normal entry point. Collect sanitized logs and results before cleanup.
+- Configure cleanup even after failure or cancellation when the runner allows it. Remove only resources identified as belonging to the run. Preserve external volumes and shared resources. On persistent runners, configure reconciliation of the orphaned environments identified.
 
-## 3. Publicar previews remotos
+## 3. Publish remote previews
 
-- Reutilize o provedor e a integração de deploy existentes. Para Vercel, consulte [vercel-auto-deploy](../vercel-auto-deploy/SKILL.md). Defina um publicador por gatilho e inclua banco, filas ou workers temporários quando o fluxo precisar deles.
-- Crie ou atualize o preview por PR, serialize operações concorrentes e impeça que um job antigo sobrescreva um SHA mais recente. Verifique URL, controle de acesso, SHA servido, configuração de teste e saúde dos serviços. Se houver falha parcial, consulte o estado antes de repetir.
-- Ao fechar o PR, desative o preview e limpe recursos próprios do ambiente conforme a política. Use expiração e reconciliação para eventos perdidos. Confirme vínculo de propriedade antes de remover cada recurso e registre falhas de limpeza. Preserve ambientes compartilhados.
+- Reuse the existing deploy provider and integration. For Vercel, consult [vercel-auto-deploy](../vercel-auto-deploy/SKILL.md). Define one publisher per trigger and include a temporary database, queues or workers when the flow needs them.
+- Create or update the preview per PR, serialize concurrent operations and prevent an old job from overwriting a newer SHA. Verify the URL, access control, the SHA being served, the test configuration and service health. On partial failure, check the state before repeating.
+- When the PR closes, deactivate the preview and clean up the environment's own resources according to the policy. Use expiry and reconciliation for lost events. Confirm the ownership link before removing each resource and record cleanup failures. Preserve shared environments.
 
-## 4. Validar e entregar
+## 4. Validate and deliver
 
-- Verifique criação, atualização de commit, testes, falha de inicialização e limpeza. Teste dois PRs concorrentes ou use simulação quando o provedor não estiver disponível.
-- Entregue configurações, comandos, evidências e estado por ambiente. Inclua o SHA validado, resultado dos testes, URL quando disponível, acesso esperado e prazo de expiração. Registre os passos remotos que ficaram pendentes. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
+- Verify creation, commit update, tests, startup failure and cleanup. Test two concurrent PRs, or use simulation when the provider is not available.
+- Deliver the configurations, commands, evidence and state per environment. Include the validated SHA, test results, the URL when available, the expected access and the expiry deadline. Record the remote steps that remained pending. In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimal check and record what was left out of scope or pending instead of failing.
 
-### Exemplo
+### Example
 
-Para um PR que altera uma API e um worker RabbitMQ, suba API, banco, broker e worker no Compose do CI. Aplique migrations com dados sintéticos e confirme que o evento publicado é consumido. Se houver preview remoto, associe a URL ao SHA testado e limpe seus recursos ao fechar o PR.
+For a PR that changes an API and a RabbitMQ worker, bring up the API, database, broker and worker in the CI Compose. Apply migrations with synthetic data and confirm that the published event is consumed. If there is a remote preview, tie the URL to the SHA that was tested and clean up its resources when the PR closes.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.
