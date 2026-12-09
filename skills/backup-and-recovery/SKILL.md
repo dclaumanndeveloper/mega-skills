@@ -44,5 +44,6 @@ Se uma migration afetar o banco e os uploads estiverem em um volume Docker, rest
 ## Skills relacionadas
 
 - [business-continuity-and-disaster-recovery-planning](../business-continuity-and-disaster-recovery-planning/SKILL.md) para o plano de continuidade e os objetivos por serviço.
+- [ransomware-readiness-and-response](../ransomware-readiness-and-response/SKILL.md) para backups imutáveis e restauração após ransomware.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

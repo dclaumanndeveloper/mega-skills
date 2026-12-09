@@ -25,7 +25,7 @@ Em **modo somente leitura**, entregue a matriz `hipótese | telemetria | lógica
 
 Entregue regras, fixtures sintéticas, resultados dos testes, métricas observadas, cobertura e procedimento de implantação e reversão. Registre fontes ausentes e cenários ainda não validados.
 
-Consulte `../security-audit-logging/SKILL.md` para produzir evidências e `../incident-monitoring-setup/SKILL.md` para roteamento de alertas. ### Exemplo
+Consulte `../security-audit-logging/SKILL.md` para produzir evidências e `../incident-monitoring-setup/SKILL.md` para roteamento de alertas. Use `../threat-hunting-and-attack-coverage/SKILL.md` para procurar atividade que as regras ainda não detectam.
 
 ### Exemplo
 

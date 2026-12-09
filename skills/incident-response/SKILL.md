@@ -47,5 +47,6 @@ Se erros aumentarem após um deploy, compare as versões e valide se uma migrati
 - [data-incident-response](../data-incident-response/SKILL.md) para tratar incidentes com dados publicados.
 - [stakeholder-communication-and-status-reporting](../stakeholder-communication-and-status-reporting/SKILL.md) para a comunicação com partes interessadas fora de incidentes.
 - [on-call-and-operational-readiness](../on-call-and-operational-readiness/SKILL.md) para plantão, escalonamento e prontidão operacional.
+- [ransomware-readiness-and-response](../ransomware-readiness-and-response/SKILL.md) para incidentes de ransomware.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
