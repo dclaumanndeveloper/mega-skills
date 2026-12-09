@@ -1,5 +1,42 @@
 # mega-skills
 
+> **English first, Português abaixo.** A curated collection of **300+ skills** for AI coding agents across security, architecture, data, development, delivery, operations, AI, education, content production and engineering management. Each skill is a `SKILL.md` that says when to use it, how to run the workflow and what to verify before delivering.
+
+## Overview
+
+- One skill per folder: `skills/<name>/SKILL.md`, usable alone or chained with related skills.
+- Every skill follows the same format and is checked in CI (`scripts/check-conventions.py`): frontmatter, bilingual description, links between skills, no orphans, and an index that matches the folders.
+- New skills must be compared with the existing ones first, so the catalog grows by gaps, not duplicates. See [CONTRIBUTING.md](CONTRIBUTING.md) and [ROADMAP.md](ROADMAP.md).
+- Skill descriptions are bilingual (English and Portuguese). The skill bodies are currently in Portuguese; English versions are on the roadmap.
+
+## Install
+
+```bash
+npx --yes skills add dclaumanndeveloper/mega-skills --all -g
+```
+
+List the catalog before installing:
+
+```bash
+npx --yes skills add dclaumanndeveloper/mega-skills --list
+```
+
+Install a single skill:
+
+```bash
+npx --yes skills add dclaumanndeveloper/mega-skills --skill "rest-api-design" -g -y
+```
+
+[Supported agents and installer options](https://github.com/vercel-labs/skills/blob/main/docs/commands.md)
+
+## License
+
+[MIT](LICENSE)
+
+---
+
+## Português
+
 Coleção de skills em português para agentes de IA. Os fluxos cobrem engenharia de software, segurança, bancos de dados, infraestrutura, operação, machine learning, produção de conteúdo e gestão de engenharia.
 
 Cada skill fica em `skills/<nome>/SKILL.md` e define quando usar o fluxo, como executá-lo e o que verificar antes de entregar. Você pode usar uma skill isoladamente ou encadear várias no mesmo projeto.
@@ -14,7 +51,7 @@ npx --yes skills add dclaumanndeveloper/mega-skills --all -g
 
 O comando instala todas as skills nos agentes suportados pelo instalador, sem pedir seleção. A opção `-g` deixa as skills disponíveis entre projetos. Para uma instalação limitada a um projeto, execute na raiz dele e remova `-g`.
 
-O repositório é privado. Configure no terminal o acesso de uma conta autorizada, pelo Git, GitHub CLI ou SSH. Se o seu acesso usa SSH, você pode passar `git@github.com:dclaumanndeveloper/mega-skills.git` como origem.
+Se o repositório estiver privado, configure no terminal o acesso de uma conta autorizada, pelo Git, GitHub CLI ou SSH. Se o seu acesso usa SSH, você pode passar `git@github.com:dclaumanndeveloper/mega-skills.git` como origem.
 
 Para instalar todas as skills só no Codex, Claude Code e Cursor:
 
