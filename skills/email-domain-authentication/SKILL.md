@@ -28,6 +28,7 @@ Entregue inventário de remetentes, registros versionados, resultados sanitizado
 Consulte `../dns-and-domain-security/SKILL.md` para gestão de zonas e `../transactional-notifications-and-delivery/SKILL.md` para fluxos de envio. ## Skills relacionadas
 
 - [email-marketing-campaigns](../email-marketing-campaigns/SKILL.md) para campanhas que dependem da reputação do domínio.
+- [phishing-defense-and-reporting](../phishing-defense-and-reporting/SKILL.md) para filtragem, denúncia e resposta a phishing.
 
 Em instalação parcial, use os controles equivalentes dos provedores.
 

@@ -171,7 +171,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 
 | Área | Skills |
 | --- | ---: |
-| Segurança | 44 |
+| Segurança | 47 |
 | Arquitetura | 36 |
 | Dados | 46 |
 | Desenvolvimento | 75 |
@@ -181,7 +181,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 31 |
 | Produto e gestão de engenharia | 10 |
-| **Total do repositório** | **313** |
+| **Total do repositório** | **316** |
 
 ### Segurança
 
@@ -189,6 +189,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | --- | --- |
 | [`cybersecurity-review`](skills/cybersecurity-review/SKILL.md) | Revisa código, dependências e alertas de CVE e entrega um relatório priorizado. |
 | [`defensive-red-team`](skills/defensive-red-team/SKILL.md) | Revisa controles de aplicações e APIs e simula a resposta a incidentes de infraestrutura. |
+| [`threat-hunting-and-attack-coverage`](skills/threat-hunting-and-attack-coverage/SKILL.md) | Caça ameaças com hipóteses testáveis, mede a cobertura do MITRE ATT&CK e transforma achados em detecções. |
+| [`phishing-defense-and-reporting`](skills/phishing-defense-and-reporting/SKILL.md) | Reduz o impacto de phishing com barreiras técnicas, canal de denúncia, triagem, resposta e exercícios. |
+| [`ransomware-readiness-and-response`](skills/ransomware-readiness-and-response/SKILL.md) | Prepara e conduz a resposta a ransomware: backups imutáveis, contenção, decisões, restauração limpa e verificação. |
 | [`cybersecurity-remediation`](skills/cybersecurity-remediation/SKILL.md) | Verifica os achados do relatório, aplica correções e registra a validação. |
 | [`secrets-and-credential-management`](skills/secrets-and-credential-management/SKILL.md) | Audita segredos e permissões, configura armazenamento e conduz rotações autorizadas. |
 | [`cryptographic-key-lifecycle`](skills/cryptographic-key-lifecycle/SKILL.md) | Rotaciona chaves gerenciadas e valida leitura histórica, restauração e aposentadoria. |
