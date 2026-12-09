@@ -91,7 +91,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Área | Skills |
 | --- | ---: |
 | Segurança | 38 |
-| Arquitetura | 32 |
+| Arquitetura | 34 |
 | Dados | 39 |
 | Desenvolvimento | 50 |
 | Entrega e CI/CD | 13 |
@@ -99,7 +99,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | IA e agentes | 17 |
 | Educação e treinamento | 10 |
 | Produção de conteúdo e mídia | 24 |
-| **Total do repositório** | **235** |
+| **Total do repositório** | **237** |
 
 ### Segurança
 
@@ -155,6 +155,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`architecture-documentation-and-decisions`](skills/architecture-documentation-and-decisions/SKILL.md) | Documenta a arquitetura com diagramas C4 versionados e registros de decisões arquiteturais. |
 | [`domain-driven-architecture`](skills/domain-driven-architecture/SKILL.md) | Define contextos delimitados, donos de regras e contratos e valida os limites em um fluxo de negócio. |
 | [`hexagonal-architecture`](skills/hexagonal-architecture/SKILL.md) | Isola dependências de infraestrutura com portas e adaptadores e valida o caso de uso pelo fluxo real. |
+| [`serverless-architecture`](skills/serverless-architecture/SKILL.md) | Projeta, revisa e migra cargas para funções serverless, com limites, concorrência, cold start, idempotência e custo. |
 | [`architecture-tradeoff-analysis`](skills/architecture-tradeoff-analysis/SKILL.md) | Compara alternativas de arquitetura com critérios mensuráveis, experimentos e ADRs. |
 | [`modular-monolith-design`](skills/modular-monolith-design/SKILL.md) | Organiza módulos em um monólito, preservando interfaces, propriedade dos dados e transações. |
 | [`saas-tenant-placement-architecture`](skills/saas-tenant-placement-architecture/SKILL.md) | Define a alocação e o roteamento de clientes SaaS em ambientes compartilhados ou dedicados. |
@@ -165,6 +166,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`distributed-service-configuration`](skills/distributed-service-configuration/SKILL.md) | Valida e distribui configurações de execução entre serviços com versões diferentes. |
 | [`service-discovery-architecture`](skills/service-discovery-architecture/SKILL.md) | Resolve e atualiza destinos de serviços em execução e valida sua retirada e substituição. |
 | [`workload-failure-isolation`](skills/workload-failure-isolation/SKILL.md) | Isola recursos entre cargas e verifica se fluxos críticos resistem à saturação. |
+| [`multi-region-architecture`](skills/multi-region-architecture/SKILL.md) | Projeta e testa a arquitetura multirregião, com roteamento de tráfego, posicionamento de estado, consistência, residência de dados e failover regional. |
 | [`control-plane-reconciliation`](skills/control-plane-reconciliation/SKILL.md) | Provisiona recursos por estado desejado e valida a reconciliação do ciclo de vida. |
 | [`outbound-webhook-architecture`](skills/outbound-webhook-architecture/SKILL.md) | Define assinaturas, destinos e entrega confiável de webhooks de saída. |
 | [`migration-risk-classification`](skills/migration-risk-classification/SKILL.md) | Classifica migrações de banco, aplicações e infraestrutura por impacto, risco e reversibilidade. |
