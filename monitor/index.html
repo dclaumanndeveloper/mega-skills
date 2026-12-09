@@ -69,7 +69,7 @@ const shortDate = new Intl.DateTimeFormat('pt-BR', { dateStyle:'short', timeStyl
 const dayFormat = new Intl.DateTimeFormat('pt-BR', { day:'2-digit', month:'2-digit' })
 const columns = [
   ['skill','Skill','text'],['total','Total','num'],['running','Ativas','num'],['completed','Concluídas','num'],
-  ['failed','Falhas','num'],['cancelled','Canceladas','num'],['rate','Sucesso','num'],['avg_seconds','Duração média','num'],['last_used','Última execução','text']
+  ['failed','Falhas','num'],['cancelled','Canceladas','num'],['rate','Sucesso','num'],['avg_seconds','Duração média','num'],['tokens','Tokens (est.)','num'],['last_used','Última execução','text']
 ]
 const storage = {
   get(key, fallback) { try { return localStorage.getItem(key) ?? fallback } catch { return fallback } },
@@ -240,7 +240,8 @@ function renderUsage() {
   if (!state.snapshot) return
   renderUsageHead()
   const term = state.search.trim().toLowerCase()
-  const rows = state.snapshot.usage.map(row => ({ ...row, rate: rate(row) }))
+  const tokens = state.snapshot.catalog?.tokens ?? {}
+  const rows = state.snapshot.usage.map(row => ({ ...row, rate: rate(row), tokens: tokens[row.skill] ?? null }))
     .filter(row => !term || row.skill.includes(term))
   const sign = state.direction === 'asc' ? 1 : -1
   rows.sort((a, b) => {
@@ -252,8 +253,8 @@ function renderUsage() {
   })
   byId('usage-count').textContent = rows.length + ' de ' + state.snapshot.usage.length + ' skills'
   table('usage', rows.map(row => [row.skill,row.total,row.running,row.completed,row.failed,row.cancelled,
-    row.rate === null ? '—' : Math.round(row.rate * 100) + '%', duration(row.avg_seconds), when(row.last_used)]), 9,
-    term ? 'Nenhuma skill corresponde à busca.' : 'Nenhuma execução registrada.', [1,2,3,4,5,6,7])
+    row.rate === null ? '—' : Math.round(row.rate * 100) + '%', duration(row.avg_seconds), row.tokens === null ? '—' : row.tokens.toLocaleString('pt-BR'), when(row.last_used)]), 10,
+    term ? 'Nenhuma skill corresponde à busca.' : 'Nenhuma execução registrada.', [1,2,3,4,5,6,7,8])
 }
 function renderAgents(snapshot) {
   table('agents', snapshot.agents.map(row => [row.agent,row.total,row.completed,row.failed]), 4, 'Nenhuma execução registrada.', [1,2,3])
@@ -270,6 +271,21 @@ function renderCoverage(snapshot) {
   progress.value = catalog.used
   progress.setAttribute('aria-label', catalog.used + ' de ' + catalog.total + ' skills já usadas')
   box.replaceChildren(element('p', catalog.used + ' de ' + catalog.total + ' skills já tiveram ao menos uma execução (todo o histórico).'), progress)
+  const sizes = Object.entries(catalog.tokens ?? {}).sort((a, b) => b[1] - a[1] || a[0].localeCompare(b[0]))
+  if (sizes.length) {
+    const sum = sizes.reduce((total, [, count]) => total + count, 0)
+    const details = element('details')
+    const wrap = element('div'), grid = element('table'), body = element('tbody')
+    wrap.className = 'table-wrap'
+    for (const [name, count] of sizes) {
+      const tr = element('tr'), a = element('td', name), b = element('td', count.toLocaleString('pt-BR'))
+      b.className = 'num'
+      tr.append(a, b); body.append(tr)
+    }
+    grid.append(body); wrap.append(grid)
+    details.append(element('summary', 'Tokens por skill: ≈' + sum.toLocaleString('pt-BR') + ' no catálogo, média ≈' + Math.round(sum / sizes.length).toLocaleString('pt-BR')), wrap)
+    box.append(details)
+  }
   if (catalog.unused.length) {
     const details = element('details')
     const list = element('ul')

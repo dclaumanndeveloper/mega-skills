@@ -189,5 +189,8 @@ function catalog(db) {
     .map(entry => entry.name)
     .sort()
   const used = new Set(db.prepare('SELECT DISTINCT skill FROM runs').all().map(row => row.skill))
-  return { total: names.length, used: names.filter(name => used.has(name)).length, unused: names.filter(name => !used.has(name)) }
+  // Estimativa: cerca de 4 caracteres por token no SKILL.md que o agente carrega.
+  const tokens = Object.fromEntries(names.map(name =>
+    [name, Math.ceil(readFileSync(new URL(name + '/SKILL.md', root), 'utf8').length / 4)]))
+  return { total: names.length, used: names.filter(name => used.has(name)).length, unused: names.filter(name => !used.has(name)), tokens }
 }
