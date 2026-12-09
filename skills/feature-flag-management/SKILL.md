@@ -3,35 +3,35 @@ name: feature-flag-management
 description: "Use when implementing and testing feature flags, managing authorized audience rollouts, or retiring flags and their old code paths (e.g. feature toggles, gradual rollout to a percentage of users, kill switch, clean up obsolete flags). Use também para implementar feature flags, gerenciar liberações por público e remover flags antigas (p. ex.: feature toggles, liberação gradual para parte dos usuários, chave de desligamento, limpar flags obsoletas)."
 ---
 
-# Feature flags e liberação por público
+# Feature flags and audience rollout
 
-Implemente controles para ativar funcionalidades por ambiente ou público. Teste ambos os caminhos e confirme as condições para ampliar ou interromper uma liberação.
+Implement controls that turn features on by environment or audience. Test both paths and confirm the conditions for widening or halting a rollout.
 
-## 1. Implementar e testar
+## 1. Implement and test
 
-- Detecte a plataforma e o SDK de flags já usados. Confirme ambiente, chave, responsável, validade, estado inicial e valor seguro se a configuração estiver indisponível. Proteja credenciais e use apenas atributos necessários na avaliação.
-- Aplique a flag no ponto de entrada que controla o comportamento real. Para ações do servidor, mantenha a avaliação e a autorização efetiva no servidor. Preserve autenticação, permissões e isolamento entre clientes em ambos os estados.
-- Para liberação percentual, use uma chave estável de pessoa ou organização conforme a unidade escolhida. Verifique precedência das regras e estabilidade do grupo entre sessões e réplicas. Mantenha testes separados da configuração de produção.
-- Teste flag ligada e desligada, elegibilidade, estado padrão, falha do provedor e atualização ou cache da configuração. Confira fluxos com dados e eventos persistidos em ambas as versões. Registre onde desativar a flag interrompe novos efeitos e quais efeitos já gravados exigem tratamento próprio.
+- Detect the flag platform and SDK already in use. Confirm the environment, key, owner, expiry, initial state and the safe value if the configuration is unavailable. Protect credentials and use only the attributes needed for evaluation.
+- Apply the flag at the entry point that controls the real behavior. For server actions, keep the evaluation and the effective authorization on the server. Preserve authentication, permissions and tenant isolation in both states.
+- For percentage rollouts, use a stable key for the person or organization according to the chosen unit. Verify rule precedence and that the group stays stable across sessions and replicas. Keep tests separate from the production configuration.
+- Test the flag on and off, eligibility, the default state, provider failure and configuration refresh or caching. Check flows with persisted data and events in both versions. Record where turning the flag off stops new effects and which already-written effects need their own handling.
 
-## 2. Conduzir liberações autorizadas
+## 2. Conduct authorized rollouts
 
-- Defina conta, ambiente, flag, grupos ou percentuais, janela de observação, amostra mínima, métricas e critérios de avanço, pausa e reversão. Confirme autorização para as mudanças de produção, incluindo limites de automação.
-- Registre a configuração inicial. Libere por etapas, como equipe interna, beta e público geral. Verifique quem recebeu a função e compare erros, latência ou métricas do fluxo por grupo. Pause se a configuração efetiva divergir da pretendida ou se faltar telemetria.
-- Se o limite for excedido, desative a função conforme autorização e confirme a propagação nas réplicas e a recuperação. Considere sessões ativas, jobs e efeitos persistidos. Se o problema exigir trocar a versão servida, use [progressive-delivery](../progressive-delivery/SKILL.md).
-- Serialize alterações concorrentes. Consulte a configuração efetiva após respostas ambíguas antes de repetir uma mudança. Registre responsável, horário, regra e resultado.
+- Define the account, environment, flag, groups or percentages, observation window, minimum sample, metrics and the criteria to advance, pause and revert. Confirm authorization for the production changes, including automation limits.
+- Record the initial configuration. Release in stages, such as internal team, beta and general audience. Verify who received the feature and compare errors, latency or flow metrics per group. Pause if the effective configuration diverges from the intended one or if telemetry is missing.
+- If the threshold is exceeded, turn the feature off as authorized and confirm propagation across replicas and recovery. Consider active sessions, jobs and persisted effects. If the problem requires changing the version being served, use [progressive-delivery](../progressive-delivery/SKILL.md).
+- Serialize concurrent changes. Query the effective configuration after ambiguous responses before repeating a change. Record the owner, time, rule and result.
 
-## 3. Retirar a flag e entregar
+## 3. Retire the flag and deliver
 
-- Quando a decisão de manter ou retirar a função estiver confirmada, verifique versões ainda em execução, consumidores e dependências. Remova o caminho obsoleto e o uso da flag com testes de regressão. Remova a configuração do provedor depois de confirmar que os clientes ativos deixaram de consultá-la.
-- Entregue alterações, testes, estado por ambiente, grupos liberados, métricas, procedimento de desativação e prazo de retirada. Informe as operações preparadas ou executadas e verificações pendentes. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
+- Once the decision to keep or retire the feature is confirmed, check for versions still running, consumers and dependencies. Remove the obsolete path and the flag usage with regression tests. Remove the configuration from the provider after confirming that active clients no longer query it.
+- Deliver the changes, tests, state per environment, groups released, metrics, the turn-off procedure and the retirement deadline. Report the operations prepared or executed and the pending checks. In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimal check and record what was left out of scope or pending instead of failing.
 
-### Exemplo
+### Example
 
-Para liberar um novo cálculo de preço, habilite primeiro para contas internas e confira os resultados de ambos os caminhos. Antes de ampliar, verifique erros e divergências de preço. Se precisar desabilitar, confirme que novos pedidos usam o cálculo anterior e encaminhe pedidos já gravados ao procedimento de reconciliação.
+To release a new price calculation, enable it first for internal accounts and check the results of both paths. Before widening, verify errors and price divergences. If you need to disable it, confirm that new orders use the previous calculation and send orders already written to the reconciliation procedure.
 
-## Skills relacionadas
+## Related skills
 
-- [distributed-service-configuration](../distributed-service-configuration/SKILL.md) para distribuir configuração entre serviços.
+- [distributed-service-configuration](../distributed-service-configuration/SKILL.md) to distribute configuration across services.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.
