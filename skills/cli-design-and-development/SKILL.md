@@ -23,3 +23,7 @@ description: "Use when creating or modernizing command-line tools for people, sc
 
 - [OpenAI Skills — CLI Creator](https://github.com/openai/skills/tree/main/skills/.curated/cli-creator) para desenho e implementação. Esta skill acrescenta modernização de contratos existentes e testes de instalação e automação.
 - [release-versioning-and-publishing](../release-versioning-and-publishing/SKILL.md) para empacotamento e publicação.
+
+## Skills relacionadas
+
+- [shell-scripting-and-automation](../shell-scripting-and-automation/SKILL.md) para escrever scripts de shell seguros.
