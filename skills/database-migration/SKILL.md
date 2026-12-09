@@ -35,4 +35,8 @@ Inclua mapeamento, comandos ou configuração, resultados do ensaio, evidências
 
 Para mover MySQL para PostgreSQL, teste a conversão de timestamps e tipos numéricos antes da carga completa. Valide a cópia e aplique as alterações acumuladas. Antes de redirecionar as escritas, confirme a paridade no checkpoint final e o procedimento para reconciliar dados que chegarem após a troca.
 
+## Skills relacionadas
+
+- [database-maintenance-and-version-upgrades](../database-maintenance-and-version-upgrades/SKILL.md) para upgrades de versão no mesmo servidor e manutenção rotineira.
+
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

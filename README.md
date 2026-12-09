@@ -97,16 +97,16 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 
 | Área | Skills |
 | --- | ---: |
-| Segurança | 41 |
+| Segurança | 42 |
 | Arquitetura | 36 |
-| Dados | 43 |
+| Dados | 44 |
 | Desenvolvimento | 70 |
 | Entrega e CI/CD | 13 |
 | Operação e desempenho | 16 |
 | IA e agentes | 21 |
-| Educação e treinamento | 13 |
+| Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 26 |
-| **Total do repositório** | **279** |
+| **Total do repositório** | **282** |
 
 ### Segurança
 
@@ -150,6 +150,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`container-runtime-hardening`](skills/container-runtime-hardening/SKILL.md) | Restringe privilégios, montagens, identidades e rede de contêineres Docker e Kubernetes e valida os controles. |
 | [`linux-server-hardening-and-administration`](skills/linux-server-hardening-and-administration/SKILL.md) | Protege e opera servidores Linux: SSH, privilégios, firewall, serviços, logs e verificação de linha de base. |
 | [`cloud-network-segmentation`](skills/cloud-network-segmentation/SKILL.md) | Restringe e valida fluxos entre redes, ambientes e contas ou projetos de nuvem. |
+| [`secure-remote-access-and-zero-trust`](skills/secure-remote-access-and-zero-trust/SKILL.md) | Protege o acesso remoto de pessoas e dispositivos com zero trust, acesso condicional e acesso privilegiado sob demanda. |
 | [`browser-security-headers`](skills/browser-security-headers/SKILL.md) | Configura e valida CSP, restrições de incorporação, HSTS e CORS na resposta final ao navegador. |
 | [`mobile-app-security`](skills/mobile-app-security/SKILL.md) | Audita e reforça apps Android e iOS quanto a armazenamento local, confiança na rede, deep links, integridade e proteção do binário. |
 | [`dependency-license-compliance`](skills/dependency-license-compliance/SKILL.md) | Audita licenças de dependências, gera avisos de terceiros e aplica verificações no CI e nos releases. |
@@ -201,6 +202,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | --- | --- |
 | [`database-modeling`](skills/database-modeling/SKILL.md) | Modela bancos relacionais ou documenta esquemas existentes com Mermaid, dicionário e SQL quando aplicável. |
 | [`database-migration`](skills/database-migration/SKILL.md) | Migra dados entre instâncias ou motores, valida a integridade e planeja a transferência de escritas. |
+| [`database-maintenance-and-version-upgrades`](skills/database-maintenance-and-version-upgrades/SKILL.md) | Planeja manutenção rotineira de bancos e upgrades de versão com ensaio, reversão e verificação. |
 | [`zero-downtime-schema-migrations`](skills/zero-downtime-schema-migrations/SKILL.md) | Revisa, implementa e ensaia mudanças de esquema com tráfego ativo. |
 | [`data-quality-validation`](skills/data-quality-validation/SKILL.md) | Diagnostica problemas de qualidade de dados e configura verificações contínuas com alertas. |
 | [`web-scraping-and-data-collection`](skills/web-scraping-and-data-collection/SKILL.md) | Coleta dados da web com limites legais e éticos, robots.txt, limite de taxa, parsing resiliente e proveniência. |
@@ -388,6 +390,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Skill | Quando usar |
 | --- | --- |
 | [`course-and-learning-path-design`](skills/course-and-learning-path-design/SKILL.md) | Cria cursos e reorganiza materiais em trilhas com objetivos, exercícios e critérios de avaliação. |
+| [`workshop-and-live-training-facilitation`](skills/workshop-and-live-training-facilitation/SKILL.md) | Projeta e conduz workshops e treinamentos ao vivo: roteiro com tempos, atividades, gestão do grupo e avaliação. |
 | [`lms-course-publishing`](skills/lms-course-publishing/SKILL.md) | Publica e valida cursos em LMS, com checagem de importação, avaliações e conclusão. |
 | [`course-content-localization`](skills/course-content-localization/SKILL.md) | Adapta cursos e materiais de treinamento a outros idiomas e regiões, com glossário, avaliações, sincronização e validação no LMS. |
 | [`learning-analytics-and-course-improvement`](skills/learning-analytics-and-course-improvement/SKILL.md) | Diagnostica dificuldades de aprendizagem e valida melhorias com dados agregados do LMS. |
