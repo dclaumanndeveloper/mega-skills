@@ -27,3 +27,4 @@ Entregue o mapa de dependências, o plano de migração, o controle de proprieda
 
 - [differential-testing-and-migration-validation](../differential-testing-and-migration-validation/SKILL.md) para comparar fluxos.
 - [progressive-delivery](../progressive-delivery/SKILL.md) para ampliar a exposição gradualmente.
+- [technical-debt-assessment-and-prioritization](../technical-debt-assessment-and-prioritization/SKILL.md) para priorizar o que pagar antes de modernizar.

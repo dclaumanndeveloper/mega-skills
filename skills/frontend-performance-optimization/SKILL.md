@@ -42,3 +42,4 @@ Se a imagem principal for o elemento LCP e aparecer tarde na cascata, confirme q
 - [react-nextjs-performance](../react-nextjs-performance/SKILL.md) para otimizar aplicações React e Next.js.
 - [react-native-expo-performance](../react-native-expo-performance/SKILL.md) para otimizar aplicações React Native e Expo.
 - [technical-seo-and-indexing](../technical-seo-and-indexing/SKILL.md) para garantir rastreamento e indexação.
+- [webassembly-development-and-integration](../webassembly-development-and-integration/SKILL.md) para cálculo intenso com WebAssembly.
