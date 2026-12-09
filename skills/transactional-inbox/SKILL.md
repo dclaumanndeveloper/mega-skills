@@ -1,6 +1,6 @@
 ---
 name: transactional-inbox
-description: Use when reviewing, implementing, or testing reliable receipt and transactional deduplication of Kafka messages, RabbitMQ deliveries, or incoming webhooks.
+description: "Use when reviewing, implementing, or testing reliable receipt and transactional deduplication of Kafka messages, RabbitMQ deliveries, or incoming webhooks. Use também para revisar, implementar e testar o recebimento confiável e a deduplicação transacional de mensagens Kafka, entregas RabbitMQ ou webhooks recebidos."
 ---
 
 # Recebimento confiável com Transactional Inbox

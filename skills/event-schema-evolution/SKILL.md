@@ -1,6 +1,6 @@
 ---
 name: event-schema-evolution
-description: Use when reviewing, planning, implementing, or testing a change to a published event or CDC schema across producer and consumer versions.
+description: "Use when reviewing, planning, implementing, or testing a change to a published event or CDC schema across producer and consumer versions. Use também para revisar, planejar, implementar e testar mudanças em esquemas de eventos publicados ou CDC entre versões de produtores e consumidores."
 ---
 
 # Evolução de esquemas de eventos e dados

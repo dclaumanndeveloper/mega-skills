@@ -1,6 +1,6 @@
 ---
 name: cross-system-data-reconciliation
-description: Use when investigating inconsistent records across systems on demand or implementing recurring reconciliation, alerts, and authorized repairs.
+description: "Use when investigating inconsistent records across systems on demand or implementing recurring reconciliation, alerts, and authorized repairs. Use também para investigar registros inconsistentes entre sistemas sob demanda ou implementar conciliação recorrente, alertas e reparos autorizados."
 ---
 
 # Conciliação de dados entre sistemas
