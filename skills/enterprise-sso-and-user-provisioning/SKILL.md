@@ -33,4 +33,8 @@ Entregue os achados, a configuração por tenant (sem segredos), as correções,
 
 Quando o cliente remove um funcionário do provedor de identidade, o SCIM desativa a conta, as sessões e os tokens são revogados em minutos e o login local fica bloqueado. Teste que a asserção antiga desse usuário já não dá acesso.
 
+## Skills relacionadas
+
+- [secure-remote-access-and-zero-trust](../secure-remote-access-and-zero-trust/SKILL.md) para acesso condicional e acesso privilegiado.
+
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

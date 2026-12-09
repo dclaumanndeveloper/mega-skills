@@ -9,7 +9,7 @@ Avalie se os controles previstos protegem os ativos críticos e se a equipe cons
 
 ## 1. Definir escopo
 
-- Confirme serviços, ambientes, responsáveis, janela e objetivos. Identifique dados críticos, dependências, fronteiras de confiança e controles que precisam ser demonstrados.
+- Confirme serviços, ambientes, responsáveis, janela e objetivos. Em teste de intrusão contratado, exija autorização por escrito do dono dos sistemas, escopo e regras de engajamento (alvos, técnicas proibidas, horários, contato de emergência e tratamento de dados encontrados) e um relatório com evidências reprodutíveis. Identifique dados críticos, dependências, fronteiras de confiança e controles que precisam ser demonstrados.
 - Prepare cenários que descrevam o efeito observado e as decisões esperadas, como acesso indevido a dados de outro tenant, identidade de serviço com privilégios excessivos, operador indisponível ou falha durante a recuperação.
 - Use artefatos autorizados e dados sintéticos. Mantenha verificações em modo de leitura, salvo testes defensivos já previstos e autorizados. Conduza a avaliação sem exploração, intrusão, evasão ou desenvolvimento de exploits.
 

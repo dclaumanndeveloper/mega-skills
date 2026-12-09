@@ -46,4 +46,8 @@ Repita a carga em condições comparáveis. Registre o ambiente, causa ou hipót
 
 Se uma consulta fizer muitas leituras para retornar poucos registros, valide filtros, ordenação e cardinalidade antes de propor um índice. Teste a mesma consulta com dados representativos e compare latência e I/O. Confira também o custo nas gravações e a forma de reverter a mudança.
 
+## Skills relacionadas
+
+- [database-maintenance-and-version-upgrades](../database-maintenance-and-version-upgrades/SKILL.md) para estatísticas, inchaço e manutenção que afetam o desempenho.
+
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
