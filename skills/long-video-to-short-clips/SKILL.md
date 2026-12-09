@@ -3,30 +3,30 @@ name: long-video-to-short-clips
 description: "Use when selecting timestamped excerpts or editing and exporting short clips from long videos. Use ao selecionar trechos e produzir cortes curtos de vídeos longos."
 ---
 
-# Reaproveitamento de vídeos longos em cortes curtos
+# Repurposing long videos into short clips
 
-## Parte 1 — Leitura e seleção
+## Part 1 — Reading and selection
 
-1. Identifique o objetivo, o público, o canal, a duração desejada e as restrições do material. Use a transcrição temporizada quando disponível e confira os trechos candidatos no vídeo original.
-2. Selecione trechos com uma ideia completa e identifique o contexto necessário, incluindo perguntas, referências e qualificações relevantes. Para cada candidato, registre início e fim na fonte, duração estimada, tema e motivo da seleção.
-3. Priorize clareza nos primeiros segundos, qualidade do áudio e fechamento compreensível. Sinalize trechos que exigem contexto adicional ou contêm dados sensíveis. Para pedidos de seleção, entregue a lista temporizada e encerre nesta etapa.
+1. Identify the goal, audience, channel, desired duration and the constraints of the material. Use the timed transcript when available and check the candidate passages in the original video.
+2. Select passages with a complete idea and identify the necessary context, including questions, references and relevant qualifications. For each candidate, record start and end in the source, estimated duration, topic and the reason for selecting it.
+3. Prioritize clarity in the first seconds, audio quality and an understandable close. Flag passages that need extra context or contain sensitive data. For selection requests, deliver the timed list and stop at this step.
 
-## Parte 2 — Edição, exportação e validação
+## Part 2 — Editing, export and validation
 
-1. Monte os cortes a partir do mestre e mantenha os intervalos de origem. Ajuste pausas e transições preservando o sentido da fala. Quando a compreensão exigir contexto, inclua a pergunta original, uma introdução contextual ou um trecho anterior.
-2. Reenquadre para o formato de destino e acompanhe as trocas de falante. Preserve elementos relevantes como slides, demonstrações ou gestos. Posicione textos e legendas em áreas legíveis no player.
-3. Sincronize as legendas com a linha do tempo editada. Revise nomes, números, volume e cortes de áudio. Exporte conforme as especificações atuais de cada canal e reproduza os arquivos exportados.
-4. Confira se cada clipe funciona sozinho e se preserva o sentido do original. Valide enquadramento, duração, nitidez e sincronismo. Entregue os clipes, as legendas quando solicitadas e a lista que vincula cada arquivo aos intervalos do vídeo fonte.
+1. Build the cuts from the master and keep the source intervals. Adjust pauses and transitions while preserving the meaning of the speech. When understanding requires context, include the original question, a contextual intro or a preceding passage.
+2. Reframe for the destination format and follow speaker changes. Preserve relevant elements such as slides, demos or gestures. Place text and captions in areas that are legible in the player.
+3. Sync captions to the edited timeline. Review names, numbers, volume and audio cuts. Export according to each channel's current specifications and play the exported files.
+4. Check that each clip works on its own and preserves the meaning of the original. Validate framing, duration, sharpness and sync. Deliver the clips, the captions when requested and the list linking each file to the intervals of the source video.
 
-### Exemplo
+### Example
 
-De uma palestra de uma hora, selecione trechos com começo e fim claros, corte cada um com legendas e proporção vertical, valide o áudio e exporte com título e descrição.
+From an hour-long talk, select passages with clear beginnings and ends, cut each one with captions in vertical ratio, validate the audio and export with title and description.
 
-## Skills relacionadas
+## Related skills
 
-- [audio-transcription-and-validation](../audio-transcription-and-validation/SKILL.md) para transcrição e marcações de tempo.
-- [professional-video-editing](../professional-video-editing/SKILL.md) para montagem e tratamento do áudio.
-- [video-quality-control-and-export](../video-quality-control-and-export/SKILL.md) para validação dos arquivos finais.
-- [social-video-editorial-planning](../social-video-editorial-planning/SKILL.md) para planejar a pauta dos cortes.
+- [audio-transcription-and-validation](../audio-transcription-and-validation/SKILL.md) for transcription and timestamps.
+- [professional-video-editing](../professional-video-editing/SKILL.md) for assembly and audio treatment.
+- [video-quality-control-and-export](../video-quality-control-and-export/SKILL.md) to validate the final files.
+- [social-video-editorial-planning](../social-video-editorial-planning/SKILL.md) to plan the clip lineup.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

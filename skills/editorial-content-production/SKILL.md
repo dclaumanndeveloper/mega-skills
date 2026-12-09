@@ -3,40 +3,40 @@ name: editorial-content-production
 description: "Use when planning, writing, editing, and publishing written content such as articles, newsletters, and e-books: brief, outline, drafting, fact-checking, editing, and publication. Use para planejar, escrever, editar e publicar conteúdo escrito como artigos, newsletters e e-books: briefing, estrutura, redação, checagem de fatos, revisão e publicação."
 ---
 
-# Produção de conteúdo editorial escrito
+# Written editorial content production
 
-Esta skill trata de **textos de conteúdo** (artigos, newsletters, e-books, páginas de blog). Documentação técnica de projetos fica em [technical-documentation-and-maintenance](../technical-documentation-and-maintenance/SKILL.md), roteiros de vídeo em [script-fact-checking-and-source-verification](../script-fact-checking-and-source-verification/SKILL.md), indexação em [technical-seo-and-indexing](../technical-seo-and-indexing/SKILL.md) e distribuição em redes em [social-content-publishing](../social-content-publishing/SKILL.md).
+This skill covers **content texts** (articles, newsletters, e-books, blog pages). Project technical documentation belongs to [technical-documentation-and-maintenance](../technical-documentation-and-maintenance/SKILL.md), video scripts to [script-fact-checking-and-source-verification](../script-fact-checking-and-source-verification/SKILL.md), indexing to [technical-seo-and-indexing](../technical-seo-and-indexing/SKILL.md) and social distribution to [social-content-publishing](../social-content-publishing/SKILL.md).
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Defina o objetivo do texto (educar, atrair, converter, informar), o público e seu nível, a pergunta que o texto responde, o tom, a extensão, o prazo e como o resultado será medido.
-2. Pesquise antes de escrever: fontes primárias, dados atuais, o que os concorrentes já publicaram e a lacuna que o texto preenche. Registre cada fonte com link e data de acesso.
-3. Monte a estrutura: título provisório, promessa clara, tópicos em ordem lógica, exemplos e dados em cada parte, chamada para a ação e o que ficará de fora.
-4. Para temas sensíveis (saúde, finanças, direito), defina quem faz a revisão especializada e quais alegações exigem fonte ou aviso.
+1. Define the goal of the text (educate, attract, convert, inform), the audience and its level, the question the text answers, the tone, the length, the deadline and how the result will be measured.
+2. Research before writing: primary sources, current data, what competitors have already published and the gap the text fills. Record each source with its link and access date.
+3. Build the structure: working title, clear promise, topics in logical order, examples and data in each part, a call to action and what stays out.
+4. For sensitive topics (health, finance, law), define who does the specialist review and which claims require a source or a disclaimer.
 
-Em **modo somente leitura**, entregue os achados de uma revisão editorial no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem alterar o projeto.
+In **read-only mode**, deliver the findings of an editorial review in the format `Severity | Origin | Evidence | Applicability/State | Recommended action`, without changing the project.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Escreva o rascunho com uma ideia por parágrafo, frases curtas, voz ativa, termos do público e exemplos concretos. Abra com o que o leitor ganha e feche com o próximo passo.
-2. Revise em camadas: estrutura e argumento, depois clareza e cortes, depois estilo e coerência, e por último gramática e ortografia. Leia em voz alta e corte o que não serve ao objetivo.
-3. Cheque cada fato, número, citação e atribuição na fonte original, e corrija ou remova o que não for confirmado. Cite as fontes, não copie trechos e confirme a licença de imagens e de citações longas.
-4. Se usar IA para rascunhar ou resumir, revise todo o conteúdo, verifique as afirmações e siga a política de divulgação. Não publique texto gerado sem revisão humana e checagem de fatos.
-5. Prepare a publicação: título e descrição claros, subtítulos, links internos e externos, texto alternativo, URL limpa e metadados, conforme [technical-seo-and-indexing](../technical-seo-and-indexing/SKILL.md). Em newsletters, teste a pré-visualização e os links.
-6. Depois de publicar, acompanhe leitura, conclusão e ação desejada, corrija erros com nota de atualização e revise o conteúdo antigo periodicamente.
+1. Write the draft with one idea per paragraph, short sentences, active voice, the audience's own terms and concrete examples. Open with what the reader gains and close with the next step.
+2. Revise in layers: structure and argument first, then clarity and cuts, then style and consistency, and last grammar and spelling. Read aloud and cut whatever does not serve the goal.
+3. Check every fact, number, quote and attribution against the original source, and fix or remove anything unconfirmed. Cite sources, do not copy passages, and confirm the license of images and long quotations.
+4. If AI is used to draft or summarize, review all of the content, verify the claims and follow the disclosure policy. Do not publish generated text without human review and fact-checking.
+5. Prepare publication: clear title and description, subheadings, internal and external links, alt text, clean URL and metadata, per [technical-seo-and-indexing](../technical-seo-and-indexing/SKILL.md). For newsletters, test the preview and the links.
+6. After publishing, track reading, completion and the desired action, fix errors with an update note and review old content periodically.
 
-## Entrega
+## Delivery
 
-Entregue o briefing, o texto final revisado, a lista de fontes com a verificação de cada fato, os metadados de publicação, o plano de métricas e o registro de revisões e de correções.
+Deliver the briefing, the final revised text, the source list with the verification of each fact, the publication metadata, the metrics plan and the log of revisions and corrections.
 
-### Exemplo
+### Example
 
-Para um artigo sobre migração de banco de dados, defina o leitor e a pergunta, reúna fontes oficiais, escreva com um exemplo prático, confira cada número na fonte, revise em três camadas e acompanhe a conclusão da leitura.
+For an article about a database migration, define the reader and the question, gather official sources, write with a practical example, check every number against its source, revise in three layers and track reading completion.
 
-## Skills relacionadas
+## Related skills
 
-- [script-fact-checking-and-source-verification](../script-fact-checking-and-source-verification/SKILL.md) para a checagem de fatos em roteiros.
-- [technical-seo-and-indexing](../technical-seo-and-indexing/SKILL.md) para título, metadados e indexação.
-- [social-content-publishing](../social-content-publishing/SKILL.md) para distribuir o conteúdo publicado.
+- [script-fact-checking-and-source-verification](../script-fact-checking-and-source-verification/SKILL.md) for fact-checking scripts.
+- [technical-seo-and-indexing](../technical-seo-and-indexing/SKILL.md) for title, metadata and indexing.
+- [social-content-publishing](../social-content-publishing/SKILL.md) to distribute the published content.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

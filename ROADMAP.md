@@ -34,7 +34,7 @@ Quality and discoverability come before volume. Phases are ordered by what most 
 Decision: English becomes the canonical `SKILL.md` that installers read, and the Portuguese version stays next to it as `SKILL.pt-BR.md`. The convention check will require both. Translation is done in batches, most-used skills first.
 
 - [x] Update `scripts/check-conventions.py` for the paired layout
-- [ ] Translate in batches by area. Done so far: the whole `security` bundle (`cybersecurity-review`, `security-threat-modeling`, `secrets-and-credential-management`, `authentication-and-session-management`, `authorization-and-tenant-isolation`, `injection-and-ssrf-prevention`, `ci-cd-workflow-hardening`, `sbom-and-artifact-provenance`, `vulnerability-status-and-vex`, `security-audit-logging`, `security-testing-automation`, `cybersecurity-remediation`). The whole `delivery`, `backend-and-data`, `architecture`, `operations`, `ai-engineering` and `data-analytics` bundles are done too (78 of 319 in total). Next: `content-and-media`.
+- [ ] Translate in batches by area. Done so far: the whole `security` bundle (`cybersecurity-review`, `security-threat-modeling`, `secrets-and-credential-management`, `authentication-and-session-management`, `authorization-and-tenant-isolation`, `injection-and-ssrf-prevention`, `ci-cd-workflow-hardening`, `sbom-and-artifact-provenance`, `vulnerability-status-and-vex`, `security-audit-logging`, `security-testing-automation`, `cybersecurity-remediation`). All eight bundles are now done: `delivery`, `backend-and-data`, `architecture`, `operations`, `ai-engineering`, `data-analytics` and `content-and-media` (90 of 319 in total). Next: the remaining skills outside any bundle.
 - [ ] English README catalog
 
 ## 5. Coverage

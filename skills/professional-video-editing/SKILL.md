@@ -3,44 +3,44 @@ name: professional-video-editing
 description: Use when automatically assembling raw footage, refining an existing edit, or delivering polished videos with captions, audio treatment, color correction, and platform-specific exports. Use também para editar vídeos, tratar áudio e cor, gerar legendas e exportar formatos para redes sociais.
 ---
 
-# Edição automatizada e profissional de vídeo
+# Automated and professional video editing
 
-Entregue vídeos editados e verificados a partir de material bruto, de uma timeline existente ou de um vídeo já renderizado. Escolha as ferramentas disponíveis pela compatibilidade com os arquivos e pelos recursos de edição e exportação necessários.
+Deliver edited, verified videos from raw footage, an existing timeline or an already rendered video. Choose the available tools by compatibility with the files and by the editing and export features required.
 
-## 1. Preparar o material
+## 1. Prepare the material
 
-- Identifique objetivo, público, duração, canais, proporções, idioma e referências visuais. Receba os arquivos enviados ou localize mídias em um repositório autorizado. Fixe a revisão e baixe os ativos binários correspondentes quando estiverem em Git LFS ou releases.
-- Preserve fontes e projeto original. Inventarie imagem, áudio, legendas, licenças e arquivos faltantes. Inspecione duração, resolução, taxa de quadros e espaço de cor. Crie proxies quando ajudarem a editar e vincule os originais no render final.
-- Use o roteiro ou briefing para identificar ordem, trechos essenciais, pronúncias e limites editoriais. Preserve a intenção da fala ao remover pausas ou reorganizar trechos.
+- Identify goal, audience, duration, channels, aspect ratios, language and visual references. Receive the uploaded files or locate media in an authorized repository. Pin the revision and download the matching binary assets when they live in Git LFS or releases.
+- Preserve the sources and the original project. Inventory picture, audio, captions, licenses and missing files. Inspect duration, resolution, frame rate and color space. Create proxies when they help editing and link the originals in the final render.
+- Use the script or brief to identify order, essential passages, pronunciations and editorial limits. Preserve the intent of the speech when removing pauses or reordering passages.
 
-## 2. Montar ou refinar
+## 2. Assemble or refine
 
-| Material | Fluxo |
+| Material | Flow |
 | --- | --- |
-| Gravações brutas | Sincronize câmeras e áudio por timecode ou forma de onda e confira alinhamento no início, meio e fim. Faça transcrição com timestamps quando houver fala. Monte o corte por conteúdo, selecionando câmeras, reações e imagens de apoio conforme a narrativa. |
-| Projeto editável | Duplique a timeline, confirme a mídia vinculada e faça ajustes nas faixas pertinentes. Preserve os cortes e decisões editoriais fora do pedido. |
-| Vídeo renderizado | Gere uma nova versão a partir do arquivo. Quando uma alteração depender de elementos incorporados, como trilha, voz ou texto, indique o limite e procure fontes separadas se estiverem disponíveis. |
+| Raw recordings | Sync cameras and audio by timecode or waveform and check alignment at the start, middle and end. Transcribe with timestamps when there is speech. Build the cut by content, selecting cameras, reactions and supporting footage according to the narrative. |
+| Editable project | Duplicate the timeline, confirm the linked media and make adjustments on the relevant tracks. Preserve cuts and editorial decisions outside the request. |
+| Rendered video | Generate a new version from the file. When a change depends on embedded elements, such as soundtrack, voice or text, state the limit and look for separate sources if available. |
 
-- Use automação para propor cortes, identificar silêncios e detectar trocas de falante. Revise cortes que removam conteúdo ou mudem sentido. Preserve cadência e continuidade ao limpar pausas.
-- Trate ruído e níveis de fala com ajustes proporcionais ao problema. Faça a mixagem para que música e efeitos preservem a inteligibilidade. Verifique loudness integrado e true peak conforme a especificação do destino.
-- Corrija exposição, balanço de branco e continuidade de cor entre planos. Preserve ou converta o espaço de cor conforme a entrega, especialmente com fontes HDR e SDR. Use transições e elementos gráficos que ajudem a leitura.
+- Use automation to propose cuts, identify silences and detect speaker changes. Review cuts that remove content or change meaning. Preserve cadence and continuity when cleaning pauses.
+- Treat noise and speech levels with adjustments proportional to the problem. Mix so that music and effects preserve intelligibility. Check integrated loudness and true peak against the destination's specification.
+- Fix exposure, white balance and color continuity between shots. Preserve or convert the color space according to the delivery, especially with HDR and SDR sources. Use transitions and graphic elements that help reading.
 
-## 3. Legendar, adaptar e exportar
+## 3. Caption, adapt and export
 
-- Revise palavras, nomes, pontuação, identificação de falantes e sincronismo das legendas. Forneça arquivo SRT ou VTT ou legendas incorporadas conforme a solicitação.
-- Crie timelines ou versões independentes para 16:9 e 9:16 quando solicitadas. Reenquadre por plano, proteja rostos, ações e texto e considere as áreas cobertas pela interface da rede. Para dois falantes, use cortes por falante ou composição dividida se o enquadramento conjunto perder informação.
-- Exporte conforme o destino com resolução, taxa de quadros, codec, áudio e metadados de cor compatíveis. Mantenha nomes distintos por versão e preserve originais e projeto editável quando disponíveis.
+- Review words, names, punctuation, speaker identification and caption sync. Provide an SRT or VTT file or embedded captions as requested.
+- Create independent timelines or versions for 16:9 and 9:16 when requested. Reframe shot by shot, protect faces, action and text and consider the areas covered by the platform's interface. For two speakers, use per-speaker cuts or a split composition if the joint framing loses information.
+- Export for the destination with compatible resolution, frame rate, codec, audio and color metadata. Keep distinct names per version and preserve the originals and the editable project when available.
 
-## 4. Verificar e entregar
+## 4. Verify and deliver
 
-Reproduza cada render final e confira continuidade, sincronismo, inteligibilidade, enquadramento, legibilidade, cortes no início e no fim e aderência à duração. Use inspeção técnica para confirmar as especificações e registre o que não pôde ser verificado. Entregue vídeos, legendas solicitadas e notas de revisão com timestamps quando aplicável. Se houver publicação autorizada, encaminhe os arquivos aprovados para [social-content-publishing](../social-content-publishing/SKILL.md). Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
+Play each final render and check continuity, sync, intelligibility, framing, legibility, cuts at the start and end and adherence to the duration. Use technical inspection to confirm the specifications and record what could not be verified. Deliver the videos, the requested captions and review notes with timestamps where applicable. If publication is authorized, hand the approved files to [social-content-publishing](../social-content-publishing/SKILL.md). In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimal check and record what was left out of scope or pending instead of failing.
 
-### Exemplo
+### Example
 
-Em uma entrevista multicâmera, sincronize os planos e confira o alinhamento ao longo do vídeo. Monte o corte horizontal, nivele as vozes e revise as legendas. Para o vertical, acompanhe o falante por plano e use quadro dividido quando as reações dos dois forem essenciais. Reproduza os dois renders e confirme que textos e rostos ficam visíveis.
+In a multicamera interview, sync the angles and check alignment across the video. Build the horizontal cut, level the voices and review the captions. For the vertical version, follow the speaker shot by shot and use a split frame when both people's reactions are essential. Play both renders and confirm that text and faces stay visible.
 
-## Skills relacionadas
+## Related skills
 
-- [video-color-correction-and-grading](../video-color-correction-and-grading/SKILL.md) para corrigir e graduar a cor.
+- [video-color-correction-and-grading](../video-color-correction-and-grading/SKILL.md) to correct and grade color.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.
