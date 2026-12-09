@@ -95,11 +95,11 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Dados | 39 |
 | Desenvolvimento | 50 |
 | Entrega e CI/CD | 13 |
-| Operação e desempenho | 12 |
+| Operação e desempenho | 13 |
 | IA e agentes | 17 |
 | Educação e treinamento | 10 |
 | Produção de conteúdo e mídia | 24 |
-| **Total do repositório** | **235** |
+| **Total do repositório** | **236** |
 
 ### Segurança
 
@@ -307,6 +307,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`incident-monitoring-setup`](skills/incident-monitoring-setup/SKILL.md) | Versiona regras de alerta e testa disparo, entrega e resolução. |
 | [`sentry-error-monitoring-and-triage`](skills/sentry-error-monitoring-and-triage/SKILL.md) | Configura captura e triagem de erros no Sentry para web, APIs e aplicativos móveis. |
 | [`incident-response`](skills/incident-response/SKILL.md) | Investiga incidentes, executa mitigações autorizadas e verifica a recuperação. |
+| [`post-incident-review-and-runbooks`](skills/post-incident-review-and-runbooks/SKILL.md) | Conduz a revisão pós-incidente sem culpados, acompanha ações corretivas até a conclusão e escreve e testa runbooks de plantão. |
 | [`browser-monitoring`](skills/browser-monitoring/SKILL.md) | Monitora jornadas de sites e diagnostica consumo de recursos do navegador local. |
 | [`docker-compose-performance`](skills/docker-compose-performance/SKILL.md) | Mede, melhora e monitora o desempenho de Docker e Docker Compose. |
 | [`windows-resource-management`](skills/windows-resource-management/SKILL.md) | Mede gargalos no Windows e aplica ajustes reversíveis. |
