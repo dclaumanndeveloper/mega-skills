@@ -1,0 +1,25 @@
+name: Convenções do catálogo
+
+on:
+  pull_request:
+    paths:
+      - 'skills/**'
+      - 'README.md'
+      - 'scripts/check-conventions.py'
+  push:
+    branches: [main]
+    paths:
+      - 'skills/**'
+      - 'README.md'
+      - 'scripts/check-conventions.py'
+
+permissions:
+  contents: read
+
+jobs:
+  conventions:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verificar convenções das skills e do README
+        run: python3 scripts/check-conventions.py
