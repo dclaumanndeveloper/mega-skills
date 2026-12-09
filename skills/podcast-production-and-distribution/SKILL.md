@@ -3,32 +3,32 @@ name: podcast-production-and-distribution
 description: "Use when planning, producing, and distributing podcast episodes, including episode structure, show notes, chapters, RSS feed setup, hosting, and release checks. Use para planejar, produzir e distribuir episódios de podcast: estrutura, show notes, capítulos, feed RSS, hospedagem e verificações de publicação."
 ---
 
-# Produção e distribuição de podcasts
+# Podcast production and distribution
 
-Esta skill trata do **ciclo do episódio e do feed**. O tratamento de áudio fica em `../audio-cleanup-and-mixing/SKILL.md`, a transcrição em `../audio-transcription-and-validation/SKILL.md` e o fluxo de vídeo em `../professional-video-editing/SKILL.md`.
+This skill covers the **episode and feed lifecycle**. Audio treatment lives in `../audio-cleanup-and-mixing/SKILL.md`, transcription in `../audio-transcription-and-validation/SKILL.md` and the video flow in `../professional-video-editing/SKILL.md`.
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Defina o formato do programa, o público, a periodicidade, a duração e a voz editorial. Registre a estrutura do episódio (abertura, blocos, chamadas e encerramento), o uso de convidados, patrocínios e música, e quem aprova cada etapa.
-2. Verifique direitos e consentimentos: autorização de convidados para gravação e publicação, licenças de música e efeitos, citações de terceiros e dados pessoais mencionados. Registre as restrições antes da edição, conforme `../media-asset-and-rights-management/SKILL.md`.
-3. Levante a infraestrutura existente: hospedagem, feed RSS, diretórios onde o programa aparece, arte da capa, metadados, estatísticas e processo de publicação. Identifique episódios com metadados incompletos, áudio fora de padrão e feed com erros.
+1. Define the show's format, audience, cadence, duration and editorial voice. Record the episode structure (opening, blocks, calls and close), the use of guests, sponsorships and music, and who approves each stage.
+2. Check rights and consents: guest authorization to record and publish, music and effects licenses, third-party quotes and personal data mentioned. Record the restrictions before editing, per `../media-asset-and-rights-management/SKILL.md`.
+3. Survey the existing infrastructure: hosting, RSS feed, directories where the show appears, cover art, metadata, statistics and publishing process. Identify episodes with incomplete metadata, off-standard audio and a feed with errors.
 
-Em **modo somente leitura**, entregue a matriz `episódio ou feed | requisito | estado | lacuna` e registre os achados em `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`.
+In **read-only mode**, deliver the matrix `episode or feed | requirement | state | gap` and record the findings as `Severity | Origin | Evidence | Applicability/State | Recommended action`.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Roteirize o episódio com os pontos principais, perguntas e chamadas, e grave com microfone adequado, ambiente tratado e arquivos locais por participante quando a gravação for remota. Trate e mixe o áudio com `../audio-cleanup-and-mixing/SKILL.md` e confira a sonoridade e o volume consistentes entre episódios.
-2. Produza os materiais do episódio: título, descrição e show notes com links verificados, capítulos com marcações de tempo e a transcrição revisada com `../audio-transcription-and-validation/SKILL.md`, que melhora a acessibilidade e a busca. Evite alegações sem fonte e confira citações com `../script-fact-checking-and-source-verification/SKILL.md`.
-3. Exporte o áudio no formato e na taxa de bits recomendados, com metadados incorporados e arte da capa nas dimensões exigidas. Hospede em um serviço que gere o feed RSS válido, com GUID estável por episódio, data, duração, tipo do arquivo e categorias corretos, e nunca altere o GUID de episódios já publicados.
-4. Valide o feed antes de publicar: o formato do RSS, a reprodução em alguns aplicativos e diretórios, o tamanho e o tipo dos arquivos, a arte, os capítulos e as legendas. Envie o programa aos diretórios exigidos e confirme o aparecimento. Proteja as credenciais da hospedagem e use acesso mínimo.
-5. Publique conforme o calendário e meça o desempenho: downloads, retenção por trecho e origem do tráfego, respeitando a privacidade dos ouvintes. Use os resultados para ajustar duração, estrutura e pauta, e mantenha um registro dos episódios, dos direitos e das aprovações. Para divulgação em redes, use `../social-content-publishing/SKILL.md`.
+1. Script the episode with the key points, questions and calls, and record with a suitable microphone, a treated room and per-participant local files when recording remotely. Treat and mix the audio with `../audio-cleanup-and-mixing/SKILL.md` and check consistent loudness and volume across episodes.
+2. Produce the episode materials: title, description and show notes with verified links, chapters with timestamps and the transcript reviewed with `../audio-transcription-and-validation/SKILL.md`, which improves accessibility and search. Avoid unsourced claims and check quotes with `../script-fact-checking-and-source-verification/SKILL.md`.
+3. Export the audio in the recommended format and bitrate, with embedded metadata and cover art in the required dimensions. Host on a service that generates a valid RSS feed with a stable GUID per episode and correct date, duration, file type and categories, and never change the GUID of already published episodes.
+4. Validate the feed before publishing: RSS format, playback in a few apps and directories, file size and type, art, chapters and captions. Submit the show to the required directories and confirm it appears. Protect the hosting credentials and use minimal access.
+5. Publish on the calendar and measure performance: downloads, retention by segment and traffic source, respecting listener privacy. Use the results to adjust duration, structure and lineup, and keep a record of episodes, rights and approvals. For social promotion, use `../social-content-publishing/SKILL.md`.
 
-## Entrega
+## Delivery
 
-Entregue o episódio finalizado, os metadados e os show notes, a transcrição, o feed validado, o registro de direitos e as métricas iniciais. Registre diretórios e aplicativos ainda não verificados. Publicar em nome de terceiros exige autorização.
+Deliver the finished episode, the metadata and show notes, the transcript, the validated feed, the rights record and the initial metrics. Record directories and apps not yet verified. Publishing on behalf of third parties requires authorization.
 
-### Exemplo
+### Example
 
-Em um episódio com convidado, confirme a autorização de publicação, trate o áudio, gere capítulos e a transcrição revisada, publique no serviço de hospedagem com GUID novo, valide o feed e confira o aparecimento no diretório principal.
+For an episode with a guest, confirm the publication authorization, treat the audio, generate chapters and the reviewed transcript, publish on the hosting service with a new GUID, validate the feed and check that it appears in the main directory.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

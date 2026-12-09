@@ -3,31 +3,31 @@ name: video-quality-control-and-export
 description: "Use when inspecting or exporting vertical and horizontal videos for social platforms or other delivery targets. Use ao revisar qualidade e exportar vídeos verticais e horizontais."
 ---
 
-# Controle de qualidade e exportação de vídeos
+# Video quality control and export
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Identifique o mestre, a linha do tempo e os destinos. Confira nas especificações atuais de cada canal proporção, resolução, taxa de quadros, codec, áudio e formatos de legenda. Registre as configurações aprovadas para cada entrega.
-2. Inspecione o arquivo com ffprobe ou ferramenta equivalente. Confira duração, resolução, proporção, rotação, taxa de quadros, espaço de cor e trilhas. Reproduza em velocidade normal e examine cenas com movimento, detalhes finos e cortes na escala de entrega.
-3. Registre problemas com marcação de tempo, incluindo pixelização, quadros congelados não previstos, cortes, legendas ilegíveis e desvios de sincronismo. Compare com o mestre para localizar a origem. Em pedidos de revisão, entregue os achados e as correções propostas.
+1. Identify the master, the timeline and the destinations. Check each channel's current specifications for aspect ratio, resolution, frame rate, codec, audio and caption formats. Record the approved settings for each delivery.
+2. Inspect the file with ffprobe or an equivalent tool. Check duration, resolution, aspect ratio, rotation, frame rate, color space and tracks. Play at normal speed and examine scenes with motion, fine detail and cuts at delivery scale.
+3. Record problems with timestamps, including pixelation, unplanned frozen frames, cuts, unreadable captions and sync drift. Compare with the master to locate the source. For review requests, deliver the findings and the proposed fixes.
 
-## Parte 2 — Exportação e validação
+## Part 2 — Export and validation
 
-1. Use o melhor mestre disponível. Corrija defeitos na origem ou na linha do tempo quando necessário. Evite recompressões sucessivas e só mude a taxa de quadros, a resolução ou o espaço de cor quando o destino ou a correção exigir.
-2. Para vídeos verticais de Shorts, Reels e TikTok, confira enquadramento, posição do assunto e áreas que a interface pode cobrir. Para versões horizontais de YouTube e outras entregas, valide a composição e a legibilidade na resolução de destino. Revise o reenquadramento plano a plano quando converter entre formatos.
-3. Exporte com parâmetros documentados por destino. Valide trilhas de áudio, picos, inteligibilidade e sincronismo, além de legendas incorporadas ou separadas conforme o pedido. Confira as marcações de tempo após cortes ou conversões.
-4. Inspecione e reproduza cada arquivo exportado. Confira o início, o meio, o fim e os trechos com falhas anteriores. Para animações, verifique se o movimento previsto aparece nas cenas. Se houver uma prévia autorizada na plataforma, compare a reprodução após o processamento e registre as diferenças.
-5. Entregue os arquivos por destino, os parâmetros de exportação e o resultado das verificações. Registre defeitos da fonte e verificações que ficaram pendentes.
+1. Use the best available master. Fix defects at the source or in the timeline when needed. Avoid successive recompression and change the frame rate, resolution or color space only when the destination or the fix requires it.
+2. For vertical Shorts, Reels and TikTok videos, check framing, subject position and the areas the interface may cover. For horizontal YouTube versions and other deliveries, validate composition and legibility at the destination resolution. Review the reframing shot by shot when converting between formats.
+3. Export with documented parameters per destination. Validate audio tracks, peaks, intelligibility and sync, plus embedded or separate captions as requested. Check the timestamps after cuts or conversions.
+4. Inspect and play each exported file. Check the start, middle, end and the passages with earlier failures. For animations, verify that the intended motion appears in the scenes. If an authorized preview exists on the platform, compare playback after processing and record the differences.
+5. Deliver the files per destination, the export parameters and the result of the checks. Record source defects and checks that remained pending.
 
-### Exemplo
+### Example
 
-Antes de exportar um vídeo para redes sociais, confira o áudio, a legibilidade em tela pequena e as margens seguras, exporte nas proporções vertical e horizontal e verifique o arquivo final no aparelho.
+Before exporting a video for social networks, check the audio, legibility on a small screen and the safe margins, export in vertical and horizontal ratios and verify the final file on the device.
 
-## Skills relacionadas
+## Related skills
 
-- [professional-video-editing](../professional-video-editing/SKILL.md) para corrigir problemas na montagem.
-- [narrated-animated-video](../narrated-animated-video/SKILL.md) para revisar movimentos e cenas da animação.
-- [video-localization-and-dubbing](../video-localization-and-dubbing/SKILL.md) para revisar versões de áudio e legendas por idioma.
-- [live-streaming-production](../live-streaming-production/SKILL.md) para conduzir transmissões ao vivo.
+- [professional-video-editing](../professional-video-editing/SKILL.md) to fix problems in the edit.
+- [narrated-animated-video](../narrated-animated-video/SKILL.md) to review the animation's motion and scenes.
+- [video-localization-and-dubbing](../video-localization-and-dubbing/SKILL.md) to review audio and caption versions per language.
+- [live-streaming-production](../live-streaming-production/SKILL.md) to run live broadcasts.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

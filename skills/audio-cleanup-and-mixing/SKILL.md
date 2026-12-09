@@ -3,29 +3,29 @@ name: audio-cleanup-and-mixing
 description: "Use when restoring recorded speech or mixing and mastering audio for video. Use ao limpar voz gravada e finalizar diálogo, música e efeitos para vídeo."
 ---
 
-# Limpeza de áudio e mixagem para vídeos
+# Audio cleanup and mixing for videos
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Identifique fontes, trilhas, taxa de amostragem e destinos. Preserve os originais e mapeie diálogo, narração, música, efeitos e faixas alternativas.
-2. Escute trechos representativos com fones e alto-falantes quando disponíveis. Marque ruído, reverberação, estalos, distorção, sibilância e diferenças de nível. Registre a referência de volume integrado e picos verdadeiros quando houver medição.
-3. Defina a prioridade de inteligibilidade, as especificações de áudio do destino e os critérios de aceite. Em pedidos de auditoria, entregue os achados com marcações de tempo e o tratamento proposto.
+1. Identify the sources, tracks, sample rate and destinations. Preserve the originals and map dialogue, narration, music, effects and alternate tracks.
+2. Listen to representative passages on headphones and speakers when available. Mark noise, reverb, clicks, distortion, sibilance and level differences. Record the integrated loudness and true peak reference when measurement exists.
+3. Define the intelligibility priority, the destination's audio specifications and the acceptance criteria. For audit requests, deliver the findings with timestamps and the proposed treatment.
 
-## Parte 2 — Produção e validação
+## Part 2 — Production and validation
 
-1. Para restaurar a voz, trabalhe em uma cópia ou com processamento reversível. Trate somente os problemas observados com ajustes graduais. Compare com o original em volume equivalente e confira se o tratamento preserva consoantes, pausas e timbre.
-2. Para mixar, nivele diálogo e narração, controle picos e ajuste música e efeitos ao redor da fala. Use automação de volume quando uma mudança for necessária apenas em determinados trechos. Preserve eventos sonoros relevantes e confira transições, fase e compatibilidade mono quando pertinentes.
-3. Ajuste o volume integrado e os picos verdadeiros aos requisitos do destino, preservando margem para a codificação. Exporte no formato e na configuração de canais solicitados. Quando houver trilhas alternativas, documente sua ordem e finalidade.
-4. Reproduza a exportação com a imagem. Confira sincronia no início, meio e fim, inteligibilidade, distorção, mudanças bruscas de nível e possíveis artefatos do tratamento. Entregue o arquivo final, as trilhas separadas quando solicitadas e as medições e limitações observadas.
+1. To restore voice, work on a copy or with reversible processing. Treat only the observed problems with gradual adjustments. Compare with the original at matched volume and check that the treatment preserves consonants, pauses and timbre.
+2. To mix, level dialogue and narration, control peaks and set music and effects around the speech. Use volume automation when a change is needed only in certain passages. Preserve relevant sound events and check transitions, phase and mono compatibility where relevant.
+3. Adjust integrated loudness and true peaks to the destination's requirements, leaving headroom for encoding. Export in the requested format and channel configuration. When there are alternate tracks, document their order and purpose.
+4. Play the export with the picture. Check sync at the start, middle and end, intelligibility, distortion, abrupt level changes and possible processing artifacts. Deliver the final file, the separate tracks when requested and the measurements and limitations observed.
 
-### Exemplo
+### Example
 
-Para uma gravação com ruído de fundo, reduza o ruído com cuidado para não distorcer a voz, nivele o diálogo, mixe a trilha abaixo da fala e confira o volume final nos padrões da plataforma de destino.
+For a recording with background noise, reduce the noise carefully so as not to distort the voice, level the dialogue, mix the music below the speech and check the final loudness against the destination platform's standards.
 
-## Referência e skills relacionadas
+## Reference and related skills
 
-- [Adobe Podcast — Enhance Speech](https://podcast.adobe.com/enhance) para tratamento de voz gravada.
-- [professional-video-editing](../professional-video-editing/SKILL.md) para montagem e sincronização.
-- [video-quality-control-and-export](../video-quality-control-and-export/SKILL.md) para conferência do vídeo exportado.
+- [Adobe Podcast — Enhance Speech](https://podcast.adobe.com/enhance) for treating recorded voice.
+- [professional-video-editing](../professional-video-editing/SKILL.md) for assembly and sync.
+- [video-quality-control-and-export](../video-quality-control-and-export/SKILL.md) to check the exported video.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

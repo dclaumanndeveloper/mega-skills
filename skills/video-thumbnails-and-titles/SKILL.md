@@ -3,29 +3,29 @@ name: video-thumbnails-and-titles
 description: "Use when creating or reviewing YouTube titles and thumbnails or covers and presentation text for Shorts, Reels, and TikTok. Use ao criar ou revisar títulos, miniaturas e capas de vídeos."
 ---
 
-# Miniaturas e títulos para vídeos
+# Thumbnails and titles for videos
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Leia o roteiro, a transcrição ou o vídeo. Identifique a ideia central, o público e o que o vídeo demonstra. Vincule as promessas do título a trechos do conteúdo.
-2. Confira as opções de capa, as proporções e as superfícies de exibição da plataforma e da conta. Para vídeos longos do YouTube, considere a visualização da miniatura ao lado do título. Para Shorts, Reels e TikTok, confira recortes de feed e perfil e se a publicação permite enviar uma imagem ou selecionar um quadro.
-3. Defina um conceito visual, os recursos autorizados e os critérios de leitura em tela pequena. Em pedidos de diagnóstico, entregue os achados e as propostas com justificativas.
+1. Read the script, the transcript or the video. Identify the central idea, the audience and what the video demonstrates. Tie the title's promises to passages of the content.
+2. Check the cover options, aspect ratios and display surfaces of the platform and the account. For long YouTube videos, consider the thumbnail shown beside the title. For Shorts, Reels and TikTok, check feed and profile crops and whether the post lets you upload an image or pick a frame.
+3. Define a visual concept, the authorized assets and the criteria for reading at small size. For diagnostic requests, deliver the findings and the proposals with their reasons.
 
-## Parte 2 — Criação e validação
+## Part 2 — Creation and validation
 
-1. Para YouTube, produza pares de título e miniatura que representem a mesma ideia. Use elementos principais reconhecíveis em tamanho reduzido e mantenha o texto da imagem curto quando necessário.
-2. Para Shorts, Reels e TikTok, prepare a capa e o texto de apresentação conforme o canal. Se a capa precisar vir de um quadro do vídeo, localize um quadro adequado ou prepare um quadro na edição. Verifique quais elementos permanecem visíveis nos recortes previstos.
-3. Confira contraste, leitura no celular, áreas cobertas pela interface, fidelidade ao conteúdo e limites de exportação. Entregue as imagens ou marcações dos quadros e os textos por plataforma.
-4. Quando houver teste nativo e a execução estiver autorizada, use variantes verificáveis e registre a métrica, o período e o contexto. Relate a incerteza quando a amostra for insuficiente. Registre quais formatos foram conferidos no destino.
+1. For YouTube, produce title and thumbnail pairs that represent the same idea. Use main elements that are recognizable at reduced size and keep the image text short when needed.
+2. For Shorts, Reels and TikTok, prepare the cover and the caption text per channel. If the cover must come from a video frame, find a suitable frame or prepare one in the edit. Verify which elements stay visible in the expected crops.
+3. Check contrast, legibility on a phone, areas covered by the interface, fidelity to the content and export limits. Deliver the images or frame markings and the texts per platform.
+4. When a native test exists and running it is authorized, use verifiable variants and record the metric, the period and the context. Report the uncertainty when the sample is insufficient. Record which formats were checked at the destination.
 
-### Exemplo
+### Example
 
-Para um vídeo de tutorial, crie um título claro com a promessa real do conteúdo, uma miniatura legível em tamanho pequeno e teste variações, sem prometer o que o vídeo não entrega.
+For a tutorial video, create a clear title with the real promise of the content, a thumbnail legible at small size and test variations, without promising what the video does not deliver.
 
-## Referência e skills relacionadas
+## Reference and related skills
 
-- [vidIQ — Packaging Studio](https://vidiq.com/) para revisão conjunta de títulos e miniaturas.
-- [long-video-to-short-clips](../long-video-to-short-clips/SKILL.md) para identificar a ideia e o trecho de origem de um corte.
-- [video-quality-control-and-export](../video-quality-control-and-export/SKILL.md) para conferir entregas por formato.
+- [vidIQ — Packaging Studio](https://vidiq.com/) for joint review of titles and thumbnails.
+- [long-video-to-short-clips](../long-video-to-short-clips/SKILL.md) to identify the idea and the source passage of a clip.
+- [video-quality-control-and-export](../video-quality-control-and-export/SKILL.md) to check deliveries per format.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

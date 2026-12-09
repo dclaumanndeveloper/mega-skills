@@ -3,42 +3,42 @@ name: social-content-performance
 description: "Use when analyzing published content performance on demand or producing recurring reports for YouTube, Instagram, Facebook, TikTok, and Kwai (e.g. video retention, reach and engagement reports, which posts or Shorts performed best). Use também para analisar desempenho de conteúdo publicado e gerar relatórios de retenção, alcance e engajamento (p. ex.: retenção de vídeos, relatório de alcance e engajamento, quais posts ou Shorts foram melhores)."
 ---
 
-# Análise de desempenho de conteúdo
+# Content performance analysis
 
-Analise publicações existentes e transforme os resultados em hipóteses testáveis para o próximo conteúdo. Use integrações oficiais autorizadas ou exportações fornecidas pelo usuário.
+Analyze existing publications and turn the results into testable hypotheses for the next content. Use authorized official integrations or exports provided by the user.
 
-## 1. Definir escopo e fontes
+## 1. Define scope and sources
 
-- Confirme plataformas, contas, publicações, período, fuso e objetivo, como alcance, retenção, engajamento ou conversão. Use os identificadores e links das publicações quando vierem de [social-content-publishing](../social-content-publishing/SKILL.md).
-- Para YouTube, Instagram, Facebook, TikTok e Kwai, consulte a integração disponível para a conta e confira o significado das métricas. Quando faltar acesso, aceite um export do painel oficial. Identifique fonte, data de extração, cobertura, atraso de atualização e lacunas. Registre dados ausentes como indisponíveis.
-- Separe conteúdo orgânico de campanhas pagas, formatos distintos e publicações de idades diferentes. Para comparar posts recentes, use janelas de igual idade, como as primeiras 48 horas quando disponíveis.
+- Confirm platforms, accounts, publications, period, time zone and goal, such as reach, retention, engagement or conversion. Use the identifiers and links of the publications when they come from [social-content-publishing](../social-content-publishing/SKILL.md).
+- For YouTube, Instagram, Facebook, TikTok and Kwai, consult the integration available for the account and check what the metrics mean. When access is missing, accept an export from the official dashboard. Identify source, extraction date, coverage, update lag and gaps. Record missing data as unavailable.
+- Separate organic content from paid campaigns, distinct formats and publications of different ages. To compare recent posts, use windows of equal age, such as the first 48 hours when available.
 
-## 2. Medir e interpretar
+## 2. Measure and interpret
 
-- Apresente alcance, impressões, visualizações, tempo assistido, retenção, conclusões, cliques e interações conforme o suporte de cada rede. Informe unidade e denominador de taxas calculadas. Preserve definições próprias das plataformas e compare métricas entre redes somente quando forem compatíveis.
-- Sempre que houver curva de retenção, identifique timestamps de queda e relacione-os a roteiro, abertura, troca de cena ou chamada à ação. Compare com publicações semelhantes da mesma conta. Considere duração, exposição, origem de tráfego e amostra antes de atribuir causa.
-- Separe observações verificadas de hipóteses. Sugira testes pequenos, como mudar a abertura ou a duração. Registre a variável, o resultado esperado, a métrica e a janela de avaliação.
+- Present reach, impressions, views, watch time, retention, completions, clicks and interactions according to each network's support. State the unit and the denominator of computed rates. Preserve the platforms' own definitions and compare metrics across networks only when they are compatible.
+- Whenever a retention curve exists, identify drop-off timestamps and relate them to script, opening, scene change or call to action. Compare with similar publications from the same account. Consider duration, exposure, traffic source and sample before attributing cause.
+- Separate verified observations from hypotheses. Suggest small tests, such as changing the opening or the duration. Record the variable, the expected result, the metric and the evaluation window.
 
-## 3. Executar sob demanda ou agendar
+## 3. Run on demand or schedule
 
-| Modo | Execução |
+| Mode | Execution |
 | --- | --- |
-| Sob demanda | Colete os dados do recorte, faça a comparação e entregue o relatório com a cobertura disponível. |
-| Periódico | Use um agendador autorizado com acesso persistente às fontes. Defina frequência, fuso, recorte, destino e comportamento em falha. Valide uma execução inicial. |
+| On demand | Collect the data for the slice, make the comparison and deliver the report with the coverage available. |
+| Recurring | Use an authorized scheduler with persistent access to the sources. Define frequency, time zone, slice, destination and failure behavior. Validate an initial run. |
 
-- Para relatórios periódicos, use chaves estáveis por conta e período para evitar entregas duplicadas. Registre falhas parciais por fonte e respeite os limites de API. Se não houver agendador ou acesso persistente, entregue a análise disponível e indique a etapa pendente.
-- Envie o relatório para terceiros somente se o usuário autorizar o canal e os destinatários. Proteja dados privados da conta e o material exportado.
+- For recurring reports, use stable keys per account and period to avoid duplicate deliveries. Record partial failures per source and respect API limits. If there is no scheduler or persistent access, deliver the analysis available and indicate the pending step.
+- Send the report to third parties only if the user authorizes the channel and the recipients. Protect the account's private data and the exported material.
 
-## 4. Entregar
+## 4. Deliver
 
-Inclua período, fontes, cobertura, métricas com definições, comparação, achados e testes priorizados. Em relatórios recorrentes, informe próxima execução quando confirmada e o estado de cada integração. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
+Include the period, sources, coverage, metrics with definitions, comparison, findings and prioritized tests. In recurring reports, state the next run when confirmed and the state of each integration. In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimal check and record what was left out of scope or pending instead of failing.
 
-### Exemplo
+### Example
 
-Compare Shorts da mesma conta nas primeiras 48 horas. Se vídeos com uma demonstração nos três primeiros segundos mantiverem mais espectadores nessa janela, proponha testar a abertura no próximo roteiro. Registre o tamanho da amostra e confira a mesma métrica após publicar.
+Compare Shorts from the same account in the first 48 hours. If videos with a demonstration in the first three seconds keep more viewers in that window, propose testing the opening in the next script. Record the sample size and check the same metric after publishing.
 
-## Skills relacionadas
+## Related skills
 
-- [email-marketing-campaigns](../email-marketing-campaigns/SKILL.md) para medir campanhas de e-mail.
+- [email-marketing-campaigns](../email-marketing-campaigns/SKILL.md) to measure email campaigns.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

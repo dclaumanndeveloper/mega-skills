@@ -3,30 +3,30 @@ name: accessible-media-production
 description: "Use when auditing or producing descriptive captions or audio description for accessible media. Use ao revisar ou produzir legendas descritivas e audiodescrição."
 ---
 
-# Acessibilidade em vídeos e áudios
+# Accessibility in video and audio
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Identifique o público, o idioma e o player de destino. Revise o vídeo, a transcrição e as trilhas e localize falas, sons relevantes, informações visuais essenciais e pausas disponíveis.
-2. Para legendas descritivas, marque mudanças de falante e sons necessários à compreensão. Para audiodescrição, identifique ações, textos em tela e mudanças visuais que o áudio original deixa implícitos.
-3. Defina formatos de entrega, requisitos de sincronismo e critérios de revisão. Em pedidos de auditoria, entregue as lacunas com marcações de tempo e a ação recomendada.
+1. Identify the audience, the language and the destination player. Review the video, the transcript and the tracks and locate speech, relevant sounds, essential visual information and available pauses.
+2. For descriptive captions, mark speaker changes and sounds needed for understanding. For audio description, identify actions, on-screen text and visual changes that the original audio leaves implicit.
+3. Define delivery formats, sync requirements and review criteria. For audit requests, deliver the gaps with timestamps and the recommended action.
 
-## Parte 2 — Produção e validação
+## Part 2 — Production and validation
 
-1. Produza legendas sincronizadas que preservem o sentido da fala e identifiquem falantes quando necessário. Descreva sons relevantes em linguagem objetiva e sinalize trechos inaudíveis. Ajuste duração, quebra de linhas e posicionamento para preservar a leitura.
-2. Escreva a audiodescrição em ordem temporal, com linguagem clara e informação suficiente para acompanhar o conteúdo. Use as pausas disponíveis e preserve falas e sons essenciais. Se faltarem pausas, avalie uma versão estendida conforme o formato de entrega.
-3. Grave ou sintetize a narração com uma voz autorizada e revise pronúncia, duração e mixagem. Exporte legendas e faixas de áudio nos formatos suportados pelo destino e identifique idioma e finalidade.
-4. Valide as legendas com o áudio silenciado e confira a audiodescrição ouvindo sem depender da imagem. No player de destino, verifique seleção, sincronismo e legibilidade. Registre trechos e condições ainda pendentes de revisão.
-5. Entregue os arquivos, o roteiro de audiodescrição e as evidências de validação conforme o escopo.
+1. Produce synchronized captions that preserve the meaning of the speech and identify speakers when necessary. Describe relevant sounds in objective language and flag inaudible passages. Adjust duration, line breaks and placement to preserve reading.
+2. Write the audio description in time order, in clear language with enough information to follow the content. Use the available pauses and preserve essential speech and sounds. If pauses are missing, consider an extended version according to the delivery format.
+3. Record or synthesize the narration with an authorized voice and review pronunciation, duration and mix. Export captions and audio tracks in formats the destination supports and identify language and purpose.
+4. Validate the captions with the audio muted and check the audio description by listening without relying on the picture. In the destination player, verify selection, sync and legibility. Record passages and conditions still pending review.
+5. Deliver the files, the audio description script and the validation evidence according to scope.
 
-### Exemplo
+### Example
 
-Para um vídeo de demonstração em que informações aparecem só na tela, escreva a audiodescrição dos trechos sem fala, sincronize as legendas descritivas e confira se um espectador sem imagem entende o conteúdo.
+For a demo video where information appears only on screen, write the audio description for the passages without speech, sync the descriptive captions and check that a viewer without the picture understands the content.
 
-## Referência e skills relacionadas
+## Reference and related skills
 
-- [W3C WAI — Making Audio and Video Media Accessible](https://www.w3.org/WAI/media/av/) para legendas, audiodescrição e acessibilidade do player.
-- [audio-transcription-and-validation](../audio-transcription-and-validation/SKILL.md) para transcrição e marcações de tempo.
-- [video-quality-control-and-export](../video-quality-control-and-export/SKILL.md) para revisar os arquivos finais.
+- [W3C WAI — Making Audio and Video Media Accessible](https://www.w3.org/WAI/media/av/) for captions, audio description and player accessibility.
+- [audio-transcription-and-validation](../audio-transcription-and-validation/SKILL.md) for transcription and timestamps.
+- [video-quality-control-and-export](../video-quality-control-and-export/SKILL.md) to review the final files.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.
