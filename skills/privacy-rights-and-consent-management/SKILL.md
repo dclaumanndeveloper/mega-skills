@@ -29,4 +29,8 @@ Entregue o fluxo de pedidos, a matriz de sistemas, o modelo de registro de conse
 
 Em um pedido de eliminação, verifique a identidade, apague ou anonimize o titular no banco principal, no índice de busca e no analytics, solicite a eliminação ao processador de e-mail e registre a retenção de notas fiscais com o prazo. Teste que uma restauração de backup reaplica a eliminação antes de reabrir as consultas.
 
-Consulte `../security-audit-logging/SKILL.md` para trilhas de auditoria e `../ai-agent-memory-governance/SKILL.md` para memória de agentes. Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+Consulte `../security-audit-logging/SKILL.md` para trilhas de auditoria e `../ai-agent-memory-governance/SKILL.md` para memória de agentes. ## Skills relacionadas
+
+- [privacy-impact-assessment-and-privacy-by-design](../privacy-impact-assessment-and-privacy-by-design/SKILL.md) para avaliar o impacto à privacidade antes de construir.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

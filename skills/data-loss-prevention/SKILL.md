@@ -25,4 +25,8 @@ Em **modo somente leitura**, entregue a matriz e o plano de teste. Registre acha
 
 Entregue políticas versionadas, pontos de aplicação, evidências dos testes e procedimentos para exceções, expiração e reversão. Informe canais ou formatos com cobertura pendente.
 
-Consulte `../analytics-data-access-governance/SKILL.md` para autorização analítica e `../bulk-data-import-and-export/SKILL.md` para processamento de arquivos. Em instalação parcial, use os fluxos equivalentes do projeto.
+Consulte `../analytics-data-access-governance/SKILL.md` para autorização analítica e `../bulk-data-import-and-export/SKILL.md` para processamento de arquivos. ## Skills relacionadas
+
+- [privacy-impact-assessment-and-privacy-by-design](../privacy-impact-assessment-and-privacy-by-design/SKILL.md) para a avaliação de impacto à privacidade de novos usos de dados.
+
+Em instalação parcial, use os fluxos equivalentes do projeto.
