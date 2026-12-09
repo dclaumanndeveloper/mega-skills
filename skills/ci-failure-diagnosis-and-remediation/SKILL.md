@@ -3,29 +3,29 @@ name: ci-failure-diagnosis-and-remediation
 description: "Use when diagnosing or fixing failed CI runs in GitHub Actions, GitLab CI, Azure Pipelines, or equivalent systems. Use ao investigar ou corrigir falhas em pipelines de integração contínua."
 ---
 
-# Diagnóstico e correção de falhas no CI
+# CI failure diagnosis and remediation
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Identifique provedor, commit, branch, evento, execução e variante da matriz. No GitHub Actions, leia o workflow, as ações reutilizadas e os logs do job. No GitLab CI, siga includes e pipelines filhos. No Azure Pipelines, siga templates, stages, jobs e tasks.
-2. Localize a primeira falha causal na cadeia de dependências. Separe jobs com falha de jobs ignorados ou cancelados. Registre a etapa, a mensagem relevante e o link da execução, sem copiar segredos.
-3. Compare com a última execução bem-sucedida equivalente. Confira mudanças em código, lockfiles, imagens de runner, permissões, cache, serviços e entradas. Diferencie falhas de build, teste, configuração, infraestrutura e indisponibilidade externa com evidências.
-4. Entregue a causa confirmada ou hipótese sustentada, os passos de reprodução e a correção proposta. Para pedidos de diagnóstico, encerre após o relatório.
+1. Identify the provider, commit, branch, event, run and matrix variant. On GitHub Actions, read the workflow, the reused actions and the job logs. On GitLab CI, follow includes and child pipelines. On Azure Pipelines, follow templates, stages, jobs and tasks.
+2. Find the first causal failure in the dependency chain. Separate failed jobs from skipped or cancelled ones. Record the step, the relevant message and the run link, without copying secrets.
+3. Compare with the last equivalent successful run. Check changes in code, lockfiles, runner images, permissions, cache, services and inputs. Tell build, test, configuration, infrastructure and external-outage failures apart, with evidence.
+4. Deliver the confirmed cause or a supported hypothesis, the reproduction steps and the proposed fix. For diagnosis requests, stop after the report.
 
-## Parte 2 — Implementação e testes
+## Part 2 — Implementation and testing
 
-1. Reproduza a etapa com o mesmo comando, versões e entradas relevantes em ambiente seguro. Se a falha depender do runner ou de credenciais, use logs e uma execução autorizada equivalente. Registre as diferenças que limitam a reprodução.
-2. Corrija a camada responsável e preserve as verificações obrigatórias. Para problemas de configuração, use o validador do provedor quando disponível. Para problemas intermitentes, compare execuções equivalentes e explique quando uma retentativa serve para diagnóstico.
-3. Execute as verificações locais aplicáveis e confirme o resultado em uma execução do CI associada ao commit corrigido, quando houver acesso. Confira a etapa afetada e os jobs dependentes. Evite disparar etapas de publicação ou deploy fora do escopo autorizado.
-4. Entregue o diagnóstico, as mudanças e os links das evidências. Informe separadamente o resultado local, o resultado do CI e qualquer validação que permaneça pendente.
+1. Reproduce the step with the same command, versions and relevant inputs in a safe environment. If the failure depends on the runner or on credentials, use the logs and an equivalent authorized run. Record the differences that limit reproduction.
+2. Fix the responsible layer and keep the required checks in place. For configuration problems, use the provider's validator when available. For intermittent problems, compare equivalent runs and explain when a retry is useful for diagnosis.
+3. Run the applicable local checks and confirm the result in a CI run tied to the fixed commit, when access exists. Check the affected step and the dependent jobs. Avoid triggering publish or deploy steps outside the authorized scope.
+4. Deliver the diagnosis, the changes and the links to the evidence. Report the local result, the CI result and any validation still pending separately.
 
-### Exemplo
+### Example
 
-Se um job falha só no CI, reproduza com a mesma versão e variáveis, compare o log com uma execução verde, corrija a causa (por exemplo, uma dependência não fixada) e confirme com uma nova execução completa.
+If a job fails only in CI, reproduce it with the same version and variables, compare the log with a green run, fix the cause (for example, an unpinned dependency) and confirm with a new full run.
 
-## Referência e skill relacionada
+## Reference and related skill
 
-- [OpenAI Skills — gh-fix-ci](https://github.com/openai/skills/tree/main/skills/.curated/gh-fix-ci) para investigação de checks e logs. Esta skill acrescenta GitLab CI, Azure Pipelines e validação por commit.
-- [flaky-test-diagnosis-and-remediation](../flaky-test-diagnosis-and-remediation/SKILL.md) para falhas intermitentes de testes.
+- [OpenAI Skills — gh-fix-ci](https://github.com/openai/skills/tree/main/skills/.curated/gh-fix-ci) for investigating checks and logs. This skill adds GitLab CI, Azure Pipelines and per-commit validation.
+- [flaky-test-diagnosis-and-remediation](../flaky-test-diagnosis-and-remediation/SKILL.md) for intermittent test failures.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record what is pending.

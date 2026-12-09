@@ -3,31 +3,31 @@ name: release-versioning-and-publishing
 description: "Use when automating application releases or publishing libraries and SDKs to registries. Use ao planejar versionamento, changelogs e publicação automatizada de aplicações, bibliotecas e SDKs."
 ---
 
-# Versionamento e publicação automatizada de releases
+# Release versioning and automated publishing
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Leia as tags, os manifests, o histórico de releases, o CI e os destinos de publicação. Identifique os artefatos de aplicação e os pacotes distribuídos, seus consumidores e a fonte de verdade das versões.
-2. Defina versionamento semântico onde houver um contrato público, canais estáveis e de pré-lançamento e tratamento de mudanças incompatíveis. Em monorepos, documente quando pacotes compartilham uma versão ou seguem versões independentes.
-3. Mapeie o fluxo do commit ao artefato e registre pré-condições, permissões, verificações e recuperação de falhas. Defina como identificar quais destinos já receberam uma versão após uma publicação parcial.
-4. Entregue o plano, os exemplos de incremento de versão e os critérios de aceite. Em pedidos de revisão, encerre após o relatório.
+1. Read the tags, manifests, release history, CI and publishing destinations. Identify the application artifacts and the distributed packages, their consumers and the source of truth for versions.
+2. Define semantic versioning where there is a public contract, stable and pre-release channels, and handling of breaking changes. In monorepos, document when packages share one version or follow independent versions.
+3. Map the flow from commit to artifact and record preconditions, permissions, checks and failure recovery. Define how to tell which destinations already received a version after a partial publication.
+4. Deliver the plan, examples of version increments and the acceptance criteria. For review requests, stop after the report.
 
-## Parte 2 — Implementação e testes
+## Part 2 — Implementation and testing
 
-1. Reutilize os workflows e ferramentas existentes. Prepare a versão, a tag e as notas de lançamento a partir do mesmo commit. Registre mudanças incompatíveis, instruções de migração e a origem do artefato.
-2. Para aplicações, gere e valide os artefatos correspondentes à versão. Publique artefatos identificáveis e imutáveis e, quando houver promoção entre ambientes, reutilize o artefato validado. Documente como voltar a uma versão anterior e como alterações de dados afetam essa reversão.
-3. Para bibliotecas e SDKs, valide o manifesto, os arquivos empacotados e a instalação em um projeto limpo. Confira dependências internas e publique em ordem compatível. Use canais de pré-lançamento quando necessário e diferencie a versão imutável do apontador do canal.
-4. Separe as verificações de PR da etapa de publicação. Restrinja credenciais ao destino e ao contexto autorizado. Trate reexecuções consultando os destinos e verificando a identidade do artefato já publicado. Em divergência, interrompa e registre a versão afetada para recuperação.
-5. Teste incremento de versão, geração de notas, pré-lançamento, empacotamento, falha parcial e reexecução em modo de simulação ou ambiente autorizado. Faça a publicação externa somente com autorização e verifique versões, artefatos e canais em cada destino após publicar.
-6. Entregue as alterações, evidências dos testes e instruções para retomar um release, publicar uma versão corretiva ou reverter a promoção.
+1. Reuse the existing workflows and tools. Prepare the version, the tag and the release notes from the same commit. Record breaking changes, migration instructions and the artifact's origin.
+2. For applications, build and validate the artifacts that match the version. Publish identifiable, immutable artifacts and, when promoting between environments, reuse the validated artifact. Document how to go back to a previous version and how data changes affect that rollback.
+3. For libraries and SDKs, validate the manifest, the packaged files and installation in a clean project. Check internal dependencies and publish in a compatible order. Use pre-release channels when needed and distinguish the immutable version from the channel pointer.
+4. Separate the PR checks from the publishing step. Restrict credentials to the destination and the authorized context. Handle re-runs by querying the destinations and verifying the identity of the artifact already published. On a mismatch, stop and record the affected version for recovery.
+5. Test version increment, notes generation, pre-release, packaging, partial failure and re-run in dry-run mode or an authorized environment. Do the external publishing only with authorization and verify versions, artifacts and channels at each destination after publishing.
+6. Deliver the changes, the test evidence and the instructions to resume a release, publish a corrective version or roll back the promotion.
 
-### Exemplo
+### Example
 
-Para publicar uma biblioteca, derive a versão semântica dos commits, gere o changelog, publique a partir da CI com credencial de curto prazo, verifique o pacote em um projeto limpo e tenha um procedimento para identificar e corrigir uma publicação parcial em um dos registros.
+To publish a library, derive the semantic version from the commits, generate the changelog, publish from CI with a short-lived credential, verify the package in a clean project and have a procedure to identify and fix a partial publication in one of the registries.
 
-## Skills relacionadas
+## Related skills
 
-- [release-readiness-review](../release-readiness-review/SKILL.md) para critérios de prontidão antes de publicar.
-- [api-documentation-and-sdks](../api-documentation-and-sdks/SKILL.md) para gerar e validar clientes de API.
+- [release-readiness-review](../release-readiness-review/SKILL.md) for readiness criteria before publishing.
+- [api-documentation-and-sdks](../api-documentation-and-sdks/SKILL.md) for generating and validating API clients.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record what is pending.

@@ -3,30 +3,30 @@ name: delivery-verification
 description: "Use when verifying code changes, pull requests, deployments, or published artifacts before reporting completion. Use ao verificar entregas de código, PRs, deploys ou artefatos publicados."
 ---
 
-# Verificação de entregas antes de concluir
+# Verifying deliveries before concluding
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Leia o pedido, os critérios de aceite e as instruções do projeto. Liste as entregas esperadas, o commit, PR, ambiente ou versão aplicável e o ponto de entrada que o usuário ou consumidor utiliza.
-2. Associe cada requisito a uma verificação e ao resultado esperado. Reutilize testes, comandos, consultas e verificações existentes. Identifique as dependências de acesso, ambiente ou autorização antes de executar verificações com efeitos.
-3. Para auditoria ou revisão, entregue a matriz com requisito, evidência disponível, resultado e lacunas. Mantenha as verificações sem alteração de código, deploy ou publicação quando o pedido for somente de revisão.
+1. Read the request, the acceptance criteria and the project's instructions. List the expected deliverables, the applicable commit, PR, environment or version, and the entry point the user or consumer uses.
+2. Tie each requirement to a check and an expected result. Reuse existing tests, commands, queries and checks. Identify the access, environment or authorization dependencies before running checks that have side effects.
+3. For an audit or review, deliver the matrix of requirement, available evidence, result and gaps. Keep the checks free of code changes, deploys or publishing when the request is review-only.
 
-## Parte 2 — Execução e validação
+## Part 2 — Execution and validation
 
-1. Para código e PRs, confira o diff e os arquivos contra os critérios de aceite. Execute as verificações relevantes no estado final da mudança. Confirme que os checks remotos correspondem ao commit da entrega, incluindo etapas obrigatórias e resultados individuais de jobs quando necessário.
-2. Para deploys, confirme o ambiente e a versão realmente ativa. Verifique o estado do deploy e exercite o ponto de entrada apropriado com uma checagem não destrutiva. Quando houver implantação gradual, registre a cobertura observada e o status da promoção.
-3. Para artefatos publicados, confira destino, nome, versão e conteúdo. Verifique digest, assinatura ou instalação quando o requisito ou o formato exigir. Em entregas com vários destinos, registre os resultados separadamente.
-4. Leia as saídas e associe cada resultado ao requisito. Se houver falha recuperável dentro do escopo autorizado, corrija e repita as verificações afetadas. Se uma checagem depender de acesso indisponível, registre o bloqueio e a evidência alternativa obtida.
-5. Entregue os resultados por requisito, com comandos ou links, identidade do commit ou artefato e ambiente. Declare concluídos apenas os resultados sustentados pelas evidências e indique falhas e verificações pendentes.
+1. For code and PRs, check the diff and the files against the acceptance criteria. Run the relevant checks on the final state of the change. Confirm that the remote checks match the delivery commit, including required steps and individual job results when needed.
+2. For deploys, confirm the environment and the version actually active. Check the deploy state and exercise the appropriate entry point with a non-destructive check. When rollout is gradual, record the observed coverage and the promotion status.
+3. For published artifacts, check the destination, name, version and contents. Verify the digest, signature or installation when the requirement or format calls for it. For deliveries with several destinations, record the results separately.
+4. Read the outputs and tie each result to its requirement. If there is a recoverable failure within the authorized scope, fix it and repeat the affected checks. If a check depends on unavailable access, record the blocker and the alternative evidence obtained.
+5. Deliver the results per requirement, with commands or links, the commit or artifact identity and the environment. Declare complete only the results the evidence supports, and state failures and pending checks.
 
-### Exemplo
+### Example
 
-Antes de dizer que um deploy terminou, confirme que a versão publicada é a esperada, rode a verificação de saúde e um fluxo principal e registre o que foi verificado e o que ficou sem verificar.
+Before saying a deploy has finished, confirm that the published version is the expected one, run the health check and a main flow, and record what was verified and what was left unverified.
 
-## Referência e skills relacionadas
+## Reference and related skills
 
-- [Superpowers — Verification Before Completion](https://github.com/obra/superpowers/tree/main/skills/verification-before-completion) para exigir evidência antes de declarar conclusão. Esta skill acrescenta mapeamento por requisito e verificações em PRs, deploys e artefatos.
-- [release-readiness-review](../release-readiness-review/SKILL.md) para avaliar prontidão antes da publicação.
-- [release-versioning-and-publishing](../release-versioning-and-publishing/SKILL.md) para preparar e publicar releases.
+- [Superpowers — Verification Before Completion](https://github.com/obra/superpowers/tree/main/skills/verification-before-completion) for requiring evidence before declaring completion. This skill adds per-requirement mapping and checks on PRs, deploys and artifacts.
+- [release-readiness-review](../release-readiness-review/SKILL.md) for assessing readiness before publishing.
+- [release-versioning-and-publishing](../release-versioning-and-publishing/SKILL.md) for preparing and publishing releases.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record what is pending.
