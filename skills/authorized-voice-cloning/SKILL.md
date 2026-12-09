@@ -3,32 +3,32 @@ name: authorized-voice-cloning
 description: Use when creating a voice clone from authorized recordings or generating audio with an existing voice clone for a permitted project. Use também para clonagem de voz autorizada e geração de áudio sintético a partir de clone existente.
 ---
 
-# Clonagem de voz autorizada
+# Authorized voice cloning
 
-Crie um clone ou gere áudio com uma voz já cadastrada. Use a voz do solicitante ou de uma pessoa que tenha autorizado a clonagem e a finalidade pretendida.
+Create a clone or generate audio with an already registered voice. Use the requester's voice or that of a person who has authorized the cloning and the intended purpose.
 
-## 1. Confirmar projeto e autorização
+## 1. Confirm project and authorization
 
-- Identifique a voz, finalidade, texto ou tipo de conteúdo, idioma, canais de distribuição, duração da autorização e quem pode operar o clone. Registre uma referência à autorização em local com acesso restrito. Gravações públicas e acesso a uma conta são insuficientes para comprovar autorização.
-- Confira se o uso solicitado está dentro do escopo vigente. Quando o idioma, finalidade comercial, público ou canal ultrapassar o permitido ou estiver indefinido, obtenha autorização específica antes de gerar esse conteúdo.
-- Escolha entre as ferramentas disponíveis conforme idioma, direitos de uso, qualidade, formato, privacidade e recursos de revogação. Explique onde as amostras serão processadas quando houver envio externo. Cumpra a verificação de identidade e consentimento do provedor. Se faltar uma permissão, ofereça uma voz sintética genérica licenciada para a finalidade.
+- Identify the voice, purpose, text or type of content, language, distribution channels, the duration of the authorization and who may operate the clone. Record a reference to the authorization in a restricted-access location. Public recordings and access to an account are not enough to prove authorization.
+- Check that the requested use is within the current scope. When the language, commercial purpose, audience or channel goes beyond what is allowed or is undefined, obtain specific authorization before generating that content.
+- Choose among the available tools by language, usage rights, quality, format, privacy and revocation features. Explain where the samples will be processed when they are sent externally. Comply with the provider's identity and consent verification. If a permission is missing, offer a generic synthetic voice licensed for the purpose.
 
-## 2. Criar um clone
+## 2. Create a clone
 
-1. Siga os requisitos de áudio do provedor e selecione amostras autorizadas de uma única voz, com fala clara e pouco ruído. Use a menor quantidade necessária. Preserve os arquivos originais e trate cópias em área privada.
-2. Cadastre a voz na conta autorizada. Registre a referência do clone, o provedor, o escopo e quem pode usá-lo. Limite acesso às amostras, credenciais e clone. Use a política de retenção aplicável.
-3. Gere uma amostra curta com texto autorizado. Revise semelhança, naturalidade e inteligibilidade. Para ajustes de pronúncia e ritmo, use os controles suportados pelo provedor.
+1. Follow the provider's audio requirements and select authorized samples of a single voice, with clear speech and little noise. Use the smallest amount necessary. Preserve the original files and handle copies in a private area.
+2. Register the voice in the authorized account. Record the clone reference, the provider, the scope and who may use it. Limit access to the samples, credentials and clone. Apply the applicable retention policy.
+3. Generate a short sample with authorized text. Review similarity, naturalness and intelligibility. For pronunciation and rhythm adjustments, use the controls the provider supports.
 
-## 3. Gerar áudio com um clone existente
+## 3. Generate audio with an existing clone
 
-1. Confira o identificador do clone no provedor, o estado da autorização e o acesso da conta antes de usar. Valide idioma, finalidade, canal e texto conforme o escopo.
-2. Gere um trecho de teste antes de um lote longo. Ajuste pausas, pronúncia de nomes, números e termos técnicos. Se houver segmentos, verifique a continuidade entre eles.
-3. Exporte no formato solicitado e verifique reprodução, cortes, volume e correspondência com o roteiro. Preserve metadados de procedência e identifique o áudio como sintético na entrega. Obtenha autorização explícita para publicação ou compartilhamento externo.
+1. Check the clone identifier at the provider, the state of the authorization and the account access before use. Validate language, purpose, channel and text against the scope.
+2. Generate a test passage before a long batch. Adjust pauses and the pronunciation of names, numbers and technical terms. If there are segments, verify continuity between them.
+3. Export in the requested format and verify playback, cuts, volume and match with the script. Preserve provenance metadata and identify the audio as synthetic in the delivery. Obtain explicit authorization for publication or external sharing.
 
-## 4. Entregar e gerir o ciclo de vida
+## 4. Deliver and manage the lifecycle
 
-Entregue os arquivos finais e um resumo com idioma, formato, provedor e verificações realizadas. Preserve a privacidade da pessoa e restrinja o acesso a amostras e identificadores. Em caso de vencimento ou revogação, interrompa novas gerações, revise acessos e siga a política autorizada de retenção ou exclusão das amostras e do clone.
+Deliver the final files and a summary with language, format, provider and the checks performed. Preserve the person's privacy and restrict access to samples and identifiers. On expiry or revocation, stop new generations, review access and follow the authorized policy for retaining or deleting the samples and the clone.
 
-### Exemplo
+### Example
 
-Se uma pessoa autorizou clonar sua voz para um curso em português, use essa autorização para a narração do curso. Se surgir um pedido de anúncio em outro idioma, confirme a autorização para a finalidade publicitária e o novo idioma antes de gerar o áudio.
+If a person authorized cloning their voice for a course in Portuguese, use that authorization for the course narration. If a request for an ad in another language arises, confirm the authorization for the advertising purpose and the new language before generating the audio.

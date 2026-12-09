@@ -3,36 +3,36 @@ name: live-streaming-production
 description: "Use when planning, running, or reviewing live video streams, including encoder and network setup, stream health, moderation, redundancy, accessibility, and post-stream handling. Use para planejar, executar e revisar transmissões de vídeo ao vivo: codificação e rede, saúde da transmissão, moderação, redundância, acessibilidade e pós-transmissão."
 ---
 
-# Produção de transmissões ao vivo
+# Live streaming production
 
-Esta skill trata do **vídeo em tempo real**. A edição de gravações fica em `../professional-video-editing/SKILL.md`, a exportação e o controle de qualidade de arquivos em `../video-quality-control-and-export/SKILL.md` e a publicação de conteúdo pronto em `../social-content-publishing/SKILL.md`.
+This skill covers **real-time video**. Editing recordings lives in `../professional-video-editing/SKILL.md`, exporting and quality control of files in `../video-quality-control-and-export/SKILL.md` and publishing ready content in `../social-content-publishing/SKILL.md`.
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Defina o objetivo, o público, a plataforma de destino, a duração, a data e as exigências do evento: interatividade, bate-papo, patrocínio, conteúdo com direitos de terceiros e necessidade de gravação. Registre os responsáveis por produção, técnica, moderação e conteúdo.
-2. Levante a cadeia técnica: fontes de vídeo e áudio, mesa ou software de mixagem, codificador, conexão de rede, plataforma e entrega. Verifique a largura de banda de envio disponível, com margem, as configurações de resolução, taxa de quadros e taxa de bits aceitas pela plataforma e o hardware e a energia disponíveis.
-3. Avalie os riscos: queda de rede, falha do codificador, áudio ruim, direitos de música e imagens, dados pessoais exibidos em tela, comentários abusivos, vazamento de chaves de transmissão e falta de acessibilidade. Identifique o plano de contingência existente.
+1. Define the goal, the audience, the destination platform, the duration, the date and the event's requirements: interactivity, chat, sponsorship, content with third-party rights and the need for recording. Record who is responsible for production, technical, moderation and content.
+2. Survey the technical chain: video and audio sources, mixer or mixing software, encoder, network connection, platform and delivery. Check the available upload bandwidth, with margin, the resolution, frame rate and bitrate settings the platform accepts and the hardware and power available.
+3. Assess the risks: network drop, encoder failure, poor audio, music and image rights, personal data shown on screen, abusive comments, leaked stream keys and lack of accessibility. Identify the existing contingency plan.
 
-Em **modo somente leitura**, entregue a matriz `risco | impacto | controle | responsável` e a lista de verificação técnica e registre os achados em `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`.
+In **read-only mode**, deliver the matrix `risk | impact | control | owner` and the technical checklist and record the findings as `Severity | Origin | Evidence | Applicability/State | Recommended action`.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Configure o codificador e a entrega conforme as recomendações da plataforma e a rede medida, com taxa de bits constante e com margem de segurança. Proteja a chave de transmissão como segredo, rotacione-a após o uso e restrinja quem a vê, conforme `../secrets-and-credential-management/SKILL.md`.
-2. Planeje a redundância: conexão de rede secundária, segundo codificador ou envio alternativo, fonte de energia e um plano para falha de áudio, que é o que o público menos tolera. Prepare cenas de espera e de encerramento e defina quem decide a troca para o plano de contingência.
-3. Cuide do áudio e da imagem: níveis, ruído e eco com ensaio, enquadramento e iluminação, e legibilidade de textos na tela. Garanta legendas ao vivo ou posteriores, descrição e alternativa acessível quando exigido, e informe quando houver conteúdo com restrições de direitos, conforme `../media-asset-and-rights-management/SKILL.md`.
-4. Estruture a moderação: regras do bate-papo, moderadores com ferramentas e procedimentos para abuso, remoção de comentários e tratamento de dados pessoais. Evite exibir informações sensíveis em tela, abas e notificações.
-5. Faça um ensaio completo no mesmo ambiente e na mesma rede, com a plataforma em modo de teste ou privado, e meça a estabilidade, o atraso, a qualidade do áudio e o desempenho do codificador. Durante a transmissão, monitore a saúde, a taxa de quadros descartados e o atraso e registre incidentes. Depois, revise a gravação, publique a versão final conforme `../video-quality-control-and-export/SKILL.md`, gere legendas e documente as lições.
+1. Configure the encoder and delivery per the platform's recommendations and the measured network, with constant bitrate and a safety margin. Protect the stream key as a secret, rotate it after use and restrict who sees it, per `../secrets-and-credential-management/SKILL.md`.
+2. Plan redundancy: a secondary network connection, a second encoder or alternate ingest, a power source and a plan for audio failure, which is what audiences tolerate least. Prepare standby and closing scenes and define who decides the switch to the contingency plan.
+3. Take care of audio and picture: levels, noise and echo with a rehearsal, framing and lighting, and legibility of on-screen text. Ensure live or later captions, description and an accessible alternative when required, and flag when there is content with rights restrictions, per `../media-asset-and-rights-management/SKILL.md`.
+4. Structure moderation: chat rules, moderators with tools and procedures for abuse, comment removal and handling of personal data. Avoid showing sensitive information on screen, in tabs and in notifications.
+5. Run a full rehearsal in the same environment and on the same network, with the platform in test or private mode, and measure stability, latency, audio quality and encoder performance. During the stream, monitor health, dropped-frame rate and latency and record incidents. Afterwards, review the recording, publish the final version per `../video-quality-control-and-export/SKILL.md`, generate captions and document the lessons.
 
-## Entrega
+## Delivery
 
-Entregue o plano de produção, a configuração técnica, o plano de contingência, as regras de moderação, os resultados do ensaio e o relatório pós-transmissão. Registre cenários e plataformas ainda não testados. Transmitir em nome de terceiros ou com dados de pessoas exige autorização.
+Deliver the production plan, the technical configuration, the contingency plan, the moderation rules, the rehearsal results and the post-broadcast report. Record scenarios and platforms not yet tested. Streaming on behalf of third parties or with people's data requires authorization.
 
-### Exemplo
+### Example
 
-Para um webinar de uma hora, meça a banda de envio, configure o codificador com margem, ensaie em modo privado, mantenha uma segunda conexão para contingência, defina quem modera o bate-papo e gere as legendas da gravação depois do evento.
+For a one-hour webinar, measure the upload bandwidth, configure the encoder with margin, rehearse in private mode, keep a second connection for contingency, define who moderates the chat and generate the captions from the recording after the event.
 
-## Skills relacionadas
+## Related skills
 
-- [webrtc-and-video-calls](../webrtc-and-video-calls/SKILL.md) para interação bidirecional em tempo real com poucos participantes.
+- [webrtc-and-video-calls](../webrtc-and-video-calls/SKILL.md) for two-way real-time interaction with a few participants.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

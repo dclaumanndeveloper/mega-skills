@@ -3,30 +3,30 @@ name: social-video-editorial-planning
 description: "Use when planning videos for one channel or coordinating an editorial campaign across social platforms. Use ao planejar pautas, calendários e adaptações de vídeos para uma ou várias redes."
 ---
 
-# Planejamento editorial para vídeos e redes sociais
+# Editorial planning for videos and social media
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Identifique objetivo editorial, público, canais, formatos e capacidade de produção. Leia os materiais e dados disponibilizados. Registre o período analisado e as lacunas de informação.
-2. Revise as pautas já publicadas e identifique assuntos promissores, lacunas e repetições. Use os dados de alcance, retenção ou conversão pertinentes ao objetivo. Quando faltarem dados, registre as hipóteses que a próxima rodada poderá testar.
-3. Para um canal, defina formatos recorrentes, frequência e uma ordem de produção viável. Para várias redes, defina o papel de cada canal e quais peças servirão de base para cortes e versões. Em pedidos de diagnóstico, entregue as pautas priorizadas e os motivos.
+1. Identify the editorial goal, audience, channels, formats and production capacity. Read the materials and data provided. Record the period analyzed and the information gaps.
+2. Review the topics already published and identify promising subjects, gaps and repetitions. Use the reach, retention or conversion data relevant to the goal. When data is missing, record the hypotheses the next round can test.
+3. For a channel, define recurring formats, frequency and a feasible production order. For several networks, define the role of each channel and which pieces will serve as the base for clips and versions. For diagnostic requests, deliver the prioritized topics and the reasons.
 
-## Parte 2 — Produção e validação
+## Part 2 — Production and validation
 
-1. Monte um calendário com objetivo, pauta, formato, canal, responsável, prazo, dependências e estado de cada peça. Identifique fontes, ativos e aprovações necessários antes da data planejada.
-2. Prepare um brief por peça com promessa editorial, abertura, pontos principais, referências e chamada para ação quando couber. Para um canal, verifique a variedade e a continuidade entre publicações.
-3. Em campanhas multicanal, vincule os cortes e as versões à peça de origem. Adapte enquadramento, duração, abertura, texto e legenda às condições de cada rede e público. Confira se as versões funcionam sozinhas e mantêm a mesma mensagem central.
-4. Revise o calendário com a capacidade da equipe e a disponibilidade dos materiais. Defina como medir cada peça após a publicação e compare resultados em janelas e formatos adequados. Use a análise para ajustar a rodada seguinte.
-5. Entregue o calendário, os briefs e o mapa de reaproveitamento conforme o escopo. Registre hipóteses, dependências pendentes e a data proposta para revisão de resultados.
+1. Build a calendar with goal, topic, format, channel, owner, deadline, dependencies and state of each piece. Identify sources, assets and approvals needed before the planned date.
+2. Prepare a brief per piece with editorial promise, opening, key points, references and a call to action when it fits. For a channel, check variety and continuity between posts.
+3. In multichannel campaigns, link the clips and versions to the source piece. Adapt framing, duration, opening, text and caption to the conditions of each network and audience. Check that the versions work on their own and keep the same central message.
+4. Review the calendar against the team's capacity and the availability of materials. Define how to measure each piece after publishing and compare results across suitable windows and formats. Use the analysis to adjust the next round.
+5. Deliver the calendar, the briefs and the reuse map according to scope. Record hypotheses, pending dependencies and the proposed date to review results.
 
-### Exemplo
+### Example
 
-Para uma campanha em três redes, defina o objetivo e a pauta, adapte formato e duração de cada vídeo à rede, monte o calendário e registre as métricas a acompanhar.
+For a campaign across three networks, define the goal and the topic, adapt the format and duration of each video to the network, build the calendar and record the metrics to track.
 
-## Referência e skills relacionadas
+## Reference and related skills
 
-- [vidIQ — Next Video Planner](https://vidiq.com/) para planejamento de pautas e próximos vídeos.
-- [long-video-to-short-clips](../long-video-to-short-clips/SKILL.md) para preparar cortes a partir de um vídeo principal.
-- [social-content-publishing](../social-content-publishing/SKILL.md) para publicação autorizada das peças prontas.
+- [vidIQ — Next Video Planner](https://vidiq.com/) for planning topics and next videos.
+- [long-video-to-short-clips](../long-video-to-short-clips/SKILL.md) to prepare clips from a main video.
+- [social-content-publishing](../social-content-publishing/SKILL.md) for authorized publishing of the finished pieces.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

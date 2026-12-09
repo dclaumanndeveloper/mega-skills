@@ -3,30 +3,30 @@ name: video-localization-and-dubbing
 description: "Use when localizing a video with translated captions or dubbed audio tracks. Use ao traduzir legendas e produzir ou revisar dublagem para outros idiomas."
 ---
 
-# Localização de vídeos com legendas e dublagem
+# Video localization with captions and dubbing
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Identifique o vídeo mestre, a transcrição, as trilhas disponíveis e os requisitos de cada idioma, público e canal de destino. Registre a duração, a taxa de quadros e as especificações de legendas e áudio.
-2. Revise a transcrição com marcações de tempo e falantes. Monte um glossário com nomes, termos técnicos e pronúncias. Marque textos em tela, referências culturais e trechos que precisam de adaptação.
-3. Defina critérios para fidelidade, legibilidade, sincronismo e volume. Para dublagem, confirme os direitos de uso das vozes e identifique se há trilhas separadas de música e efeitos. Para pedidos de diagnóstico, entregue o mapa por idioma e os pontos que exigem revisão.
+1. Identify the master video, the transcript, the available tracks and the requirements of each language, audience and destination channel. Record the duration, frame rate and caption and audio specifications.
+2. Review the transcript with timestamps and speakers. Build a glossary with names, technical terms and pronunciations. Mark on-screen text, cultural references and passages that need adaptation.
+3. Define criteria for fidelity, legibility, sync and volume. For dubbing, confirm the usage rights of the voices and identify whether separate music and effects tracks exist. For diagnostic requests, deliver the map per language and the points that need review.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Traduza por segmento com contexto da cena e preserve a intenção, o registro e os dados verificáveis. Revise nomes, números e termos do glossário. Use texto próprio para legenda e dublagem quando as restrições de leitura e fala forem diferentes.
-2. Para legendas, exporte SRT ou WebVTT conforme o destino. Ajuste segmentação, quebras, duração e posição quando houver texto em tela. Confira sincronismo e legibilidade no player de destino.
-3. Para dublagem, grave ou sintetize a fala com vozes autorizadas. Se houver clonagem, confirme a autorização para a finalidade e idiomas previstos. Ajuste pausas e duração por cena, revise pronúncia e preserve a relação entre diálogo, música e efeitos na mixagem.
-4. Revise o início, o meio e o fim e confira logo após cortes, alterações de ritmo e falas sobrepostas. Confira as trilhas e legendas selecionáveis no arquivo final, se aplicável. Peça revisão por falante fluente quando a validação de qualidade depender dela e registre os idiomas ainda pendentes.
-5. Entregue as legendas, as faixas de áudio e as versões de vídeo solicitadas, com identificação de idioma e resultados da revisão.
+1. Translate by segment with the scene's context and preserve intent, register and verifiable data. Review names, numbers and glossary terms. Use separate text for captions and dubbing when the reading and speaking constraints differ.
+2. For captions, export SRT or WebVTT according to the destination. Adjust segmentation, line breaks, duration and position when there is on-screen text. Check sync and legibility in the destination player.
+3. For dubbing, record or synthesize the speech with authorized voices. If cloning is involved, confirm the authorization for the purpose and the planned languages. Adjust pauses and duration per scene, review pronunciation and preserve the relationship between dialogue, music and effects in the mix.
+4. Review the start, middle and end and check right after cuts, pace changes and overlapping speech. Check the selectable tracks and captions in the final file, if applicable. Ask for review by a fluent speaker when quality validation depends on it and record the languages still pending.
+5. Deliver the requested captions, audio tracks and video versions, with language identification and review results.
 
-### Exemplo
+### Example
 
-Para um tutorial em português, traduza as legendas respeitando o tempo de leitura, grave ou gere a dublagem em outro idioma com sincronia e revise a terminologia com um falante nativo.
+For a tutorial in Portuguese, translate the captions respecting reading time, record or generate the dubbing in another language with sync and review the terminology with a native speaker.
 
-## Skills relacionadas
+## Related skills
 
-- [audio-transcription-and-validation](../audio-transcription-and-validation/SKILL.md) para transcrição e sincronização da fonte.
-- [authorized-voice-cloning](../authorized-voice-cloning/SKILL.md) quando houver clonagem autorizada.
-- [professional-video-editing](../professional-video-editing/SKILL.md) para edição e conferência da exportação.
+- [audio-transcription-and-validation](../audio-transcription-and-validation/SKILL.md) for transcription and sync of the source.
+- [authorized-voice-cloning](../authorized-voice-cloning/SKILL.md) when authorized cloning is involved.
+- [professional-video-editing](../professional-video-editing/SKILL.md) for editing and checking the export.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

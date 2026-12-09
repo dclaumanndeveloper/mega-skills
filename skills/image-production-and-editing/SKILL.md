@@ -3,38 +3,38 @@ name: image-production-and-editing
 description: "Use when creating, editing, or preparing still images (photos, banners, illustrations, AI-generated images) for web, social, or print, including retouching, background removal, batch processing, and export. Use para criar, editar ou preparar imagens estáticas (fotos, banners, ilustrações, imagens geradas por IA) para web, redes sociais ou impressão: retoque, remoção de fundo, processamento em lote e exportação."
 ---
 
-# Produção e edição de imagens estáticas
+# Still image production and editing
 
-Esta skill trata de **imagens estáticas**. Vídeo fica em [professional-video-editing](../professional-video-editing/SKILL.md), direitos de uso em [media-asset-and-rights-management](../media-asset-and-rights-management/SKILL.md), proveniência de imagens geradas por IA em [synthetic-media-provenance](../synthetic-media-provenance/SKILL.md) e a entrega de imagens em páginas web em [frontend-performance-optimization](../frontend-performance-optimization/SKILL.md).
+This skill covers **still images**. Video lives in [professional-video-editing](../professional-video-editing/SKILL.md), usage rights in [media-asset-and-rights-management](../media-asset-and-rights-management/SKILL.md), provenance of AI-generated images in [synthetic-media-provenance](../synthetic-media-provenance/SKILL.md) and delivering images on web pages in [frontend-performance-optimization](../frontend-performance-optimization/SKILL.md).
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Defina o uso e o destino: site, rede social, impressão, e-mail ou aplicativo. Registre as dimensões, a proporção, o perfil de cor (RGB para telas, CMYK ou o perfil da gráfica para impressão), a resolução (cerca de 300 ppi para impressão), o formato e o peso máximo aceitos.
-2. Reúna os insumos e confirme os direitos: fotos próprias ou licenciadas, marcas, rostos de pessoas e modelos. Peça autorização de imagem e preserve o arquivo original sem alterações.
-3. Defina o resultado esperado com um exemplo de referência: composição, paleta, tipografia, enquadramento para cada proporção e o texto sobre a imagem, com contraste legível e margens seguras.
-4. Para imagens geradas por IA, escreva o pedido com assunto, estilo, composição e restrições, evite pessoas reais identificáveis e marcas de terceiros, e planeje a divulgação do uso de IA e o registro da ferramenta e do prompt.
+1. Define the use and destination: website, social network, print, email or app. Record the dimensions, aspect ratio, color profile (RGB for screens, CMYK or the printer's profile for print), resolution (about 300 ppi for print), format and maximum accepted file size.
+2. Gather the inputs and confirm the rights: own or licensed photos, brands, people's faces and models. Ask for image release and preserve the original file unchanged.
+3. Define the expected result with a reference example: composition, palette, typography, framing for each aspect ratio and the text over the image, with legible contrast and safe margins.
+4. For AI-generated images, write the request with subject, style, composition and constraints, avoid identifiable real people and third-party brands, and plan the disclosure of AI use and the record of the tool and the prompt.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Trabalhe de forma não destrutiva (camadas, ajustes e máscaras) e salve o arquivo-fonte editável separado das exportações. Nomeie as versões de forma consistente.
-2. Corrija na ordem: recorte e enquadramento, exposição e balanço de branco, cor, retoque pontual e nitidez. Retoque sem alterar o que a imagem afirma: em fotos de produto ou de notícia, não remova ou invente elementos que mudem o significado.
-3. Remova o fundo com cuidado nas bordas (cabelo, transparências) e confira sobre fundos claros e escuros. Em lote, aplique uma predefinição, revise por amostragem e trate as exceções à mão.
-4. Exporte para cada destino: WebP ou AVIF com alternativa em JPEG ou PNG na web, PNG para transparência, SVG para ícones e logotipos, tamanhos responsivos e compressão calibrada pela qualidade visual. Remova metadados com localização ou dados pessoais antes de publicar.
-5. Escreva o texto alternativo de cada imagem informativa. Verifique em dispositivos reais e em tela pequena, com a luminosidade baixa, e compare as cores entre telas.
-6. Registre a origem, a licença e as edições feitas, e rotule imagens geradas ou muito modificadas por IA conforme a política de divulgação.
+1. Work non-destructively (layers, adjustments and masks) and save the editable source file separately from the exports. Name versions consistently.
+2. Correct in order: crop and framing, exposure and white balance, color, spot retouching and sharpening. Retouch without changing what the image claims: in product or news photos, do not remove or invent elements that change the meaning.
+3. Remove the background with care at the edges (hair, transparencies) and check over light and dark backgrounds. In batches, apply a preset, review by sampling and handle the exceptions by hand.
+4. Export for each destination: WebP or AVIF with a JPEG or PNG fallback on the web, PNG for transparency, SVG for icons and logos, responsive sizes and compression tuned by visual quality. Strip metadata with location or personal data before publishing.
+5. Write the alt text of each informative image. Verify on real devices and on a small screen, with low brightness, and compare colors across screens.
+6. Record the origin, the license and the edits made, and label AI-generated or heavily modified images according to the disclosure policy.
 
-## Entrega
+## Delivery
 
-Entregue os arquivos exportados por destino, o arquivo-fonte editável, o texto alternativo, o registro de origem, licença e edições e as limitações conhecidas, como cores em impressão não provadas.
+Deliver the exported files per destination, the editable source file, the alt text, the record of origin, license and edits and the known limitations, such as unproofed colors in print.
 
-### Exemplo
+### Example
 
-Para um banner de campanha, parta do original licenciado, remova o fundo, componha em três proporções com texto legível, exporte em WebP com alternativa em JPEG abaixo de 150 KB, escreva o texto alternativo e registre a licença.
+For a campaign banner, start from the licensed original, remove the background, compose in three aspect ratios with legible text, export as WebP with a JPEG fallback under 150 KB, write the alt text and record the license.
 
-## Skills relacionadas
+## Related skills
 
-- [media-asset-and-rights-management](../media-asset-and-rights-management/SKILL.md) para licenças e versionamento dos ativos.
-- [synthetic-media-provenance](../synthetic-media-provenance/SKILL.md) para rotular e registrar imagens geradas por IA.
-- [frontend-performance-optimization](../frontend-performance-optimization/SKILL.md) para servir as imagens na web com bom desempenho.
+- [media-asset-and-rights-management](../media-asset-and-rights-management/SKILL.md) for licenses and versioning of assets.
+- [synthetic-media-provenance](../synthetic-media-provenance/SKILL.md) to label and record AI-generated images.
+- [frontend-performance-optimization](../frontend-performance-optimization/SKILL.md) to serve images on the web with good performance.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

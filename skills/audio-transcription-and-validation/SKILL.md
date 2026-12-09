@@ -3,29 +3,29 @@ name: audio-transcription-and-validation
 description: "Use when transcribing audio or video, validating searchable transcripts, or producing synchronized SRT and WebVTT captions. Use ao transcrever gravações e validar textos pesquisáveis ou legendas sincronizadas."
 ---
 
-# Transcrição e validação de áudio
+# Audio transcription and validation
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Identifique formatos, idioma, duração, qualidade sonora e destino do material. Defina se a entrega exige transcrição para leitura e busca, legendas sincronizadas ou os dois formatos.
-2. Combine regras para trechos inaudíveis, vozes sobrepostas, rótulos de falantes e tratamento de nomes, números e vocabulário especializado. Verifique permissões de processamento e retenção antes de enviar gravações a um provedor.
-3. Escolha amostras representativas e critérios de aceite para precisão textual, atribuição de falantes, marcações de tempo e legibilidade. Em pedidos de diagnóstico, entregue os achados e o plano.
+1. Identify formats, language, duration, sound quality and destination of the material. Define whether the delivery needs a transcript for reading and search, synchronized captions or both.
+2. Agree rules for inaudible passages, overlapping voices, speaker labels and the handling of names, numbers and specialized vocabulary. Check processing and retention permissions before sending recordings to a provider.
+3. Choose representative samples and acceptance criteria for textual accuracy, speaker attribution, timestamps and legibility. For diagnostic requests, deliver the findings and the plan.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Preserve o original e prepare uma cópia de trabalho mantendo a referência à linha do tempo. Se dividir a gravação, registre os deslocamentos dos segmentos e revise sobreposições para evitar lacunas ou duplicações.
-2. Gere a transcrição e revise uma amostra contra o áudio. Confira nomes próprios, números, negações e trocas de falante. Use rótulos estáveis quando houver diarização e sinalize trechos incertos ou inaudíveis.
-3. Para leitura e busca, organize o texto em blocos com referências de tempo e falante quando disponíveis. Preserve as marcações ao normalizar o texto e valide que cada resultado de busca aponta para o bloco correto.
-4. Para vídeo, gere SRT ou WebVTT conforme o player de destino. Confira ordem, intervalos, duração, quebras e legibilidade. Reproduza trechos do início, meio e fim, incluindo cortes e falas sobrepostas, para detectar atraso ou deriva.
-5. Teste com amostras ruidosas, múltiplos falantes e mudanças de idioma quando estiverem no escopo. Entregue os arquivos solicitados, resultados da revisão e intervalos que exigem conferência humana.
+1. Preserve the original and prepare a working copy that keeps the reference to the timeline. If you split the recording, record the segment offsets and review overlaps to avoid gaps or duplicates.
+2. Generate the transcript and review a sample against the audio. Check proper names, numbers, negations and speaker changes. Use stable labels when there is diarization and flag uncertain or inaudible passages.
+3. For reading and search, organize the text in blocks with time and speaker references when available. Preserve the markers when normalizing the text and validate that each search result points to the right block.
+4. For video, generate SRT or WebVTT according to the destination player. Check order, intervals, duration, line breaks and legibility. Play passages from the start, middle and end, including cuts and overlapping speech, to detect delay or drift.
+5. Test with noisy samples, multiple speakers and language changes when they are in scope. Deliver the requested files, the review results and the intervals that need human checking.
 
-### Exemplo
+### Example
 
-Ao transcrever uma entrevista, gere o texto, corrija nomes e termos técnicos a partir de um glossário, exporte as legendas em SRT e WebVTT e confirme a sincronia nos pontos de início, meio e fim.
+When transcribing an interview, generate the text, fix names and technical terms from a glossary, export the captions as SRT and WebVTT and confirm the sync at the start, middle and end points.
 
-## Referências e skills relacionadas
+## References and related skills
 
-- [OpenAI Skills — Transcribe](https://github.com/openai/skills/tree/main/skills/.curated/transcribe) para transcrição e diarização.
-- [professional-video-editing](../professional-video-editing/SKILL.md) para revisão das legendas na edição final.
+- [OpenAI Skills — Transcribe](https://github.com/openai/skills/tree/main/skills/.curated/transcribe) for transcription and diarization.
+- [professional-video-editing](../professional-video-editing/SKILL.md) to review the captions in the final edit.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

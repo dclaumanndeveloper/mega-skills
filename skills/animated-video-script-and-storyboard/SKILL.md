@@ -3,30 +3,30 @@ name: animated-video-script-and-storyboard
 description: "Use when planning animated shorts or longer explainers with a timed script, storyboard, and animatic. Use ao preparar roteiros, storyboards e animatics para vídeos animados curtos ou explicativos."
 ---
 
-# Roteiros e storyboards para vídeos animados
+# Scripts and storyboards for animated videos
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Confirme tema, público, objetivo, duração, idioma e canal. Registre proporção, áreas seguras para texto, requisitos de áudio e o que o espectador deve entender ao final. Leia as referências e identifique os elementos que orientam a produção, como enquadramento, ritmo e densidade visual.
-2. Para Shorts, Reels e TikTok, escolha uma ideia central e planeje abertura, desenvolvimento e encerramento para a duração vertical solicitada. Para explicativos mais longos, divida o argumento em blocos com exemplos e transições. Confira as afirmações que exigem fontes.
-3. Defina personagens, cenários, estilo e elementos de continuidade. Combine quem fornece a narração provisória e o formato de entrega. Em pedidos de planejamento, entregue a estrutura e os pontos pendentes.
+1. Confirm theme, audience, goal, duration, language and channel. Record aspect ratio, safe areas for text, audio requirements and what the viewer should understand at the end. Read the references and identify the elements that guide production, such as framing, pacing and visual density.
+2. For Shorts, Reels and TikTok, choose one central idea and plan opening, development and close for the requested vertical duration. For longer explainers, split the argument into blocks with examples and transitions. Check the claims that need sources.
+3. Define characters, settings, style and continuity elements. Agree who provides the temporary narration and the delivery format. For planning requests, deliver the structure and the pending points.
 
-## Parte 2 — Produção e validação
+## Part 2 — Production and validation
 
-1. Escreva o roteiro por cena, com narração, ação visível, texto em tela e duração estimada. Cronometre a leitura com pausas, transições e momentos sem fala. Ajuste a quantidade de informação à duração real.
-2. Crie o storyboard com identificador de plano, enquadramento, poses ou estados inicial e final, movimento de personagem e câmera e transição. Use quadros adicionais para ações difíceis de entender. Confira continuidade de direção, escala, figurino e objetos entre planos.
-3. Monte um animatic com os quadros, cortes temporizados e faixa provisória. Represente os movimentos essenciais com poses intermediárias ou animação rascunhada quando necessário. Use voz própria, autorizada ou provisória conforme o escopo.
-4. Revise a prévia no formato de destino. Para vídeos curtos, confira a compreensão da abertura, a legibilidade em tela pequena e as áreas ocupadas pela interface. Para explicativos longos, confira clareza e ritmo por bloco, além da continuidade entre exemplos.
-5. Entregue roteiro, storyboard, tabela de planos com tempos e animatic conforme o escopo. Indique quais movimentos, sons e transições ainda precisam ser produzidos na animação final.
+1. Write the script per scene, with narration, visible action, on-screen text and estimated duration. Time the reading with pauses, transitions and moments without speech. Fit the amount of information to the real duration.
+2. Create the storyboard with shot identifier, framing, start and end poses or states, character and camera movement and transition. Use extra frames for actions that are hard to understand. Check continuity of direction, scale, costume and objects between shots.
+3. Build an animatic with the frames, timed cuts and a temporary track. Represent the essential movements with in-between poses or rough animation when needed. Use your own, authorized or temporary voice according to scope.
+4. Review the preview in the destination format. For short videos, check that the opening is understood, legibility on a small screen and the areas the interface occupies. For long explainers, check clarity and pacing per block, plus continuity between examples.
+5. Deliver the script, the storyboard, the shot table with timings and the animatic according to scope. Indicate which movements, sounds and transitions still need to be produced in the final animation.
 
-### Exemplo
+### Example
 
-Para um Short de 45 segundos que explica o que é uma API, defina uma ideia central, abertura com a pergunta nos três primeiros segundos, três blocos com uma metáfora do restaurante, áreas seguras para legenda vertical e um animatic com a narração provisória para validar o ritmo antes de animar.
+For a 45-second Short explaining what an API is, define one central idea, an opening with the question in the first three seconds, three blocks with a restaurant metaphor, safe areas for vertical captions and an animatic with the temporary narration to validate the pacing before animating.
 
-## Referência e skills relacionadas
+## Reference and related skills
 
-- [Magnific](https://www.magnific.com/) para pré-visualização de cenas e planejamento visual.
-- [narrated-animated-video](../narrated-animated-video/SKILL.md) para produção da animação narrada.
-- [professional-video-editing](../professional-video-editing/SKILL.md) para montagem e validação dos cortes.
+- [Magnific](https://www.magnific.com/) for scene previews and visual planning.
+- [narrated-animated-video](../narrated-animated-video/SKILL.md) for producing the narrated animation.
+- [professional-video-editing](../professional-video-editing/SKILL.md) for assembling and validating the cuts.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

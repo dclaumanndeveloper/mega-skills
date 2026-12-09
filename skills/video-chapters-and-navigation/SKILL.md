@@ -3,30 +3,30 @@ name: video-chapters-and-navigation
 description: "Use when creating YouTube chapters or timestamped video indexes for courses and documentation. Use ao produzir e validar capítulos e índices navegáveis para vídeos."
 ---
 
-# Capítulos e navegação para vídeos longos
+# Chapters and navigation for long videos
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Identifique a versão final do vídeo, o público, o destino e as tarefas que o espectador precisa encontrar. Use a transcrição temporizada para localizar transições, exemplos e etapas e confirme os pontos no vídeo.
-2. Proponha capítulos com títulos curtos e específicos. Agrupe trechos que formam uma etapa e preserve a ordem em que o assunto aparece. Em pedidos de planejamento, entregue a lista com início, título e objetivo de cada seção.
-3. Consulte as regras do YouTube ou do player do curso, incluindo formato, timebase, suporte a links temporizados e compatibilidade com navegação por teclado.
+1. Identify the final version of the video, the audience, the destination and the tasks the viewer needs to find. Use the timed transcript to locate transitions, examples and steps and confirm the points in the video.
+2. Propose chapters with short, specific titles. Group passages that form a step and preserve the order in which the subject appears. For planning requests, deliver the list with the start, title and purpose of each section.
+3. Consult the rules of YouTube or the course player, including format, timebase, support for timestamped links and compatibility with keyboard navigation.
 
-## Parte 2 — Produção e validação
+## Part 2 — Production and validation
 
-1. Para YouTube, prepare a lista de timestamps e títulos na ordem de reprodução. Confira início em zero, quantidade e duração mínima conforme a documentação vigente. Entregue o texto pronto para a descrição e aplique a atualização quando autorizada.
-2. Para cursos e documentação, gere o índice no formato existente, como Markdown, HTML ou dados estruturados. Use links temporizados ou controles do player compatíveis com o destino. Quando o player não permitir links para um instante, indique o tempo de forma legível.
-3. Abra ou reproduza os pontos marcados com a versão de destino e confirme que cada título corresponde ao trecho. Confira saltos, recortes e deslocamentos após edições. Valide as permissões de acesso e, em interfaces interativas, navegação por teclado.
-4. Entregue capítulos e índices conforme o escopo, com a referência da versão conferida e os destinos que ainda exigem validação.
+1. For YouTube, prepare the list of timestamps and titles in playback order. Check the start at zero, the count and the minimum duration per the current documentation. Deliver the text ready for the description and apply the update when authorized.
+2. For courses and documentation, generate the index in the existing format, such as Markdown, HTML or structured data. Use timestamped links or player controls compatible with the destination. When the player does not allow links to a moment, state the time legibly.
+3. Open or play the marked points with the destination version and confirm that each title matches the passage. Check jumps, trims and offsets after edits. Validate access permissions and, in interactive interfaces, keyboard navigation.
+4. Deliver chapters and indexes according to scope, with the reference of the version checked and the destinations that still require validation.
 
-### Exemplo
+### Example
 
-Para uma aula de 40 minutos, use a transcrição temporizada para achar as transições, proponha capítulos com títulos curtos e específicos (começando em 00:00), confirme cada tempo no vídeo final e verifique as regras do YouTube, como o mínimo de três capítulos e a duração de cada um.
+For a 40-minute lesson, use the timed transcript to find the transitions, propose chapters with short, specific titles (starting at 00:00), confirm each time in the final video and check YouTube's rules, such as the minimum of three chapters and the length of each.
 
-## Referência e skills relacionadas
+## Reference and related skills
 
-- [YouTube — Capítulos de vídeo](https://support.google.com/youtube/answer/9884579) para formato e requisitos de capítulos.
-- [audio-transcription-and-validation](../audio-transcription-and-validation/SKILL.md) para marcações de tempo da transcrição.
-- [software-tutorial-video-production](../software-tutorial-video-production/SKILL.md) para organizar videoaulas por etapas.
-- [podcast-production-and-distribution](../podcast-production-and-distribution/SKILL.md) para capítulos e distribuição de podcasts.
+- [YouTube — Video chapters](https://support.google.com/youtube/answer/9884579) for chapter format and requirements.
+- [audio-transcription-and-validation](../audio-transcription-and-validation/SKILL.md) for transcript timestamps.
+- [software-tutorial-video-production](../software-tutorial-video-production/SKILL.md) to organize video lessons by steps.
+- [podcast-production-and-distribution](../podcast-production-and-distribution/SKILL.md) for podcast chapters and distribution.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.
