@@ -3,47 +3,47 @@ name: backup-and-recovery
 description: Use when configuring automatic backups for databases or Docker volumes, testing restores, measuring recovery objectives, or carrying out an authorized production recovery. Use também para auditar ou configurar backups, testar restauração, medir RTO/RPO e conduzir recuperação de dados.
 ---
 
-# Backup e recuperação
+# Backup and recovery
 
-Detecte os dados que precisam ser protegidos, automatize cópias, teste a recuperação e use evidências da restauração para decidir se os objetivos foram atendidos.
+Detect the data that must be protected, automate copies, test recovery and use the restore evidence to decide whether the objectives were met.
 
-**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
+**Execution mode:** for review or audit requests, stay in read-only mode (no file edits, CI changes, deployments or environment changes) and deliver only a diagnosis and a prioritized plan. Move to implementation mode only when the request explicitly authorizes changes.
 
-## 1. Inventariar dados e dependências
+## 1. Inventory data and dependencies
 
-- Identifique ambiente, banco, versão, volumes nomeados, bind mounts e armazenamento externo. Localize a fonte de verdade, configurações, chaves e dependências necessárias para reconstruir o serviço. Registre os responsáveis e objetivos de tempo de recuperação (RTO) e perda aceitável de dados (RPO).
-- Escolha um método consistente com a carga. Use ferramentas nativas para bancos ativos. Para volumes, coordene snapshots ou uma pausa de escrita quando necessária. Se banco e arquivos precisarem corresponder, defina um ponto de recuperação coerente entre eles.
-- Quando recuperação em um instante específico for necessária, configure a cadeia de backups e logs transacionais suportada pelo banco. Verifique continuidade, retenção e compatibilidade de versões.
+- Identify the environment, database, version, named volumes, bind mounts and external storage. Locate the source of truth, configuration, keys and dependencies needed to rebuild the service. Record the owners and the recovery time objective (RTO) and acceptable data loss (RPO).
+- Choose a method consistent with the load. Use native tools for live databases. For volumes, coordinate snapshots or a write pause when necessary. If the database and files must match, define a coherent recovery point between them.
+- When point-in-time recovery is needed, configure the chain of backups and transaction logs supported by the database. Verify continuity, retention and version compatibility.
 
-## 2. Automatizar os backups
+## 2. Automate the backups
 
-- Use um executor persistente e autorizado. Configure frequência, retenção, verificação de integridade, criptografia e acesso mínimo. Mantenha uma cópia em domínio de falha separado, com proteção contra alterações ou exclusões (cópias imutáveis ou desconectadas, com credenciais de backup separadas das de produção, para resistir a ransomware e a contas comprometidas) quando disponível. Garanta acesso às chaves durante a recuperação.
-- Registre origem, ambiente, ferramenta e versão, intervalo coberto, checksum, armazenamento e estado. Monitore falhas, idade da última cópia válida e lacunas nos logs. Verifique a política de retenção antes de excluir cópias.
-- Execute e verifique ao menos uma cópia quando houver acesso. Se o executor persistente estiver indisponível, entregue a configuração e informe que o agendamento permanece pendente.
+- Use a persistent, authorized runner. Configure frequency, retention, integrity verification, encryption and minimal access. Keep a copy in a separate failure domain, with protection against changes or deletion (immutable or disconnected copies, with backup credentials separate from production ones, to resist ransomware and compromised accounts) when available. Ensure access to the keys during recovery.
+- Record the source, environment, tool and version, interval covered, checksum, storage and state. Monitor failures, the age of the last valid copy and gaps in the logs. Check the retention policy before deleting copies.
+- Run and verify at least one copy when access exists. If the persistent runner is unavailable, deliver the configuration and state that the scheduling remains pending.
 
-## 3. Testar restauração
+## 3. Test restoration
 
-- Selecione uma cópia e restaure em ambiente isolado com versão compatível e armazenamento separado. Use rede e credenciais de teste. Contenha tarefas que possam enviar notificações ou gravar em sistemas compartilhados.
-- Valide integridade, abertura do banco, tabelas ou arquivos representativos, permissões e um fluxo crítico da aplicação. Para recuperação pontual, confirme que o estado anterior ao instante escolhido está presente e que alterações posteriores ficaram fora.
-- Meça o tempo desde o início da recuperação até o serviço passar pelas verificações. Registre o último ponto de dados recuperado e a perda observada em relação ao incidente simulado. Compare os resultados com RTO e RPO. Agende testes recorrentes conforme a política do projeto.
+- Select a copy and restore it in an isolated environment with a compatible version and separate storage. Use a test network and credentials. Contain tasks that could send notifications or write to shared systems.
+- Validate integrity, that the database opens, representative tables or files, permissions and a critical application flow. For point-in-time recovery, confirm that the state before the chosen instant is present and that later changes are left out.
+- Measure the time from the start of recovery until the service passes the checks. Record the last data point recovered and the loss observed relative to the simulated incident. Compare the results with the RTO and RPO. Schedule recurring tests according to the project's policy.
 
-## 4. Conduzir recuperação real autorizada
+## 4. Carry out an authorized real recovery
 
-- Confirme com o responsável o ambiente, os dados, o ponto de recuperação, a interrupção esperada e o plano de retorno antes da troca de tráfego ou substituição de dados. Preserve o estado atual quando possível. Suspenda escritas e consumidores conforme o plano para evitar divergências.
-- Prefira restaurar em destino paralelo. Confira a origem do backup, integridade e chave. Verifique os dados, a aplicação e jobs dependentes antes de redirecionar tráfego. Quando houver escritas posteriores ao corte escolhido, use o procedimento autorizado para reconciliá-las. Se a validação falhar, mantenha o incidente aberto e siga o plano de retorno.
-- Após o corte, verifique o fluxo crítico, monitore erros e retome consumidores e tarefas na ordem definida. Registre perda observada, duração, evidências, pendências e versão efetivamente restaurada, reportando achados e lacunas no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`.
+- Confirm with the owner the environment, the data, the recovery point, the expected interruption and the fallback plan before switching traffic or replacing data. Preserve the current state when possible. Suspend writes and consumers according to the plan to avoid divergence.
+- Prefer restoring to a parallel target. Check the backup's origin, integrity and key. Verify the data, the application and dependent jobs before redirecting traffic. When there are writes after the chosen cutoff, use the authorized procedure to reconcile them. If validation fails, keep the incident open and follow the fallback plan.
+- After the cutover, verify the critical flow, monitor errors and resume consumers and tasks in the defined order. Record the observed loss, duration, evidence, pending items and the version actually restored, reporting findings and gaps in the minimal schema `Severity | Origin | Evidence | Applicability/State | Recommended action`.
 
-## Entrega
+## Delivery
 
-Entregue o inventário protegido, a política de retenção, a automação configurada, o resultado do teste de restauração com tempos medidos e as lacunas que permanecem abertas.
+Deliver the protected inventory, the retention policy, the configured automation, the restore test result with measured times and the gaps that remain open.
 
-### Exemplo
+### Example
 
-Se uma migration afetar o banco e os uploads estiverem em um volume Docker, restaure primeiro em um banco e volume isolados de um ponto coerente. Valide um registro com seu arquivo associado. Só redirecione o tráfego após validar o estado restaurado e confirmar a autorização para a troca.
+If a migration affects the database and the uploads are on a Docker volume, first restore into an isolated database and volume from a coherent point. Validate a record together with its associated file. Redirect traffic only after validating the restored state and confirming authorization for the switch.
 
-## Skills relacionadas
+## Related skills
 
-- [business-continuity-and-disaster-recovery-planning](../business-continuity-and-disaster-recovery-planning/SKILL.md) para o plano de continuidade e os objetivos por serviço.
-- [ransomware-readiness-and-response](../ransomware-readiness-and-response/SKILL.md) para backups imutáveis e restauração após ransomware.
+- [business-continuity-and-disaster-recovery-planning](../business-continuity-and-disaster-recovery-planning/SKILL.md) for the continuity plan and per-service objectives.
+- [ransomware-readiness-and-response](../ransomware-readiness-and-response/SKILL.md) for immutable backups and restoration after ransomware.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

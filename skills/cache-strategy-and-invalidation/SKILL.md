@@ -3,37 +3,37 @@ name: cache-strategy-and-invalidation
 description: Use when auditing, designing, implementing, or testing browser, CDN, or backend caching and invalidation. Use também para auditar, projetar ou implementar cache e invalidação no navegador, CDN ou backend.
 ---
 
-# Estratégia de cache e invalidação
+# Cache strategy and invalidation
 
-Audite o comportamento atual e implemente a estratégia dentro do escopo solicitado. Preserve a correção das respostas e o isolamento de dados.
+Audit the current behavior and implement the strategy within the requested scope. Preserve the correctness of responses and data isolation.
 
-**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
+**Execution mode:** for review or audit requests, stay in read-only mode (no file edits, CI changes, deployments or environment changes) and deliver only a diagnosis and a prioritized plan. Move to implementation mode only when the request explicitly authorizes changes.
 
-## 1. Auditar e recomendar
+## 1. Audit and recommend
 
-- Identifique origem dos dados, camadas de cache, consumidores, regras de autorização e operações de escrita. Registre as chaves, TTLs, cabeçalhos e comportamento observado por camada.
-- Meça latência em cache frio e quente, taxa de acertos, erros, carga na origem e custo. Identifique quais respostas podem ser compartilhadas e quanto tempo de desatualização é aceitável por operação.
-- Proponha a camada, chave, política de expiração e mecanismo de invalidação. Registre os impactos esperados, as condições de falha e como reverter a configuração.
+- Identify the data origin, cache layers, consumers, authorization rules and write operations. Record the keys, TTLs, headers and the behavior observed per layer.
+- Measure latency on cold and warm caches, hit rate, errors, load on the origin and cost. Identify which responses can be shared and how much staleness is acceptable per operation.
+- Propose the layer, key, expiry policy and invalidation mechanism. Record the expected impacts, the failure conditions and how to revert the configuration.
 
-## 2. Implementar
+## 2. Implement
 
-- Reutilize as ferramentas do projeto. No navegador e na CDN, configure as diretivas HTTP, validadores e dimensões de variação que o provedor realmente respeita. Use `private` para impedir armazenamento em caches compartilhados e `no-store` quando a resposta não puder ser armazenada. Confira regras do proxy, respostas autenticadas e cookies.
-- No backend, inclua na chave todas as dimensões que alteram a resposta, como tenant, parâmetros normalizados, idioma e versão. Aplique autorização no fluxo de leitura. Se o isolamento não puder ser comprovado, mantenha a resposta fora do cache compartilhado.
-- Invalide após a confirmação da escrita e trate reentregas, atrasos e leituras concorrentes que possam repopular um valor antigo. Use chaves versionadas ou proteção equivalente quando a consistência exigir. Defina TTL como limite adicional de desatualização. Teste falhas parciais e retomada da invalidação.
-- Limite recomputações concorrentes e proteção da origem durante falhas do cache. Sirva conteúdo desatualizado somente nas operações em que isso for aceitável. Planeje a reversão preservando capacidade na origem.
+- Reuse the project's tools. In the browser and the CDN, configure the HTTP directives, validators and variation dimensions the provider actually honors. Use `private` to prevent storage in shared caches and `no-store` when the response must not be stored. Check proxy rules, authenticated responses and cookies.
+- In the backend, include in the key all the dimensions that change the response, such as tenant, normalized parameters, language and version. Apply authorization in the read flow. If isolation cannot be demonstrated, keep the response out of the shared cache.
+- Invalidate after the write is confirmed and handle redelivery, delays and concurrent reads that could repopulate an old value. Use versioned keys or equivalent protection when consistency requires it. Define the TTL as an additional bound on staleness. Test partial failures and resumption of the invalidation.
+- Limit concurrent recomputation and protect the origin during cache failures. Serve stale content only for operations where that is acceptable. Plan the rollback while preserving capacity on the origin.
 
-## 3. Testar e entregar
+## 3. Test and deliver
 
-- Verifique miss, hit, expiração, alteração na origem e convergência em cada camada. Teste com usuários ou tenants distintos, cache aquecido pela primeira identidade e requisições subsequentes pelas demais. Use dados de teste e confira o estado real da CDN quando houver acesso.
-- Teste escritas concorrentes, atraso ou perda de invalidação e indisponibilidade do cache. Compare a mesma carga antes e depois, incluindo p95, taxa de acertos, carga na origem e tempo de propagação da invalidação.
-- Entregue diagnóstico, estratégia, mudanças, procedimento de reversão e pendências por ambiente, reportando os achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Execute purgas de produção dentro do escopo autorizado e registre os alvos.
+- Verify miss, hit, expiry, a change at the origin and convergence in each layer. Test with different users or tenants, with the cache warmed by the first identity and subsequent requests from the others. Use test data and check the CDN's real state when there is access.
+- Test concurrent writes, delay or loss of invalidation and cache unavailability. Compare the same load before and after, including p95, hit rate, load on the origin and the invalidation's propagation time.
+- Deliver the diagnosis, strategy, changes, rollback procedure and pending items per environment, reporting findings in the minimal schema `Severity | Origin | Evidence | Applicability/State | Recommended action`. Run production purges within the authorized scope and record the targets.
 
-### Exemplo
+### Example
 
-Ao atualizar um preço, confirme a gravação e invalide o produto e as listagens afetadas. Verifique o preço exibido com o cache aquecido e teste a falha de uma invalidação. Quando o preço depender da conta, confira o isolamento entre contas e valide o valor definitivo no servidor antes de concluir o pedido.
+When updating a price, confirm the write and invalidate the product and the affected listings. Verify the displayed price with a warm cache and test the failure of an invalidation. When the price depends on the account, check isolation between accounts and validate the final value on the server before completing the order.
 
-## Skills relacionadas
+## Related skills
 
-- [offline-first-and-data-sync](../offline-first-and-data-sync/SKILL.md) para sincronizar dados com uso offline.
+- [offline-first-and-data-sync](../offline-first-and-data-sync/SKILL.md) to sync data for offline use.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

@@ -3,42 +3,42 @@ name: data-quality-validation
 description: Use when diagnosing data quality issues on demand or setting up recurring checks and alerts for databases, files, and data pipelines. Use também para auditar qualidade de dados ou configurar checagens e alertas contínuos em bancos e pipelines.
 ---
 
-# Qualidade de dados
+# Data quality
 
-Verifique se os dados atendem às regras do negócio. Entregue um diagnóstico sob demanda ou implemente verificações contínuas conforme o escopo solicitado.
+Verify that the data meets the business rules. Deliver an on-demand diagnosis or implement continuous checks according to the requested scope.
 
-**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
+**Execution mode:** for review or audit requests, stay in read-only mode (no file edits, CI changes, deployments or environment changes) and deliver only a diagnosis and a prioritized plan. Move to implementation mode only when the request explicitly authorizes changes.
 
-## 1. Identificar fontes e definir regras
+## 1. Identify sources and define rules
 
-- Confirme ambiente, fontes, consumidores, responsável e fluxo de atualização. Detecte a stack e reutilize consultas, testes do dbt ou o mecanismo de validação já adotado. Comece com acesso de leitura e proteja credenciais e dados pessoais.
-- Defina cada regra com dados cobertos, chave ou partição, limiar, gravidade e tratamento de exceções. Cubra completude, unicidade, referências, intervalos válidos, regras de negócio e atualidade conforme o domínio.
-- Para dados incrementais, diferencie horário do evento, horário de ingestão e prazo esperado. Registre tolerância a dados atrasados, timezone, tratamento de reprocessamentos e comportamento para lotes parciais ou ausentes. Confira se a janela avaliada representa um lote concluído.
+- Confirm the environment, sources, consumers, owner and update flow. Detect the stack and reuse the queries, dbt tests or validation mechanism already adopted. Start with read access and protect credentials and personal data.
+- Define each rule with the data covered, key or partition, threshold, severity and exception handling. Cover completeness, uniqueness, references, valid ranges, business rules and freshness according to the domain.
+- For incremental data, distinguish event time, ingestion time and the expected deadline. Record tolerance for late data, timezone, handling of reprocessing and behavior for partial or missing batches. Check that the evaluated window represents a completed batch.
 
-## 2. Diagnosticar sob demanda
+## 2. Diagnose on demand
 
-- Execute as regras no recorte solicitado. Use consultas limitadas ou processamento por partição quando o volume exigir. Indique quando os resultados vierem de amostragem.
-- Para cada regra, informe estado, denominador, quantidade de violações e evidência sanitizada. Diferencie violação confirmada, ausência de dados esperados e falha ao executar o teste. Identifique origem provável e recomende próximos passos com base nas evidências.
-- Para validação após transferência, use também [database-migration](../database-migration/SKILL.md) para reconciliar origem e destino no mesmo ponto lógico.
+- Run the rules on the requested slice. Use bounded queries or per-partition processing when the volume requires it. State when results come from sampling.
+- For each rule, report the state, the denominator, the number of violations and sanitized evidence. Distinguish a confirmed violation, the absence of expected data and a failure to run the test. Identify the likely origin and recommend next steps based on the evidence.
+- For validation after a transfer, also use [database-migration](../database-migration/SKILL.md) to reconcile source and target at the same logical point.
 
-## 3. Configurar verificações e alertas
+## 3. Configure checks and alerts
 
-- Versione regras, testes e configuração. Use um executor persistente autorizado e agende a verificação após a conclusão da carga ou no horário acordado. Use identificadores estáveis por regra, fonte e janela para que reprocessamentos não dupliquem resultados.
-- Configure alertas pelo canal autorizado com gravidade, janela, contagem, limiar, responsável e procedimento de triagem. Agrupe falhas repetidas, sinalize recuperação e monitore execuções ausentes ou incompletas. Reutilize [incident-monitoring-setup](../incident-monitoring-setup/SKILL.md) quando aplicável.
-- Teste dados válidos, violações, atraso, lote ausente e recuperação com dados sintéticos ou um ambiente autorizado. Confirme o disparo e a entrega em um canal de teste autorizado. Se faltar executor ou integração, entregue a configuração e identifique a ativação pendente.
+- Version the rules, tests and configuration. Use a persistent, authorized runner and schedule the check after the load completes or at the agreed time. Use stable identifiers per rule, source and window so that reprocessing does not duplicate results.
+- Configure alerts through the authorized channel with severity, window, count, threshold, owner and a triage procedure. Group repeated failures, signal recovery and monitor missing or incomplete runs. Reuse [incident-monitoring-setup](../incident-monitoring-setup/SKILL.md) when applicable.
+- Test valid data, violations, delay, a missing batch and recovery with synthetic data or an authorized environment. Confirm the trigger and delivery on an authorized test channel. If a runner or integration is missing, deliver the configuration and identify the activation still pending.
 
-## 4. Entregar
+## 4. Deliver
 
-Inclua escopo, regras, resultados, prioridades e responsáveis conhecidos, reportando violações no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Para verificações contínuas, informe frequência, última execução confirmada e status dos alertas. Registre correções de dados como ações separadas conforme autorização. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
+Include the scope, rules, results, priorities and known owners, reporting violations in the minimal schema `Severity | Origin | Evidence | Applicability/State | Recommended action`. For continuous checks, state the frequency, the last confirmed run and the status of the alerts. Record data fixes as separate actions according to authorization. In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimal check and record what was left out of scope or pending instead of failing.
 
-### Exemplo
+### Example
 
-Após a carga de pedidos, confira se cada pedido aponta para um cliente válido e se o total corresponde aos itens segundo a regra de descontos e arredondamento. Aguarde a conclusão das cargas de clientes e itens antes de avaliar a partição. Teste uma referência quebrada e verifique se o alerta informa a partição afetada e o responsável sem expor dados do cliente.
+After the orders load, check that each order points to a valid customer and that the total matches the items under the discount and rounding rules. Wait for the customer and item loads to complete before evaluating the partition. Test a broken reference and verify that the alert reports the affected partition and the owner without exposing customer data.
 
-## Skills relacionadas
+## Related skills
 
-- [data-incident-response](../data-incident-response/SKILL.md) para responder a dados publicados incorretos.
-- [product-analytics-instrumentation](../product-analytics-instrumentation/SKILL.md) para instrumentar eventos de produto com qualidade.
-- [exploratory-data-analysis-and-statistics](../exploratory-data-analysis-and-statistics/SKILL.md) para a análise estatística depois de validar os dados.
+- [data-incident-response](../data-incident-response/SKILL.md) to respond to incorrectly published data.
+- [product-analytics-instrumentation](../product-analytics-instrumentation/SKILL.md) to instrument product events with quality.
+- [exploratory-data-analysis-and-statistics](../exploratory-data-analysis-and-statistics/SKILL.md) for statistical analysis after validating the data.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

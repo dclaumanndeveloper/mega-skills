@@ -3,40 +3,40 @@ name: transactional-outbox
 description: "Use when reviewing or implementing reliable event publication with a transactional outbox, using a polling worker or change data capture with Kafka or RabbitMQ. Use também para revisar ou implementar a publicação confiável de eventos com outbox transacional, por worker de polling ou CDC com Kafka ou RabbitMQ."
 ---
 
-# Publicação confiável com Transactional Outbox
+# Reliable publication with the Transactional Outbox
 
-Use a primeira parte para leitura e planejamento. Use a segunda quando o pedido incluir implementação e testes.
+Use the first part for reading and planning. Use the second when the request includes implementation and tests.
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-- Mapeie as operações que gravam dados e precisam emitir eventos. Identifique onde a gravação é confirmada sem uma garantia de publicação e onde retries podem criar eventos duplicados. Localize a fronteira transacional no banco e nos pontos de entrada existentes.
-- Identifique motor, versão, broker, contratos de eventos, consumidores, volume, latência e ordem exigida por entidade. Compare um worker de leitura periódica com captura de alterações (CDC). Considere suporte, carga no banco, retenção de logs e recuperação.
-- Defina identificador estável do evento, tipo, versão, chave da entidade, payload mínimo e destino. Documente ordem exigida, retenção da outbox, confirmação esperada do broker e idempotência dos consumidores. Entregue plano com riscos, critérios de sucesso e estratégia de transição.
+- Map the operations that write data and must emit events. Identify where the write is committed without a publication guarantee and where retries can create duplicate events. Locate the transactional boundary in the database and in the existing entry points.
+- Identify the engine, version, broker, event contracts, consumers, volume, latency and the order required per entity. Compare a periodic-read worker with change data capture (CDC). Consider support, load on the database, log retention and recovery.
+- Define a stable event identifier, type, version, entity key, minimal payload and destination. Document the required ordering, outbox retention, the expected broker acknowledgment and consumer idempotency. Deliver a plan with risks, success criteria and a transition strategy.
 
-Em **modo somente leitura**, entregue pontos de publicação e riscos de perda ou duplicidade no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem alterar o projeto.
+In **read-only mode**, deliver the publication points and the risks of loss or duplication in the format `Severity | Origin | Evidence | Applicability/State | Recommended action`, without changing the project.
 
-## Parte 2 — Implementação e testes
+## Part 2 — Implementation and testing
 
-### Persistir o evento
+### Persist the event
 
-- Grave a mudança de negócio e o evento da outbox na mesma transação local. Use o mecanismo transacional e as convenções do projeto. Confirme que rollback reverte ambos e que retries da mesma intenção preservam a identidade lógica do evento.
-- Preserve identidade, versão e dados necessários para a publicação. Proteja dados sensíveis e verifique compatibilidade com [event-schema-evolution](../event-schema-evolution/SKILL.md). Se houver migração de um publicador antigo, planeje a transição para evitar lacunas e envios duplicados.
+- Write the business change and the outbox event in the same local transaction. Use the project's transactional mechanism and conventions. Confirm that rollback reverts both and that retries of the same intent preserve the event's logical identity.
+- Preserve the identity, version and data needed for publication. Protect sensitive data and verify compatibility with [event-schema-evolution](../event-schema-evolution/SKILL.md). If migrating from an old publisher, plan the transition to avoid gaps and duplicate sends.
 
-### Publicar por worker ou CDC
+### Publish by worker or CDC
 
-- **Worker:** busque registros pendentes em lotes limitados. Coordene a reserva concorrente, permita retomada após expiração da reserva e evite manter transações abertas durante chamadas ao broker. Marque como publicado só após a confirmação exigida. Em erro transitório, use retries limitados com espera progressiva. Para resultado incerto, preserve o ID ao tentar novamente.
-- **CDC:** capture inserções da outbox usando [change-data-capture](../change-data-capture/SKILL.md). Defina o ponto inicial e se os registros existentes devem ser publicados. Avance o checkpoint apenas após confirmar a entrega correspondente ao destino. Se o conector não oferecer entrega direta ao broker escolhido, use uma ponte com checkpoint durável e confirmação. Exclua eventos de manutenção da outbox, como remoções por retenção, do fluxo de negócio.
-- **Kafka:** publique com a chave de partição definida. Preserve a ordem por entidade quando exigida e use as garantias de confirmação do cliente de acordo com [kafka-stream-processing](../kafka-stream-processing/SKILL.md).
-- **RabbitMQ:** use publisher confirms e trate publicações sem rota conforme [rabbitmq-implementation](../rabbitmq-implementation/SKILL.md). Uma confirmação do broker pode acompanhar uma mensagem sem destino. Verifique o roteamento antes de concluir a entrega.
-- Trate a publicação como entrega pelo menos uma vez quando o fluxo puder repetir após falha. Garanta aplicação idempotente no consumidor conforme [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md). Observe backlog, idade do evento mais antigo, falhas e atraso de captura. Mantenha registros até o ponto de recuperação definido.
+- **Worker:** fetch pending records in bounded batches. Coordinate concurrent reservation, allow resumption after the reservation expires and avoid holding transactions open during calls to the broker. Mark as published only after the required acknowledgment. On a transient error, use bounded retries with backoff. For an uncertain outcome, preserve the ID when trying again.
+- **CDC:** capture outbox inserts using [change-data-capture](../change-data-capture/SKILL.md). Define the starting point and whether existing records should be published. Advance the checkpoint only after confirming the corresponding delivery to the destination. If the connector does not offer direct delivery to the chosen broker, use a bridge with a durable checkpoint and acknowledgment. Exclude outbox maintenance events, such as retention deletions, from the business flow.
+- **Kafka:** publish with the defined partition key. Preserve per-entity order when required and use the client's acknowledgment guarantees according to [kafka-stream-processing](../kafka-stream-processing/SKILL.md).
+- **RabbitMQ:** use publisher confirms and handle unroutable publications according to [rabbitmq-implementation](../rabbitmq-implementation/SKILL.md). A broker confirmation can accompany a message with no destination. Verify the routing before concluding delivery.
+- Treat publication as at-least-once delivery when the flow can repeat after a failure. Ensure idempotent handling in the consumer according to [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md). Observe backlog, the age of the oldest event, failures and capture lag. Keep records until the defined recovery point.
 
-### Verificar e entregar
+### Verify and deliver
 
-- Em ambiente autorizado, teste rollback, queda após commit e antes do envio, falha após confirmação e antes de marcar ou avançar o checkpoint, concorrência, ausência de rota e indisponibilidade do broker conforme o caminho. Confirme publicação eventual, unicidade dos efeitos, ordem necessária e retomada. Use dados de teste.
-- Entregue migrations, código ou configuração, métricas, testes executados e procedimento de recuperação. Registre quais caminhos e brokers foram verificados e as pendências por ambiente.
+- In an authorized environment, test rollback, a crash after commit and before sending, a failure after acknowledgment and before marking or advancing the checkpoint, concurrency, no route and broker unavailability according to the path. Confirm eventual publication, uniqueness of effects, the necessary order and resumption. Use test data.
+- Deliver migrations, code or configuration, metrics, the tests run and the recovery procedure. Record which paths and brokers were verified and the pending items per environment.
 
-### Exemplo
+### Example
 
-Grave o pedido e o evento na mesma transação. Simule uma queda logo após o commit. Após reiniciar o worker ou conector, confirme que o pedido chega ao consumidor. Simule nova queda antes de registrar a confirmação local e verifique que uma eventual reentrega preserva o identificador e não duplica o efeito.
+Write the order and the event in the same transaction. Simulate a crash right after the commit. After restarting the worker or connector, confirm that the order reaches the consumer. Simulate another crash before the local acknowledgment is recorded and verify that a possible redelivery preserves the identifier and does not duplicate the effect.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.
