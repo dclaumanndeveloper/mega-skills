@@ -34,5 +34,6 @@ Ao documentar a API de pedidos, gere a referência a partir do contrato OpenAPI,
 ## Skills relacionadas
 
 - [cli-design-and-development](../cli-design-and-development/SKILL.md) para projetar e publicar CLIs.
+- [documentation-site-and-docs-as-code](../documentation-site-and-docs-as-code/SKILL.md) para o site de documentação, a navegação, as versões e a publicação.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
