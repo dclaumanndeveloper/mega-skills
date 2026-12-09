@@ -97,9 +97,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Entrega e CI/CD | 13 |
 | Operação e desempenho | 14 |
 | IA e agentes | 18 |
-| Educação e treinamento | 10 |
+| Educação e treinamento | 12 |
 | Produção de conteúdo e mídia | 24 |
-| **Total do repositório** | **243** |
+| **Total do repositório** | **245** |
 
 ### Segurança
 
@@ -351,9 +351,11 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | --- | --- |
 | [`course-and-learning-path-design`](skills/course-and-learning-path-design/SKILL.md) | Cria cursos e reorganiza materiais em trilhas com objetivos, exercícios e critérios de avaliação. |
 | [`lms-course-publishing`](skills/lms-course-publishing/SKILL.md) | Publica e valida cursos em LMS, com checagem de importação, avaliações e conclusão. |
+| [`course-content-localization`](skills/course-content-localization/SKILL.md) | Adapta cursos e materiais de treinamento a outros idiomas e regiões, com glossário, avaliações, sincronização e validação no LMS. |
 | [`learning-analytics-and-course-improvement`](skills/learning-analytics-and-course-improvement/SKILL.md) | Diagnostica dificuldades de aprendizagem e valida melhorias com dados agregados do LMS. |
 | [`accessible-course-audit-and-remediation`](skills/accessible-course-audit-and-remediation/SKILL.md) | Audita a acessibilidade de cursos, corrige barreiras e valida jornadas de aluno no LMS. |
 | [`learning-assessment-design`](skills/learning-assessment-design/SKILL.md) | Cria e valida avaliações, gabaritos e rubricas alinhados aos objetivos de aprendizagem. |
+| [`assessment-integrity-and-academic-honesty`](skills/assessment-integrity-and-academic-honesty/SKILL.md) | Protege a validade das avaliações com bancos de questões, regras de tentativas, verificação de plágio e revisão justa de suspeitas de fraude. |
 | [`learning-feedback-and-remediation`](skills/learning-feedback-and-remediation/SKILL.md) | Transforma evidências de avaliações em feedback, prática direcionada e reavaliação. |
 | [`ai-course-tutor-design`](skills/ai-course-tutor-design/SKILL.md) | Cria e valida tutores de IA com fontes do curso e regras de ajuda em avaliações. |
 | [`learning-credential-issuance`](skills/learning-credential-issuance/SKILL.md) | Emite e valida certificados de curso, incluindo verificação, reemissão e revogação. |
