@@ -3,40 +3,40 @@ name: business-continuity-and-disaster-recovery-planning
 description: "Use when planning business continuity and disaster recovery for services and the organization: impact analysis, recovery objectives per service, continuity and recovery plans, communication, and recurring exercises. Use para planejar continuidade de negócio e recuperação de desastres de serviços e da organização: análise de impacto, objetivos de recuperação por serviço, planos de continuidade e recuperação, comunicação e exercícios recorrentes."
 ---
 
-# Continuidade de negócio e recuperação de desastres
+# Business continuity and disaster recovery
 
-Esta skill trata do **plano de nível organizacional e por serviço para continuar operando após um desastre**. A mecânica de cópias e de restauração fica em [backup-and-recovery](../backup-and-recovery/SKILL.md), a arquitetura de failover em [multi-region-architecture](../multi-region-architecture/SKILL.md), a condução do evento em [incident-response](../incident-response/SKILL.md), testes de falha em [service-resilience-testing](../service-resilience-testing/SKILL.md) e a prova de controles para auditoria em [security-compliance-controls-and-evidence](../security-compliance-controls-and-evidence/SKILL.md).
+This skill covers the **organization-level and per-service plan for continuing to operate after a disaster**. The mechanics of copies and restoration are in [backup-and-recovery](../backup-and-recovery/SKILL.md), failover architecture is in [multi-region-architecture](../multi-region-architecture/SKILL.md), running the event is in [incident-response](../incident-response/SKILL.md), failure testing is in [service-resilience-testing](../service-resilience-testing/SKILL.md) and proof of controls for audit is in [security-compliance-controls-and-evidence](../security-compliance-controls-and-evidence/SKILL.md).
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Liste os processos de negócio e os serviços que os sustentam, com o responsável de cada um. Faça a análise de impacto: o que para, quanto custa por hora de interrupção (receita, multas, reputação, segurança de pessoas) e a partir de quando o dano se torna inaceitável.
-2. Defina para cada serviço o tempo máximo de interrupção, o RTO e o RPO, e classifique em camadas (crítico, importante, tolerante). Os objetivos vêm do negócio e orientam o investimento; não os derive do que a infraestrutura atual consegue.
-3. Mapeie dependências: outros serviços, fornecedores, dados, chaves, DNS, identidade, pessoas com conhecimento exclusivo, locais e contratos. Procure pontos únicos de falha e dependências circulares na recuperação (a ferramenta de recuperação depende do que caiu).
-4. Liste os cenários plausíveis (perda de região ou de provedor, ransomware, erro humano em larga escala, indisponibilidade de fornecedor, perda de pessoal-chave, desastre físico) e quais já têm resposta.
+1. List the business processes and the services that support them, with the owner of each. Do the impact analysis: what stops, how much each hour of interruption costs (revenue, fines, reputation, safety of people) and from when the damage becomes unacceptable.
+2. Define for each service the maximum time of interruption, the RTO and RPO, and classify them into tiers (critical, important, tolerant). The objectives come from the business and guide the investment; do not derive them from what the current infrastructure can do.
+3. Map dependencies: other services, vendors, data, keys, DNS, identity, people with exclusive knowledge, locations and contracts. Look for single points of failure and circular dependencies in recovery (the recovery tool depends on what went down).
+4. List the plausible scenarios (loss of a region or provider, ransomware, large-scale human error, vendor unavailability, loss of key personnel, physical disaster) and which already have a response.
 
-Em **modo somente leitura**, entregue os achados sobre o plano de continuidade existente no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem alterar o projeto.
+In **read-only mode**, deliver the findings on the existing continuity plan in the format `Severity | Origin | Evidence | Applicability/State | Recommended action`, without changing the project.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Escolha a estratégia por camada de serviço (restauração a partir de cópia, espera morna, ativo-passivo ou ativo-ativo), pesando custo e objetivos, e registre o que fica sem cobertura por decisão consciente.
-2. Escreva os planos: continuidade (como o negócio opera degradado, com procedimentos manuais e prioridades) e recuperação técnica por serviço (ordem de restauração, passos, responsáveis, verificações e critérios de retorno). Guarde-os fora da infraestrutura que pode cair e mantenha cópia impressa ou offline dos contatos e acessos de emergência.
-3. Defina a governança do evento: quem declara o desastre, quem comanda, árvore de contatos, canais alternativos de comunicação, decisões que exigem alçada e como informar clientes, parceiros e autoridades dentro dos prazos legais.
-4. Teste os planos em níveis crescentes: leitura em mesa (tabletop) com os decisores, restauração de um serviço em ambiente isolado, e exercício de failover em janela autorizada. Meça o tempo e a perda de dados reais contra RTO e RPO, conforme [backup-and-recovery](../backup-and-recovery/SKILL.md).
-5. Registre lacunas, corrija e reteste. Atualize os planos a cada mudança relevante de arquitetura, fornecedor ou organização, e ao menos uma vez por ano, e mantenha o histórico dos exercícios como evidência.
+1. Choose the strategy per service tier (restore from backup, warm standby, active-passive or active-active), weighing cost and objectives, and record what is left uncovered by conscious decision.
+2. Write the plans: continuity (how the business operates in a degraded mode, with manual procedures and priorities) and technical recovery per service (restoration order, steps, owners, checks and criteria for returning). Store them outside the infrastructure that could go down and keep a printed or offline copy of the contacts and emergency access.
+3. Define the governance of the event: who declares the disaster, who is in command, the contact tree, alternative communication channels, decisions that require authority and how to inform customers, partners and authorities within the legal deadlines.
+4. Test the plans at increasing levels: a tabletop with the decision makers, restoring a service in an isolated environment, and a failover exercise in an authorized window. Measure the actual time and data loss against the RTO and RPO, according to [backup-and-recovery](../backup-and-recovery/SKILL.md).
+5. Record gaps, fix and retest. Update the plans on each relevant change in architecture, vendor or organization, and at least once a year, and keep the history of the exercises as evidence.
 
-## Entrega
+## Delivery
 
-Entregue a análise de impacto, os objetivos por camada de serviço, o mapa de dependências, a estratégia e o plano de continuidade e de recuperação, a governança do evento, o calendário e os resultados dos exercícios e a lista de lacunas com responsáveis e prazos.
+Deliver the impact analysis, the objectives per service tier, the dependency map, the continuity and recovery strategy and plan, the event governance, the schedule and results of the exercises and the list of gaps with owners and deadlines.
 
-### Exemplo
+### Example
 
-Para um sistema de pedidos classificado como crítico, com RTO de 1 hora e RPO de 5 minutos, escreva o plano de failover para a região secundária, faça um exercício de mesa com a diretoria, execute a restauração em ambiente isolado, meça 95 minutos e priorize a automação do passo mais lento.
+For an order system classified as critical, with an RTO of 1 hour and an RPO of 5 minutes, write the failover plan to the secondary region, hold a tabletop exercise with the leadership, run the restoration in an isolated environment, measure 95 minutes and prioritize automating the slowest step.
 
-## Skills relacionadas
+## Related skills
 
-- [backup-and-recovery](../backup-and-recovery/SKILL.md) para cópias, restauração e medição de RTO e RPO.
-- [multi-region-architecture](../multi-region-architecture/SKILL.md) para a arquitetura de failover entre regiões.
-- [incident-response](../incident-response/SKILL.md) para conduzir o evento quando o desastre ocorre.
-- [service-resilience-testing](../service-resilience-testing/SKILL.md) para testar falhas de dependências de forma controlada.
+- [backup-and-recovery](../backup-and-recovery/SKILL.md) for copies, restoration and measuring RTO and RPO.
+- [multi-region-architecture](../multi-region-architecture/SKILL.md) for the failover architecture across regions.
+- [incident-response](../incident-response/SKILL.md) to run the event when the disaster occurs.
+- [service-resilience-testing](../service-resilience-testing/SKILL.md) to test dependency failures in a controlled way.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

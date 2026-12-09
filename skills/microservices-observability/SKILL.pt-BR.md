@@ -1,0 +1,39 @@
+---
+name: microservices-observability
+description: Use when implementing or improving continuous microservice monitoring with metrics, structured logs, distributed traces, dashboards, and alerts. Use também para instrumentar observabilidade em microserviços com métricas, logs estruturados, traces, painéis e alertas.
+---
+
+# Monitoramento contínuo de microserviços
+
+Implemente observabilidade para os fluxos críticos, da requisição inicial ao resultado final. Reutilize ferramentas e convenções existentes quando atenderem ao projeto.
+
+## 1. Mapear o ambiente e os objetivos
+
+- Detecte a stack, runtimes, infraestrutura, coletores, destinos de métricas, logs e traces, painéis e rotas de alertas. Mapeie APIs, workers, filas, bancos e dependências externas por ambiente. Identifique lacunas e duplicações da instrumentação existente.
+- Defina indicadores e objetivos para disponibilidade, taxa de erros e latência dos fluxos críticos. Em fluxos assíncronos, considere sucesso e atraso até a conclusão, além da resposta HTTP. Se faltarem objetivos, registre a linha de base e os limiares provisórios.
+- Para um projeto sem stack, use OpenTelemetry para instrumentação e coleta, Prometheus para métricas e Grafana para visualização. Quando precisar armazenar logs e traces, use destinos compatíveis, como Loki e Tempo. Configure o roteamento de alertas com Grafana Alerting ou Alertmanager conforme o desenho adotado.
+
+## 2. Instrumentar os sinais
+
+| Sinal | O que implementar |
+| --- | --- |
+| Métricas | Taxa de requisições, erros, histogramas de latência e saturação. Para filas, profundidade, idade da mensagem mais antiga, taxa de conclusão, retries e fila de falhas quando houver. |
+| Logs | Eventos estruturados com serviço, ambiente, versão, nível e identificadores de correlação. Defina campos permitidos e filtre segredos, dados pessoais, payloads e cabeçalhos sensíveis antes da emissão. |
+| Traces | Propague contexto W3C entre chamadas HTTP e RPC e pelos metadados das mensagens conforme o protocolo. Instrumente publicação e consumo, registrando tentativas e usando vínculos entre spans quando houver lotes, reentregas ou múltiplas origens. |
+| Coleta | Monitore saúde do coletor, atraso de ingestão e descarte de dados. Limite cardinalidade com nomes de rota normalizados e rótulos de valores limitados. Mantenha identificadores de usuário e requisição fora dos rótulos de métricas. Configure amostragem, retenção, autenticação e acesso por ambiente. |
+
+## 3. Criar painéis e alertas
+
+- Provisione painéis e regras no mecanismo versionável do projeto. Mostre primeiro os indicadores do fluxo e permita detalhar por serviço, versão e ambiente. Vincule métricas a logs e traces quando a stack oferecer suporte.
+- Defina janela, gravidade, destino autorizado, responsável e orientação de resposta por alerta. Quando houver SLO, avalie alertas por taxa de consumo do orçamento de erro. Trate falta de dados como um estado próprio e agrupe alertas relacionados para evitar duplicações.
+- Diferencie indisponibilidade da API, atraso de processamento e falha de coleta. Em um worker intermitente, avalie idade e taxa de processamento da fila mesmo quando a API estiver saudável.
+
+## 4. Testar e entregar
+
+- Em um ambiente de teste, gere tráfego representativo com eventos de sucesso, falha e retry. Confirme ingestão, correlação de ponta a ponta, filtragem de campos sensíveis e funcionamento dos painéis.
+- Simule violação de uma regra e retorno à normalidade. Confirme disparo, entrega e resolução pelo canal de teste autorizado. Valide o comportamento quando o coletor fica indisponível.
+- Entregue instrumentação, configuração de coleta, painéis, regras e instruções de operação. Registre cobertura, limiares, verificações executadas e pendências de implantação por ambiente.
+
+### Exemplo
+
+Uma API aceita pedidos, publica em uma fila e devolve sucesso, mas o worker está atrasado. Propague o contexto pela mensagem e relacione as tentativas de processamento ao evento original. Mostre no painel a idade da fila, a taxa de conclusão e os erros do worker. Dispare o alerta de atraso mesmo quando a API estiver disponível e valide o fluxo com dados sintéticos.

@@ -3,48 +3,48 @@ name: infrastructure-as-code
 description: "Use when provisioning, importing, or reviewing infrastructure with Terraform or OpenTofu across Hostinger VPS, Vercel, AWS, Azure, or Google Cloud (e.g. Terraform or OpenTofu, convert hand-made cloud setup to code, import existing resources, configuration drift). Use também para provisionar, importar, revisar e detectar desvios de infraestrutura como código com Terraform ou OpenTofu (p. ex.: Terraform ou OpenTofu, transformar infraestrutura criada à mão em código, importar recursos, desvios de configuração)."
 ---
 
-# Infraestrutura como código
+# Infrastructure as code
 
-Implemente configuração versionada para criar ambientes novos ou adotar recursos existentes. Use Terraform ou OpenTofu conforme a stack já adotada e revise o plano antes de aplicar.
+Implement versioned configuration to create new environments or adopt existing resources. Use Terraform or OpenTofu according to the stack already adopted and review the plan before applying.
 
-**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
+**Execution mode:** for review or audit requests, stay in read-only mode (no file edits, CI changes, deployments or environment changes) and deliver only a diagnosis and a prioritized plan. Move to implementation mode only when the request explicitly authorizes changes.
 
-## 1. Detectar stack e escopo
+## 1. Detect the stack and scope
 
-- Identifique CLI, versões, módulos, providers, backend e pipelines. Confirme conta, organização, projeto, região e ambiente de destino. Reutilize as convenções existentes e fixe versões compatíveis e seus checksums pelo lockfile.
-- Consulte o catálogo e a documentação dos providers da versão usada. Confirme suporte a leitura, provisionamento e importação de cada recurso. Identifique quem é responsável pelos recursos compartilhados.
-- Separe ambientes pelo mecanismo já adotado, com isolamento de acesso e estado. Configure backend remoto protegido, versionamento e locking quando suportados. Restrinja acesso ao estado e aos planos, que podem conter valores sensíveis.
+- Identify the CLI, versions, modules, providers, backend and pipelines. Confirm the target account, organization, project, region and environment. Reuse the existing conventions and pin compatible versions and their checksums through the lockfile.
+- Consult the catalog and the providers' documentation for the version in use. Confirm support for reading, provisioning and importing each resource. Identify who is responsible for shared resources.
+- Separate environments with the mechanism already adopted, with isolation of access and state. Configure a protected remote backend, versioning and locking when supported. Restrict access to the state and the plans, which may contain sensitive values.
 
-| Alvo | Escopo a verificar |
+| Target | Scope to verify |
 | --- | --- |
-| Hostinger VPS | Recursos expostos pelo provider ou API suportada. Para configuração dentro da máquina e deploy da aplicação, use a ferramenta existente e [hostinger-auto-deploy](../hostinger-auto-deploy/SKILL.md) quando pertinente. |
-| Vercel | Equipe, projeto, domínio e configurações suportadas pelo provider. Use [vercel-auto-deploy](../vercel-auto-deploy/SKILL.md) para a publicação da aplicação. |
-| AWS | Conta, regiões e recursos como VPC, compute, banco e armazenamento. |
-| Azure | Tenant, subscription, grupos de recursos e serviços utilizados. |
-| Google Cloud | Organização, projeto, região, APIs habilitadas e serviços utilizados. |
+| Hostinger VPS | Resources exposed by the provider or the supported API. For configuration inside the machine and for deploying the application, use the existing tool and [hostinger-auto-deploy](../hostinger-auto-deploy/SKILL.md) when relevant. |
+| Vercel | Team, project, domain and settings supported by the provider. Use [vercel-auto-deploy](../vercel-auto-deploy/SKILL.md) to publish the application. |
+| AWS | Account, regions and resources such as VPC, compute, database and storage. |
+| Azure | Tenant, subscription, resource groups and the services used. |
+| Google Cloud | Organization, project, region, enabled APIs and the services used. |
 
-Para capacidade indisponível no provider, documente a dependência ou use uma integração oficial separada quando adequada. Evite administrar o mesmo recurso por dois fluxos.
+For capability unavailable in the provider, document the dependency or use a separate official integration when appropriate. Avoid managing the same resource through two flows.
 
-## 2. Criar ou importar
+## 2. Create or import
 
-- Em ambientes novos, modele os recursos necessários e suas dependências. Defina entradas, saídas e padrões coerentes com o projeto. Use credenciais de escopo mínimo e identidades de CI de curta duração quando disponíveis.
-- Para adoção, inventarie IDs e configurações atuais sem alterá-los. Escreva os blocos de recurso e prefira blocos de importação quando suportados. Antes de alterar estado existente, confirme o backend, a identidade do recurso e o mapeamento de endereços. Preserve um ponto de recuperação do estado conforme o backend.
-- Após planejar a importação, revise alterações adicionais e ajuste a configuração até manter os recursos adotados como esperado. Use movimentos declarativos para renomes quando suportados. Investigue drift e substituições antes de atribuir controle à nova configuração.
+- In new environments, model the required resources and their dependencies. Define inputs, outputs and defaults consistent with the project. Use least-privilege credentials and short-lived CI identities when available.
+- For adoption, inventory the current IDs and configurations without changing them. Write the resource blocks and prefer import blocks when supported. Before changing existing state, confirm the backend, the resource's identity and the address mapping. Preserve a recovery point of the state according to the backend.
+- After planning the import, review additional changes and adjust the configuration until the adopted resources stay as expected. Use declarative moves for renames when supported. Investigate drift and replacements before assigning control to the new configuration.
 
-## 3. Planejar, aplicar e verificar
+## 3. Plan, apply and verify
 
-- Execute formatação, inicialização adequada ao ambiente, validação e plano. Relate criações, alterações, substituições e remoções, com impacto, custo relevante e dependências. Trate mudança inesperada de identidade, região ou destino como motivo para interromper.
-- Em CI, separe validação de aplicação, proteja credenciais e serialize operações no mesmo estado. Vincule a execução ao commit, backend, ambiente e plano revisados. Regenere o plano se o estado, a configuração ou o alvo mudar. Proteja planos e logs de acesso indevido.
-- Detecte desvio (drift) entre o código e o ambiente real com planos periódicos somente de leitura (por exemplo, `plan -detailed-exitcode` em CI agendado), classifique cada diferença como alteração manual indevida, mudança legítima a incorporar ao código ou recurso fora do controle e alerte quem for responsável. Não reaplique para "corrigir" o desvio sem revisar o plano e a autorização, e restrinja mudanças manuais ao que for emergência registrada.
-- Aplique apenas dentro da autorização para aquele ambiente e mudança. Confirme explicitamente remoções ou substituições destrutivas. Verifique estado observado, saúde e conectividade dos recursos após aplicar. Se houver falha parcial, consulte estado e provedor e gere um novo plano antes de repetir.
-- Entregue código, instruções de execução, evidências do plano e estado da aplicação por ambiente, reportando desvios e riscos no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Para reversão, descreva mudanças compensatórias e a recuperação de dados quando necessária. Use [backup-and-recovery](../backup-and-recovery/SKILL.md) para restaurar dados. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
+- Run formatting, an initialization suited to the environment, validation and the plan. Report creations, changes, replacements and removals, with impact, relevant cost and dependencies. Treat an unexpected change of identity, region or target as a reason to stop.
+- In CI, separate validation from apply, protect credentials and serialize operations on the same state. Tie the run to the commit, backend, environment and plan reviewed. Regenerate the plan if the state, configuration or target changes. Protect plans and logs from improper access.
+- Detect drift between the code and the real environment with periodic read-only plans (for example, `plan -detailed-exitcode` in a scheduled CI), classify each difference as an improper manual change, a legitimate change to bring into the code or a resource outside control, and alert whoever is responsible. Do not reapply to "fix" the drift without reviewing the plan and the authorization, and restrict manual changes to recorded emergencies.
+- Apply only within the authorization for that environment and change. Explicitly confirm destructive removals or replacements. Verify the observed state, health and connectivity of the resources after applying. If there is a partial failure, check the state and the provider and generate a new plan before repeating.
+- Deliver the code, run instructions, plan evidence and the state of the apply per environment, reporting deviations and risks in the minimal schema `Severity | Origin | Evidence | Applicability/State | Recommended action`. For rollback, describe the compensating changes and the data recovery when needed. Use [backup-and-recovery](../backup-and-recovery/SKILL.md) to restore data. In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimal check and record what was left out of scope or pending instead of failing.
 
-### Exemplo
+### Example
 
-Para adotar um banco existente, confirme o ID e importe para o endereço de recurso correto. Revise o plano para descobrir atributos que causariam substituição. Ajuste a configuração até que a adoção preserve a instância e valide o plano seguinte antes de propor mudanças.
+To adopt an existing database, confirm the ID and import it into the correct resource address. Review the plan to find attributes that would cause a replacement. Adjust the configuration until the adoption preserves the instance and validate the following plan before proposing changes.
 
-## Skills relacionadas
+## Related skills
 
-- [infrastructure-security-policy-as-code](../infrastructure-security-policy-as-code/SKILL.md) para aplicar políticas de segurança como código.
+- [infrastructure-security-policy-as-code](../infrastructure-security-policy-as-code/SKILL.md) to apply security policies as code.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

@@ -3,37 +3,37 @@ name: microservices-observability
 description: Use when implementing or improving continuous microservice monitoring with metrics, structured logs, distributed traces, dashboards, and alerts. Use também para instrumentar observabilidade em microserviços com métricas, logs estruturados, traces, painéis e alertas.
 ---
 
-# Monitoramento contínuo de microserviços
+# Continuous microservice monitoring
 
-Implemente observabilidade para os fluxos críticos, da requisição inicial ao resultado final. Reutilize ferramentas e convenções existentes quando atenderem ao projeto.
+Implement observability for the critical flows, from the initial request to the final result. Reuse existing tools and conventions when they fit the project.
 
-## 1. Mapear o ambiente e os objetivos
+## 1. Map the environment and the goals
 
-- Detecte a stack, runtimes, infraestrutura, coletores, destinos de métricas, logs e traces, painéis e rotas de alertas. Mapeie APIs, workers, filas, bancos e dependências externas por ambiente. Identifique lacunas e duplicações da instrumentação existente.
-- Defina indicadores e objetivos para disponibilidade, taxa de erros e latência dos fluxos críticos. Em fluxos assíncronos, considere sucesso e atraso até a conclusão, além da resposta HTTP. Se faltarem objetivos, registre a linha de base e os limiares provisórios.
-- Para um projeto sem stack, use OpenTelemetry para instrumentação e coleta, Prometheus para métricas e Grafana para visualização. Quando precisar armazenar logs e traces, use destinos compatíveis, como Loki e Tempo. Configure o roteamento de alertas com Grafana Alerting ou Alertmanager conforme o desenho adotado.
+- Detect the stack, runtimes, infrastructure, collectors, destinations for metrics, logs and traces, dashboards and alert routes. Map APIs, workers, queues, databases and external dependencies per environment. Identify gaps and duplication in the existing instrumentation.
+- Define indicators and objectives for availability, error rate and latency of the critical flows. For asynchronous flows, consider success and the delay until completion, in addition to the HTTP response. If objectives are missing, record the baseline and provisional thresholds.
+- For a project without a stack, use OpenTelemetry for instrumentation and collection, Prometheus for metrics and Grafana for visualization. When you need to store logs and traces, use compatible backends, such as Loki and Tempo. Configure alert routing with Grafana Alerting or Alertmanager according to the adopted design.
 
-## 2. Instrumentar os sinais
+## 2. Instrument the signals
 
-| Sinal | O que implementar |
+| Signal | What to implement |
 | --- | --- |
-| Métricas | Taxa de requisições, erros, histogramas de latência e saturação. Para filas, profundidade, idade da mensagem mais antiga, taxa de conclusão, retries e fila de falhas quando houver. |
-| Logs | Eventos estruturados com serviço, ambiente, versão, nível e identificadores de correlação. Defina campos permitidos e filtre segredos, dados pessoais, payloads e cabeçalhos sensíveis antes da emissão. |
-| Traces | Propague contexto W3C entre chamadas HTTP e RPC e pelos metadados das mensagens conforme o protocolo. Instrumente publicação e consumo, registrando tentativas e usando vínculos entre spans quando houver lotes, reentregas ou múltiplas origens. |
-| Coleta | Monitore saúde do coletor, atraso de ingestão e descarte de dados. Limite cardinalidade com nomes de rota normalizados e rótulos de valores limitados. Mantenha identificadores de usuário e requisição fora dos rótulos de métricas. Configure amostragem, retenção, autenticação e acesso por ambiente. |
+| Metrics | Request rate, errors, latency histograms and saturation. For queues, depth, age of the oldest message, completion rate, retries and the failure queue when there is one. |
+| Logs | Structured events with service, environment, version, level and correlation identifiers. Define the allowed fields and filter secrets, personal data, payloads and sensitive headers before emission. |
+| Traces | Propagate W3C context across HTTP and RPC calls and through message metadata according to the protocol. Instrument publishing and consuming, recording attempts and using links between spans when there are batches, redeliveries or multiple origins. |
+| Collection | Monitor the collector's health, ingestion lag and data drops. Limit cardinality with normalized route names and labels of bounded values. Keep user and request identifiers out of metric labels. Configure sampling, retention, authentication and access per environment. |
 
-## 3. Criar painéis e alertas
+## 3. Create dashboards and alerts
 
-- Provisione painéis e regras no mecanismo versionável do projeto. Mostre primeiro os indicadores do fluxo e permita detalhar por serviço, versão e ambiente. Vincule métricas a logs e traces quando a stack oferecer suporte.
-- Defina janela, gravidade, destino autorizado, responsável e orientação de resposta por alerta. Quando houver SLO, avalie alertas por taxa de consumo do orçamento de erro. Trate falta de dados como um estado próprio e agrupe alertas relacionados para evitar duplicações.
-- Diferencie indisponibilidade da API, atraso de processamento e falha de coleta. Em um worker intermitente, avalie idade e taxa de processamento da fila mesmo quando a API estiver saudável.
+- Provision dashboards and rules in the project's versionable mechanism. Show the flow's indicators first and allow drilling down by service, version and environment. Link metrics to logs and traces when the stack supports it.
+- Define the window, severity, authorized destination, owner and response guidance per alert. When there is an SLO, evaluate alerts by error-budget burn rate. Treat missing data as a state of its own and group related alerts to avoid duplicates.
+- Distinguish API unavailability, processing lag and collection failure. For an intermittent worker, evaluate the queue's age and processing rate even when the API is healthy.
 
-## 4. Testar e entregar
+## 4. Test and deliver
 
-- Em um ambiente de teste, gere tráfego representativo com eventos de sucesso, falha e retry. Confirme ingestão, correlação de ponta a ponta, filtragem de campos sensíveis e funcionamento dos painéis.
-- Simule violação de uma regra e retorno à normalidade. Confirme disparo, entrega e resolução pelo canal de teste autorizado. Valide o comportamento quando o coletor fica indisponível.
-- Entregue instrumentação, configuração de coleta, painéis, regras e instruções de operação. Registre cobertura, limiares, verificações executadas e pendências de implantação por ambiente.
+- In a test environment, generate representative traffic with success, failure and retry events. Confirm ingestion, end-to-end correlation, filtering of sensitive fields and that the dashboards work.
+- Simulate a rule violation and the return to normal. Confirm triggering, delivery and resolution through the authorized test channel. Validate the behavior when the collector is unavailable.
+- Deliver the instrumentation, collection configuration, dashboards, rules and operating instructions. Record coverage, thresholds, the checks run and the deployment items pending per environment.
 
-### Exemplo
+### Example
 
-Uma API aceita pedidos, publica em uma fila e devolve sucesso, mas o worker está atrasado. Propague o contexto pela mensagem e relacione as tentativas de processamento ao evento original. Mostre no painel a idade da fila, a taxa de conclusão e os erros do worker. Dispare o alerta de atraso mesmo quando a API estiver disponível e valide o fluxo com dados sintéticos.
+An API accepts orders, publishes to a queue and returns success, but the worker is behind. Propagate the context through the message and link the processing attempts to the original event. Show the queue's age, the completion rate and the worker's errors on the dashboard. Fire the lag alert even when the API is available and validate the flow with synthetic data.

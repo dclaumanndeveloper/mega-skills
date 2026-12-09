@@ -3,50 +3,50 @@ name: incident-response
 description: "Use when triaging service alerts, investigating operational or security incidents, recommending or executing authorized mitigations, verifying recovery, or running the post-incident review and runbooks. Use também para triar alertas, investigar incidentes operacionais ou de segurança, mitigar, comunicar o andamento, validar recuperação, conduzir a revisão pós-incidente sem culpados e escrever runbooks de plantão."
 ---
 
-# Resposta a incidentes
+# Incident response
 
-Investigue o alerta, reduza o impacto dentro do escopo autorizado e confirme a recuperação com sinais observáveis. Mantenha uma linha do tempo com horário e fuso.
+Investigate the alert, reduce the impact within the authorized scope and confirm recovery with observable signals. Keep a timeline with time and timezone.
 
-**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
+**Execution mode:** for review or audit requests, stay in read-only mode (no file edits, CI changes, deployments or environment changes) and deliver only a diagnosis and a prioritized plan. Move to implementation mode only when the request explicitly authorizes changes.
 
-## 1. Triar e delimitar o impacto
+## 1. Triage and scope the impact
 
-- Registre origem, horário, ambiente, serviço, versão, dependências e sintomas. Confirme se a falha afeta usuários, processos internos ou a própria coleta. Estime abrangência, duração e gravidade pela política do projeto. Identifique o responsável e o canal de coordenação.
-- Consulte métricas, logs e traces conforme [microservices-observability](../microservices-observability/SKILL.md). Correlacione o primeiro sinal com releases, configurações, filas, bancos e dependências externas. Registre evidências e hipóteses com seu grau de confiança. Proteja dados sensíveis e preserve evidências, especialmente em incidentes de segurança.
+- Record the origin, time, environment, service, version, dependencies and symptoms. Confirm whether the failure affects users, internal processes or the collection itself. Estimate reach, duration and severity by the project's policy. Identify the owner and the coordination channel.
+- Consult metrics, logs and traces according to [microservices-observability](../microservices-observability/SKILL.md). Correlate the first signal with releases, configurations, queues, databases and external dependencies. Record evidence and hypotheses with their degree of confidence. Protect sensitive data and preserve evidence, especially in security incidents.
 
-## 2. Recomendar e executar mitigação
+## 2. Recommend and carry out mitigation
 
-- Escolha a menor ação reversível que reduza o impacto. Informe alvo, efeito esperado, riscos para dados, critérios de sucesso e condições de retorno. Verifique a autorização existente e registre quem autorizou ações que mudem produção. Quando faltar autorização, prossiga com a investigação e deixe a ação indicada como pendente.
-- Antes de reverter um deploy, confirme o artefato anterior e a compatibilidade com o banco e os eventos atuais. Use a skill de deploy da plataforma, [Hostinger](../hostinger-auto-deploy/SKILL.md) ou [Vercel](../vercel-auto-deploy/SKILL.md).
-- Se for necessário recuperar dados, use [backup-and-recovery](../backup-and-recovery/SKILL.md) para confirmar ambiente, ponto de recuperação, impacto em escritas e validações antes da troca. Se houver vulnerabilidade confirmada no código, use [cybersecurity-remediation](../cybersecurity-remediation/SKILL.md) para preparar e verificar a correção defensiva.
-- Mantenha a comunicação do incidente: um responsável pelas atualizações, cadência definida (por exemplo, a cada 30 minutos enquanto houver impacto), mensagem com o que se sabe, o impacto, o que está sendo feito e a próxima atualização, sem especular sobre a causa nem expor dados. Prepare o texto para a página de status e para clientes, e publique somente com autorização explícita, registrando horário e responsável. Encerre com uma mensagem de resolução.
-- Execute ações autorizadas em etapas. Registre horário, alvo, resultado e próxima verificação. Se uma operação retornar resultado indeterminado, consulte o estado antes de repetir. Envie comunicações externas somente com autorização explícita.
+- Choose the smallest reversible action that reduces the impact. State the target, the expected effect, the risks to data, the success criteria and the conditions for rolling back. Verify existing authorization and record who authorized actions that change production. When authorization is missing, continue the investigation and leave the indicated action as pending.
+- Before reverting a deploy, confirm the previous artifact and its compatibility with the current database and events. Use the platform's deploy skill, [Hostinger](../hostinger-auto-deploy/SKILL.md) or [Vercel](../vercel-auto-deploy/SKILL.md).
+- If you need to recover data, use [backup-and-recovery](../backup-and-recovery/SKILL.md) to confirm the environment, recovery point, impact on writes and validations before the switch. If there is a confirmed vulnerability in the code, use [cybersecurity-remediation](../cybersecurity-remediation/SKILL.md) to prepare and verify the defensive fix.
+- Maintain incident communication: one owner for the updates, a defined cadence (for example, every 30 minutes while there is impact), a message with what is known, the impact, what is being done and the next update, without speculating on the cause or exposing data. Prepare the text for the status page and for customers, and publish only with explicit authorization, recording the time and the owner. Close with a resolution message.
+- Carry out authorized actions in steps. Record the time, target, result and next check. If an operation returns an indeterminate result, check the state before repeating. Send external communications only with explicit authorization.
 
-## 3. Confirmar recuperação
+## 3. Confirm recovery
 
-Compare erros, latência e sucesso do fluxo principal com as condições anteriores ao incidente. Confira dependências, filas, integridade de dados e se o alerta resolveu. Observe uma janela compatível com o tráfego e a natureza da falha. Se a mitigação for parcial ou faltar evidência, registre o impacto residual e mantenha o estado em monitoramento.
+Compare errors, latency and success of the main flow with the conditions before the incident. Check dependencies, queues, data integrity and whether the alert resolved. Observe a window compatible with the traffic and the nature of the failure. If the mitigation is partial or evidence is missing, record the residual impact and keep the state under monitoring.
 
-## 4. Entregar relatório
+## 4. Deliver the report
 
-Inclua resumo, impacto, linha do tempo, hipóteses, ações recomendadas e executadas, verificação e estado final, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Registre a causa confirmada quando houver evidência, deixe perguntas em aberto explícitas e vincule ações aos responsáveis quando conhecidos. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
+Include a summary, impact, timeline, hypotheses, recommended and executed actions, verification and final state, reporting findings in the minimal schema `Severity | Origin | Evidence | Applicability/State | Recommended action`. Record the confirmed cause when there is evidence, leave open questions explicit and tie actions to owners when known. In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimal check and record what was left out of scope or pending instead of failing.
 
-## 5. Revisão pós-incidente e runbooks
+## 5. Post-incident review and runbooks
 
-Execute esta etapa depois da recuperação, com os envolvidos e o responsável do serviço. Em pedidos de revisão ou auditoria, entregue apenas o rascunho e o diagnóstico dos runbooks, em modo somente leitura.
+Run this step after recovery, with those involved and the service owner. For review or audit requests, deliver only the draft and the diagnosis of the runbooks, in read-only mode.
 
-- Reconstrua a linha do tempo com os fatos verificados, as hipóteses e as lacunas, e meça o tempo até detectar, responder e recuperar. Analise os fatores contribuintes (detecção, alertas, runbooks, mudanças, dependências, comunicação e decisões tomadas com a informação da hora) em linguagem sobre sistemas e processos, sem atribuir culpa a pessoas. Marque como causa confirmada somente o que tiver evidência e registre o que funcionou e o que foi sorte. Use [slo-and-error-budget](../slo-and-error-budget/SKILL.md) para o impacto no orçamento de erros e [incident-evidence-preservation](../incident-evidence-preservation/SKILL.md) em incidentes de segurança.
-- Registre o relatório em um modelo fixo: resumo e impacto (usuários, duração, dados), severidade, linha do tempo, detecção, causa e fatores contribuintes, o que funcionou, ações com dono e prazo, e uma revisão de acompanhamento em 30 dias para confirmar que as ações surtiram efeito. Compartilhe o relatório com quem foi afetado e com a organização, e use a recorrência das causas para priorizar. Transforme as conclusões em ações verificáveis, cada uma com responsável, prazo, critério de conclusão e o risco que reduz. Prefira ações que removam a classe de falha, como automação, limites e testes. Registre-as no rastreador do projeto, acompanhe até a conclusão e confirme o efeito com evidência, como um teste que reproduz a falha ou um alerta que dispara no cenário.
-- Escreva ou corrija runbooks para os cenários expostos: sintomas e alertas associados, verificações iniciais, ações seguras e reversíveis em ordem, critérios de escalonamento e como confirmar a recuperação, com identificação das etapas que exigem autorização. Peça a alguém que não os escreveu para executá-los em ambiente isolado, corrija o que confundiu ou falhou e vincule cada alerta acionável ao seu runbook ([incident-monitoring-setup](../incident-monitoring-setup/SKILL.md)).
+- Rebuild the timeline from the verified facts, the hypotheses and the gaps, and measure the time to detect, respond and recover. Analyze the contributing factors (detection, alerts, runbooks, changes, dependencies, communication and decisions made with the information available at the time) in language about systems and processes, without assigning blame to people. Mark as a confirmed cause only what has evidence and record what worked and what was luck. Use [slo-and-error-budget](../slo-and-error-budget/SKILL.md) for the impact on the error budget and [incident-evidence-preservation](../incident-evidence-preservation/SKILL.md) in security incidents.
+- Record the report in a fixed template: summary and impact (users, duration, data), severity, timeline, detection, cause and contributing factors, what worked, actions with an owner and deadline, and a follow-up review at 30 days to confirm the actions had an effect. Share the report with those affected and with the organization, and use the recurrence of causes to prioritize. Turn the conclusions into verifiable actions, each with an owner, deadline, completion criterion and the risk it reduces. Prefer actions that remove the class of failure, such as automation, limits and tests. Record them in the project's tracker, follow them to completion and confirm the effect with evidence, such as a test that reproduces the failure or an alert that fires in the scenario.
+- Write or fix runbooks for the scenarios exposed: symptoms and associated alerts, initial checks, safe and reversible actions in order, escalation criteria and how to confirm recovery, identifying the steps that require authorization. Ask someone who did not write them to run them in an isolated environment, fix whatever confused or failed and link each actionable alert to its runbook ([incident-monitoring-setup](../incident-monitoring-setup/SKILL.md)).
 
-### Exemplo
+### Example
 
-Se erros aumentarem após um deploy, compare as versões e valide se uma migration tornou a anterior incompatível. Se a reversão for compatível e autorizada, execute-a e confirme o fluxo principal, a taxa de erros e o processamento da fila. Se a causa ainda estiver em investigação, registre a recuperação do serviço e a hipótese separadamente. Depois da recuperação, registre por que o alerta disparou tarde, crie a ação de ajustar o limite e um teste de carga e escreva um runbook para esvaziar a fila com segurança.
+If errors rise after a deploy, compare the versions and validate whether a migration made the previous one incompatible. If rollback is compatible and authorized, perform it and confirm the main flow, the error rate and the queue processing. If the cause is still under investigation, record the service's recovery and the hypothesis separately. After recovery, record why the alert fired late, create the action to adjust the threshold and a load test, and write a runbook to drain the queue safely.
 
-## Skills relacionadas
+## Related skills
 
-- [data-incident-response](../data-incident-response/SKILL.md) para tratar incidentes com dados publicados.
-- [stakeholder-communication-and-status-reporting](../stakeholder-communication-and-status-reporting/SKILL.md) para a comunicação com partes interessadas fora de incidentes.
-- [on-call-and-operational-readiness](../on-call-and-operational-readiness/SKILL.md) para plantão, escalonamento e prontidão operacional.
-- [ransomware-readiness-and-response](../ransomware-readiness-and-response/SKILL.md) para incidentes de ransomware.
+- [data-incident-response](../data-incident-response/SKILL.md) to handle incidents involving published data.
+- [stakeholder-communication-and-status-reporting](../stakeholder-communication-and-status-reporting/SKILL.md) for communication with stakeholders outside incidents.
+- [on-call-and-operational-readiness](../on-call-and-operational-readiness/SKILL.md) for on-call, escalation and operational readiness.
+- [ransomware-readiness-and-response](../ransomware-readiness-and-response/SKILL.md) for ransomware incidents.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

@@ -3,32 +3,32 @@ name: application-profiling
 description: "Use when diagnosing server-side application CPU, memory, allocation, lock, or I/O bottlenecks with profilers, flame graphs, and continuous profiling. Use para diagnosticar gargalos de CPU, memória, alocação, bloqueios e I/O de aplicações no servidor com profilers, flame graphs e profiling contínuo."
 ---
 
-# Profiling de aplicações
+# Application profiling
 
-Esta skill trata do **código em execução no servidor**. Gargalos de banco ficam em `../database-performance-optimization/SKILL.md`, do navegador em `../frontend-performance-optimization/SKILL.md`, da máquina em `../cross-platform-performance/SKILL.md` e a carga em `../load-and-capacity-testing/SKILL.md`.
+This skill covers **code running on the server**. Database bottlenecks are in `../database-performance-optimization/SKILL.md`, browser ones in `../frontend-performance-optimization/SKILL.md`, the machine's in `../cross-platform-performance/SKILL.md` and load in `../load-and-capacity-testing/SKILL.md`.
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Defina o sintoma e o objetivo mensurável: latência de uma rota, uso de CPU, crescimento de memória, pausas de coleta de lixo ou throughput. Reúna a versão, o runtime, o ambiente, a carga e a janela em que ocorre, e se o problema é reproduzível fora de produção.
-2. Estabeleça a linha de base com métricas e traces existentes, conforme `../microservices-observability/SKILL.md`, para localizar o serviço e o tipo de recurso limitado: CPU, memória, bloqueio, espera de I/O ou dependência externa. Só faça profiling depois de saber qual recurso investigar.
-3. Escolha a ferramenta do runtime (por exemplo, amostradores de CPU, perfis de alocação e de heap, perfis de bloqueio ou eBPF) e avalie o custo de sobrecarga. Em produção, prefira amostragem de baixo custo e janelas curtas, com autorização, e proteja os dados que perfis e dumps de memória podem conter.
+1. Define the symptom and the measurable goal: a route's latency, CPU usage, memory growth, garbage-collection pauses or throughput. Gather the version, runtime, environment, load and the window in which it occurs, and whether the problem can be reproduced outside production.
+2. Establish the baseline with existing metrics and traces, according to `../microservices-observability/SKILL.md`, to locate the service and the type of resource that is limited: CPU, memory, locking, I/O wait or an external dependency. Profile only after knowing which resource to investigate.
+3. Choose the runtime's tool (for example, CPU samplers, allocation and heap profiles, lock profiles or eBPF) and assess the overhead cost. In production, prefer low-cost sampling and short windows, with authorization, and protect the data that profiles and memory dumps may contain.
 
-Em **modo somente leitura**, entregue o plano de coleta e os achados com evidências, no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem alterar o ambiente.
+In **read-only mode**, deliver the collection plan and the findings with evidence, in the format `Severity | Origin | Evidence | Applicability/State | Recommended action`, without changing the environment.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Colete perfis sob carga representativa, com o mesmo cenário repetível, e capture vários perfis para separar ruído de padrão. Para memória, compare heaps em instantes distintos para distinguir crescimento retido de pico transitório.
-2. Leia os resultados por custo acumulado, como flame graphs e árvores de chamadas, e identifique funções quentes, alocações excessivas, serialização, expressões regulares caras, contenção de locks, pools esgotados e chamadas bloqueantes em laços. Confirme a hipótese com uma medição direcionada antes de alterar o código.
-3. Altere uma coisa por vez, a menor mudança que ataca a causa medida, e repita a coleta nas mesmas condições. Compare latência por percentil, CPU, memória e coleta de lixo antes e depois, com a variação entre execuções, e descarte melhorias que estejam dentro do ruído.
-4. Proteja o ganho com testes de regressão de desempenho ou orçamentos no CI e, quando fizer sentido, profiling contínuo com baixo custo e alertas, com acesso restrito aos perfis. Confirme que a correção não alterou a correção funcional com os testes existentes.
-5. Registre o diagnóstico: sintoma, evidência, causa, mudança, resultado medido e riscos residuais. Não deixe profilers ou dumps ativos além da janela autorizada e apague os artefatos que contenham dados sensíveis.
+1. Collect profiles under representative load, with the same repeatable scenario, and capture several profiles to separate noise from pattern. For memory, compare heaps at different moments to distinguish retained growth from a transient peak.
+2. Read the results by cumulative cost, such as flame graphs and call trees, and identify hot functions, excessive allocations, serialization, expensive regular expressions, lock contention, exhausted pools and blocking calls in loops. Confirm the hypothesis with a targeted measurement before changing the code.
+3. Change one thing at a time, the smallest change that addresses the measured cause, and repeat the collection under the same conditions. Compare latency by percentile, CPU, memory and garbage collection before and after, with the variation between runs, and discard improvements that are within the noise.
+4. Protect the gain with performance regression tests or budgets in CI and, when it makes sense, low-cost continuous profiling and alerts, with restricted access to the profiles. Confirm with the existing tests that the fix did not change functional correctness.
+5. Record the diagnosis: symptom, evidence, cause, change, measured result and residual risks. Do not leave profilers or dumps active beyond the authorized window and delete artifacts that contain sensitive data.
 
-## Entrega
+## Delivery
 
-Entregue a linha de base, os perfis relevantes (sem dados sensíveis), a causa confirmada, as mudanças, as medições antes e depois e o controle de regressão. Registre cenários e ambientes ainda não medidos.
+Deliver the baseline, the relevant profiles (without sensitive data), the confirmed cause, the changes, the before and after measurements and the regression control. Record the scenarios and environments not yet measured.
 
-### Exemplo
+### Example
 
-Para uma rota com latência alta sob carga, colete um perfil de CPU em homologação, identifique que a serialização domina o tempo, troque a estratégia de serialização e confirme a queda do p95 em uma nova rodada com a mesma carga.
+For a route with high latency under load, collect a CPU profile in staging, identify that serialization dominates the time, change the serialization strategy and confirm the drop in p95 in a new round with the same load.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.
