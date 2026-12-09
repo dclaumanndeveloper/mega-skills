@@ -31,5 +31,6 @@ Para notificações em tempo real, escolha SSE quando só o servidor envia, trat
 - [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md) para reenvios e recuperação de estado.
 - [game-development](../game-development/SKILL.md) para jogos com multiplayer e tempo real.
 - [real-time-collaborative-editing](../real-time-collaborative-editing/SKILL.md) para a semântica de edição simultânea sobre este transporte.
+- [webrtc-and-video-calls](../webrtc-and-video-calls/SKILL.md) para chamadas de áudio e vídeo entre participantes.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

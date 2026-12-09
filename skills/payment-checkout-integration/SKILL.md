@@ -29,5 +29,6 @@ Para um checkout com provedor de pagamento, crie a sessão no servidor, confirme
 
 - [subscription-billing](../subscription-billing/SKILL.md) para renovação, cobrança por consumo e inadimplência.
 - [financial-ledger-and-audit-trail](../financial-ledger-and-audit-trail/SKILL.md) para registros contábeis e trilha de auditoria.
+- [electronic-invoicing-and-tax-compliance](../electronic-invoicing-and-tax-compliance/SKILL.md) para a emissão fiscal após a confirmação do pagamento.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

@@ -31,4 +31,8 @@ Entregue o plano de produção, a configuração técnica, o plano de contingên
 
 Para um webinar de uma hora, meça a banda de envio, configure o codificador com margem, ensaie em modo privado, mantenha uma segunda conexão para contingência, defina quem modera o bate-papo e gere as legendas da gravação depois do evento.
 
+## Skills relacionadas
+
+- [webrtc-and-video-calls](../webrtc-and-video-calls/SKILL.md) para interação bidirecional em tempo real com poucos participantes.
+
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
