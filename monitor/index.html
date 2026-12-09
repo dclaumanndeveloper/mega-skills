@@ -5,42 +5,109 @@
 <title>mega-skills · Uso</title>
 <style>
 :root{color-scheme:dark;background:#101714;color:#edf4ef;font:16px system-ui,sans-serif}
-body{margin:auto;padding:clamp(20px,5vw,72px);max-width:1120px}
-header{border-bottom:1px solid #38473f;padding-bottom:20px}
-header p{color:#a8bcb0}h1{font-size:clamp(32px,6vw,56px);margin:.15em 0;letter-spacing:-.05em}
+body{margin:auto;padding:clamp(20px,5vw,72px);max-width:1180px}
+header{border-bottom:1px solid #38473f;padding-bottom:20px;display:flex;flex-wrap:wrap;gap:16px;align-items:end;justify-content:space-between}
+header p{color:#a8bcb0;margin:0}h1{font-size:clamp(32px,6vw,56px);margin:.15em 0;letter-spacing:-.05em}
 h2{font-size:1.3rem;margin:32px 0 14px}h3{margin:0;overflow-wrap:anywhere}
 #connection{color:#b7d980}#connection.error{color:#ffb39d}
 .metrics,.active{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr))}
-article,.metric,.table-wrap{background:#18231d;border:1px solid #38473f;border-radius:14px;padding:16px}
+article,.metric,.table-wrap,.panel{background:#18231d;border:1px solid #38473f;border-radius:14px;padding:16px}
 .metric strong{display:block;font-size:2rem;color:#b7e798;font-variant-numeric:tabular-nums}
-p,small{color:#c0d0c5}progress{width:100%;accent-color:#b7e798}button{cursor:pointer;border:1px solid #6d8976;background:#23362a;color:#edf4ef;border-radius:8px;padding:7px 12px;font:inherit}
+.metric small{display:block;margin-top:4px}
+p,small{color:#c0d0c5}progress{width:100%;accent-color:#b7e798}
+button,select,input{font:inherit;color:#edf4ef;background:#23362a;border:1px solid #6d8976;border-radius:8px;padding:7px 12px}
+button{cursor:pointer}input{min-width:min(100%,260px)}
+:focus-visible{outline:2px solid #b7e798;outline-offset:2px}
+.toolbar{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:12px}
+.toolbar label{color:#a8bcb0;display:flex;gap:8px;align-items:center}
 .table-wrap{overflow:auto;padding:0}table{width:100%;border-collapse:collapse;white-space:nowrap}
 th,td{text-align:left;padding:12px 14px;border-bottom:1px solid #38473f}
-th{color:#b7e798}tbody tr:last-child td{border:0}li{padding:.25em 0}dialog{max-width:min(540px,85vw);border:1px solid #6d8976;background:#18231d;color:#edf4ef;border-radius:14px}
+th{color:#b7e798}th button{all:unset;cursor:pointer;color:inherit;font-weight:bold}th button:focus-visible{outline:2px solid #b7e798}
+tbody tr:last-child td{border:0}li{padding:.25em 0}
+td.num{font-variant-numeric:tabular-nums}
+.badge{display:inline-block;border-radius:999px;padding:2px 10px;font-size:.8rem;border:1px solid #6d8976}
+.badge.ok{color:#b7e798;border-color:#5c8a55}.badge.bad{color:#ffb39d;border-color:#a55a4a}.badge.warn{color:#ffd98a;border-color:#a58a3a}
+.chart{width:100%;height:auto;display:block}
+.legend{display:flex;gap:16px;flex-wrap:wrap;color:#a8bcb0;font-size:.9rem;margin-top:8px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+details{margin-top:12px}summary{cursor:pointer;color:#b7e798}
+.cols{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr))}
+.chips{display:flex;flex-wrap:wrap;gap:6px;padding:0;list-style:none;margin:10px 0 0}.chips li{padding:2px 10px;background:#23362a;border-radius:999px;font-size:.85rem}
+dialog{max-width:min(540px,85vw);border:1px solid #6d8976;background:#18231d;color:#edf4ef;border-radius:14px}
 </style>
-<header><h1>Uso das skills</h1><p>mega-skills <span aria-hidden="true">·</span> <span id="connection" role="status">Conectando</span></p></header>
+<header>
+  <div><h1>Uso das skills</h1><p>mega-skills <span aria-hidden="true">·</span> <span id="connection" role="status">Conectando</span></p></div>
+  <div class="toolbar"><label>Período
+    <select id="period"><option value="7">Últimos 7 dias</option><option value="30" selected>Últimos 30 dias</option><option value="90">Últimos 90 dias</option><option value="all">Todo o histórico</option></select></label></div>
+</header>
 <main>
 <section aria-labelledby="summary-title"><h2 id="summary-title">Visão geral</h2><div id="metrics" class="metrics"></div></section>
+<section aria-labelledby="chart-title"><h2 id="chart-title">Execuções por dia (30 dias)</h2><div class="panel"><div id="chart"></div>
+  <div class="legend"><span><i style="background:#b7e798"></i>Concluídas</span><span><i style="background:#ff9f86"></i>Falhas</span><span><i style="background:#8fa89a"></i>Outras</span></div>
+  <details><summary>Ver como tabela</summary><div class="table-wrap"><table><thead><tr><th scope="col">Dia</th><th scope="col">Total</th><th scope="col">Concluídas</th><th scope="col">Falhas</th></tr></thead><tbody id="daily"></tbody></table></div></details></div></section>
 <section aria-labelledby="active-title"><h2 id="active-title">Em execução</h2><div id="active" class="active"></div></section>
-<section aria-labelledby="usage-title"><h2 id="usage-title">Uso por skill</h2><div class="table-wrap"><table><thead><tr><th scope="col">Skill</th><th scope="col">Total</th><th scope="col">Ativas</th><th scope="col">Concluídas</th><th scope="col">Falhas</th><th scope="col">Canceladas</th><th scope="col">Duração média</th></tr></thead><tbody id="usage"></tbody></table></div></section>
-<section aria-labelledby="recent-title"><h2 id="recent-title">Histórico recente</h2><div class="table-wrap"><table><thead><tr><th scope="col">Skill</th><th scope="col">Agente</th><th scope="col">Status</th><th scope="col">Duração</th><th scope="col">Progresso</th></tr></thead><tbody id="recent"></tbody></table></div></section>
+<section aria-labelledby="usage-title"><h2 id="usage-title">Uso por skill</h2>
+  <div class="toolbar"><label>Buscar <input id="search" type="search" placeholder="nome da skill" autocomplete="off"></label><span id="usage-count" role="status"></span></div>
+  <div class="table-wrap"><table><thead><tr id="usage-head"></tr></thead><tbody id="usage"></tbody></table></div></section>
+<div class="cols">
+<section aria-labelledby="agents-title"><h2 id="agents-title">Por agente</h2><div class="table-wrap"><table><thead><tr><th scope="col">Agente</th><th scope="col">Total</th><th scope="col">Concluídas</th><th scope="col">Falhas</th></tr></thead><tbody id="agents"></tbody></table></div></section>
+<section aria-labelledby="coverage-title"><h2 id="coverage-title">Cobertura do catálogo</h2><div class="panel" id="coverage"></div></section>
+</div>
+<section aria-labelledby="recent-title"><h2 id="recent-title">Histórico recente</h2>
+  <div class="toolbar"><label>Status <select id="status-filter"><option value="">Todos</option><option value="completed">Concluídas</option><option value="failed">Falhas</option><option value="cancelled">Canceladas</option></select></label></div>
+  <div class="table-wrap"><table><thead><tr><th scope="col">Skill</th><th scope="col">Agente</th><th scope="col">Status</th><th scope="col">Início</th><th scope="col">Duração</th><th scope="col">Progresso</th></tr></thead><tbody id="recent"></tbody></table></div></section>
 </main>
 <dialog id="details"><form method="dialog"><button>Fechar</button></form><h2 id="details-title"></h2><div id="timeline"></div></dialog>
 <script>
 const byId = id => document.getElementById(id)
 const statuses = { completed:'Concluída', failed:'Falhou', cancelled:'Cancelada' }
+const badgeClass = { completed:'ok', failed:'bad', cancelled:'warn' }
 const dateFormat = new Intl.DateTimeFormat('pt-BR', { dateStyle:'short', timeStyle:'medium' })
+const shortDate = new Intl.DateTimeFormat('pt-BR', { dateStyle:'short', timeStyle:'short' })
+const dayFormat = new Intl.DateTimeFormat('pt-BR', { day:'2-digit', month:'2-digit' })
+const columns = [
+  ['skill','Skill','text'],['total','Total','num'],['running','Ativas','num'],['completed','Concluídas','num'],
+  ['failed','Falhas','num'],['cancelled','Canceladas','num'],['rate','Sucesso','num'],['avg_seconds','Duração média','num'],['last_used','Última execução','text']
+]
+const storage = {
+  get(key, fallback) { try { return localStorage.getItem(key) ?? fallback } catch { return fallback } },
+  set(key, value) { try { localStorage.setItem(key, value) } catch {} }
+}
+const state = { period: storage.get('period','30'), sort: storage.get('sort','total'), direction: storage.get('direction','desc'), search:'', status:'', snapshot:null }
+if (!['7','30','90','all'].includes(state.period)) state.period = '30'
+if (!columns.some(column => column[0] === state.sort)) state.sort = 'total'
+if (!['asc','desc'].includes(state.direction)) state.direction = 'desc'
+byId('period').value = state.period
 let previous = ''
+let timer
+
 function element(tag, text) {
   const node = document.createElement(tag)
   if (text !== undefined) node.textContent = text
   return node
 }
+function svg(tag, attrs = {}) {
+  const node = document.createElementNS('http://www.w3.org/2000/svg', tag)
+  for (const [key, value] of Object.entries(attrs)) node.setAttribute(key, value)
+  return node
+}
 function duration(seconds) {
-  if (seconds === null) return '—'
+  if (seconds === null || seconds === undefined) return '—'
   const rounded = Math.max(0, Math.round(seconds))
   if (rounded < 60) return rounded + ' s'
-  return Math.floor(rounded / 60) + ' min ' + rounded % 60 + ' s'
+  if (rounded < 3600) return Math.floor(rounded / 60) + ' min ' + rounded % 60 + ' s'
+  return Math.floor(rounded / 3600) + ' h ' + Math.floor(rounded % 3600 / 60) + ' min'
+}
+function percent(part, whole) { return whole ? Math.round(part / whole * 100) + '%' : '—' }
+function rate(row) {
+  const finished = row.completed + row.failed + row.cancelled
+  return finished ? row.completed / finished : null
+}
+function when(value) { return value ? shortDate.format(new Date(value)) : '—' }
+function badge(status) {
+  const node = element('span', statuses[status] ?? status)
+  node.className = 'badge ' + (badgeClass[status] ?? '')
+  return node
 }
 function detailButton(run) {
   const button = element('button','Ver etapas')
@@ -58,27 +125,87 @@ async function showDetails(run) {
     if (!res.ok) throw Error()
     const steps = await res.json()
     const list = element('ol')
+    let before = Date.parse(run.started_at)
     for (const step of steps) {
+      const at = Date.parse(step.recorded_at)
       const count = step.done === null ? '' : ' (' + step.done + '/' + step.total + ')'
-      list.append(element('li', dateFormat.format(new Date(step.recorded_at)) + ' · ' + step.label + count))
+      const lapse = Number.isFinite(before) ? ' · +' + duration((at - before) / 1000) : ''
+      list.append(element('li', dateFormat.format(new Date(at)) + ' · ' + step.label + count + lapse))
+      before = at
     }
     timeline.replaceChildren(steps.length ? list : element('p','Nenhuma etapa registrada.'))
   } catch {
     timeline.replaceChildren(element('p','Não foi possível carregar as etapas.'))
   }
 }
-function render(snapshot) {
-  const metrics = [['Execuções','total'],['Em andamento','running'],['Concluídas','completed'],['Falhas','failed']]
-  byId('metrics').replaceChildren(...metrics.map(([label,key]) => {
-    const card = element('div')
-    card.className = 'metric'
-    card.append(element('strong',snapshot.usage.reduce((sum,row) => sum + row[key],0)),element('span',label))
-    return card
-  }))
+function metric(value, label, note) {
+  const card = element('div')
+  card.className = 'metric'
+  card.append(element('strong', value), element('span', label))
+  if (note) card.append(element('small', note))
+  return card
+}
+function renderMetrics(snapshot) {
+  const sum = key => snapshot.usage.reduce((total, row) => total + row[key], 0)
+  const total = sum('total'), completed = sum('completed'), failed = sum('failed'), cancelled = sum('cancelled')
+  const finished = completed + failed + cancelled
+  const weighted = snapshot.usage.filter(row => row.avg_seconds !== null)
+  const finishedRuns = weighted.reduce((count, row) => count + row.completed + row.failed + row.cancelled, 0)
+  const average = finishedRuns ? weighted.reduce((acc, row) => acc + row.avg_seconds * (row.completed + row.failed + row.cancelled), 0) / finishedRuns : null
+  const cards = [
+    metric(total, 'Execuções'), metric(snapshot.active.length, 'Em andamento', snapshot.active.some(run => run.stale) ? 'Há execuções sem atualização' : ''),
+    metric(completed, 'Concluídas'), metric(failed, 'Falhas'),
+    metric(percent(completed, finished), 'Taxa de sucesso', finished ? 'de ' + finished + ' encerradas' : ''),
+    metric(duration(average), 'Duração média')
+  ]
+  if (snapshot.catalog) cards.push(metric(snapshot.catalog.used + ' / ' + snapshot.catalog.total, 'Skills já usadas', percent(snapshot.catalog.used, snapshot.catalog.total) + ' do catálogo'))
+  byId('metrics').replaceChildren(...cards)
+}
+function renderChart(snapshot) {
+  const days = []
+  const byDay = new Map(snapshot.daily.map(row => [row.day, row]))
+  for (let offset = 29; offset >= 0; offset--) {
+    const date = new Date(Date.now() - offset * 86400000)
+    const key = date.getFullYear() + '-' + String(date.getMonth() + 1).padStart(2,'0') + '-' + String(date.getDate()).padStart(2,'0')
+    const row = byDay.get(key) ?? { day:key, total:0, completed:0, failed:0 }
+    days.push({ ...row, date })
+  }
+  const max = Math.max(1, ...days.map(day => day.total))
+  const width = 720, height = 180, left = 28, bottom = 22, step = (width - left) / days.length, plot = height - bottom - 8
+  const chart = svg('svg', { viewBox:'0 0 ' + width + ' ' + height, class:'chart', role:'img',
+    'aria-label':'Execuções por dia nos últimos 30 dias: ' + days.reduce((sum, day) => sum + day.total, 0) + ' no total' })
+  chart.append(svg('line', { x1:left, x2:width, y1:height - bottom, y2:height - bottom, stroke:'#38473f' }))
+  const top = svg('text', { x:0, y:12, fill:'#a8bcb0', 'font-size':11 }); top.textContent = String(max); chart.append(top)
+  days.forEach((day, index) => {
+    const x = left + index * step + 2, w = Math.max(2, step - 4)
+    const other = day.total - day.completed - day.failed
+    let y = height - bottom
+    for (const [count, color] of [[day.completed,'#b7e798'],[day.failed,'#ff9f86'],[other,'#8fa89a']]) {
+      if (!count) continue
+      const h = count / max * plot
+      y -= h
+      const bar = svg('rect', { x, y, width:w, height:h, fill:color, rx:2 })
+      const tip = svg('title'); tip.textContent = dayFormat.format(day.date) + ': ' + day.total + ' execuções'
+      bar.append(tip); chart.append(bar)
+    }
+    if (index % 5 === 0 || index === days.length - 1) {
+      const label = svg('text', { x:x + w / 2, y:height - 6, fill:'#a8bcb0', 'font-size':10, 'text-anchor':'middle' })
+      label.textContent = dayFormat.format(day.date); chart.append(label)
+    }
+  })
+  byId('chart').replaceChildren(chart)
+  table('daily', days.filter(day => day.total).reverse().map(day => [dayFormat.format(day.date), day.total, day.completed, day.failed]), 4, 'Nenhuma execução nos últimos 30 dias.')
+}
+function renderActive(snapshot) {
   byId('active').replaceChildren(...(snapshot.active.length ? snapshot.active.map(run => {
     const card = element('article')
-    card.append(element('h3',run.skill),element('small',run.agent + ' · ' + dateFormat.format(new Date(run.started_at))))
+    card.append(element('h3',run.skill),element('small',run.agent + ' · iniciada ' + when(run.started_at) + ' · há ' + duration((Date.now() - Date.parse(run.started_at)) / 1000)))
     card.append(element('p',run.step || 'Aguardando a primeira etapa'))
+    if (run.stale) {
+      const warning = element('span','Sem atualização há mais de ' + snapshot.staleMinutes + ' min')
+      warning.className = 'badge warn'
+      card.append(warning)
+    }
     if (run.done !== null && run.total !== null) {
       const progress = element('progress')
       progress.max = run.total
@@ -89,41 +216,123 @@ function render(snapshot) {
     card.append(detailButton(run))
     return card
   }) : [element('p','Nenhuma skill em execução.')]))
-  table('usage', snapshot.usage.map(row => [row.skill,row.total,row.running,row.completed,row.failed,row.cancelled,duration(row.avg_seconds)]), 7)
-  table('recent', snapshot.recent.map(run => [run.skill,run.agent,statuses[run.status],duration((Date.parse(run.finished_at)-Date.parse(run.started_at))/1000),detailButton(run)]), 5)
 }
-function table(id, rows, columns) {
+function renderUsageHead() {
+  const row = byId('usage-head')
+  row.replaceChildren(...columns.map(([key,label]) => {
+    const cell = element('th')
+    cell.scope = 'col'
+    cell.setAttribute('aria-sort', state.sort === key ? (state.direction === 'asc' ? 'ascending' : 'descending') : 'none')
+    const button = element('button', label + (state.sort === key ? (state.direction === 'asc' ? ' ↑' : ' ↓') : ''))
+    button.onclick = () => {
+      state.direction = state.sort === key && state.direction === 'desc' ? 'asc' : 'desc'
+      state.sort = key
+      storage.set('sort', state.sort); storage.set('direction', state.direction)
+      renderUsage()
+    }
+    cell.append(button)
+    return cell
+  }))
+}
+function renderUsage() {
+  if (!state.snapshot) return
+  renderUsageHead()
+  const term = state.search.trim().toLowerCase()
+  const rows = state.snapshot.usage.map(row => ({ ...row, rate: rate(row) }))
+    .filter(row => !term || row.skill.includes(term))
+  const sign = state.direction === 'asc' ? 1 : -1
+  rows.sort((a, b) => {
+    const x = a[state.sort], y = b[state.sort]
+    if (x === y) return a.skill.localeCompare(b.skill)
+    if (x === null || x === undefined) return 1
+    if (y === null || y === undefined) return -1
+    return (typeof x === 'string' ? x.localeCompare(y) : x - y) * sign
+  })
+  byId('usage-count').textContent = rows.length + ' de ' + state.snapshot.usage.length + ' skills'
+  table('usage', rows.map(row => [row.skill,row.total,row.running,row.completed,row.failed,row.cancelled,
+    row.rate === null ? '—' : Math.round(row.rate * 100) + '%', duration(row.avg_seconds), when(row.last_used)]), 9,
+    term ? 'Nenhuma skill corresponde à busca.' : 'Nenhuma execução registrada.', [1,2,3,4,5,6,7])
+}
+function renderAgents(snapshot) {
+  table('agents', snapshot.agents.map(row => [row.agent,row.total,row.completed,row.failed]), 4, 'Nenhuma execução registrada.', [1,2,3])
+}
+function renderCoverage(snapshot) {
+  const box = byId('coverage')
+  const catalog = snapshot.catalog
+  if (!catalog) {
+    box.replaceChildren(element('p','Catálogo não encontrado: execute o painel a partir de uma cópia completa do repositório.'))
+    return
+  }
+  const progress = element('progress')
+  progress.max = catalog.total
+  progress.value = catalog.used
+  progress.setAttribute('aria-label', catalog.used + ' de ' + catalog.total + ' skills já usadas')
+  box.replaceChildren(element('p', catalog.used + ' de ' + catalog.total + ' skills já tiveram ao menos uma execução (todo o histórico).'), progress)
+  if (catalog.unused.length) {
+    const details = element('details')
+    const list = element('ul')
+    list.className = 'chips'
+    for (const name of catalog.unused) list.append(element('li', name))
+    details.append(element('summary', 'Nunca usadas (' + catalog.unused.length + ')'), list)
+    box.append(details)
+  }
+}
+function renderRecent() {
+  if (!state.snapshot) return
+  const runs = state.snapshot.recent.filter(run => !state.status || run.status === state.status)
+  table('recent', runs.map(run => [run.skill,run.agent,badge(run.status),when(run.started_at),
+    duration((Date.parse(run.finished_at)-Date.parse(run.started_at))/1000),detailButton(run)]), 6, 'Nenhuma execução registrada.')
+}
+function render(snapshot) {
+  state.snapshot = snapshot
+  renderMetrics(snapshot); renderChart(snapshot); renderActive(snapshot)
+  renderUsage(); renderAgents(snapshot); renderCoverage(snapshot); renderRecent()
+}
+function table(id, rows, columnCount, empty, numeric = []) {
   const body = byId(id)
   body.replaceChildren()
   if (!rows.length) {
-    const cell = element('td','Nenhuma execução registrada.')
-    cell.colSpan = columns
+    const cell = element('td', empty ?? 'Nenhuma execução registrada.')
+    cell.colSpan = columnCount
     body.insertRow().append(cell)
   }
   for (const values of rows) {
     const row = body.insertRow()
-    for (const value of values) row.insertCell().append(value instanceof Node ? value : String(value))
+    values.forEach((value, index) => {
+      const cell = row.insertCell()
+      if (numeric.includes(index)) cell.className = 'num'
+      cell.append(value instanceof Node ? value : String(value))
+    })
   }
 }
 async function refresh() {
+  clearTimeout(timer)
   const connection = byId('connection')
   try {
-    const response = await fetch('/api/usage', { signal: AbortSignal.timeout(5000) })
+    const response = await fetch('/api/usage?days=' + encodeURIComponent(state.period), { signal: AbortSignal.timeout(5000) })
     if (!response.ok) throw Error()
     const snapshot = await response.json()
-    const encoded = JSON.stringify(snapshot)
+    const encoded = state.period + JSON.stringify(snapshot)
     if (encoded !== previous) {
       render(snapshot)
       previous = encoded
     }
-    connection.textContent = 'Atualização a cada 2 s'
+    connection.textContent = 'Atualização a cada 2 s · última às ' + new Date().toLocaleTimeString('pt-BR')
     connection.className = ''
   } catch {
     connection.textContent = 'Painel desconectado'
     connection.className = 'error'
   }
-  setTimeout(refresh, 2000)
+  timer = setTimeout(refresh, 2000)
 }
+byId('period').onchange = event => {
+  state.period = event.target.value
+  storage.set('period', state.period)
+  previous = ''
+  refresh()
+}
+byId('search').oninput = event => { state.search = event.target.value; renderUsage() }
+byId('status-filter').onchange = event => { state.status = event.target.value; renderRecent() }
 refresh()
 </script>
 </html>
