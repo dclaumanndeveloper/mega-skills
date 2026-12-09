@@ -43,5 +43,6 @@ Se um produtor passar a exigir um campo novo no schema de um evento, teste o con
 ## Skills relacionadas
 
 - [rest-api-design](../rest-api-design/SKILL.md) para o desenho das rotas, erros e paginação antes de versionar.
+- [integration-test-dependencies](../integration-test-dependencies/SKILL.md) para testes de contrato do consumidor e dublês de teste.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

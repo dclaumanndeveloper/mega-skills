@@ -38,5 +38,6 @@ Se 70% dos visitantes de uma página de inscrição desistem no formulário de o
 - [ab-testing-experimentation](../ab-testing-experimentation/SKILL.md) para testar as mudanças com rigor.
 - [product-analytics-instrumentation](../product-analytics-instrumentation/SKILL.md) para medir o funil.
 - [email-marketing-campaigns](../email-marketing-campaigns/SKILL.md) para nutrir quem se cadastrou.
+- [user-onboarding-and-activation](../user-onboarding-and-activation/SKILL.md) para a experiência logo após o cadastro.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

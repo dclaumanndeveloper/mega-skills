@@ -1,6 +1,6 @@
 ---
 name: integration-test-dependencies
-description: "Use when isolating integration test dependencies with disposable services or API simulations. Use ao configurar bancos e filas descartáveis ou simular APIs externas em testes de integração."
+description: "Use when isolating integration test dependencies with disposable services, API simulations or consumer-driven contract tests with test doubles. Use ao configurar bancos e filas descartáveis, simular APIs externas ou verificar contratos entre consumidor e provedor com dublês de teste em testes de integração."
 ---
 
 # Dependências isoladas para testes de integração
@@ -19,7 +19,8 @@ description: "Use when isolating integration test dependencies with disposable s
 3. Simule APIs externas na fronteira HTTP com respostas versionadas e dados fictícios. Verifique método, rota, parâmetros e formato do corpo quando relevantes. Cubra sucesso, erros de negócio, timeout, indisponibilidade e retentativas previstas no contrato.
 4. Faça requisições inesperadas falharem de forma visível no teste e mantenha os destinos de produção fora da configuração. Compare a simulação com a especificação ou com verificações autorizadas no sandbox do provedor quando disponíveis.
 5. Garanta a limpeza dos recursos inclusive em falhas parciais de inicialização. Preserve diagnósticos úteis antes da limpeza. Valide a suíte a partir de um ambiente limpo, em série, em paralelo e no CI quando disponível.
-6. Entregue as alterações, os comandos de execução, os cenários verificados e as diferenças observadas entre a simulação e o serviço real.
+6. Para serviços que se integram entre si, adote testes de contrato orientados ao consumidor (por exemplo, Pact): o consumidor publica as interações de que depende, o provedor as verifica na própria suíte e o pipeline impede a publicação quando o contrato quebra. Use dublês de teste (stubs, mocks, fakes) na fronteira do componente, evite simular o que o próprio teste deveria exercitar e confira que o dublê continua aderente ao contrato real.
+7. Entregue as alterações, os comandos de execução, os cenários verificados e as diferenças observadas entre a simulação e o serviço real.
 
 ### Exemplo
 
