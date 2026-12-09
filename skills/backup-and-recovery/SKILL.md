@@ -40,3 +40,9 @@ Entregue o inventário protegido, a política de retenção, a automação confi
 ### Exemplo
 
 Se uma migration afetar o banco e os uploads estiverem em um volume Docker, restaure primeiro em um banco e volume isolados de um ponto coerente. Valide um registro com seu arquivo associado. Só redirecione o tráfego após validar o estado restaurado e confirmar a autorização para a troca.
+
+## Skills relacionadas
+
+- [business-continuity-and-disaster-recovery-planning](../business-continuity-and-disaster-recovery-planning/SKILL.md) para o plano de continuidade e os objetivos por serviço.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

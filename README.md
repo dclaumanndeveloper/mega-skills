@@ -102,12 +102,12 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Dados | 45 |
 | Desenvolvimento | 73 |
 | Entrega e CI/CD | 13 |
-| Operação e desempenho | 16 |
-| IA e agentes | 24 |
+| Operação e desempenho | 18 |
+| IA e agentes | 25 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 30 |
-| Produto e gestão de engenharia | 6 |
-| **Total do repositório** | **299** |
+| Produto e gestão de engenharia | 7 |
+| **Total do repositório** | **303** |
 
 ### Segurança
 
@@ -350,6 +350,8 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`microservices-observability`](skills/microservices-observability/SKILL.md) | Instrumenta métricas, logs e traces e configura painéis e alertas. |
 | [`slo-and-error-budget`](skills/slo-and-error-budget/SKILL.md) | Define metas de confiabilidade, mede o orçamento de falhas e integra alertas e revisão de release. |
 | [`incident-monitoring-setup`](skills/incident-monitoring-setup/SKILL.md) | Versiona regras de alerta e testa disparo, entrega e resolução. |
+| [`on-call-and-operational-readiness`](skills/on-call-and-operational-readiness/SKILL.md) | Estrutura plantão, escalonamento, qualidade dos alertas e revisões de prontidão operacional antes de assumir um serviço. |
+| [`business-continuity-and-disaster-recovery-planning`](skills/business-continuity-and-disaster-recovery-planning/SKILL.md) | Planeja continuidade e recuperação de desastres: impacto, RTO e RPO por serviço, planos, governança e exercícios. |
 | [`sentry-error-monitoring-and-triage`](skills/sentry-error-monitoring-and-triage/SKILL.md) | Configura captura e triagem de erros no Sentry para web, APIs e aplicativos móveis. |
 | [`incident-response`](skills/incident-response/SKILL.md) | Investiga incidentes, executa mitigações autorizadas, verifica a recuperação e conduz a revisão pós-incidente com runbooks. |
 | [`browser-monitoring`](skills/browser-monitoring/SKILL.md) | Monitora jornadas de sites e diagnostica consumo de recursos do navegador local. |
@@ -370,6 +372,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | --- | --- |
 | [`multi-agent-engine`](skills/multi-agent-engine/SKILL.md) | Implementa coordenação de tarefas e colaboração entre agentes com decisões humanas. |
 | [`machine-learning-development`](skills/machine-learning-development/SKILL.md) | Treina, avalia, implanta e monitora modelos de machine learning. |
+| [`ml-model-lifecycle-and-registry`](skills/ml-model-lifecycle-and-registry/SKILL.md) | Gerencia o ciclo de vida dos modelos em produção: registro, promoção, retreino, monitoramento, reversão e aposentadoria. |
 | [`recommendation-and-ranking-systems`](skills/recommendation-and-ranking-systems/SKILL.md) | Projeta e avalia recomendação e ranqueamento personalizado: candidatos, partida a frio, diversidade e experimentos. |
 | [`text-classification-and-nlp-pipelines`](skills/text-classification-and-nlp-pipelines/SKILL.md) | Constrói e avalia classificação de texto e pipelines de PLN, comparando modelos clássicos, embeddings e LLMs. |
 | [`forecasting-and-anomaly-detection`](skills/forecasting-and-anomaly-detection/SKILL.md) | Constrói previsões e detecção de anomalias em séries temporais com linhas de base, backtesting e limiares. |
@@ -453,6 +456,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | --- | --- |
 | [`agile-planning-and-estimation`](skills/agile-planning-and-estimation/SKILL.md) | Planeja a entrega iterativa: backlog, priorização, fatiamento, estimativa em faixas, previsão e roadmap. |
 | [`customer-feedback-and-voice-of-customer`](skills/customer-feedback-and-voice-of-customer/SKILL.md) | Coleta e analisa feedback de clientes (NPS, tickets, avaliações) e o transforma em prioridades de produto. |
+| [`product-pricing-and-packaging`](skills/product-pricing-and-packaging/SKILL.md) | Define métrica de valor, planos, preços, descontos, testes de preço e migração de clientes existentes. |
 | [`engineering-metrics-and-delivery-performance`](skills/engineering-metrics-and-delivery-performance/SKILL.md) | Mede frequência, prazo, falhas e recuperação da entrega e conduz retrospectivas que geram ações. |
 | [`stakeholder-communication-and-status-reporting`](skills/stakeholder-communication-and-status-reporting/SKILL.md) | Comunica andamento, riscos e decisões às partes interessadas com relatórios de status e pedidos de decisão. |
 | [`build-vs-buy-and-vendor-evaluation`](skills/build-vs-buy-and-vendor-evaluation/SKILL.md) | Decide entre construir, comprar ou adotar código aberto e avalia fornecedores com custo total, risco e plano de saída. |

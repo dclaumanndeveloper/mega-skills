@@ -30,5 +30,6 @@ Para um plano com mensalidade e consumo adicional, simule um upgrade no meio do 
 ## Skills relacionadas
 
 - [payment-checkout-integration](../payment-checkout-integration/SKILL.md) para integrar o checkout de pagamento.
+- [product-pricing-and-packaging](../product-pricing-and-packaging/SKILL.md) para definir o que cobrar antes de implementar.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
