@@ -174,14 +174,14 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Segurança | 44 |
 | Arquitetura | 36 |
 | Dados | 46 |
-| Desenvolvimento | 74 |
+| Desenvolvimento | 75 |
 | Entrega e CI/CD | 13 |
 | Operação e desempenho | 19 |
 | IA e agentes | 25 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 31 |
 | Produto e gestão de engenharia | 10 |
-| **Total do repositório** | **312** |
+| **Total do repositório** | **313** |
 
 ### Segurança
 
@@ -391,6 +391,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`cli-design-and-development`](skills/cli-design-and-development/SKILL.md) | Cria e moderniza CLIs para pessoas e automações com saídas previsíveis e testes de instalação. |
 | [`reproducible-development-environments`](skills/reproducible-development-environments/SKILL.md) | Padroniza ambientes nativos e em contêineres e valida a instalação a partir de um clone limpo. |
 | [`technical-documentation-and-maintenance`](skills/technical-documentation-and-maintenance/SKILL.md) | Cria e revisa guias técnicos de instalação, contribuição e manutenção, inclusive governança de projetos abertos, com validação dos exemplos. |
+| [`documentation-site-and-docs-as-code`](skills/documentation-site-and-docs-as-code/SKILL.md) | Monta e mantém um site de documentação junto ao código: estrutura, navegação, busca, versões, verificações no CI e publicação. |
 | [`agent-project-onboarding`](skills/agent-project-onboarding/SKILL.md) | Configura e migra instruções de projetos para agentes de IA e valida sua descoberta por escopo. |
 | [`load-and-capacity-testing`](skills/load-and-capacity-testing/SKILL.md) | Mede capacidade sob carga e configura verificações de regressão de desempenho no CI. |
 | [`service-resilience-testing`](skills/service-resilience-testing/SKILL.md) | Planeja e executa testes de falha controlados e verifica a recuperação dos serviços. |
