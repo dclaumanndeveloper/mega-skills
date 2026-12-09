@@ -1,0 +1,16 @@
+{
+  "name": "mega-skills",
+  "owner": {
+    "name": "dclaumanndeveloper"
+  },
+  "plugins": [
+    {
+      "name": "mega-skills",
+      "source": "./",
+      "description": "All skills from the mega-skills catalog"
+    }
+  ],
+  "metadata": {
+    "description": "Catalog of 300+ skills for AI coding agents (EN/PT)"
+  }
+}

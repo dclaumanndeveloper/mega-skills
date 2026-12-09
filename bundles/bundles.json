@@ -1,0 +1,199 @@
+{
+  "bundles": [
+    {
+      "name": "security",
+      "title": {
+        "en": "Security",
+        "pt": "Segurança"
+      },
+      "description": {
+        "en": "Threat modeling, secrets, auth, injection, supply chain and detection.",
+        "pt": "Modelagem de ameaças, segredos, autenticação, injeção, cadeia de suprimentos e detecção."
+      },
+      "skills": [
+        "cybersecurity-review",
+        "security-threat-modeling",
+        "secrets-and-credential-management",
+        "authentication-and-session-management",
+        "authorization-and-tenant-isolation",
+        "injection-and-ssrf-prevention",
+        "ci-cd-workflow-hardening",
+        "sbom-and-artifact-provenance",
+        "vulnerability-status-and-vex",
+        "security-audit-logging",
+        "security-testing-automation",
+        "cybersecurity-remediation"
+      ]
+    },
+    {
+      "name": "backend-and-data",
+      "title": {
+        "en": "Backend and data",
+        "pt": "Backend e dados"
+      },
+      "description": {
+        "en": "Schemas, migrations, performance, reliability and data quality.",
+        "pt": "Esquemas, migrações, desempenho, confiabilidade e qualidade de dados."
+      },
+      "skills": [
+        "database-modeling",
+        "zero-downtime-schema-migrations",
+        "database-performance-optimization",
+        "database-connection-pooling",
+        "backup-and-recovery",
+        "data-quality-validation",
+        "data-contract-design-and-validation",
+        "change-data-capture",
+        "transactional-outbox",
+        "idempotency-and-reconciliation",
+        "orm-schema-validation",
+        "cache-strategy-and-invalidation"
+      ]
+    },
+    {
+      "name": "architecture",
+      "title": {
+        "en": "Architecture",
+        "pt": "Arquitetura"
+      },
+      "description": {
+        "en": "Boundaries, trade-offs, events and safe modernization.",
+        "pt": "Fronteiras, trade-offs, eventos e modernização segura."
+      },
+      "skills": [
+        "architecture-tradeoff-analysis",
+        "architecture-documentation-and-decisions",
+        "domain-driven-architecture",
+        "hexagonal-architecture",
+        "modular-monolith-design",
+        "architecture-tests-and-module-boundaries",
+        "event-sourced-domain-state",
+        "distributed-transactions-and-sagas",
+        "read-models-and-projections",
+        "incremental-legacy-modernization",
+        "multi-region-architecture"
+      ]
+    },
+    {
+      "name": "delivery",
+      "title": {
+        "en": "Delivery and CI/CD",
+        "pt": "Entrega e CI/CD"
+      },
+      "description": {
+        "en": "Pipelines, releases, flags and progressive rollout.",
+        "pt": "Pipelines, releases, flags e entrega progressiva."
+      },
+      "skills": [
+        "ci-failure-diagnosis-and-remediation",
+        "ci-cd-workflow-hardening",
+        "release-readiness-review",
+        "release-versioning-and-publishing",
+        "progressive-delivery",
+        "feature-flag-management",
+        "preview-environments",
+        "dependency-update-automation",
+        "monorepo-build-and-ci",
+        "delivery-verification",
+        "flaky-test-diagnosis-and-remediation"
+      ]
+    },
+    {
+      "name": "operations",
+      "title": {
+        "en": "Operations and reliability",
+        "pt": "Operação e confiabilidade"
+      },
+      "description": {
+        "en": "Observability, incidents, SLOs, capacity and recovery.",
+        "pt": "Observabilidade, incidentes, SLOs, capacidade e recuperação."
+      },
+      "skills": [
+        "microservices-observability",
+        "slo-and-error-budget",
+        "incident-monitoring-setup",
+        "incident-response",
+        "on-call-and-operational-readiness",
+        "business-continuity-and-disaster-recovery-planning",
+        "autoscaling-and-capacity-management",
+        "kubernetes-operations",
+        "infrastructure-as-code",
+        "application-profiling",
+        "cloud-cost-optimization"
+      ]
+    },
+    {
+      "name": "ai-engineering",
+      "title": {
+        "en": "AI engineering",
+        "pt": "Engenharia de IA"
+      },
+      "description": {
+        "en": "RAG, agents, evaluation, guardrails and LLM operations.",
+        "pt": "RAG, agentes, avaliação, guardrails e operação de LLMs."
+      },
+      "skills": [
+        "rag-and-grounded-answers",
+        "agent-evaluation-and-regression",
+        "llm-structured-outputs-and-tool-contracts",
+        "llm-output-safety-guardrails",
+        "agent-prompt-injection-defense",
+        "ai-agent-action-approval",
+        "llm-observability-and-cost-control",
+        "llm-routing-and-fallback",
+        "prompt-versioning-and-release",
+        "ai-governance-and-risk-management",
+        "vector-search-and-embedding-indexes"
+      ]
+    },
+    {
+      "name": "data-analytics",
+      "title": {
+        "en": "Data and analytics",
+        "pt": "Dados e analytics"
+      },
+      "description": {
+        "en": "Pipelines, lineage, governance and trustworthy analysis.",
+        "pt": "Pipelines, linhagem, governança e análise confiável."
+      },
+      "skills": [
+        "data-pipeline-orchestration",
+        "incremental-analytics-transformations",
+        "data-lineage-catalog",
+        "analytics-semantic-layer",
+        "dimensional-data-modeling",
+        "data-visualization-and-dashboards",
+        "exploratory-data-analysis-and-statistics",
+        "data-incident-response",
+        "analytics-data-access-governance",
+        "data-retention-lifecycle",
+        "product-analytics-instrumentation"
+      ]
+    },
+    {
+      "name": "content-and-media",
+      "title": {
+        "en": "Content and media",
+        "pt": "Conteúdo e mídia"
+      },
+      "description": {
+        "en": "Video, audio, editorial and social production.",
+        "pt": "Vídeo, áudio, produção editorial e redes sociais."
+      },
+      "skills": [
+        "editorial-content-production",
+        "script-fact-checking-and-source-verification",
+        "professional-video-editing",
+        "video-quality-control-and-export",
+        "long-video-to-short-clips",
+        "video-thumbnails-and-titles",
+        "audio-cleanup-and-mixing",
+        "podcast-production-and-distribution",
+        "accessible-media-production",
+        "social-content-publishing",
+        "social-content-performance",
+        "presentation-and-slide-deck-design"
+      ]
+    }
+  ]
+}

@@ -29,6 +29,35 @@ npx --yes skills add dclaumanndeveloper/mega-skills --skill "rest-api-design" -g
 
 [Supported agents and installer options](https://github.com/vercel-labs/skills/blob/main/docs/commands.md)
 
+### Start here: bundles by role
+
+Not sure where to begin? Install a focused bundle of 11 to 12 skills instead of the whole catalog. Each command comes from [`bundles/bundles.json`](bundles/bundles.json); print it with `python3 scripts/bundles.py <bundle>` and list them with `python3 scripts/bundles.py --list`.
+
+| Bundle | For | Install command |
+|---|---|---|
+| `security` | Threat modeling, secrets, auth, injection, supply chain | `python3 scripts/bundles.py security` |
+| `backend-and-data` | Schemas, migrations, performance, data quality | `python3 scripts/bundles.py backend-and-data` |
+| `architecture` | Boundaries, trade-offs, events, modernization | `python3 scripts/bundles.py architecture` |
+| `delivery` | Pipelines, releases, flags, progressive rollout | `python3 scripts/bundles.py delivery` |
+| `operations` | Observability, incidents, SLOs, capacity | `python3 scripts/bundles.py operations` |
+| `ai-engineering` | RAG, agents, evaluation, guardrails | `python3 scripts/bundles.py ai-engineering` |
+| `data-analytics` | Pipelines, lineage, governance, analysis | `python3 scripts/bundles.py data-analytics` |
+| `content-and-media` | Video, audio, editorial, social | `python3 scripts/bundles.py content-and-media` |
+
+Each command prints a ready-to-run `npx skills add` line; copy and run it.
+
+### Claude Code plugin
+
+The repository is also a Claude Code plugin marketplace with all skills in one plugin:
+
+```bash
+claude plugin marketplace add dclaumanndeveloper/mega-skills
+```
+
+```bash
+claude plugin install mega-skills@mega-skills
+```
+
 ## License
 
 [MIT](LICENSE)
