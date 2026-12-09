@@ -174,14 +174,14 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Segurança | 44 |
 | Arquitetura | 36 |
 | Dados | 46 |
-| Desenvolvimento | 73 |
+| Desenvolvimento | 74 |
 | Entrega e CI/CD | 13 |
 | Operação e desempenho | 19 |
 | IA e agentes | 25 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 31 |
-| Produto e gestão de engenharia | 8 |
-| **Total do repositório** | **309** |
+| Produto e gestão de engenharia | 10 |
+| **Total do repositório** | **312** |
 
 ### Segurança
 
@@ -359,6 +359,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`webrtc-and-video-calls`](skills/webrtc-and-video-calls/SKILL.md) | Constrói chamadas de áudio e vídeo com WebRTC: sinalização, STUN/TURN, topologia SFU, qualidade e segurança. |
 | [`real-time-collaborative-editing`](skills/real-time-collaborative-editing/SKILL.md) | Projeta edição simultânea por vários usuários com CRDT ou OT, presença, desfazer e testes de convergência. |
 | [`scheduled-jobs-and-background-processing`](skills/scheduled-jobs-and-background-processing/SKILL.md) | Implementa tarefas periódicas e processamento assíncrono com filas, workers e recuperação de falhas. |
+| [`date-time-and-timezone-handling`](skills/date-time-and-timezone-handling/SKILL.md) | Trata datas, horas, fusos, horário de verão e eventos recorrentes sem erros de conversão. |
 | [`workflow-automation-and-integrations`](skills/workflow-automation-and-integrations/SKILL.md) | Automatiza fluxos entre sistemas com low-code ou scripts: gatilhos, mapeamento, erros, credenciais e monitoramento. |
 | [`cache-strategy-and-invalidation`](skills/cache-strategy-and-invalidation/SKILL.md) | Audita e implementa cache e invalidação no navegador, na CDN e no backend. |
 | [`offline-first-and-data-sync`](skills/offline-first-and-data-sync/SKILL.md) | Implementa consulta e edição offline, sincronização e resolução de conflitos em aplicações web. |
@@ -534,6 +535,8 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Skill | Quando usar |
 | --- | --- |
 | [`agile-planning-and-estimation`](skills/agile-planning-and-estimation/SKILL.md) | Planeja a entrega iterativa: backlog, priorização, fatiamento, estimativa em faixas, previsão e roadmap. |
+| [`product-prioritization-and-roadmapping`](skills/product-prioritization-and-roadmapping/SKILL.md) | Decide o que construir e em que ordem, com critérios explícitos, e publica um roadmap por resultados. |
+| [`user-onboarding-and-activation`](skills/user-onboarding-and-activation/SKILL.md) | Melhora a primeira experiência de uso: marco de ativação, etapas, estados vazios, mensagens e métricas. |
 | [`customer-feedback-and-voice-of-customer`](skills/customer-feedback-and-voice-of-customer/SKILL.md) | Coleta e analisa feedback de clientes (NPS, tickets, avaliações) e o transforma em prioridades de produto. |
 | [`product-pricing-and-packaging`](skills/product-pricing-and-packaging/SKILL.md) | Define métrica de valor, planos, preços, descontos, testes de preço e migração de clientes existentes. |
 | [`engineering-metrics-and-delivery-performance`](skills/engineering-metrics-and-delivery-performance/SKILL.md) | Mede frequência, prazo, falhas e recuperação da entrega e conduz retrospectivas que geram ações. |
