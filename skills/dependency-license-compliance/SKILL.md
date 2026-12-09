@@ -28,5 +28,6 @@ Para uma biblioteca com licença incompatível com a distribuição do produto, 
 
 - [sbom-and-artifact-provenance](../sbom-and-artifact-provenance/SKILL.md) para inventário e vínculo com o artefato.
 - [release-versioning-and-publishing](../release-versioning-and-publishing/SKILL.md) para empacotamento e publicação.
+- [build-vs-buy-and-vendor-evaluation](../build-vs-buy-and-vendor-evaluation/SKILL.md) para avaliar licenças e fornecedores antes de adotar.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
