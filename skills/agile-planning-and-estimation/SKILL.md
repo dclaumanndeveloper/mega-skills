@@ -38,5 +38,6 @@ Para uma equipe que atrasa toda entrega, meça o tempo de ciclo das últimas 12 
 - [requirements-discovery-and-solution-design](../requirements-discovery-and-solution-design/SKILL.md) para definir o que construir antes de planejar.
 - [technical-debt-assessment-and-prioritization](../technical-debt-assessment-and-prioritization/SKILL.md) para incluir dívida técnica na priorização.
 - [engineering-metrics-and-delivery-performance](../engineering-metrics-and-delivery-performance/SKILL.md) para acompanhar o ritmo e a qualidade da entrega.
+- [customer-feedback-and-voice-of-customer](../customer-feedback-and-voice-of-customer/SKILL.md) para levar o feedback ao backlog com evidência.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

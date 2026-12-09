@@ -25,6 +25,7 @@ description: "Use when documenting HTTP APIs, validating OpenAPI examples, or ge
 
 - [api-contract-compatibility](../api-contract-compatibility/SKILL.md) para identificar alterações incompatíveis antes do release.
 - [rest-api-design](../rest-api-design/SKILL.md) para o desenho do contrato que será documentado.
+- [api-product-and-developer-portal](../api-product-and-developer-portal/SKILL.md) para o portal e a jornada do desenvolvedor.
 
 ## Skills relacionadas
 

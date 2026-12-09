@@ -33,4 +33,8 @@ Entregue o script corrigido, o resultado dos analisadores e dos testes por siste
 
 Se um script de limpeza usa `rm -rf $DIR/*` com `DIR` possivelmente vazio, use `"${DIR:?}"` com aspas, valide que o caminho está dentro do esperado, ofereça `--dry-run` e teste com um diretório de nome com espaços.
 
+## Skills relacionadas
+
+- [workflow-automation-and-integrations](../workflow-automation-and-integrations/SKILL.md) para automações que ligam vários sistemas.
+
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

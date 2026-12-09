@@ -24,3 +24,9 @@ Entregue o contrato de assinatura e entrega, a tabela de tentativas e estados, o
 ### Exemplo
 
 Para enviar eventos a endpoints de clientes, assine cada entrega, registre o resultado por destinatário, reenvie com espera progressiva e desative endpoints que falham por muito tempo, avisando o dono.
+
+## Skills relacionadas
+
+- [workflow-automation-and-integrations](../workflow-automation-and-integrations/SKILL.md) para consumir webhooks em fluxos de automação.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

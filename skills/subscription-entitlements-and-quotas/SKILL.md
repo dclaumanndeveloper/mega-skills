@@ -29,4 +29,8 @@ Para um plano com limite de cinco usuários, aplique o limite no servidor, trate
 
 Use [subscription-billing](../subscription-billing/SKILL.md) para regras de cobrança, renovação e inadimplência que alimentam as decisões de acesso.
 
+## Skills relacionadas
+
+- [api-product-and-developer-portal](../api-product-and-developer-portal/SKILL.md) para planos e cotas de uma API pública.
+
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

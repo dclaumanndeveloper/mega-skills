@@ -37,5 +37,6 @@ Em um painel de vendas com um gráfico de pizza de dez regiões e eixo truncado,
 
 - [web-canvas-and-3d-graphics](../web-canvas-and-3d-graphics/SKILL.md) para visualizações 3D ou com muitos elementos em Canvas e WebGL.
 - [presentation-and-slide-deck-design](../presentation-and-slide-deck-design/SKILL.md) para levar gráficos a uma apresentação.
+- [exploratory-data-analysis-and-statistics](../exploratory-data-analysis-and-statistics/SKILL.md) para a análise por trás dos gráficos.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
