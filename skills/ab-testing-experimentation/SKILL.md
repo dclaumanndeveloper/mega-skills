@@ -32,5 +32,6 @@ Para um novo checkout, atribua cada conta a uma variante estável e meça a prop
 
 - [exploratory-data-analysis-and-statistics](../exploratory-data-analysis-and-statistics/SKILL.md) para a análise exploratória que gera as hipóteses a testar.
 - [product-pricing-and-packaging](../product-pricing-and-packaging/SKILL.md) para testes de preço.
+- [conversion-optimization-and-landing-pages](../conversion-optimization-and-landing-pages/SKILL.md) para testes em páginas e funis de conversão.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

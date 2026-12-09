@@ -37,5 +37,6 @@ Para uma campanha de reativação, selecione contatos com consentimento válido 
 - [transactional-notifications-and-delivery](../transactional-notifications-and-delivery/SKILL.md) para mensagens transacionais separadas das de marketing.
 - [email-domain-authentication](../email-domain-authentication/SKILL.md) para SPF, DKIM e DMARC.
 - [privacy-rights-and-consent-management](../privacy-rights-and-consent-management/SKILL.md) para consentimento e supressão.
+- [conversion-optimization-and-landing-pages](../conversion-optimization-and-landing-pages/SKILL.md) para a página de captação que alimenta as campanhas.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

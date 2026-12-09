@@ -38,5 +38,6 @@ Para apresentar um resultado trimestral à diretoria em 15 minutos, defina a dec
 - [data-visualization-and-dashboards](../data-visualization-and-dashboards/SKILL.md) para gráficos honestos e legíveis.
 - [workshop-and-live-training-facilitation](../workshop-and-live-training-facilitation/SKILL.md) para conduzir a apresentação como sessão ao vivo.
 - [accessible-media-production](../accessible-media-production/SKILL.md) para legendas e alternativas de mídia.
+- [business-case-and-proposal-writing](../business-case-and-proposal-writing/SKILL.md) para apresentar o caso de negócio aos decisores.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

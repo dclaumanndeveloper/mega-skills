@@ -37,5 +37,6 @@ Para um assistente que pré-seleciona candidatos a vagas, classifique-o como ris
 - [llm-output-safety-guardrails](../llm-output-safety-guardrails/SKILL.md) para os controles técnicos de entrada e saída.
 - [agent-evaluation-and-regression](../agent-evaluation-and-regression/SKILL.md) para avaliação contínua com conjuntos de teste.
 - [ai-incident-response](../ai-incident-response/SKILL.md) para contenção e investigação quando algo falha.
+- [privacy-impact-assessment-and-privacy-by-design](../privacy-impact-assessment-and-privacy-by-design/SKILL.md) para a avaliação de impacto à privacidade de sistemas de IA.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

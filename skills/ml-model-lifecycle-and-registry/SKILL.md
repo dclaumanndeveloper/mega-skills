@@ -18,7 +18,7 @@ Em **modo somente leitura**, entregue os achados sobre o ciclo de vida dos model
 
 ## Parte 2 — Implementação e validação
 
-1. Adote um registro de modelos com versão, artefato, métricas de avaliação, dados e código de origem, parâmetros, ambiente, estágio (experimento, homologação, produção, aposentado), responsável e a ficha do modelo (finalidade, limites, populações avaliadas e usos não indicados).
+1. Adote um registro de modelos com versão, artefato, métricas de avaliação, dados e código de origem, parâmetros, ambiente, estágio (experimento, homologação, produção, aposentado), responsável e a ficha do modelo (finalidade, limites, populações avaliadas e usos não indicados). Documente também cada conjunto de dados de treino e avaliação (data card): origem e coleta, período, composição e lacunas de representação, rótulos e como foram obtidos, licença e restrições de uso, e limitações conhecidas.
 2. Torne a promoção um processo repetível: o modelo candidato só avança se superar o modelo atual em um conjunto de avaliação fixo e nos subgrupos relevantes, passar em testes de contrato de entrada e saída e de desempenho, e for aprovado por quem responde pelo risco. Registre quem aprovou e por quê.
 3. Implante de forma gradual com modo sombra, canário ou teste A/B, mantendo a versão anterior pronta para voltar. Defina antes os critérios de reversão automática, como queda da métrica de negócio ou aumento de erros.
 4. Defina a política de retreino: por calendário, por gatilho de degradação ou por chegada de novos dados rotulados. Reavalie o candidato contra o conjunto fixo antes de substituir, guarde os dados usados e evite laços de realimentação em que o modelo treina com as próprias decisões.

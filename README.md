@@ -97,7 +97,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 
 | Área | Skills |
 | --- | ---: |
-| Segurança | 42 |
+| Segurança | 43 |
 | Arquitetura | 36 |
 | Dados | 45 |
 | Desenvolvimento | 73 |
@@ -105,9 +105,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 18 |
 | IA e agentes | 25 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 30 |
-| Produto e gestão de engenharia | 7 |
-| **Total do repositório** | **303** |
+| Produção de conteúdo e mídia | 31 |
+| Produto e gestão de engenharia | 8 |
+| **Total do repositório** | **306** |
 
 ### Segurança
 
@@ -146,6 +146,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`incident-evidence-preservation`](skills/incident-evidence-preservation/SKILL.md) | Preserva evidências digitais e valida integridade, proveniência e cadeia de custódia. |
 | [`data-loss-prevention`](skills/data-loss-prevention/SKILL.md) | Classifica conteúdo e aplica políticas de saída por canal e destino em exportações e compartilhamentos. |
 | [`privacy-rights-and-consent-management`](skills/privacy-rights-and-consent-management/SKILL.md) | Atende pedidos de acesso, correção, portabilidade e eliminação de titulares e registra e propaga consentimentos e revogações. |
+| [`privacy-impact-assessment-and-privacy-by-design`](skills/privacy-impact-assessment-and-privacy-by-design/SKILL.md) | Avalia o impacto à privacidade antes de construir: dados pessoais, base legal, minimização, riscos, salvaguardas e decisão documentada. |
 | [`security-detection-engineering`](skills/security-detection-engineering/SKILL.md) | Versiona e testa regras que transformam eventos de segurança em alertas investigáveis. |
 | [`security-testing-automation`](skills/security-testing-automation/SKILL.md) | Configura SAST, DAST, varredura de segredos e fuzzing no CI, com linha de base, triagem de falsos positivos e bloqueio de merge. |
 | [`container-runtime-hardening`](skills/container-runtime-hardening/SKILL.md) | Restringe privilégios, montagens, identidades e rede de contêineres Docker e Kubernetes e valida os controles. |
@@ -449,6 +450,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`social-content-publishing`](skills/social-content-publishing/SKILL.md) | Publica ou agenda conteúdo pronto em redes sociais quando houver integração autorizada. |
 | [`social-content-performance`](skills/social-content-performance/SKILL.md) | Analisa retenção, alcance e engajamento e gera relatórios sob demanda ou periódicos. |
 | [`email-marketing-campaigns`](skills/email-marketing-campaigns/SKILL.md) | Planeja campanhas de e-mail marketing com consentimento, segmentação, descadastro, entregabilidade e medição. |
+| [`conversion-optimization-and-landing-pages`](skills/conversion-optimization-and-landing-pages/SKILL.md) | Melhora páginas de captação e funis: proposta de valor, estrutura, formulários, prova social, medição e testes. |
 
 ### Produto e gestão de engenharia
 
@@ -460,6 +462,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`engineering-metrics-and-delivery-performance`](skills/engineering-metrics-and-delivery-performance/SKILL.md) | Mede frequência, prazo, falhas e recuperação da entrega e conduz retrospectivas que geram ações. |
 | [`stakeholder-communication-and-status-reporting`](skills/stakeholder-communication-and-status-reporting/SKILL.md) | Comunica andamento, riscos e decisões às partes interessadas com relatórios de status e pedidos de decisão. |
 | [`build-vs-buy-and-vendor-evaluation`](skills/build-vs-buy-and-vendor-evaluation/SKILL.md) | Decide entre construir, comprar ou adotar código aberto e avalia fornecedores com custo total, risco e plano de saída. |
+| [`business-case-and-proposal-writing`](skills/business-case-and-proposal-writing/SKILL.md) | Monta o caso de negócio e escreve propostas e respostas a RFP: alternativas, custos e benefícios, riscos e pedido. |
 | [`developer-onboarding-and-knowledge-transfer`](skills/developer-onboarding-and-knowledge-transfer/SKILL.md) | Integra pessoas a uma base de código e transfere conhecimento, reduzindo a dependência de pessoas-chave. |
 
 ## Fluxos combinados
