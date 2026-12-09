@@ -3,32 +3,32 @@ name: ci-cd-workflow-hardening
 description: "Use when auditing or hardening CI/CD workflows, pull request trust boundaries, runner isolation, pipeline permissions, or deployment identity. Use para auditar e reforçar pipelines de CI/CD, permissões, isolamento de runners e identidades de deploy."
 ---
 
-# Proteção de pipelines de CI/CD
+# CI/CD pipeline hardening
 
-Use em GitHub Actions, GitLab CI, Azure Pipelines e plataformas equivalentes. Confirme as permissões efetivas na plataforma, incluindo configurações da organização, do projeto e dos ambientes.
+Use on GitHub Actions, GitLab CI, Azure Pipelines and equivalent platforms. Confirm the effective permissions on the platform, including organization, project and environment settings.
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Inventarie gatilhos, referências, workflows reutilizados, jobs, runners e ambientes. Registre quem pode alterar o código executado em cada job e quais tokens, segredos, permissões de rede e credenciais de deploy esse job recebe.
-2. Trace os dados que cruzam limites de confiança. Inclua entradas de pull requests, parâmetros, outputs, caches e artefatos. Identifique onde jobs de release ou deploy consomem dados gerados sob permissões menores e como validam a origem.
-3. Compare as permissões declaradas com as efetivas. Revise proteções de branches e ambientes, aprovação de releases, vida útil de credenciais e isolamento de runners. Catalogue ações, imagens e templates de terceiros e como suas versões são verificadas e atualizadas.
+1. Inventory triggers, references, reused workflows, jobs, runners and environments. Record who can change the code each job runs and which tokens, secrets, network permissions and deploy credentials that job receives.
+2. Trace the data that crosses trust boundaries. Include pull request inputs, parameters, outputs, caches and artifacts. Identify where release or deploy jobs consume data produced under lower permissions and how they validate its origin.
+3. Compare declared permissions with effective ones. Review branch and environment protections, release approval, credential lifetime and runner isolation. Catalog third-party actions, images and templates and how their versions are verified and updated.
 
-Em **modo somente leitura**, entregue a matriz `gatilho | código executado | identidade | recursos acessíveis`, os achados e um plano de correção priorizado. Registre achados em `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`.
+In **read-only mode**, deliver the matrix `trigger | code executed | identity | accessible resources`, the findings and a prioritized remediation plan. Record findings as `Severity | Origin | Evidence | Applicability/State | Recommended action`.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Separe jobs que executam código de contribuições externas dos jobs privilegiados. Restrinja os primeiros a tokens mínimos, runners isolados e recursos descartáveis. Faça releases a partir de revisões autorizadas de referências protegidas. Trate entradas externas como dados e mantenha-as fora de comandos interpolados.
-2. Defina permissões mínimas por job e remova credenciais desnecessárias. Para deploy, use OIDC quando suportado e restrinja a confiança no provedor por identidade do repositório ou projeto, audiência, referência ou ambiente autorizado conforme as claims verificáveis. Use credenciais de curta duração e ambientes protegidos por aprovações.
-3. Fixe ações e templates externos em revisões imutáveis e imagens em digests. Preserve a revisão de atualizações. Separe caches por nível de confiança e faça jobs privilegiados aceitarem apenas artefatos de origem e digest verificados. Prefira runners efêmeros para código externo e mantenha runners privilegiados dedicados a jobs confiáveis.
-4. Valide em projeto ou ambiente descartável. Use jobs inofensivos de branch protegida, PR interno e PR de fork quando aplicável. Confira as permissões efetivas, a ausência de credenciais reais e a recusa de acesso a um recurso de teste por uma identidade sem permissão.
-5. Ensaie o fluxo de publicação em homologação. Verifique aprovação do ambiente, identidade esperada e digest do artefato. Teste a rejeição de artefato de origem diferente com fixtures benignas e confirme que cancelamentos e novas tentativas não deixam credenciais, processos ou arquivos no runner.
+1. Separate jobs that run code from external contributions from privileged jobs. Limit the former to minimal tokens, isolated runners and disposable resources. Cut releases from authorized revisions of protected references. Treat external inputs as data and keep them out of interpolated commands.
+2. Define minimal permissions per job and remove unnecessary credentials. For deploys, use OIDC where supported and restrict trust at the provider by repository or project identity, audience, and an authorized reference or environment according to the verifiable claims. Use short-lived credentials and environments protected by approvals.
+3. Pin external actions and templates to immutable revisions and images to digests. Keep update review in place. Separate caches by trust level and make privileged jobs accept only artifacts of verified origin and digest. Prefer ephemeral runners for external code and keep privileged runners dedicated to trusted jobs.
+4. Validate in a disposable project or environment. Use harmless jobs from a protected branch, an internal PR and a fork PR where applicable. Check the effective permissions, the absence of real credentials and the refusal of access to a test resource by an identity without permission.
+5. Rehearse the publishing flow in staging. Verify environment approval, the expected identity and the artifact digest. Test the rejection of an artifact from a different origin with benign fixtures and confirm that cancellations and retries leave no credentials, processes or files on the runner.
 
-## Entrega
+## Delivery
 
-Entregue a matriz revisada, as mudanças no pipeline, evidências de validação e um plano de reversão. Marque configurações externas à versão do código e controles ainda não verificados.
+Deliver the reviewed matrix, the pipeline changes, the validation evidence and a rollback plan. Flag settings that live outside the versioned code and controls not yet verified.
 
-Consulte `../secrets-and-credential-management/SKILL.md` para rotação e `../sbom-and-artifact-provenance/SKILL.md` para assinatura e atestações. Em instalação parcial, use os controles equivalentes do projeto e a documentação da plataforma.
+See `../secrets-and-credential-management/SKILL.md` for rotation and `../sbom-and-artifact-provenance/SKILL.md` for signing and attestations. In a partial installation, use the project's equivalent controls and the platform documentation.
 
-### Exemplo
+### Example
 
-Se um workflow executa código de um PR de fork com acesso a segredos, separe a validação sem segredos da publicação, restrinja as permissões do token ao mínimo e fixe as ações de terceiros por versão imutável.
+If a workflow runs code from a fork PR with access to secrets, separate secret-free validation from publishing, limit the token's permissions to the minimum and pin third-party actions to an immutable version.
