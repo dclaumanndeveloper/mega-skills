@@ -19,6 +19,10 @@ description: "Use when creating reusable video templates or batch-rendering vide
 4. Teste texto longo, imagem ausente, áudio com duração inesperada, registros inválidos, falha parcial e retomada sem sobrescrever saídas válidas. Reproduza amostras de cada formato e confira enquadramento, legibilidade e sincronismo.
 5. Entregue o template, o contrato de dados, exemplos, comandos e o relatório por item com os arquivos gerados e falhas pendentes.
 
+### Exemplo
+
+Para gerar 300 vídeos de oferta a partir de um CSV, defina o esquema com preço, imagem e texto, limite o tamanho do texto com uma regra de quebra, renderize um lote pequeno e confira legibilidade e sincronismo, identifique cada item e reexecute só os que falharam.
+
 ## Referência e skills relacionadas
 
 - [Remotion](https://www.remotion.dev/docs/) para composições parametrizadas e renderização programática.

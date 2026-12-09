@@ -18,6 +18,10 @@ description: "Use when creating YouTube chapters or timestamped video indexes fo
 3. Abra ou reproduza os pontos marcados com a versão de destino e confirme que cada título corresponde ao trecho. Confira saltos, recortes e deslocamentos após edições. Valide as permissões de acesso e, em interfaces interativas, navegação por teclado.
 4. Entregue capítulos e índices conforme o escopo, com a referência da versão conferida e os destinos que ainda exigem validação.
 
+### Exemplo
+
+Para uma aula de 40 minutos, use a transcrição temporizada para achar as transições, proponha capítulos com títulos curtos e específicos (começando em 00:00), confirme cada tempo no vídeo final e verifique as regras do YouTube, como o mínimo de três capítulos e a duração de cada um.
+
 ## Referência e skills relacionadas
 
 - [YouTube — Capítulos de vídeo](https://support.google.com/youtube/answer/9884579) para formato e requisitos de capítulos.

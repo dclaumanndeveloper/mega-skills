@@ -19,3 +19,7 @@ description: "Use when workloads contend for shared resources and a critical flo
 4. Registre por classe latência de cauda, sucesso, rejeição, espera e uso dos recursos. Verifique o teto global e o tempo de recuperação da fila. Antes de ampliar a mudança, defina como reverter o roteamento e drenar filas sem perder ou processar duas vezes o trabalho em andamento.
 
 Entregue o mapa de contenção, os recursos isolados, os orçamentos por classe e global, os resultados dos testes e a estratégia de reversão.
+
+### Exemplo
+
+Para que um job de relatórios não derrube o checkout, reserve um pool de conexões e uma fila separados para cada carga, defina um teto de concorrência para o relatório, deixe-o rejeitar ou atrasar quando o limite acabar e prove em teste de carga que o checkout mantém a latência.

@@ -27,4 +27,10 @@ No **modo somente leitura**, inspecione configurações, código e métricas ace
 
 Entregue a matriz de acesso, a especificação das chaves e índices, as garantias por operação, o piloto e as evidências dos testes executados. Registre medições pendentes e condições que exigem rever o modelo.
 
-Consulte `../document-database-modeling/SKILL.md` para modelagem de documentos e `../database-sharding-architecture/SKILL.md` para topologia de shards. Em instalação parcial, use a documentação do motor e mantenha o piloto restrito ao modelo de chaves.
+Consulte `../document-database-modeling/SKILL.md` para modelagem de documentos e `../database-sharding-architecture/SKILL.md` para topologia de shards. ### Exemplo
+
+### Exemplo
+
+Em uma tabela de pedidos por cliente, use o cliente como chave de partição e a data com o identificador como chave de ordenação, liste os últimos pedidos com paginação por cursor, use escrita condicional para evitar duplicatas e verifique a distribuição com um cliente que tem milhões de pedidos.
+
+Em instalação parcial, use a documentação do motor e mantenha o piloto restrito ao modelo de chaves.

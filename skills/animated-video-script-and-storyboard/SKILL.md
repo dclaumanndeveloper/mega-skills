@@ -19,6 +19,10 @@ description: "Use when planning animated shorts or longer explainers with a time
 4. Revise a prévia no formato de destino. Para vídeos curtos, confira a compreensão da abertura, a legibilidade em tela pequena e as áreas ocupadas pela interface. Para explicativos longos, confira clareza e ritmo por bloco, além da continuidade entre exemplos.
 5. Entregue roteiro, storyboard, tabela de planos com tempos e animatic conforme o escopo. Indique quais movimentos, sons e transições ainda precisam ser produzidos na animação final.
 
+### Exemplo
+
+Para um Short de 45 segundos que explica o que é uma API, defina uma ideia central, abertura com a pergunta nos três primeiros segundos, três blocos com uma metáfora do restaurante, áreas seguras para legenda vertical e um animatic com a narração provisória para validar o ritmo antes de animar.
+
 ## Referência e skills relacionadas
 
 - [Magnific](https://www.magnific.com/) para pré-visualização de cenas e planejamento visual.

@@ -21,6 +21,10 @@ description: "Use when building or reviewing bulk CSV and XLSX data import and e
 5. Teste arquivos pequenos e grandes, formatos inválidos, duplicatas concorrentes, falha parcial, retomada, revogação de permissões e isolamento entre contas. Confira os totais de linhas lidas, aceitas, rejeitadas e exportadas, além dos campos e filtros de amostras.
 6. Entregue as alterações, exemplos de arquivos, evidências de teste e instruções de diagnóstico para tarefas interrompidas ou rejeitadas.
 
+### Exemplo
+
+Para importar clientes por CSV, mostre uma prévia com as linhas inválidas e o motivo, trate duplicatas pela chave de negócio atualizando só os campos permitidos, processe em lotes atômicos por linha e gere um relatório de erros que a pessoa baixa e corrige sem reenviar as linhas corretas.
+
 ## Skills relacionadas
 
 - [file-upload-and-object-storage](../file-upload-and-object-storage/SKILL.md) para receber e entregar arquivos.

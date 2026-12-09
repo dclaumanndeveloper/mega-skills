@@ -18,6 +18,10 @@ description: "Use when producing reproducible software tutorials for web and mob
 3. Monte o vídeo mantendo a ordem e as dependências. Sinalize cortes que removem esperas ou tarefas repetitivas. Confira narração, legendas, comandos e permissões de acesso ao material de demonstração.
 4. Repita os passos a partir de um ambiente limpo e compare o resultado com o vídeo. Confira a exportação no tamanho de destino, com atenção à leitura de texto, à sincronia da narração e a exposições de dados. Entregue o vídeo, os materiais de apoio no escopo e as condições que ficaram sem validação.
 
+### Exemplo
+
+Para um tutorial de instalação de uma CLI, execute todos os comandos em um ambiente limpo antes de gravar, escreva o roteiro por etapa com a saída esperada, use contas e dados fictícios, mostre os pré-requisitos e um erro comum e confira que os comandos da tela batem com a documentação.
+
 ## Skills relacionadas
 
 - [technical-documentation-and-maintenance](../technical-documentation-and-maintenance/SKILL.md) para validar comandos e materiais de apoio.

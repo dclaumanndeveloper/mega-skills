@@ -19,3 +19,7 @@ description: "Use when storing or querying points, polygons, distances, or servi
 4. Teste distâncias conhecidas, pontos no limite, dentro de buracos e fora da cobertura, eixos invertidos, CRS incorreto e polígonos inválidos. Inclua polos ou antimeridiano quando fizerem parte do alcance. Compare os resultados com uma referência e meça desempenho. Use `database-performance-optimization` para aprofundar o plano e `data-quality-validation` para automatizar verificações recorrentes.
 
 Entregue o esquema e as convenções de coordenadas, a consulta piloto ou proposta, as regras de fronteira e os resultados funcionais e de desempenho.
+
+### Exemplo
+
+Para buscar lojas em até 5 km, armazene coordenadas em um tipo geográfico com índice espacial, confirme a ordem longitude e latitude do GeoJSON, calcule a distância em metros e não em graus e teste com um ponto no limite e com uma loja fora da cobertura.

@@ -26,6 +26,10 @@ Entregue as transformações e testes, a versão do dataset e o manifesto com fo
 
 Consulte `../machine-learning-development/SKILL.md` para treinamento e `../historical-data-backfill/SKILL.md` para execução operacional de recálculos. Em instalação parcial, use os fluxos equivalentes do projeto e mantenha a validação temporal do dataset.
 
+### Exemplo
+
+Para prever cancelamento, construa o dataset com cada exemplo no instante da decisão, use apenas atributos disponíveis nesse momento (considerando o atraso de ingestão), separe a janela do rótulo, descarte quem ainda não tem acompanhamento suficiente e valide que um atributo calculado depois não entra no treino.
+
 ## Skills relacionadas
 
 - [reproducible-data-sampling](../reproducible-data-sampling/SKILL.md) para amostrar dados de forma reproduzível.
