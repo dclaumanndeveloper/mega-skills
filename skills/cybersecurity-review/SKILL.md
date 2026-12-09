@@ -7,6 +7,8 @@ description: Use when reviewing code or a pull request for security vulnerabilit
 
 Revise o código, verifique as dependências e investigue os alertas de CVE nessa ordem. Cada conclusão deve indicar a evidência disponível e a ação recomendada.
 
+**Modo de execução:** esta skill é somente leitura: não edite código, dependências nem configurações. Entregue o relatório e encaminhe as correções, quando autorizadas, a [cybersecurity-remediation](../cybersecurity-remediation/SKILL.md).
+
 ## 1. Revisar código ou PR
 
 - Identifique a revisão analisada. Em um PR, compare com a base e leia o contexto das mudanças. Indique se cada achado foi introduzido pelo PR, é preexistente ou tem origem indeterminada.
