@@ -25,3 +25,5 @@ description: "Use when automating application releases or publishing libraries a
 
 - [release-readiness-review](../release-readiness-review/SKILL.md) para critérios de prontidão antes de publicar.
 - [api-documentation-and-sdks](../api-documentation-and-sdks/SKILL.md) para gerar e validar clientes de API.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

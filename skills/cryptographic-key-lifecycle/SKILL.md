@@ -27,6 +27,10 @@ Entregue configurações versionadas, evidências de leitura, escrita e restaura
 
 Consulte `../secrets-and-credential-management/SKILL.md` para credenciais e `../backup-and-recovery/SKILL.md` para fluxos de restauração. Em instalação parcial, use os procedimentos do provedor e os ensaios equivalentes do projeto.
 
+### Exemplo
+
+Ao rotacionar a chave de criptografia de um banco, mantenha a chave antiga para ler dados e backups já existentes, grave os novos dados com a chave nova e teste a leitura de um backup antigo antes de aposentar a anterior.
+
 ## Skills relacionadas
 
 - [iot-and-embedded-systems](../iot-and-embedded-systems/SKILL.md) para identidade e chaves por dispositivo em frotas IoT.

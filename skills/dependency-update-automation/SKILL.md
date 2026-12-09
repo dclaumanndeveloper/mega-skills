@@ -20,7 +20,13 @@ description: "Use when automating routine dependency updates or planning major-v
 4. Respeite as proteções de branch e as verificações do CI. Configure merge automático apenas para classes autorizadas pela política, com os checks exigidos aprovados. Restrinja as permissões do bot e mantenha as credenciais do registro fora dos PRs e dos logs.
 5. Teste a configuração em modo de simulação quando disponível. Valide o agrupamento, a abertura separada de mudanças incompatíveis e o comportamento diante de falha no CI. Entregue as alterações, as evidências e as atualizações que ficaram pendentes.
 
+### Exemplo
+
+Para atualizar uma biblioteca com mudança incompatível, agrupe as atualizações de baixo risco, migre a maior em um PR separado com as correções necessárias e rode a suíte completa antes de mesclar.
+
 ## Skills relacionadas
 
 - [dependency-license-compliance](../dependency-license-compliance/SKILL.md) para verificar mudanças nas licenças.
 - [automated-regression-testing](../automated-regression-testing/SKILL.md) para validar os efeitos das atualizações.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

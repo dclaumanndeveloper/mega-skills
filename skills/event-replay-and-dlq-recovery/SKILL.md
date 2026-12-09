@@ -29,3 +29,5 @@ Recupere mensagens após verificar a causa da falha, a compatibilidade dos consu
 ### Exemplo
 
 Após corrigir o consumidor de pedidos, selecione um lote piloto da DLQ e verifique se o schema antigo ainda é aceito. Republique com os identificadores originais, confirme que os pedidos foram processados e amplie em etapas enquanto o serviço permanecer dentro dos limites.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

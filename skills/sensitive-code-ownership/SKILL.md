@@ -18,8 +18,14 @@ description: "Use when auditing responsibility for security-sensitive code or up
 3. Valide o encaminhamento com uma análise dos caminhos alterados ou um PR de teste autorizado. Registre quais revisores a plataforma solicita, se a aprovação é exigida e quais verificações ficaram pendentes.
 4. Entregue as mudanças, a matriz de cobertura antes e depois e os casos que ainda dependem de confirmação. Vincule o catálogo de serviços se ele fornecer a fonte de verdade das equipes.
 
+### Exemplo
+
+Se o código de autenticação não tem revisor designado, mapeie os arquivos sensíveis, atualize o CODEOWNERS com as pessoas responsáveis e confirme que um PR nessa pasta exige a aprovação delas.
+
 ## Referência e skills relacionadas
 
 - [OpenAI Skills — security-ownership-map](https://github.com/openai/skills/tree/main/skills/.curated/security-ownership-map) para análise de responsabilidade baseada no histórico Git. Esta skill acrescenta integração com o catálogo, correção e validação do encaminhamento de revisão.
 - [service-catalog-and-ownership](../service-catalog-and-ownership/SKILL.md) para confirmar responsáveis pelos serviços.
 - [security-threat-modeling](../security-threat-modeling/SKILL.md) para identificar fronteiras e componentes críticos.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

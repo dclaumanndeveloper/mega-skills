@@ -20,7 +20,13 @@ description: "Use when auditing dependency licenses, generating third-party noti
 4. Teste casos de licença permitida, bloqueada, desconhecida e dupla, exceção vencida, dependência transitiva e componente incorporado. Confirme que os avisos produzidos estão presentes no artefato final.
 5. Entregue a política implementada, o relatório, os avisos gerados, as evidências de teste e os casos pendentes de decisão.
 
+### Exemplo
+
+Para uma biblioteca com licença incompatível com a distribuição do produto, gere o inventário de licenças, identifique o caminho da dependência, substitua ou obtenha autorização e adicione a verificação ao CI.
+
 ## Skills relacionadas
 
 - [sbom-and-artifact-provenance](../sbom-and-artifact-provenance/SKILL.md) para inventário e vínculo com o artefato.
 - [release-versioning-and-publishing](../release-versioning-and-publishing/SKILL.md) para empacotamento e publicação.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

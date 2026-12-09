@@ -21,8 +21,14 @@ description: "Use when designing or implementing transactional email, push notif
 5. Teste em sandbox ou com provedores simulados. Cubra confirmação, rejeição, timeout, reprocessamento, alteração de preferência antes do envio, token expirado, troca de conta e isolamento de leitura.
 6. Entregue as alterações, as evidências de teste e os procedimentos para diagnosticar falhas. Acompanhe atraso das filas, falhas por canal, rejeições definitivas e entregas com estado incerto.
 
+### Exemplo
+
+Para o e-mail de confirmação de pedido, envie por um provedor com o domínio autenticado, acompanhe rejeições e reclamações, evite duplicidades e ofereça uma notificação dentro do app como alternativa.
+
 ## Skills relacionadas
 
 - [transactional-outbox](../transactional-outbox/SKILL.md) para persistir eventos junto a mudanças de negócio.
 - [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md) para reenvios e confirmação de operações incertas.
 - [email-domain-authentication](../email-domain-authentication/SKILL.md) para autenticar o domínio do remetente (SPF, DKIM, DMARC).
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

@@ -27,3 +27,7 @@ Em **modo somente leitura**, entregue inventário, orçamento por destino, matri
 Entregue configuração versionada, orçamento, matriz de compatibilidade, métricas antes e depois e procedimento de reversão. Registre testes executados e cenários pendentes.
 
 Consulte `../database-performance-optimization/SKILL.md` para gargalos de consultas e `../workload-failure-isolation/SKILL.md` para isolamento entre cargas. Em instalação parcial, use as métricas disponíveis e a documentação do motor, driver e proxy.
+
+### Exemplo
+
+Se a aplicação espera conexões em picos, calcule o limite por instância a partir do máximo do banco e do número de réplicas, meça a espera por conexão e valide o comportamento do driver ao devolver conexões ao pool.

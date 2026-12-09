@@ -26,3 +26,7 @@ Em **modo somente leitura**, entregue inventário e matriz `nome | registro | de
 Entregue o inventário, o diff de zona e delegação, evidências de resolução e validação DNSSEC, quando aplicável, e o plano de reversão. Registre dependências e verificações pendentes.
 
 Consulte `../tls-certificate-and-pki-management/SKILL.md` para certificados e `../system-decommissioning/SKILL.md` para desativação. Em instalação parcial, use os procedimentos equivalentes do registrador e do provedor DNS.
+
+### Exemplo
+
+Antes de migrar a zona DNS para outro provedor, inventarie todos os registros, replique-os no novo provedor, confirme a resolução antes da troca de delegação e ative o bloqueio de transferência do domínio.

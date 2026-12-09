@@ -18,8 +18,14 @@ description: "Use when designing original animated characters or standardizing e
 3. Revise clipes em sequência e compare quadros iniciais, intermediários e finais com a ficha. Confira rosto, silhueta, proporção, escala, mãos, acessórios e mudanças ao longo do movimento. Considere quais diferenças são explicadas pela perspectiva, iluminação ou ação prevista.
 4. Corrija os planos que apresentarem desvios e confira novamente os cortes vizinhos. Valide versões, ações e expressões representativas na resolução de entrega. Entregue a ficha, as referências por plano e o resultado da revisão de continuidade.
 
+### Exemplo
+
+Para uma série com um mascote, crie uma ficha com proporções, paleta e expressões, aplique-a em todos os planos e revise os quadros lado a lado para achar mudanças de cor ou de forma entre cenas.
+
 ## Referências e skills relacionadas
 
 - [Magnific](https://www.magnific.com/) para a referência de produção com personagens consistentes.
 - [animated-video-script-and-storyboard](../animated-video-script-and-storyboard/SKILL.md) para mapear ações, enquadramentos e transições.
 - [narrated-animated-video](../narrated-animated-video/SKILL.md) para produção da animação final.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

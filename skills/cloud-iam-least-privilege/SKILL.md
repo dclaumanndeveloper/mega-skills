@@ -25,3 +25,7 @@ Em **modo somente leitura**, entregue o inventário, as evidências e o plano pr
 Entregue a matriz de acesso efetivo, o diff das políticas, os resultados dos testes e o procedimento de reversão. Documente lacunas de visibilidade e exceções com responsável e prazo de revisão.
 
 Consulte `../secrets-and-credential-management/SKILL.md` para credenciais e `../ci-cd-workflow-hardening/SKILL.md` para identidades de deploy. Em instalação parcial, use os controles nativos do provedor e as práticas já adotadas no projeto.
+
+### Exemplo
+
+Para um papel com acesso administrativo usado por um job de backup, levante as ações realmente usadas, crie uma política restrita a elas, aplique em um ambiente de teste e confirme que o backup continua funcionando.

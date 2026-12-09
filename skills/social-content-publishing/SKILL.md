@@ -46,3 +46,5 @@ Para um vídeo pronto em um repositório privado, fixe o commit e valide os arqu
 
 - [social-content-performance](../social-content-performance/SKILL.md) para medir o desempenho das publicações.
 - [video-thumbnails-and-titles](../video-thumbnails-and-titles/SKILL.md) para escolher títulos e miniaturas.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

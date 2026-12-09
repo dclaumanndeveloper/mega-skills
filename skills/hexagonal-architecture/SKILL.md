@@ -19,3 +19,7 @@ description: "Use when application rules are tightly coupled to frameworks, data
 4. Use `architecture-tests-and-module-boundaries` para proteger as regras de dependência que importam para o fluxo. Amplie a refatoração somente após validar o primeiro fluxo, registrando dependências remanescentes e as etapas de adoção.
 
 Entregue o mapa de dependências, as portas e os adaptadores do fluxo, o impacto nos contratos e os resultados dos testes. Identifique verificações que dependam de infraestrutura indisponível.
+
+### Exemplo
+
+Se uma regra de negócio chama diretamente o ORM e uma API externa, defina portas para esses acessos, mova a regra para um caso de uso independente e teste-o com adaptadores falsos.

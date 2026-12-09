@@ -19,3 +19,7 @@ description: "Use when business outcomes such as discounts, eligibility, or ship
 4. Ensaie ativação e reversão quando houver publicação independente. Verifique propagação e compatibilidade com `distributed-service-configuration`. Use `domain-state-machine-design` para as transições que consomem a decisão e `domain-driven-architecture` para esclarecer sua propriedade.
 
 Entregue a tabela versionada, o contrato de avaliação, as regras de vigência e precedência e os resultados dos testes.
+
+### Exemplo
+
+Para regras de desconto que dependem de plano, volume e data, modele uma tabela com precedência e vigência, versione-a e teste os casos de sobreposição e de borda entre datas.

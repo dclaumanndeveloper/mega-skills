@@ -24,3 +24,5 @@ description: "Use when designing, implementing, or testing structured JSON respo
 - [OpenAI — Structured Outputs](https://platform.openai.com/docs/guides/structured-outputs) para diferenças entre respostas estruturadas e chamadas de ferramentas.
 - [ai-agent-action-approval](../ai-agent-action-approval/SKILL.md) para aprovação de ações com efeitos.
 - [api-contract-compatibility](../api-contract-compatibility/SKILL.md) para evolução e verificação de contratos.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

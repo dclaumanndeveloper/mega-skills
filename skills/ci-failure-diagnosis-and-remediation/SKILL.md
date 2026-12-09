@@ -19,7 +19,13 @@ description: "Use when diagnosing or fixing failed CI runs in GitHub Actions, Gi
 3. Execute as verificações locais aplicáveis e confirme o resultado em uma execução do CI associada ao commit corrigido, quando houver acesso. Confira a etapa afetada e os jobs dependentes. Evite disparar etapas de publicação ou deploy fora do escopo autorizado.
 4. Entregue o diagnóstico, as mudanças e os links das evidências. Informe separadamente o resultado local, o resultado do CI e qualquer validação que permaneça pendente.
 
+### Exemplo
+
+Se um job falha só no CI, reproduza com a mesma versão e variáveis, compare o log com uma execução verde, corrija a causa (por exemplo, uma dependência não fixada) e confirme com uma nova execução completa.
+
 ## Referência e skill relacionada
 
 - [OpenAI Skills — gh-fix-ci](https://github.com/openai/skills/tree/main/skills/.curated/gh-fix-ci) para investigação de checks e logs. Esta skill acrescenta GitLab CI, Azure Pipelines e validação por commit.
 - [flaky-test-diagnosis-and-remediation](../flaky-test-diagnosis-and-remediation/SKILL.md) para falhas intermitentes de testes.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

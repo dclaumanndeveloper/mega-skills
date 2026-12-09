@@ -19,8 +19,14 @@ description: "Use when planning videos for one channel or coordinating an editor
 4. Revise o calendário com a capacidade da equipe e a disponibilidade dos materiais. Defina como medir cada peça após a publicação e compare resultados em janelas e formatos adequados. Use a análise para ajustar a rodada seguinte.
 5. Entregue o calendário, os briefs e o mapa de reaproveitamento conforme o escopo. Registre hipóteses, dependências pendentes e a data proposta para revisão de resultados.
 
+### Exemplo
+
+Para uma campanha em três redes, defina o objetivo e a pauta, adapte formato e duração de cada vídeo à rede, monte o calendário e registre as métricas a acompanhar.
+
 ## Referência e skills relacionadas
 
 - [vidIQ — Next Video Planner](https://vidiq.com/) para planejamento de pautas e próximos vídeos.
 - [long-video-to-short-clips](../long-video-to-short-clips/SKILL.md) para preparar cortes a partir de um vídeo principal.
 - [social-content-publishing](../social-content-publishing/SKILL.md) para publicação autorizada das peças prontas.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

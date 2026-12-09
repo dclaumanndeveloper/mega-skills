@@ -24,3 +24,5 @@ description: "Use when planning animated shorts or longer explainers with a time
 - [Magnific](https://www.magnific.com/) para pré-visualização de cenas e planejamento visual.
 - [narrated-animated-video](../narrated-animated-video/SKILL.md) para produção da animação narrada.
 - [professional-video-editing](../professional-video-editing/SKILL.md) para montagem e validação dos cortes.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

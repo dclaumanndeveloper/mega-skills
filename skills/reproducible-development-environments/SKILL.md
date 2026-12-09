@@ -24,3 +24,5 @@ description: "Use when standardizing native or containerized development environ
 ## Skills relacionadas
 
 - [monorepo-build-and-ci](../monorepo-build-and-ci/SKILL.md) para configuração de workspaces e alinhamento com CI.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

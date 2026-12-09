@@ -29,3 +29,5 @@ Após confirmar um estorno parcial, registre um novo lançamento vinculado à ca
 ## Skills relacionadas
 
 - [monetary-data-and-currency-conversion](../monetary-data-and-currency-conversion/SKILL.md) para representar valores e converter moedas.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

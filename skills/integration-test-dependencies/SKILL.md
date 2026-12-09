@@ -21,7 +21,13 @@ description: "Use when isolating integration test dependencies with disposable s
 5. Garanta a limpeza dos recursos inclusive em falhas parciais de inicialização. Preserve diagnósticos úteis antes da limpeza. Valide a suíte a partir de um ambiente limpo, em série, em paralelo e no CI quando disponível.
 6. Entregue as alterações, os comandos de execução, os cenários verificados e as diferenças observadas entre a simulação e o serviço real.
 
+### Exemplo
+
+Para testar um serviço que usa banco e fila, suba instâncias descartáveis por teste, simule a API externa com respostas gravadas e confirme que os testes não dependem de serviços compartilhados.
+
 ## Skills relacionadas
 
 - [automated-regression-testing](../automated-regression-testing/SKILL.md) para organizar a suíte e as verificações de CI.
 - [flaky-test-diagnosis-and-remediation](../flaky-test-diagnosis-and-remediation/SKILL.md) para diagnosticar falhas intermitentes.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

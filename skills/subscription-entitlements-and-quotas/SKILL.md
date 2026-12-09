@@ -21,6 +21,12 @@ description: "Use when designing or implementing plan-based feature access, seat
 5. Teste funcionalidades permitidas e bloqueadas, isolamento entre contas, última unidade disponível, consumo concorrente, repetição de evento, renovação, upgrade, downgrade e fim da tolerância. Inclua falhas durante a operação e indisponibilidade da fonte de regras.
 6. Entregue as alterações com evidências dos testes. Registre decisões sobre contas legadas e documente métricas de bloqueio, atraso na aplicação de mudanças de plano e divergência de consumo.
 
+### Exemplo
+
+Para um plano com limite de cinco usuários, aplique o limite no servidor, trate o rebaixamento de plano com usuários acima do limite e teste a contagem de uso em chamadas concorrentes.
+
 ## Skill relacionada
 
 Use [subscription-billing](../subscription-billing/SKILL.md) para regras de cobrança, renovação e inadimplência que alimentam as decisões de acesso.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

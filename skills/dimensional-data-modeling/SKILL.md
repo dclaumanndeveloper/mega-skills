@@ -19,3 +19,7 @@ description: "Use when designing analytics facts, dimensions, or a star schema a
 4. Registre linhagem, fórmulas e evidências. Consulte `data-quality-validation` para verificações contínuas e `data-lineage-catalog` para a procedência dos campos. Compare desempenho e custo do modelo para consultas representativas antes de ampliar o escopo.
 
 Entregue o esquema estrela, a declaração de granularidade, a matriz de dimensões e métricas, a estratégia de carga e os resultados da reconciliação.
+
+### Exemplo
+
+Para vendas por produto e cliente, defina o grão da tabela de fatos, crie as dimensões e teste que somar por dimensões diferentes não conta o mesmo valor duas vezes.

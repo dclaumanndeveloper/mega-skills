@@ -26,3 +26,7 @@ Em **modo somente leitura**, entregue o inventário e a matriz de políticas com
 Entregue a matriz de políticas, os tipos e contratos atualizados, as mudanças de conversão ou rateio e as evidências dos testes. Registre exceções, decisões pendentes e diferenças de precisão entre sistemas.
 
 Consulte `../financial-ledger-and-audit-trail/SKILL.md` para lançamentos e `../cross-system-data-reconciliation/SKILL.md` para conciliação. Em instalação parcial, use os contratos e procedimentos equivalentes do projeto.
+
+### Exemplo
+
+Para somar valores em duas moedas, guarde o valor em unidades menores com a moeda, converta com uma taxa registrada com data, defina o arredondamento e teste um rateio que não perca centavos.

@@ -19,8 +19,14 @@ description: "Use when verifying code changes, pull requests, deployments, or pu
 4. Leia as saídas e associe cada resultado ao requisito. Se houver falha recuperável dentro do escopo autorizado, corrija e repita as verificações afetadas. Se uma checagem depender de acesso indisponível, registre o bloqueio e a evidência alternativa obtida.
 5. Entregue os resultados por requisito, com comandos ou links, identidade do commit ou artefato e ambiente. Declare concluídos apenas os resultados sustentados pelas evidências e indique falhas e verificações pendentes.
 
+### Exemplo
+
+Antes de dizer que um deploy terminou, confirme que a versão publicada é a esperada, rode a verificação de saúde e um fluxo principal e registre o que foi verificado e o que ficou sem verificar.
+
 ## Referência e skills relacionadas
 
 - [Superpowers — Verification Before Completion](https://github.com/obra/superpowers/tree/main/skills/verification-before-completion) para exigir evidência antes de declarar conclusão. Esta skill acrescenta mapeamento por requisito e verificações em PRs, deploys e artefatos.
 - [release-readiness-review](../release-readiness-review/SKILL.md) para avaliar prontidão antes da publicação.
 - [release-versioning-and-publishing](../release-versioning-and-publishing/SKILL.md) para preparar e publicar releases.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

@@ -21,8 +21,14 @@ description: "Use when designing or implementing real-time application updates w
 5. Limite buffers e defina como clientes lentos recuperam o estado após descarte ou encerramento. Teste entrega normal, desconexão, retomada, eventos repetidos ou fora de ordem, cursor expirado, troca de instância e revogação de acesso.
 6. Entregue as alterações, as evidências dos testes e as métricas de conexões ativas, reconexões, atraso de entrega e eventos descartados.
 
+### Exemplo
+
+Para notificações em tempo real, escolha SSE quando só o servidor envia, trate reconexão com o último identificador recebido, limite as conexões por usuário e teste a queda de rede.
+
 ## Skills relacionadas
 
 - [rate-limiting-and-backpressure](../rate-limiting-and-backpressure/SKILL.md) para limitação e controle de sobrecarga.
 - [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md) para reenvios e recuperação de estado.
 - [game-development](../game-development/SKILL.md) para jogos com multiplayer e tempo real.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

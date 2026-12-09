@@ -24,3 +24,5 @@ description: "Use when creating YouTube chapters or timestamped video indexes fo
 - [audio-transcription-and-validation](../audio-transcription-and-validation/SKILL.md) para marcações de tempo da transcrição.
 - [software-tutorial-video-production](../software-tutorial-video-production/SKILL.md) para organizar videoaulas por etapas.
 - [podcast-production-and-distribution](../podcast-production-and-distribution/SKILL.md) para capítulos e distribuição de podcasts.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

@@ -18,8 +18,14 @@ description: "Use when configuring or migrating repository instructions for codi
 3. Confira os arquivos, links e comandos. Quando o agente estiver disponível, faça uma sessão nova com uma tarefa representativa na raiz e, quando aplicável, em um módulo com regras próprias. Verifique quais instruções foram carregadas e se os comandos esperados foram usados. Registre separadamente as verificações estáticas e os testes observados por agente.
 4. Entregue os arquivos, o mapa de compatibilidade, as evidências e as pendências. Documente onde manter a fonte de verdade ao atualizar instruções comuns.
 
+### Exemplo
+
+Em um repositório que só tem instruções para um agente, crie as instruções equivalentes para os demais com os mesmos comandos de build e teste, remova divergências e confirme que cada agente carrega o arquivo esperado.
+
 ## Referência e skills relacionadas
 
 - [OpenAI Skills — Migrate to Codex](https://github.com/openai/skills/tree/main/skills/.curated/migrate-to-codex) para migração de instruções e configurações de agentes.
 - [technical-documentation-and-maintenance](../technical-documentation-and-maintenance/SKILL.md) para guias técnicos validados.
 - [skill-catalog-validation-and-maintenance](../skill-catalog-validation-and-maintenance/SKILL.md) para validar instalação e uso de skills.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

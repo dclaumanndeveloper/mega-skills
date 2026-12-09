@@ -35,3 +35,5 @@ Se a fatura do banco subir, compare o volume de operações e o custo por pedido
 ## Skills relacionadas
 
 - [data-warehouse-cost-governance](../data-warehouse-cost-governance/SKILL.md) para controlar custos de data warehouse.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

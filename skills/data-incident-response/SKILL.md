@@ -19,3 +19,7 @@ description: "Use when published datasets contain incorrect, incomplete, duplica
 4. Retome a publicação após verificar a correção, a entrega aos consumidores críticos e a normalização dos indicadores acordados. Adicione verificações de regressão pela `data-quality-validation`. Registre evidências, impacto residual e ações com responsáveis.
 
 Entregue a linha do tempo, o mapa de impacto, as versões corrigidas, as evidências no destino e o estado de relatórios e consumidores ainda pendentes.
+
+### Exemplo
+
+Se uma tabela publicada passou a ter linhas duplicadas, avise os consumidores, interrompa a publicação, corrija a carga, republique a partir de um ponto confiável e compare contagens e somas com a fonte antes de normalizar.

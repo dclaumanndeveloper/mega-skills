@@ -19,3 +19,7 @@ description: "Use when a published course needs a review of completion, particip
 3. Compare a versão anterior e a revisada em turmas com critérios e janelas de observação equivalentes. Registre diferenças de composição, mudanças simultâneas e tamanho da amostra. Em comparações observacionais, descreva a associação observada e as explicações alternativas. Se a janela de avaliação ainda estiver aberta, registre a data de reavaliação e mantenha o resultado como pendente.
 
 Entregue o diagnóstico agregado, as alterações realizadas ou propostas, o plano de medição e os resultados disponíveis. Indique se a evidência sustenta manter, ajustar ou reverter a revisão.
+
+### Exemplo
+
+Se a maioria dos alunos abandona no módulo três, compare conclusão e resultados por módulo, leia o feedback, proponha uma mudança (por exemplo, dividir o módulo) e meça o efeito na turma seguinte.

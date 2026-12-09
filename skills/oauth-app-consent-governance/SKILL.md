@@ -26,3 +26,7 @@ Em **modo somente leitura**, entregue a matriz `aplicativo | concessão | acesso
 Entregue inventário, decisões, mudanças, evidências sanitizadas e plano de reversão ou nova autorização. Registre lacunas de visibilidade e janelas residuais observadas ou ainda não verificadas.
 
 Consulte `../authentication-and-session-management/SKILL.md` para sessões da aplicação e `../cloud-iam-least-privilege/SKILL.md` para acesso a recursos de nuvem. Em instalação parcial, use os controles nativos do serviço e o fluxo de aprovação do projeto.
+
+### Exemplo
+
+Ao revisar os aplicativos de terceiros de um tenant, liste as concessões e os escopos, remova os sem uso e os com permissões excessivas e confirme com os responsáveis antes de revogar.

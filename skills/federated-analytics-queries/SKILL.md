@@ -19,3 +19,7 @@ description: "Use when analytics queries join independent data sources at read t
 4. Compare o piloto com uma referência no mesmo recorte. Teste tipos, fuso, precisão, registros ausentes, duplicação na junção, atraso, falha da fonte, credencial restrita e cancelamento. Meça latência, bytes transferidos, custo e carga na origem. Use `database-performance-optimization` para ajustes locais e `read-models-and-projections` quando for preciso materializar resultados.
 
 Entregue o mapa de fontes, o contrato de consistência, a consulta piloto ou proposta, os limites operacionais e as evidências dos testes.
+
+### Exemplo
+
+Para cruzar vendas de um banco com dados de um serviço externo, limite o volume transferido, defina o que acontece se uma fonte estiver lenta ou desatualizada e valide o resultado contra uma cópia de referência.

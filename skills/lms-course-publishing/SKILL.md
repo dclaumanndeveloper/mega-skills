@@ -26,3 +26,5 @@ Entregue o mapa de migração, a versão do pacote ou identificação do curso, 
 - [course-and-learning-path-design](../course-and-learning-path-design/SKILL.md) para estruturar trilhas e módulos antes de publicar.
 - [learning-credential-issuance](../learning-credential-issuance/SKILL.md) para emitir certificados e credenciais na conclusão.
 - [learning-analytics-and-course-improvement](../learning-analytics-and-course-improvement/SKILL.md) para analisar resultados e melhorar o curso.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

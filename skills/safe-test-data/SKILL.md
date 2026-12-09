@@ -32,3 +32,5 @@ Prepare dados que cubram o comportamento esperado e os casos de borda. Preserve 
 ### Exemplo
 
 Para testar arredondamento em pedidos, gere clientes fictícios, itens e pagamentos sandbox e fixe casos com descontos e valores no limite. Se o cenário exigir uma cópia autorizada, substitua identidades com o mesmo mapeamento entre tabelas e valide os totais e as referências antes de liberar o conjunto.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

@@ -20,7 +20,13 @@ description: "Use when auditing technical SEO, implementing indexation controls,
 4. Valide em ambiente de teste URLs representativas de cada template, incluindo status HTTP, canônicas, diretivas, HTML renderizado, dados estruturados e ausência de ciclos ou cadeias de redirecionamento. Inclua verificações de regressão para as páginas críticas.
 5. Entregue as alterações, as evidências e as pendências. Após um deploy autorizado, valide os sinais publicados e registre quais estados de indexação ainda dependem de novo rastreamento pelo buscador.
 
+### Exemplo
+
+Antes de migrar um site, mapeie as URLs antigas e novas, configure redirecionamentos permanentes, confira robots, sitemap e canônicas e acompanhe a indexação depois da virada.
+
 ## Skills relacionadas
 
 - [frontend-performance-optimization](../frontend-performance-optimization/SKILL.md) para desempenho e Core Web Vitals.
 - [internationalization-and-localization](../internationalization-and-localization/SKILL.md) para estratégia de idiomas e localidades.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

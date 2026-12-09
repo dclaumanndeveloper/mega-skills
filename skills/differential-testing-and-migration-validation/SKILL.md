@@ -20,7 +20,13 @@ description: "Use when comparing implementations during refactoring, library rep
 4. Classifique divergências como mudança esperada, defeito da referência, regressão da candidata ou inconclusiva. Converta casos relevantes em testes de regressão e execute a comparação novamente após os ajustes.
 5. Entregue o relatório com amostra, cobertura, divergências e limitações. Para migrações, indique se os critérios de aceite foram atingidos e quais evidências ainda faltam antes da promoção.
 
+### Exemplo
+
+Ao substituir uma biblioteca de datas, execute a implementação antiga e a nova sobre as mesmas entradas, compare os resultados e investigue cada divergência antes de remover a antiga.
+
 ## Skills relacionadas
 
 - [property-based-testing](../property-based-testing/SKILL.md) para gerar entradas e sequências de operações.
 - [api-contract-compatibility](../api-contract-compatibility/SKILL.md) para verificar compatibilidade dos contratos.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

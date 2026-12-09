@@ -20,3 +20,7 @@ description: "Use when retiring an entire application, service, or platform afte
 4. Verifique que o legado não recebe novos trabalhos, a operação de destino continua íntegra e os arquivos retidos seguem acessíveis apenas a perfis autorizados. Atualize o catálogo de serviços, a documentação operacional e os alertas. Registre recursos ainda ativos, motivo, responsável e próxima data de revisão.
 
 Entregue o inventário com o estado de cada recurso, as evidências de desligamento, o registro de retenção e recuperação e as pendências.
+
+### Exemplo
+
+Para desativar um sistema legado, confirme que ninguém mais o usa, migre ou arquive os dados pela política de retenção, avise as dependências, desligue em etapas reversíveis e remova os recursos por último.

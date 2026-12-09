@@ -19,3 +19,7 @@ description: "Use when domain write state must be reconstructed from an authorit
 4. Teste comandos concorrentes que disputem a mesma invariante, o mesmo comando entregue duas vezes, conflito de versão e timeout depois da gravação. Reconstitua a partir de histórias antigas, com e sem snapshot, e compare o estado. Teste a recuperação sem chamadas externas e verifique que falhas de histórico ficam visíveis. Use `event-replay-and-dlq-recovery` para reprocessar mensagens em operação, quando aplicável.
 
 Entregue os limites do agregado, o catálogo de eventos, o contrato de gravação, a estratégia de reconstrução e os resultados dos testes.
+
+### Exemplo
+
+Para uma conta com saldo, grave os eventos de depósito e saque como fonte de verdade, reconstrua o saldo a partir deles e teste a reprodução do histórico e a evolução do formato de um evento.

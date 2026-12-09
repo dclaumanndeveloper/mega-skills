@@ -26,3 +26,7 @@ Em **modo somente leitura**, entregue a matriz `conexão | identidade | emissor 
 Entregue inventário, configuração de emissão e alertas, versões dos pacotes de confiança, evidências por terminação e plano de implantação e reversão. Registre clientes e cenários ainda pendentes.
 
 Consulte `../cryptographic-key-lifecycle/SKILL.md` para chaves gerenciadas e `../incident-response/SKILL.md` para contenção. Em instalação parcial, use os procedimentos equivalentes do provedor e do projeto.
+
+### Exemplo
+
+Para evitar a expiração de certificados, inventarie-os com as datas, automatize a renovação com alerta antecipado e ensaie a troca de uma autoridade certificadora privada em homologação, com mTLS entre os serviços.

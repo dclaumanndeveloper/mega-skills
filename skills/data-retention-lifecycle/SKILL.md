@@ -30,3 +30,5 @@ Audite a retenção atual ou implemente políticas aprovadas. Confirme com os re
 ### Exemplo
 
 Para logs com prazo aprovado, simule a seleção pelo timestamp definido e exclua da seleção os registros cobertos por preservação. Confirme a regra e a contagem com o responsável antes de ativar a rotina. Verifique a expiração nas cópias e teste a restauração de um backup em ambiente isolado.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

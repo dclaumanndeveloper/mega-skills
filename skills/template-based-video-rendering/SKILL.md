@@ -24,3 +24,5 @@ description: "Use when creating reusable video templates or batch-rendering vide
 - [Remotion](https://www.remotion.dev/docs/) para composições parametrizadas e renderização programática.
 - [motion-graphics-and-animated-infographics](../motion-graphics-and-animated-infographics/SKILL.md) para conteúdo visual dinâmico.
 - [video-quality-control-and-export](../video-quality-control-and-export/SKILL.md) para validar os vídeos exportados.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

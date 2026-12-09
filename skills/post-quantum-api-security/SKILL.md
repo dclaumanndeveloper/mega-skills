@@ -39,6 +39,10 @@ ML-KEM é um mecanismo de encapsulamento de chaves. ML-DSA e SLH-DSA são algori
 - Se precisar manter compatibilidade legada, delimite os clientes autorizados, meça uso e falhas de negociação, defina prazo e critérios para encerrar a exceção e registre a estratégia de reversão. Se o perfil for obrigatório, trate negociação incompatível como falha.
 - Entregue as mudanças e um resumo com controles implementados, cobertura pós-quântica por trecho ou componente, testes executados e pendências, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Registre dependências de infraestrutura quando uma mudança no código da API não alcançar o ponto de terminação TLS.
 
+### Exemplo
+
+Para planejar a migração, inventarie onde há TLS, assinaturas e chaves de longa duração, priorize os dados que precisam permanecer confidenciais por anos e teste o suporte a algoritmos híbridos no ambiente de homologação.
+
 ### Referências
 
 - [NIST FIPS 203 — ML-KEM](https://csrc.nist.gov/pubs/fips/203/final)
@@ -49,3 +53,5 @@ ML-KEM é um mecanismo de encapsulamento de chaves. ML-DSA e SLH-DSA são algori
 ## Skills relacionadas
 
 - [post-quantum-microservices](../post-quantum-microservices/SKILL.md) para aplicar criptografia pós-quântica entre microsserviços.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

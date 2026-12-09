@@ -24,3 +24,5 @@ Entregue o glossário por contexto, o mapa de contextos e dados, os contratos do
 ## Skills relacionadas
 
 - [business-decision-table-design](../business-decision-table-design/SKILL.md) para modelar regras de decisão em tabelas.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

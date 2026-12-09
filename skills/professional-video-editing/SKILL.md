@@ -42,3 +42,5 @@ Em uma entrevista multicâmera, sincronize os planos e confira o alinhamento ao 
 ## Skills relacionadas
 
 - [video-color-correction-and-grading](../video-color-correction-and-grading/SKILL.md) para corrigir e graduar a cor.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

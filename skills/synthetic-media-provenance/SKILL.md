@@ -19,8 +19,14 @@ description: "Use when recording or verifying provenance for AI-generated or edi
 4. Após converter ou exportar, verifique novamente a credencial. Em publicações autorizadas, confira a declaração e a disponibilidade dos metadados na versão entregue pela plataforma. Se a plataforma remover as credenciais, registre a limitação e confirme a divulgação no canal de destino.
 5. Entregue o manifesto, o resultado da verificação e o texto de divulgação por canal. Identifique as versões e verificações pendentes.
 
+### Exemplo
+
+Ao publicar uma imagem gerada por IA, registre a ferramenta, o prompt e as edições, inclua os metadados de proveniência e a divulgação pública e verifique que a informação sobrevive à exportação.
+
 ## Referência e skills relacionadas
 
 - [C2PA — Coalition for Content Provenance and Authenticity](https://c2pa.org/) para manifestos, assinaturas e verificação.
 - [media-asset-and-rights-management](../media-asset-and-rights-management/SKILL.md) para direitos de uso e registro de versões.
 - [video-quality-control-and-export](../video-quality-control-and-export/SKILL.md) para conferir o arquivo final.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

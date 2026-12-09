@@ -13,6 +13,8 @@ Use a Parte 1 para leitura e planejamento. Use a Parte 2 quando o pedido incluir
 - Para preço fixo, defina renovação, upgrades, downgrades e cálculo proporcional. Para consumo, defina unidade, origem, agregação, faixas, franquias e início e fim da janela de medição. Especifique o tratamento de eventos atrasados, duplicados e correções após o fechamento da fatura.
 - Documente regras de precisão e arredondamento, limites, tratamento de pagamentos recusados, tentativas de cobrança e estados pendentes. Compare a capacidade do provedor com o contrato do produto e entregue o plano, exemplos de faturas e critérios de aceitação.
 
+Em **modo somente leitura**, entregue estados de cobrança, regras comerciais e riscos de cobrança indevida no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem alterar o projeto.
+
 ## Parte 2 — Implementação e testes
 
 - Reutilize o provedor e o SDK do projeto. Versione planos e preços, preservando as condições aplicáveis a assinaturas existentes. Modele transições explícitas e diferencie acesso ao produto, estado da assinatura, fatura e pagamento.
@@ -28,3 +30,5 @@ Para um plano com mensalidade e consumo adicional, simule um upgrade no meio do 
 ## Skills relacionadas
 
 - [payment-checkout-integration](../payment-checkout-integration/SKILL.md) para integrar o checkout de pagamento.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

@@ -19,3 +19,7 @@ description: "Use when an analytics pipeline must run and publish based on the r
 4. Teste o pipeline com duas fontes do mesmo período, uma delas atrasada, notificações duplicadas, erro após gravação parcial, entrada corrigida durante retentativa e reexecução seletiva. Verifique que consumidores leem somente saídas autorizadas para o recorte. Use `data-contract-design-and-validation` para as garantias das entradas e `historical-data-backfill` para recomputações históricas autorizadas.
 
 Entregue o grafo, a política de prontidão, o manifesto de execução, o contrato de publicação e os resultados dos testes.
+
+### Exemplo
+
+Para um relatório que depende de duas cargas, execute a transformação só quando as duas partições do dia estiverem prontas e validadas, e teste o atraso de uma delas e a reexecução de um dia.

@@ -35,3 +35,5 @@ Uma visão de pedidos agrega pagamento, estoque e entrega. Teste reentregas e ga
 ## Skills relacionadas
 
 - [event-sourced-domain-state](../event-sourced-domain-state/SKILL.md) para derivar o estado do domínio a partir de eventos.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

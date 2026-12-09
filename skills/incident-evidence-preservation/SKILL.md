@@ -26,3 +26,7 @@ Em **modo somente leitura**, entregue a matriz `fonte | intervalo | risco de per
 Entregue inventário, manifesto de integridade, registro de custódia, referências aos itens e evidências dos testes. Distinga fatos confirmados, lacunas e limitações da coleta.
 
 Consulte `../incident-response/SKILL.md` para contenção e recuperação e `../security-audit-logging/SKILL.md` para geração de eventos. Em instalação parcial, use os procedimentos de preservação aprovados no projeto.
+
+### Exemplo
+
+Em um incidente de acesso indevido, copie os logs relevantes para armazenamento protegido, registre o hash e quem coletou, preserve a ordem de volatilidade e só então inicie a contenção que altera o ambiente.

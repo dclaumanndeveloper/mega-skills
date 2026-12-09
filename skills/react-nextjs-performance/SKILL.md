@@ -20,7 +20,13 @@ description: "Use when auditing or improving React and Next.js performance, incl
 4. Compare a versão anterior e a candidata nas mesmas condições, com repetições suficientes para observar variação. Verifique carregamento inicial e navegação, interações, erros, estados de carregamento e isolamento de dados quando mudar o cache.
 5. Entregue as alterações, os resultados por rota, os comandos de reprodução e as condições não verificadas. Defina verificações de regressão quando a tarefa incluir integração ao CI.
 
+### Exemplo
+
+Se uma página do Next.js carrega lenta, meça o LCP e o tamanho do JavaScript, mova a busca de dados para o servidor, carregue sob demanda os componentes pesados e confirme a melhora nas métricas.
+
 ## Referência e skill relacionada
 
 - [Vercel Agent Skills — React Best Practices](https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices) para padrões de renderização e busca de dados. Esta skill acrescenta diagnóstico por roteador e comparação reproduzível antes e depois.
 - [frontend-performance-optimization](../frontend-performance-optimization/SKILL.md) para métricas e limites de desempenho no CI.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

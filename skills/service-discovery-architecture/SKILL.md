@@ -19,3 +19,7 @@ description: "Use when service clients need to discover runtime destinations or 
 4. Registre erros de resolução, idade dos destinos, falhas de conexão e atrasos de convergência. Documente os critérios de reversão antes de substituir um mecanismo de descoberta. Use `secure-redundant-apis` para disponibilidade da API e `autoscaling-and-capacity-management` para dimensionamento das réplicas.
 
 Entregue o mapa de resolução, as políticas de cache e atualização de conexões, o procedimento de retirada e os resultados dos testes.
+
+### Exemplo
+
+Para clientes que chamam um serviço escalado dinamicamente, registre as instâncias com verificação de saúde, atualize as rotas quando uma sai e teste o comportamento quando o resolvedor falha.

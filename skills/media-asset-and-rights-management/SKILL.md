@@ -18,8 +18,14 @@ description: "Use when organizing or versioning media assets or checking usage r
 3. Antes de publicar, confira vigência, escopo e atribuição. Sinalize ativos sem evidência suficiente para substituição ou revisão. Registre as decisões e, após uma substituição, verifique novamente a exportação e o manifesto.
 4. Teste casos de ativo sem registro, licença vencida, mudança de canal, atribuição obrigatória e substituição. Confira o conteúdo exportado e onde a atribuição será exibida. Entregue o inventário versionado, os manifestos e as pendências de direitos por destino.
 
+### Exemplo
+
+Antes de publicar um vídeo com música de terceiros, confira a licença do ativo para o destino e a data de vigência, registre a versão usada e substitua o que não tiver direito de uso.
+
 ## Skills relacionadas
 
 - [template-based-video-rendering](../template-based-video-rendering/SKILL.md) para vincular ativos a renders em lote.
 - [social-content-publishing](../social-content-publishing/SKILL.md) para publicar peças autorizadas.
 - [synthetic-media-provenance](../synthetic-media-provenance/SKILL.md) para registrar a proveniência de mídia sintética.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

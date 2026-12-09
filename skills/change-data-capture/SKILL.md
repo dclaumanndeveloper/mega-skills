@@ -31,3 +31,5 @@ Para alimentar um índice a partir do PostgreSQL, obtenha um snapshot ligado à 
 ## Skills relacionadas
 
 - [lakehouse-table-maintenance](../lakehouse-table-maintenance/SKILL.md) para manter tabelas de lakehouse alimentadas por mudanças.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

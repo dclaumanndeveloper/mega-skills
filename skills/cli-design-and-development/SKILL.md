@@ -27,3 +27,5 @@ description: "Use when creating or modernizing command-line tools for people, sc
 ## Skills relacionadas
 
 - [shell-scripting-and-automation](../shell-scripting-and-automation/SKILL.md) para escrever scripts de shell seguros.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

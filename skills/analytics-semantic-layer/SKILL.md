@@ -20,8 +20,14 @@ description: "Use when reports or tools need shared, versioned analytics metrics
 
 Entregue as definições versionadas, a origem dos dados, o registro dos consumidores e as evidências de consistência entre relatórios.
 
+### Exemplo
+
+Quando dois relatórios divergem no valor da receita, defina a métrica uma vez na camada semântica, versione-a, aponte os dois relatórios para ela e compare os resultados com a consulta de referência.
+
 ## Skills relacionadas
 
 - [dimensional-data-modeling](../dimensional-data-modeling/SKILL.md) para modelar fatos e dimensões.
 - [federated-analytics-queries](../federated-analytics-queries/SKILL.md) para consultar várias fontes sem copiá-las.
 - [data-visualization-and-dashboards](../data-visualization-and-dashboards/SKILL.md) para apresentar as métricas em gráficos e dashboards.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

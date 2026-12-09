@@ -19,9 +19,15 @@ description: "Use when inspecting or exporting vertical and horizontal videos fo
 4. Inspecione e reproduza cada arquivo exportado. Confira o início, o meio, o fim e os trechos com falhas anteriores. Para animações, verifique se o movimento previsto aparece nas cenas. Se houver uma prévia autorizada na plataforma, compare a reprodução após o processamento e registre as diferenças.
 5. Entregue os arquivos por destino, os parâmetros de exportação e o resultado das verificações. Registre defeitos da fonte e verificações que ficaram pendentes.
 
+### Exemplo
+
+Antes de exportar um vídeo para redes sociais, confira o áudio, a legibilidade em tela pequena e as margens seguras, exporte nas proporções vertical e horizontal e verifique o arquivo final no aparelho.
+
 ## Skills relacionadas
 
 - [professional-video-editing](../professional-video-editing/SKILL.md) para corrigir problemas na montagem.
 - [narrated-animated-video](../narrated-animated-video/SKILL.md) para revisar movimentos e cenas da animação.
 - [video-localization-and-dubbing](../video-localization-and-dubbing/SKILL.md) para revisar versões de áudio e legendas por idioma.
 - [live-streaming-production](../live-streaming-production/SKILL.md) para conduzir transmissões ao vivo.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

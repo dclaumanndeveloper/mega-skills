@@ -33,3 +33,5 @@ Verifique como a aplicação degrada e se recupera quando uma dependência fica 
 ### Exemplo
 
 Em homologação isolada, interrompa temporariamente o broker de teste. Confira se pedidos aceitos foram persistidos e se a API respeitou o timeout esperado. Restaure o broker, observe a drenagem da fila e confirme que reentregas não duplicaram efeitos.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

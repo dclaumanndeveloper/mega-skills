@@ -20,6 +20,12 @@ description: "Use when analytical datasets need consistent row, column, or aggre
 
 Entregue a matriz de acesso, os pontos de aplicação, o procedimento de revogação e as evidências dos testes por caminho de consumo.
 
+### Exemplo
+
+Se um dashboard mostra a todos os analistas dados que a consulta SQL restringe, aplique a mesma regra de linha e coluna nas duas camadas e teste com perfis diferentes que as exportações respeitam o mesmo limite.
+
 ## Skills relacionadas
 
 - [differential-privacy-for-analytics](../differential-privacy-for-analytics/SKILL.md) para proteger resultados agregados com privacidade diferencial.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

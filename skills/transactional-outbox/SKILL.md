@@ -13,6 +13,8 @@ Use a primeira parte para leitura e planejamento. Use a segunda quando o pedido 
 - Identifique motor, versão, broker, contratos de eventos, consumidores, volume, latência e ordem exigida por entidade. Compare um worker de leitura periódica com captura de alterações (CDC). Considere suporte, carga no banco, retenção de logs e recuperação.
 - Defina identificador estável do evento, tipo, versão, chave da entidade, payload mínimo e destino. Documente ordem exigida, retenção da outbox, confirmação esperada do broker e idempotência dos consumidores. Entregue plano com riscos, critérios de sucesso e estratégia de transição.
 
+Em **modo somente leitura**, entregue pontos de publicação e riscos de perda ou duplicidade no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem alterar o projeto.
+
 ## Parte 2 — Implementação e testes
 
 ### Persistir o evento
@@ -36,3 +38,5 @@ Use a primeira parte para leitura e planejamento. Use a segunda quando o pedido 
 ### Exemplo
 
 Grave o pedido e o evento na mesma transação. Simule uma queda logo após o commit. Após reiniciar o worker ou conector, confirme que o pedido chega ao consumidor. Simule nova queda antes de registrar a confirmação local e verifique que uma eventual reentrega preserva o identificador e não duplica o efeito.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

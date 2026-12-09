@@ -45,3 +45,5 @@ Se erros aumentarem após um deploy, compare as versões e valide se uma migrati
 ## Skills relacionadas
 
 - [data-incident-response](../data-incident-response/SKILL.md) para tratar incidentes com dados publicados.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

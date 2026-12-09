@@ -39,3 +39,5 @@ Implemente um serviço executável e seus pontos de integração. Use [post-quan
 ### Exemplo
 
 Ao extrair pedidos, mantenha uma fonte de escrita durante a cópia inicial e a sincronização. Verifique a paridade antes de transferir a escrita e encaminhar o tráfego. Use outbox para publicar mudanças e trate entregas repetidas no consumidor. Se o broker não suportar o perfil híbrido, registre a lacuna de produtores e consumidores separadamente e valide a atualização antes de exigir o perfil nesses trechos.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

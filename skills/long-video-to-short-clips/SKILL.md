@@ -18,9 +18,15 @@ description: "Use when selecting timestamped excerpts or editing and exporting s
 3. Sincronize as legendas com a linha do tempo editada. Revise nomes, números, volume e cortes de áudio. Exporte conforme as especificações atuais de cada canal e reproduza os arquivos exportados.
 4. Confira se cada clipe funciona sozinho e se preserva o sentido do original. Valide enquadramento, duração, nitidez e sincronismo. Entregue os clipes, as legendas quando solicitadas e a lista que vincula cada arquivo aos intervalos do vídeo fonte.
 
+### Exemplo
+
+De uma palestra de uma hora, selecione trechos com começo e fim claros, corte cada um com legendas e proporção vertical, valide o áudio e exporte com título e descrição.
+
 ## Skills relacionadas
 
 - [audio-transcription-and-validation](../audio-transcription-and-validation/SKILL.md) para transcrição e marcações de tempo.
 - [professional-video-editing](../professional-video-editing/SKILL.md) para montagem e tratamento do áudio.
 - [video-quality-control-and-export](../video-quality-control-and-export/SKILL.md) para validação dos arquivos finais.
 - [social-video-editorial-planning](../social-video-editorial-planning/SKILL.md) para planejar a pauta dos cortes.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

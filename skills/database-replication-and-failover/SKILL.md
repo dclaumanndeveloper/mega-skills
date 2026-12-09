@@ -27,3 +27,7 @@ Em **modo somente leitura**, entregue topologia, métricas observadas, riscos e 
 Entregue diagrama, configurações, política de leitura, alertas, procedimento de promoção e reintegração, medições e critérios de interrupção. Execute promoções e ensaios em produção apenas no escopo autorizado.
 
 Consulte `../backup-and-recovery/SKILL.md` para restauração e `../service-resilience-testing/SKILL.md` para falhas que envolvam vários serviços. Em instalação parcial, use os procedimentos equivalentes do motor e do projeto.
+
+### Exemplo
+
+Para direcionar leituras a uma réplica, trate o atraso de replicação (leia do primário logo após escrever), ensaie uma troca planejada em ambiente de teste e meça o tempo de recuperação e a perda de dados.

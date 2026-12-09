@@ -20,7 +20,13 @@ description: "Use when a data pipeline needs to fill historical gaps or recomput
 
 Entregue o manifesto de execução, a cobertura histórica, os resultados de reconciliação e os procedimentos de publicação, retomada e reversão.
 
+### Exemplo
+
+Para recalcular três meses de uma métrica enquanto a carga diária continua, processe por partições em lotes retomáveis, isole a escrita do backfill da produção e compare o resultado com a fonte antes de publicar.
+
 ## Skills relacionadas
 
 - [data-pipeline-orchestration](../data-pipeline-orchestration/SKILL.md) para orquestrar a execução dos pipelines.
 - [incremental-analytics-transformations](../incremental-analytics-transformations/SKILL.md) para manter transformações analíticas incrementais.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
