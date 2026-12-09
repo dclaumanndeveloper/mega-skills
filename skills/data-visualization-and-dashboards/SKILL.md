@@ -3,40 +3,40 @@ name: data-visualization-and-dashboards
 description: "Use when designing, reviewing, or building charts and dashboards: choosing chart types, encoding data honestly, layout, filters, performance, accessibility, and data correctness. Use para projetar, revisar ou construir gráficos e dashboards: escolha do tipo de gráfico, codificação honesta dos dados, layout, filtros, desempenho, acessibilidade e correção dos dados."
 ---
 
-# Visualização de dados e dashboards
+# Data visualization and dashboards
 
-Esta skill trata de **como os dados são apresentados e lidos**. Definição de métricas fica em `../analytics-semantic-layer/SKILL.md`, eventos e funis de produto em `../product-analytics-instrumentation/SKILL.md`, acesso aos dados em `../analytics-data-access-governance/SKILL.md`, qualidade em `../data-quality-validation/SKILL.md`, interface geral em `../frontend-design/SKILL.md` e acessibilidade web em `../accessibility-audit-and-remediation/SKILL.md`.
+This skill covers **how data is presented and read**. Metric definition is in `../analytics-semantic-layer/SKILL.md`, product events and funnels in `../product-analytics-instrumentation/SKILL.md`, data access in `../analytics-data-access-governance/SKILL.md`, quality in `../data-quality-validation/SKILL.md`, general interface in `../frontend-design/SKILL.md` and web accessibility in `../accessibility-audit-and-remediation/SKILL.md`.
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Defina o público e as decisões que o painel deve apoiar: perguntas que precisa responder, quem o usa, com que frequência e em que dispositivo. Um dashboard sem decisão associada vira ruído.
-2. Confirme a origem e o significado de cada métrica (definição, filtro, período, fuso, atraso de atualização) com a camada semântica, em vez de recalcular regras em cada gráfico, e registre divergências entre painéis.
-3. Revise a escolha dos gráficos pela pergunta: comparação (barras), tendência (linhas), composição (barras empilhadas com cuidado), distribuição (histograma) e relação (dispersão). Evite pizza com muitas fatias, eixos truncados que exageram diferenças, escalas duplas, 3D e cores sem significado.
-4. Revise a leitura: título que diz o que o gráfico mostra, unidades, período e fonte visíveis, comparações com meta ou período anterior, destaque do que importa e poucos elementos por tela.
-5. Revise acessibilidade e desempenho: contraste e paletas seguras para daltonismo, informação não só por cor, alternativas em texto ou tabela, navegação por teclado, tempo de carregamento e consultas pesadas por filtro.
+1. Define the audience and the decisions the dashboard should support: the questions it must answer, who uses it, how often and on what device. A dashboard with no associated decision becomes noise.
+2. Confirm the origin and meaning of each metric (definition, filter, period, timezone, refresh lag) with the semantic layer, instead of recomputing rules in each chart, and record divergences between dashboards.
+3. Review the choice of charts by the question: comparison (bars), trend (lines), composition (stacked bars, with care), distribution (histogram) and relationship (scatter). Avoid pie charts with many slices, truncated axes that exaggerate differences, dual scales, 3D and colors with no meaning.
+4. Review readability: a title that says what the chart shows, units, period and source visible, comparisons with a target or the previous period, emphasis on what matters and few elements per screen.
+5. Review accessibility and performance: contrast and color-blind-safe palettes, information not conveyed by color alone, text or table alternatives, keyboard navigation, load time and heavy queries per filter.
 
-Em **modo somente leitura**, entregue os achados, no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem alterar painéis.
+In **read-only mode**, deliver the findings, in the format `Severity | Origin | Evidence | Applicability/State | Recommended action`, without changing dashboards.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Construa a partir de uma consulta ou modelo versionado, com a métrica vinda da camada semântica, e registre filtros padrão, período e fuso.
-2. Aplique o desenho: hierarquia clara (resumo no topo, detalhe abaixo), consistência de cores e escalas entre gráficos, rótulos diretos em vez de legendas distantes e estados vazios e de erro explícitos.
-3. Valide a correção: compare números com uma consulta independente ou com a fonte, teste filtros combinados, períodos de borda e dados ausentes, e confirme o que acontece com dados atrasados.
-4. Otimize o desempenho com agregações pré-calculadas, limites de linhas, cache e carregamento sob demanda, e meça o tempo por interação.
-5. Controle o acesso por perfil (linha e coluna, quando houver dados sensíveis) e documente a finalidade, os donos, a frequência de atualização e a revisão periódica para aposentar painéis sem uso.
+1. Build from a versioned query or model, with the metric coming from the semantic layer, and record the default filters, period and timezone.
+2. Apply the design: a clear hierarchy (summary on top, detail below), consistent colors and scales across charts, direct labels instead of distant legends and explicit empty and error states.
+3. Validate correctness: compare numbers with an independent query or with the source, test combined filters, boundary periods and missing data, and confirm what happens with late data.
+4. Optimize performance with precomputed aggregations, row limits, caching and on-demand loading, and measure the time per interaction.
+5. Control access by profile (row and column, when there is sensitive data) and document the purpose, owners, refresh frequency and periodic review to retire unused dashboards.
 
-## Entrega
+## Delivery
 
-Entregue o painel ou as recomendações, as definições das métricas, as evidências de conferência dos números, o resultado de acessibilidade e desempenho e o que ficou sem verificar.
+Deliver the dashboard or the recommendations, the metric definitions, the evidence of checking the numbers, the accessibility and performance results and what remained unverified.
 
-### Exemplo
+### Example
 
-Em um painel de vendas com um gráfico de pizza de dez regiões e eixo truncado, troque por barras ordenadas com eixo iniciado em zero, mostre a meta como linha de referência, adicione uma tabela alternativa e confirme que o total bate com a consulta da fonte.
+In a sales dashboard with a pie chart of ten regions and a truncated axis, replace it with sorted bars with an axis starting at zero, show the target as a reference line, add an alternative table and confirm that the total matches the source query.
 
-## Skills relacionadas
+## Related skills
 
-- [web-canvas-and-3d-graphics](../web-canvas-and-3d-graphics/SKILL.md) para visualizações 3D ou com muitos elementos em Canvas e WebGL.
-- [presentation-and-slide-deck-design](../presentation-and-slide-deck-design/SKILL.md) para levar gráficos a uma apresentação.
-- [exploratory-data-analysis-and-statistics](../exploratory-data-analysis-and-statistics/SKILL.md) para a análise por trás dos gráficos.
+- [web-canvas-and-3d-graphics](../web-canvas-and-3d-graphics/SKILL.md) for 3D visualizations or ones with many elements in Canvas and WebGL.
+- [presentation-and-slide-deck-design](../presentation-and-slide-deck-design/SKILL.md) to bring charts into a presentation.
+- [exploratory-data-analysis-and-statistics](../exploratory-data-analysis-and-statistics/SKILL.md) for the analysis behind the charts.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

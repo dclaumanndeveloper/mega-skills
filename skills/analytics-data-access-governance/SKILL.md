@@ -3,29 +3,29 @@ name: analytics-data-access-governance
 description: "Use when analytical datasets need consistent row, column, or aggregate access across SQL, dashboards, exports, and scheduled reports. Use ao governar o acesso a dados analíticos."
 ---
 
-# Controle de acesso a dados analíticos
+# Access control for analytical data
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Inventarie conjuntos de dados, proprietários, classificações e caminhos de consumo. Inclua SQL direto, visões, painéis, APIs, caches, extrações e entregas agendadas. Identifique a identidade usada para consultar e a identidade do destinatário quando forem distintas.
-2. Defina a matriz de acesso com perfis, regiões ou organizações, colunas sensíveis, recortes agregados e operações autorizadas. Registre como conceder, revisar e revogar acesso. Quando o público só puder ver agregados, avalie a exposição por grupos pequenos, filtros, detalhamento e combinações de consultas.
-3. Determine onde a política é aplicada e como será mantida através de derivados. Mapeie credenciais compartilhadas, cópias e artefatos exportados. Defina quais acessos a artefatos ainda podem ser revogados após a geração e como lidar com cópias já entregues. Em modo somente leitura, entregue o mapa, os achados e a matriz de teste.
+1. Inventory datasets, owners, classifications and consumption paths. Include direct SQL, views, dashboards, APIs, caches, extracts and scheduled deliveries. Identify the identity used to query and the recipient's identity when they differ.
+2. Define the access matrix with profiles, regions or organizations, sensitive columns, aggregated slices and authorized operations. Record how to grant, review and revoke access. When the audience may see only aggregates, assess exposure through small groups, filters, drill-down and combinations of queries.
+3. Determine where the policy is applied and how it will be kept across derivatives. Map shared credentials, copies and exported artifacts. Define which accesses to artifacts can still be revoked after generation and how to handle copies already delivered. In read-only mode, deliver the map, the findings and the test matrix.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Reutilize as políticas de autorização e os recursos do banco ou da plataforma analítica. Aplique filtros por linha, restrição ou mascaramento de coluna e controles de agregação na fronteira confiável de consulta. Restrinja o acesso direto às tabelas base, às materializações e aos objetos de exportação. Quando a ferramenta usar uma conta de serviço, preserve ou verifique o escopo do consumidor efetivo.
-2. Vincule caches e artefatos ao escopo autorizado e invalide ou revalide resultados quando as permissões mudarem. Para exportações e relatórios agendados, verifique acesso na execução e na entrega, inclusive quando a tarefa já estiver na fila. Proteja links e arquivos armazenados conforme a política. Após revogação, verifique que novas consultas, reenvios e downloads gerenciados são bloqueados.
-3. Teste com identidades sintéticas. Compare consultas, painéis, detalhamento, exportações e agendamentos sob perfis distintos. Inclua uma revogação após enfileirar uma exportação, um cache gerado antes da mudança e uma conta de serviço com acesso mais amplo que o destinatário. Confira que o mascaramento se mantém em derivados e que agregações não revelam campos ou grupos protegidos.
-4. Registre concessões, alterações, consultas e exportações conforme a política, minimizando dados sensíveis nos logs. Use `authorization-and-tenant-isolation` para a política central de identidade e `analytics-semantic-layer` para definições reutilizáveis de métricas.
+1. Reuse the authorization policies and features of the database or the analytics platform. Apply row filters, column restriction or masking and aggregation controls at the trusted query boundary. Restrict direct access to base tables, materializations and export objects. When the tool uses a service account, preserve or verify the scope of the effective consumer.
+2. Tie caches and artifacts to the authorized scope and invalidate or revalidate results when permissions change. For exports and scheduled reports, verify access at execution and at delivery, including when the task is already queued. Protect stored links and files according to the policy. After revocation, verify that new queries, resends and managed downloads are blocked.
+3. Test with synthetic identities. Compare queries, dashboards, drill-down, exports and schedules under different profiles. Include a revocation after queuing an export, a cache generated before the change and a service account with broader access than the recipient. Check that masking holds in derivatives and that aggregations don't reveal protected fields or groups.
+4. Record grants, changes, queries and exports according to the policy, minimizing sensitive data in the logs. Use `authorization-and-tenant-isolation` for the central identity policy and `analytics-semantic-layer` for reusable metric definitions.
 
-Entregue a matriz de acesso, os pontos de aplicação, o procedimento de revogação e as evidências dos testes por caminho de consumo.
+Deliver the access matrix, the enforcement points, the revocation procedure and the test evidence per consumption path.
 
-### Exemplo
+### Example
 
-Se um dashboard mostra a todos os analistas dados que a consulta SQL restringe, aplique a mesma regra de linha e coluna nas duas camadas e teste com perfis diferentes que as exportações respeitam o mesmo limite.
+If a dashboard shows all analysts data that the SQL query restricts, apply the same row and column rule in both layers and test with different profiles that exports respect the same limit.
 
-## Skills relacionadas
+## Related skills
 
-- [differential-privacy-for-analytics](../differential-privacy-for-analytics/SKILL.md) para proteger resultados agregados com privacidade diferencial.
+- [differential-privacy-for-analytics](../differential-privacy-for-analytics/SKILL.md) to protect aggregated results with differential privacy.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

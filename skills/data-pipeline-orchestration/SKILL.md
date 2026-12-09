@@ -3,23 +3,23 @@ name: data-pipeline-orchestration
 description: "Use when an analytics pipeline must run and publish based on the readiness of versioned dataset partitions (e.g. orchestrate ETL jobs, DAGs with dependencies and retries, Airflow-style scheduling, rerun without duplicates). Use ao orquestrar pipelines por dependências de dados e critérios de prontidão (p. ex.: orquestrar jobs de ETL, DAGs com dependências e novas tentativas, agendamento estilo Airflow, reexecutar sem duplicar)."
 ---
 
-# Orquestração de pipelines por disponibilidade dos dados
+# Pipeline orchestration by data availability
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Mapeie o grafo de entradas, transformações e saídas. Identifique responsáveis, granularidade das partições, calendário e fuso. Defina como relacionar partições entre fontes com granularidades diferentes e quais entradas são obrigatórias ou opcionais.
-2. Defina prontidão com evidência de publicação completa e válida, como manifesto confirmado, watermark ou versão publicada com verificações aprovadas. Diferencie partição vazia válida, ausente, atrasada e incompleta. Documente prazo de espera, política de exceção e tratamento de correções.
-3. Defina os estados de execução e de publicação por partição. Planeje como reproduzir o resultado com versões fixadas das entradas e da transformação. Em modo somente leitura, entregue o grafo, os critérios de prontidão e o plano de testes.
+1. Map the graph of inputs, transformations and outputs. Identify owners, partition granularity, calendar and timezone. Define how to relate partitions across sources with different granularities and which inputs are mandatory or optional.
+2. Define readiness with evidence of a complete and valid publication, such as a confirmed manifest, a watermark or a published version with checks passed. Distinguish a valid empty partition from a missing, late and incomplete one. Document the wait deadline, the exception policy and the handling of corrections.
+3. Define the execution and publication states per partition. Plan how to reproduce the result with pinned versions of the inputs and the transformation. In read-only mode, deliver the graph, the readiness criteria and the test plan.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Reutilize o orquestrador do projeto e declare as dependências de cada partição. Trate notificações como sinais para verificar a prontidão na fonte oficial. Antes de executar, valide as entradas obrigatórias e fixe suas versões em um manifesto da execução. Se uma entrada mudar, preserve o manifesto numa retentativa ou abra uma nova revisão conforme a política.
-2. Use uma identidade estável por pipeline, partição e revisão. Elimine gatilhos duplicados e coordene execuções que disputem a mesma saída. Reexecute apenas etapas pendentes ou invalidadas e reaproveite resultados somente quando insumos e transformação continuarem compatíveis.
-3. Grave saídas intermediárias sem expô-las como completas. Valide a saída e publique-a com uma transição atômica ou versionada. Impeça uma execução antiga de sobrescrever uma revisão mais nova. Registre a origem efetiva dos insumos e diferencie espera, atraso, falha e publicação concluída.
-4. Teste o pipeline com duas fontes do mesmo período, uma delas atrasada, notificações duplicadas, erro após gravação parcial, entrada corrigida durante retentativa e reexecução seletiva. Verifique que consumidores leem somente saídas autorizadas para o recorte. Use `data-contract-design-and-validation` para as garantias das entradas e `historical-data-backfill` para recomputações históricas autorizadas.
+1. Reuse the project's orchestrator and declare the dependencies of each partition. Treat notifications as signals to check readiness at the official source. Before running, validate the mandatory inputs and pin their versions in an execution manifest. If an input changes, preserve the manifest on a retry or open a new revision according to the policy.
+2. Use a stable identity per pipeline, partition and revision. Eliminate duplicate triggers and coordinate runs that compete for the same output. Rerun only pending or invalidated steps and reuse results only when inputs and transformation remain compatible.
+3. Write intermediate outputs without exposing them as complete. Validate the output and publish it with an atomic or versioned transition. Prevent an old run from overwriting a newer revision. Record the actual origin of the inputs and distinguish waiting, lateness, failure and completed publication.
+4. Test the pipeline with two sources for the same period, one of them late, duplicate notifications, an error after a partial write, an input corrected during a retry and a selective rerun. Verify that consumers read only outputs authorized for the slice. Use `data-contract-design-and-validation` for the inputs' guarantees and `historical-data-backfill` for authorized historical recomputation.
 
-Entregue o grafo, a política de prontidão, o manifesto de execução, o contrato de publicação e os resultados dos testes.
+Deliver the graph, the readiness policy, the execution manifest, the publication contract and the test results.
 
-### Exemplo
+### Example
 
-Para um relatório que depende de duas cargas, execute a transformação só quando as duas partições do dia estiverem prontas e validadas, e teste o atraso de uma delas e a reexecução de um dia.
+For a report that depends on two loads, run the transformation only when both of the day's partitions are ready and validated, and test the delay of one of them and the rerun of a day.

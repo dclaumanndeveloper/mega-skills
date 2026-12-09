@@ -3,23 +3,23 @@ name: data-incident-response
 description: "Use when published datasets contain incorrect, incomplete, duplicated, or stale data and downstream consumers may already be affected (e.g. bad or corrupted data reached production or customers, trace wrong records to the source, repair and reprocess). Use na resposta a incidentes de dados publicados (p. ex.: dados errados ou corrompidos em produção ou nos clientes, rastrear registros incorretos até a origem, reparar e reprocessar)."
 ---
 
-# Resposta a incidentes de dados
+# Data incident response
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Acione o responsável conforme `incident-response`. Registre início provável, detecção, versões e períodos suspeitos. Identifique a última publicação confiável. Separe a hipótese inicial, os erros confirmados e os recortes ainda sem evidência.
-2. Compare versões e resultados com a fonte no mesmo ponto lógico. Use manifestos, checkpoints, histórico das transformações e `data-lineage-catalog` para rastrear o erro até painéis, APIs, tabelas derivadas e exportações. Distinga o que foi publicado, o que foi efetivamente consumido e o que ainda não pôde ser verificado.
-3. Preserve evidências, versões e identificadores com acesso restrito. Estime impacto por consumidor, período e decisão dependente. Defina quais saídas precisam ser suspensas, sinalizadas ou corrigidas primeiro e quem pode autorizar a intervenção. Em modo somente leitura, entregue diagnóstico e mitigação proposta.
+1. Call the owner according to `incident-response`. Record the likely start, detection, versions and suspect periods. Identify the last trusted publication. Separate the initial hypothesis, the confirmed errors and the slices still without evidence.
+2. Compare versions and results with the source at the same logical point. Use manifests, checkpoints, the transformation history and `data-lineage-catalog` to trace the error to dashboards, APIs, derived tables and exports. Distinguish what was published, what was actually consumed and what could not yet be verified.
+3. Preserve evidence, versions and identifiers with restricted access. Estimate the impact per consumer, period and dependent decision. Define which outputs need to be suspended, flagged or fixed first and who can authorize the intervention. In read-only mode, deliver the diagnosis and the proposed mitigation.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Contenha a propagação com o controle autorizado de menor alcance que proteja os consumidores. Bloqueie publicações ou distribuições afetadas e sinalize saídas incorretas. Quando houver uma versão anterior confiável e adequada, disponibilize-a com indicação do recorte e da atualização. Preserve os dados necessários à investigação.
-2. Corrija a causa e recalcule os recortes afetados em saída isolada com `historical-data-backfill` quando aplicável. Compare chaves, contagens e medidas com a fonte correta usando `cross-system-data-reconciliation`. Verifique que a correção não elimina atualizações válidas e que períodos não afetados permanecem consistentes.
-3. Publique a revisão autorizada e confirme a versão efetiva em tabelas derivadas, painéis, caches e exportações controladas. Registre a relação entre versões corrigidas e substituídas. Para relatórios já emitidos, identifique o que precisa ser republicado e encaminhe a comunicação ao responsável autorizado. Mantenha pendente o que ainda não puder ser confirmado no consumidor.
-4. Retome a publicação após verificar a correção, a entrega aos consumidores críticos e a normalização dos indicadores acordados. Adicione verificações de regressão pela `data-quality-validation`. Registre evidências, impacto residual e ações com responsáveis.
+1. Contain the propagation with the authorized control of the smallest reach that protects the consumers. Block affected publications or distributions and flag incorrect outputs. When there is a trusted and suitable previous version, make it available with a note of the slice and the refresh. Preserve the data needed for the investigation.
+2. Fix the cause and recompute the affected slices into an isolated output with `historical-data-backfill` when applicable. Compare keys, counts and measures with the correct source using `cross-system-data-reconciliation`. Verify that the fix does not remove valid updates and that unaffected periods remain consistent.
+3. Publish the authorized revision and confirm the effective version in derived tables, dashboards, caches and controlled exports. Record the relationship between corrected and replaced versions. For reports already issued, identify what needs to be republished and route the communication to the authorized owner. Keep pending whatever cannot yet be confirmed at the consumer.
+4. Resume publication after verifying the fix, delivery to the critical consumers and the normalization of the agreed indicators. Add regression checks through `data-quality-validation`. Record evidence, residual impact and actions with owners.
 
-Entregue a linha do tempo, o mapa de impacto, as versões corrigidas, as evidências no destino e o estado de relatórios e consumidores ainda pendentes.
+Deliver the timeline, the impact map, the corrected versions, the evidence at the destination and the state of reports and consumers still pending.
 
-### Exemplo
+### Example
 
-Se uma tabela publicada passou a ter linhas duplicadas, avise os consumidores, interrompa a publicação, corrija a carga, republique a partir de um ponto confiável e compare contagens e somas com a fonte antes de normalizar.
+If a published table started having duplicate rows, notify the consumers, stop the publication, fix the load, republish from a trusted point and compare counts and sums with the source before returning to normal.

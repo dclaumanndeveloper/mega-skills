@@ -3,32 +3,32 @@ name: data-retention-lifecycle
 description: "Use when auditing data retention, proposing lifecycle policies, or implementing approved archival, anonymization, and deletion routines (e.g. delete or archive old data, retention policy, TTL, legal hold, erase personal data). Use também para auditar retenção de dados, propor políticas de ciclo de vida e implementar arquivamento, anonimização ou exclusão aprovada (p. ex.: apagar ou arquivar dados antigos, política de retenção, TTL, legal hold, eliminar dados pessoais)."
 ---
 
-# Retenção e ciclo de vida de dados
+# Data retention and lifecycle
 
-Audite a retenção atual ou implemente políticas aprovadas. Confirme com os responsáveis os prazos, as exceções e o tratamento ao vencer cada prazo.
+Audit the current retention or implement approved policies. Confirm with the owners the deadlines, the exceptions and the handling when each deadline expires.
 
-**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
+**Execution mode:** for review or audit requests, stay in read-only mode (no file edits, CI changes, deployments or environment changes) and deliver only a diagnosis and a prioritized plan. Move to implementation mode only when the request explicitly authorizes changes.
 
-## 1. Auditar e propor
+## 1. Audit and propose
 
-- Identifique categorias de dados, finalidade, responsável, ambiente, consumidores e cópias. Use [data-lineage-catalog](../data-lineage-catalog/SKILL.md) para mapear réplicas, caches, índices, exportações, backups e fornecedores. Registre fontes e lacunas sem copiar valores sensíveis.
-- Compare políticas declaradas com configurações, rotinas e métricas disponíveis. Para cada categoria, proponha prazo ou condição de término, evento inicial, fuso, destino após vencimento e responsável. Registre a origem dos requisitos legais, contratuais e operacionais. Encaminhe requisitos conflitantes ou desconhecidos ao responsável pela política.
-- Inclua obrigações de preservação, com escopo e condição de liberação. Suspenda ações irreversíveis quando houver obrigação ativa ou o estado da preservação estiver indisponível. Diferencie anonimização verificável de pseudonimização.
+- Identify data categories, purpose, owner, environment, consumers and copies. Use [data-lineage-catalog](../data-lineage-catalog/SKILL.md) to map replicas, caches, indexes, exports, backups and vendors. Record sources and gaps without copying sensitive values.
+- Compare declared policies with the configurations, routines and metrics available. For each category, propose a deadline or end condition, starting event, timezone, destination after expiry and owner. Record the origin of the legal, contractual and operational requirements. Route conflicting or unknown requirements to the policy owner.
+- Include preservation obligations, with scope and release condition. Suspend irreversible actions when there is an active obligation or the preservation state is unavailable. Distinguish verifiable anonymization from pseudonymization.
 
-## 2. Implementar e simular
+## 2. Implement and simulate
 
-- Versione regras e rotinas. Escolha mecanismo nativo ou executor persistente conforme o projeto. Use permissões mínimas e mantenha a rotina destrutiva desativada até a aprovação.
-- Faça uma simulação em leitura com a regra exata. Informe data de corte, contagens por categoria, exclusões por preservação, dependências, cascatas e efeito estimado. Ensaie em ambiente isolado com dados sintéticos, incluindo vencimento no limite, preservação ativa, falha parcial, retry e chegada de novos dados.
-- Confirme aprovação explícita para exclusão ou anonimização irreversível. Vincule a aprovação à versão da regra, ao ambiente, ao recorte e ao limite de impacto. Uma aprovação pode cobrir execuções recorrentes dentro desses limites. Mudanças de escopo exigem nova aprovação.
-- Antes de cada lote, revalide o alvo e a elegibilidade, incluindo preservações adicionadas após a simulação. Use lotes limitados, retomada idempotente, logs sanitizados e interrupção diante de desvio. Verifique que registros elegíveis foram tratados e que registros protegidos foram preservados.
+- Version rules and routines. Choose a native mechanism or a persistent runner according to the project. Use minimal permissions and keep the destructive routine disabled until approval.
+- Run a read-only simulation with the exact rule. Report the cutoff date, counts per category, exclusions for preservation, dependencies, cascades and the estimated effect. Rehearse in an isolated environment with synthetic data, including expiry at the boundary, active preservation, partial failure, retry and the arrival of new data.
+- Confirm explicit approval for irreversible deletion or anonymization. Tie the approval to the rule version, the environment, the slice and the impact limit. An approval can cover recurring runs within those limits. Changes of scope require a new approval.
+- Before each batch, revalidate the target and eligibility, including preservations added after the simulation. Use bounded batches, idempotent resumption, sanitized logs and stop on deviation. Verify that eligible records were handled and that protected records were preserved.
 
-## 3. Tratar cópias e verificar
+## 3. Handle copies and verify
 
-- Confirme o efeito em réplicas, caches, índices e exportações. Para cópias que expiram pela política do provedor, registre a janela residual e as restrições de acesso. Evite reintroduzir dados excluídos ao restaurar backups. Teste o processo em isolamento com [backup-and-recovery](../backup-and-recovery/SKILL.md).
-- Entregue a matriz de políticas, os achados priorizados, o resultado da simulação, as aprovações e as evidências por destino, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Para rotinas recorrentes, informe frequência, alertas e última execução confirmada. Indique o que ficou preparado, aguardando aprovação ou pendente de verificação. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
+- Confirm the effect on replicas, caches, indexes and exports. For copies that expire by the provider's policy, record the residual window and the access restrictions. Avoid reintroducing deleted data when restoring backups. Test the process in isolation with [backup-and-recovery](../backup-and-recovery/SKILL.md).
+- Deliver the policy matrix, the prioritized findings, the simulation result, the approvals and the evidence per destination, reporting findings in the minimal schema `Severity | Origin | Evidence | Applicability/State | Recommended action`. For recurring routines, state the frequency, the alerts and the last confirmed run. Indicate what was prepared, what is awaiting approval and what is pending verification. In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimal check and record what was left out of scope or pending instead of failing.
 
-### Exemplo
+### Example
 
-Para logs com prazo aprovado, simule a seleção pelo timestamp definido e exclua da seleção os registros cobertos por preservação. Confirme a regra e a contagem com o responsável antes de ativar a rotina. Verifique a expiração nas cópias e teste a restauração de um backup em ambiente isolado.
+For logs with an approved deadline, simulate the selection by the defined timestamp and exclude from the selection the records covered by preservation. Confirm the rule and the count with the owner before activating the routine. Verify expiry in the copies and test restoring a backup in an isolated environment.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

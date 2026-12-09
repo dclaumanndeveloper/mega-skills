@@ -3,42 +3,42 @@ name: product-analytics-instrumentation
 description: "Use when auditing product analytics, designing a tracking plan, instrumenting product events, or building and validating funnels and dashboards (e.g. event tracking plan, funnel analysis, analytics numbers that do not match the database). Use também para auditar analytics de produto, definir plano de eventos e validar funis e painéis (p. ex.: plano de eventos, análise de funil, métricas do produto que não batem com o banco)."
 ---
 
-# Instrumentação de analytics de produto
+# Product analytics instrumentation
 
-Audite a medição atual e implemente eventos, coleta e painéis de acordo com as decisões que o projeto precisa tomar.
+Audit the current measurement and implement events, collection and dashboards according to the decisions the project needs to make.
 
-**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
+**Execution mode:** for review or audit requests, stay in read-only mode (no file edits, CI changes, deployments or environment changes) and deliver only a diagnosis and a prioritized plan. Move to implementation mode only when the request explicitly authorizes changes.
 
-## 1. Auditar e planejar
+## 1. Audit and plan
 
-- Detecte SDKs, destinos, schemas, pipelines e painéis existentes. Mapeie fluxos e fontes de verdade. Identifique eventos ausentes, duplicados, sem consumidor ou com definição divergente.
-- Versione um plano por evento com nome, versão, finalidade, condição de emissão, origem cliente ou servidor, propriedades permitidas, identidade, chave de deduplicação e responsável. Defina a unidade, população, denominador e janela de cada métrica.
-- Classifique os dados e siga os requisitos de consentimento e retenção do projeto. Remova informações pessoais desnecessárias e segredos. Evite coletar texto livre, URLs completas, credenciais e informações de pagamento. Use [data-retention-lifecycle](../data-retention-lifecycle/SKILL.md) quando aplicável.
+- Detect existing SDKs, destinations, schemas, pipelines and dashboards. Map flows and sources of truth. Identify events that are missing, duplicated, without a consumer or with a divergent definition.
+- Version a plan per event with name, version, purpose, emission condition, client or server origin, allowed properties, identity, deduplication key and owner. Define the unit, population, denominator and window of each metric.
+- Classify the data and follow the project's consent and retention requirements. Remove unnecessary personal information and secrets. Avoid collecting free text, full URLs, credentials and payment information. Use [data-retention-lifecycle](../data-retention-lifecycle/SKILL.md) when applicable.
 
-## 2. Implementar coleta confiável
+## 2. Implement reliable collection
 
-- Reutilize os SDKs e a infraestrutura disponíveis. Use eventos do cliente para interações observadas na interface e eventos do servidor para resultados confirmados, como um pedido persistido. Para resultados transacionais cuja entrega é necessária, use o mecanismo confiável do projeto, como outbox.
-- Use identificador estável por ocorrência de negócio. Mantenha o mesmo identificador em retries e deduplique no destino apropriado. Diferencie hora do evento e hora de ingestão. Trate atraso, ordem, ambientes, tráfego interno e repetição sem alterar os resultados do negócio.
-- Separe identidades anônimas e autenticadas conforme a política. Preserve isolamento entre organizações. Se houver experimentos, registre atribuição e exposição conforme [ab-testing-experimentation](../ab-testing-experimentation/SKILL.md).
+- Reuse the available SDKs and infrastructure. Use client events for interactions observed in the interface and server events for confirmed outcomes, such as a persisted order. For transactional outcomes whose delivery is required, use the project's reliable mechanism, such as an outbox.
+- Use a stable identifier per business occurrence. Keep the same identifier across retries and deduplicate at the appropriate destination. Distinguish event time from ingestion time. Handle lateness, order, environments, internal traffic and repetition without changing the business results.
+- Separate anonymous and authenticated identities according to the policy. Preserve isolation between organizations. If there are experiments, record assignment and exposure according to [ab-testing-experimentation](../ab-testing-experimentation/SKILL.md).
 
-## 3. Construir e verificar painéis
+## 3. Build and verify dashboards
 
-- Defina funil, denominador, ordem de etapas, regra para repetições, janela e fuso. Versione consultas e configuração de painéis quando a stack permitir. Mostre a cobertura e o atraso de atualização.
-- Em ambiente de teste, percorra o fluxo de sucesso e falha, repita a entrega de um evento e confira o payload permitido, o destino e as contagens. Cubra cancelamento ou ausência de consentimento quando aplicável.
-- Reconcilie métricas com a fonte de verdade no mesmo recorte, usando ambientes, estados, regras de elegibilidade e janelas equivalentes. Explique diferenças por atraso, consentimento, filtros ou falhas. Registre lacunas sem substituir dados ausentes por zero.
+- Define the funnel, denominator, order of steps, rule for repeats, window and timezone. Version queries and dashboard configuration when the stack allows. Show coverage and refresh lag.
+- In a test environment, walk through the success and failure flow, repeat delivery of an event and check the allowed payload, the destination and the counts. Cover cancellation or absence of consent when applicable.
+- Reconcile metrics with the source of truth on the same slice, using equivalent environments, states, eligibility rules and windows. Explain differences by lateness, consent, filters or failures. Record gaps without replacing missing data with zero.
 
-## 4. Entregar
+## 4. Deliver
 
-Inclua inventário, plano de eventos, alterações na coleta, consultas ou painéis, evidências de reconciliação e pendências por ambiente, reportando lacunas e divergências no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Registre divergências em investigação e links dos painéis quando verificados. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
+Include the inventory, event plan, changes to collection, queries or dashboards, reconciliation evidence and pending items per environment, reporting gaps and divergences in the minimal schema `Severity | Origin | Evidence | Applicability/State | Recommended action`. Record divergences under investigation and dashboard links when verified. In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimal check and record what was left out of scope or pending instead of failing.
 
-### Exemplo
+### Example
 
-Para checkout, registre a abertura no cliente e a conclusão após a confirmação do pedido no servidor. Use um identificador estável da conclusão para deduplicar retries. Compare o funil com os pedidos confirmados no mesmo período e na mesma população antes de usar a métrica em um teste A/B.
+For checkout, record the opening on the client and the completion after the order's confirmation on the server. Use a stable completion identifier to deduplicate retries. Compare the funnel with the orders confirmed in the same period and the same population before using the metric in an A/B test.
 
-## Skills relacionadas
+## Related skills
 
-- [data-visualization-and-dashboards](../data-visualization-and-dashboards/SKILL.md) para projetar painéis legíveis e corretos.
-- [recommendation-and-ranking-systems](../recommendation-and-ranking-systems/SKILL.md) para os eventos que alimentam as recomendações.
-- [customer-feedback-and-voice-of-customer](../customer-feedback-and-voice-of-customer/SKILL.md) para combinar feedback com dados de uso.
+- [data-visualization-and-dashboards](../data-visualization-and-dashboards/SKILL.md) to design readable and correct dashboards.
+- [recommendation-and-ranking-systems](../recommendation-and-ranking-systems/SKILL.md) for the events that feed recommendations.
+- [customer-feedback-and-voice-of-customer](../customer-feedback-and-voice-of-customer/SKILL.md) to combine feedback with usage data.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.
