@@ -23,3 +23,4 @@ description: "Use when developing features and fixes in parallel or reviewing an
 - [Superpowers — Using Git Worktrees](https://github.com/obra/superpowers/tree/main/skills/using-git-worktrees) para seleção do diretório e verificação inicial. Esta skill acrescenta revisão por commit de PR e isolamento de serviços locais.
 - [code-review-and-pr-feedback](../code-review-and-pr-feedback/SKILL.md) para revisão e tratamento de comentários.
 - [reproducible-development-environments](../reproducible-development-environments/SKILL.md) para preparação do ambiente.
+- [development-branch-integration](../development-branch-integration/SKILL.md) para integrar branches de desenvolvimento.

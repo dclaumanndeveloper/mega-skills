@@ -25,3 +25,7 @@ Em **modo somente leitura**, entregue a matriz de fontes e cortes, a cobertura r
 Entregue as transformações e testes, a versão do dataset e o manifesto com fontes e snapshots, versão do código, cortes temporais, definição dos rótulos, critérios de divisão e resultados. Informe atributos descartados, cobertura e verificações pendentes.
 
 Consulte `../machine-learning-development/SKILL.md` para treinamento e `../historical-data-backfill/SKILL.md` para execução operacional de recálculos. Em instalação parcial, use os fluxos equivalentes do projeto e mantenha a validação temporal do dataset.
+
+## Skills relacionadas
+
+- [reproducible-data-sampling](../reproducible-data-sampling/SKILL.md) para amostrar dados de forma reproduzível.

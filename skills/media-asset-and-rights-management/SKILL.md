@@ -22,3 +22,4 @@ description: "Use when organizing or versioning media assets or checking usage r
 
 - [template-based-video-rendering](../template-based-video-rendering/SKILL.md) para vincular ativos a renders em lote.
 - [social-content-publishing](../social-content-publishing/SKILL.md) para publicar peças autorizadas.
+- [synthetic-media-provenance](../synthetic-media-provenance/SKILL.md) para registrar a proveniência de mídia sintética.

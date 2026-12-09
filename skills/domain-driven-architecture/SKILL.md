@@ -20,3 +20,7 @@ description: "Use when a software system needs domain boundaries, bounded contex
 4. Compare o comportamento do fluxo com a referência sem duplicar escritas nem efeitos externos e registre limites validados, dependências remanescentes e decisões pendentes. Se a evidência invalidar um limite proposto, ajuste o mapa antes de ampliar a adoção.
 
 Entregue o glossário por contexto, o mapa de contextos e dados, os contratos do fluxo implementado e os resultados dos testes.
+
+## Skills relacionadas
+
+- [business-decision-table-design](../business-decision-table-design/SKILL.md) para modelar regras de decisão em tabelas.

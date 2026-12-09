@@ -25,3 +25,4 @@ description: "Use when designing or implementing recurring schedules and asynchr
 
 - [transactional-outbox](../transactional-outbox/SKILL.md) para publicação vinculada a mudanças de negócio.
 - [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md) para reprocessamento e resultados incertos.
+- [durable-ai-workflows](../durable-ai-workflows/SKILL.md) para executar fluxos de IA duráveis.

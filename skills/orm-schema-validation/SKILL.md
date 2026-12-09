@@ -36,3 +36,7 @@ Comece com a revisão do código, os ORMs detectados, o escopo por serviço e as
 ### Exemplo
 
 Um serviço Prisma tem dois schemas e o dump homologado mostra uma coluna ausente. Verifique qual arquivo e histórico correspondem ao schema da coluna. Se a migration que adiciona a coluna está pendente, registre a diferença como migration pendente. Se o histórico indica que ela foi aplicada e o catálogo continua sem a coluna, registre a divergência física e cite as duas evidências. Sem evidência do ambiente de produção, registre a comparação apenas para homologação.
+
+## Skills relacionadas
+
+- [database-modeling](../database-modeling/SKILL.md) para modelar o banco antes de validar o ORM.

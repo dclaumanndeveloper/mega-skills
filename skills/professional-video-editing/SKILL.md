@@ -38,3 +38,7 @@ Reproduza cada render final e confira continuidade, sincronismo, inteligibilidad
 ### Exemplo
 
 Em uma entrevista multicâmera, sincronize os planos e confira o alinhamento ao longo do vídeo. Monte o corte horizontal, nivele as vozes e revise as legendas. Para o vertical, acompanhe o falante por plano e use quadro dividido quando as reações dos dois forem essenciais. Reproduza os dois renders e confirme que textos e rostos ficam visíveis.
+
+## Skills relacionadas
+
+- [video-color-correction-and-grading](../video-color-correction-and-grading/SKILL.md) para corrigir e graduar a cor.

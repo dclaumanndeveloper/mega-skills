@@ -19,3 +19,8 @@ description: "Use when reports or tools need shared, versioned analytics metrics
 4. Registre o resultado das comparações e as divergências intencionais. Use `data-quality-validation` para checagens de atualização e integridade. Documente o tratamento de dados desatualizados, quem mantém o cálculo e os consumidores ainda pendentes.
 
 Entregue as definições versionadas, a origem dos dados, o registro dos consumidores e as evidências de consistência entre relatórios.
+
+## Skills relacionadas
+
+- [dimensional-data-modeling](../dimensional-data-modeling/SKILL.md) para modelar fatos e dimensões.
+- [federated-analytics-queries](../federated-analytics-queries/SKILL.md) para consultar várias fontes sem copiá-las.

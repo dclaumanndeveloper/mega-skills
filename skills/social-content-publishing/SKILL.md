@@ -41,3 +41,8 @@ Informe por rede e conta o estado, horário, identificador ou link quando dispon
 ### Exemplo
 
 Para um vídeo pronto em um repositório privado, fixe o commit e valide os arquivos para cada rede autorizada. Se o upload der timeout em uma plataforma, consulte a sessão ou a publicação antes de repetir. Se o Kwai estiver sem integração habilitada, entregue o pacote manual e preserve os resultados confirmados das demais redes.
+
+## Skills relacionadas
+
+- [social-content-performance](../social-content-performance/SKILL.md) para medir o desempenho das publicações.
+- [video-thumbnails-and-titles](../video-thumbnails-and-titles/SKILL.md) para escolher títulos e miniaturas.

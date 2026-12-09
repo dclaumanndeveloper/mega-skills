@@ -31,3 +31,7 @@ Audite o comportamento atual e implemente a estratégia dentro do escopo solicit
 ### Exemplo
 
 Ao atualizar um preço, confirme a gravação e invalide o produto e as listagens afetadas. Verifique o preço exibido com o cache aquecido e teste a falha de uma invalidação. Quando o preço depender da conta, confira o isolamento entre contas e valide o valor definitivo no servidor antes de concluir o pedido.
+
+## Skills relacionadas
+
+- [offline-first-and-data-sync](../offline-first-and-data-sync/SKILL.md) para sincronizar dados com uso offline.

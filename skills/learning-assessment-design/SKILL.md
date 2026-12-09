@@ -19,3 +19,9 @@ description: "Use when creating or reviewing quizzes, practical assessments, que
 4. Para aplicação em LMS, use `lms-course-publishing` para testar pontuação, tentativas, envio e liberação de feedback, e `accessible-course-audit-and-remediation` para confirmar a jornada acessível. Na configuração de um item objetivo, verifique se a ordem aleatória das opções preserva a resposta correta. Em uma avaliação em andamento, preserve registros e aplique a política de revisão de notas a todas as tentativas afetadas por um item inválido.
 
 Entregue a matriz de avaliação, a versão do aluno, o gabarito ou rubrica versionada, a regra de aprovação e os resultados dos testes. Se a avaliação decidir aprovação, mantenha a aplicação pendente enquanto houver divergências de aprovação sem resolução ou verificações de pontuação e acessibilidade incompletas. Entregue a versão preliminar com essas pendências registradas.
+
+## Skills relacionadas
+
+- [assessment-integrity-and-academic-honesty](../assessment-integrity-and-academic-honesty/SKILL.md) para proteger a integridade das avaliações.
+- [hands-on-lab-autograding](../hands-on-lab-autograding/SKILL.md) para corrigir laboratórios práticos automaticamente.
+- [learning-feedback-and-remediation](../learning-feedback-and-remediation/SKILL.md) para dar devolutiva e recuperação após a avaliação.

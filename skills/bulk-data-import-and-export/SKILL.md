@@ -25,3 +25,5 @@ description: "Use when building or reviewing bulk CSV and XLSX data import and e
 
 - [file-upload-and-object-storage](../file-upload-and-object-storage/SKILL.md) para receber e entregar arquivos.
 - [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md) para recuperação e reprocessamento sem duplicidade.
+- [document-extraction-and-validation](../document-extraction-and-validation/SKILL.md) para extrair dados de documentos.
+- [entity-resolution-and-record-linkage](../entity-resolution-and-record-linkage/SKILL.md) para vincular registros duplicados.

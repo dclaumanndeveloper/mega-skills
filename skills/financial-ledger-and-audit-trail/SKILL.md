@@ -25,3 +25,7 @@ Use a Parte 1 para diagnosticar e planejar em leitura. Use a Parte 2 quando o pe
 ### Exemplo
 
 Após confirmar um estorno parcial, registre um novo lançamento vinculado à captura original. Uma reentrega deve produzir o mesmo resultado sem duplicar a movimentação. Confira o saldo reconstruído e concilie o estorno com o extrato do provedor.
+
+## Skills relacionadas
+
+- [monetary-data-and-currency-conversion](../monetary-data-and-currency-conversion/SKILL.md) para representar valores e converter moedas.
