@@ -36,5 +36,6 @@ Se um módulo de pagamentos concentra metade dos bugs e quase ninguém quer alte
 ## Skills relacionadas
 
 - [agile-planning-and-estimation](../agile-planning-and-estimation/SKILL.md) para incluir a dívida técnica no backlog e no roadmap.
+- [code-refactoring-and-safe-restructuring](../code-refactoring-and-safe-restructuring/SKILL.md) para executar a refatoração com segurança.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

@@ -27,5 +27,6 @@ Para uma regra de desconto, escreva um teste que falha, implemente o mínimo par
 - [Superpowers — Test-Driven Development](https://github.com/obra/superpowers/tree/main/skills/test-driven-development) para o ciclo vermelho, verde e refatoração.
 - [automated-regression-testing](../automated-regression-testing/SKILL.md) para estruturar a suíte de regressão.
 - [incremental-legacy-modernization](../incremental-legacy-modernization/SKILL.md) para mudanças estruturais em etapas.
+- [code-refactoring-and-safe-restructuring](../code-refactoring-and-safe-restructuring/SKILL.md) para reestruturar código existente em passos pequenos.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
