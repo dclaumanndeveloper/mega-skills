@@ -14,7 +14,7 @@ description: "Use when finishing a development branch through a pull request or 
 
 ## Parte 2 — Integração e validação
 
-1. Execute as verificações relevantes no estado que será integrado. Se a base mudar ou houver resolução de conflitos, revise as diferenças introduzidas e repita as verificações afetadas.
+1. Respeite os hooks de git do repositório (como pre-commit e commit-msg) e a convenção de mensagens de commit; não os contorne com `--no-verify`, corrija a causa. Execute as verificações relevantes no estado que será integrado. Se a base mudar ou houver resolução de conflitos, revise as diferenças introduzidas e repita as verificações afetadas.
 2. **Via pull request.** Prepare ou atualize o PR conforme solicitado, com base, escopo e evidências. Quando o merge estiver autorizado, confirme que os checks e aprovações correspondem ao commit atual e use a estratégia prevista. Confira o resultado na branch de destino.
 3. **Integração local.** Use um checkout limpo ou uma worktree apropriada. Integre pela estratégia do projeto e preserve mudanças de terceiros ao resolver conflitos. Valide o diff resultante e os testes na branch de destino antes de publicar, quando a publicação estiver no escopo.
 4. Antes de limpar branches ou worktrees, verifique alterações pendentes e confirme que a entrega pode ser recuperada na branch de destino ou por uma referência preservada. Em squash ou rebase, confira a equivalência das mudanças, pois os SHAs podem mudar. Remova apenas recursos autorizados e preserve os que ainda contêm trabalho pendente.

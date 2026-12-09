@@ -19,3 +19,9 @@ description: "Use when a course needs a hands-on lab with a reproducible starter
 4. Execute como aluno em um ambiente limpo, sem depender de arquivos, credenciais ou caches da máquina de autoria. Verifique instalação, dados iniciais, execução, salvamento, reinicialização após mudanças e nova execução. Simule uma falha de preparação e confira a recuperação. Em um teste com recursos descartáveis, aponte a reinicialização para um destino alheio ao laboratório e confirme que seus dados permanecem intactos. Quando houver perfis de ambiente diferentes, registre quais foram verificados e as limitações encontradas.
 
 Entregue as instruções do aluno, o ambiente ou arquivos iniciais, os dados de exemplo, os critérios de validação e os passos de reinicialização. Registre os testes realizados e os cenários ainda pendentes.
+
+## Skills relacionadas
+
+- [workshop-and-live-training-facilitation](../workshop-and-live-training-facilitation/SKILL.md) para conduzir os laboratórios em uma sessão ao vivo.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

@@ -25,7 +25,11 @@ Em **modo somente leitura**, entregue topologia, matriz e mudanças propostas. R
 
 Entregue diagrama, matriz revisada, mudanças versionadas, evidências dos fluxos e procedimento de reversão. Registre exceções com responsável e prazo de revisão, além dos caminhos ainda não verificados.
 
-Consulte `../infrastructure-as-code/SKILL.md` para versionamento e implantação e `../container-runtime-hardening/SKILL.md` para controles no runtime de contêineres. Em instalação parcial, use os controles e analisadores equivalentes da plataforma.
+Consulte `../infrastructure-as-code/SKILL.md` para versionamento e implantação e `../container-runtime-hardening/SKILL.md` para controles no runtime de contêineres. ## Skills relacionadas
+
+- [secure-remote-access-and-zero-trust](../secure-remote-access-and-zero-trust/SKILL.md) para o acesso remoto de pessoas e dispositivos.
+
+Em instalação parcial, use os controles e analisadores equivalentes da plataforma.
 
 ### Exemplo
 
