@@ -27,5 +27,6 @@ Para medições de sensores, grave o instante do evento e o da chegada, aceite d
 ## Skills relacionadas
 
 - [iot-and-embedded-systems](../iot-and-embedded-systems/SKILL.md) para dados de sensores e dispositivos IoT.
+- [forecasting-and-anomaly-detection](../forecasting-and-anomaly-detection/SKILL.md) para previsão e anomalias sobre as séries.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

@@ -27,5 +27,6 @@ Antes de publicar um vídeo com música de terceiros, confira a licença do ativ
 - [template-based-video-rendering](../template-based-video-rendering/SKILL.md) para vincular ativos a renders em lote.
 - [social-content-publishing](../social-content-publishing/SKILL.md) para publicar peças autorizadas.
 - [synthetic-media-provenance](../synthetic-media-provenance/SKILL.md) para registrar a proveniência de mídia sintética.
+- [image-production-and-editing](../image-production-and-editing/SKILL.md) para editar e exportar imagens estáticas.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

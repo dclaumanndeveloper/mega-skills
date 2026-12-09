@@ -27,5 +27,6 @@ description: "Use when extracting and validating structured data from PDFs, scan
 - [bulk-data-import-and-export](../bulk-data-import-and-export/SKILL.md) para importar em lote os registros já validados.
 - [pdf-and-report-generation](../pdf-and-report-generation/SKILL.md) para gerar documentos a partir de dados estruturados.
 - [text-classification-and-nlp-pipelines](../text-classification-and-nlp-pipelines/SKILL.md) para classificação e extração de texto livre em escala.
+- [computer-vision-pipelines](../computer-vision-pipelines/SKILL.md) para visão computacional além de documentos.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

@@ -25,7 +25,11 @@ Em **modo somente leitura**, entregue a matriz `fluxo | provedor | From | envelo
 
 Entregue inventário de remetentes, registros versionados, resultados sanitizados dos testes e plano de avanço, monitoramento e reversão. Registre origens não identificadas e fluxos ainda pendentes.
 
-Consulte `../dns-and-domain-security/SKILL.md` para gestão de zonas e `../transactional-notifications-and-delivery/SKILL.md` para fluxos de envio. Em instalação parcial, use os controles equivalentes dos provedores.
+Consulte `../dns-and-domain-security/SKILL.md` para gestão de zonas e `../transactional-notifications-and-delivery/SKILL.md` para fluxos de envio. ## Skills relacionadas
+
+- [email-marketing-campaigns](../email-marketing-campaigns/SKILL.md) para campanhas que dependem da reputação do domínio.
+
+Em instalação parcial, use os controles equivalentes dos provedores.
 
 ### Exemplo
 

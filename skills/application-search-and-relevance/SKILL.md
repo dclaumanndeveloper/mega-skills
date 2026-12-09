@@ -23,3 +23,9 @@ description: "Use when implementing or tuning application search with database f
 ### Exemplo
 
 Se a busca de produtos retorna resultados irrelevantes, comece pela busca textual do banco, monte um conjunto de consultas com resultados esperados, ajuste pesos e sinônimos e meça a relevância antes e depois.
+
+## Skills relacionadas
+
+- [recommendation-and-ranking-systems](../recommendation-and-ranking-systems/SKILL.md) para recomendação por comportamento.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

@@ -44,5 +44,6 @@ Se a imagem principal for o elemento LCP e aparecer tarde na cascata, confirme q
 - [technical-seo-and-indexing](../technical-seo-and-indexing/SKILL.md) para garantir rastreamento e indexação.
 - [webassembly-development-and-integration](../webassembly-development-and-integration/SKILL.md) para cálculo intenso com WebAssembly.
 - [cross-browser-and-device-compatibility](../cross-browser-and-device-compatibility/SKILL.md) para o custo de polyfills e a compatibilidade por ambiente.
+- [image-production-and-editing](../image-production-and-editing/SKILL.md) para preparar as imagens que a página carrega.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

@@ -28,5 +28,6 @@ Antes de migrar um site, mapeie as URLs antigas e novas, configure redirecioname
 
 - [frontend-performance-optimization](../frontend-performance-optimization/SKILL.md) para desempenho e Core Web Vitals.
 - [internationalization-and-localization](../internationalization-and-localization/SKILL.md) para estratégia de idiomas e localidades.
+- [editorial-content-production](../editorial-content-production/SKILL.md) para a produção do conteúdo que será indexado.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

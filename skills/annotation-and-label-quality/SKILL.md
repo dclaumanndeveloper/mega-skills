@@ -31,4 +31,8 @@ Entregue o guia versionado, o conjunto de ouro, as métricas de concordância e 
 
 Em um classificador de tickets, rode um piloto com 200 exemplos e dois anotadores, calcule a concordância por classe, reescreva a definição das classes confusas, rotule o restante com revisão por amostragem e corrija os erros de alta confiança antes do novo treino.
 
+## Skills relacionadas
+
+- [computer-vision-pipelines](../computer-vision-pipelines/SKILL.md) para rotulagem de imagens e vídeo.
+
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

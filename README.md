@@ -103,10 +103,10 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Desenvolvimento | 70 |
 | Entrega e CI/CD | 13 |
 | Operação e desempenho | 16 |
-| IA e agentes | 21 |
+| IA e agentes | 24 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 26 |
-| **Total do repositório** | **282** |
+| Produção de conteúdo e mídia | 30 |
+| **Total do repositório** | **289** |
 
 ### Segurança
 
@@ -365,8 +365,11 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | --- | --- |
 | [`multi-agent-engine`](skills/multi-agent-engine/SKILL.md) | Implementa coordenação de tarefas e colaboração entre agentes com decisões humanas. |
 | [`machine-learning-development`](skills/machine-learning-development/SKILL.md) | Treina, avalia, implanta e monitora modelos de machine learning. |
+| [`recommendation-and-ranking-systems`](skills/recommendation-and-ranking-systems/SKILL.md) | Projeta e avalia recomendação e ranqueamento personalizado: candidatos, partida a frio, diversidade e experimentos. |
 | [`text-classification-and-nlp-pipelines`](skills/text-classification-and-nlp-pipelines/SKILL.md) | Constrói e avalia classificação de texto e pipelines de PLN, comparando modelos clássicos, embeddings e LLMs. |
+| [`forecasting-and-anomaly-detection`](skills/forecasting-and-anomaly-detection/SKILL.md) | Constrói previsões e detecção de anomalias em séries temporais com linhas de base, backtesting e limiares. |
 | [`annotation-and-label-quality`](skills/annotation-and-label-quality/SKILL.md) | Cria e audita conjuntos rotulados com guias de anotação, concordância entre anotadores, amostragem de qualidade e correção de ruído. |
+| [`computer-vision-pipelines`](skills/computer-vision-pipelines/SKILL.md) | Constrói pipelines de visão computacional: dados, rotulagem, avaliação por condição, implantação e privacidade. |
 | [`ai-system-improvement`](skills/ai-system-improvement/SKILL.md) | Diagnostica e melhora sistemas com LLMs, RAG, agentes ou ML tradicional. |
 | [`agent-evaluation-and-regression`](skills/agent-evaluation-and-regression/SKILL.md) | Avalia agentes de programação, atendimento e automação com cenários reproduzíveis e testes de regressão. |
 | [`rag-and-grounded-answers`](skills/rag-and-grounded-answers/SKILL.md) | Implementa busca em Git, Notion e Google Drive com respostas citadas e controle de acesso. |
@@ -424,16 +427,20 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`narrated-animated-video`](skills/narrated-animated-video/SKILL.md) | Produz vídeos animados originais com movimento em cena e narração autorizada. |
 | [`animated-video-script-and-storyboard`](skills/animated-video-script-and-storyboard/SKILL.md) | Cria roteiros, storyboards e animatics para vídeos animados curtos e explicativos mais longos. |
 | [`script-fact-checking-and-source-verification`](skills/script-fact-checking-and-source-verification/SKILL.md) | Verifica fontes e corrige afirmações em roteiros e vídeos já produzidos. |
+| [`editorial-content-production`](skills/editorial-content-production/SKILL.md) | Produz artigos, newsletters e e-books: briefing, estrutura, edição em camadas, checagem de fatos e publicação. |
 | [`video-privacy-and-redaction`](skills/video-privacy-and-redaction/SKILL.md) | Identifica e protege dados sensíveis na imagem, no áudio, nas legendas e nos metadados de vídeos. |
 | [`software-tutorial-video-production`](skills/software-tutorial-video-production/SKILL.md) | Produz videoaulas reproduzíveis de interfaces web e móveis, terminal, código e APIs. |
 | [`video-chapters-and-navigation`](skills/video-chapters-and-navigation/SKILL.md) | Cria capítulos para YouTube e índices temporizados para cursos e documentação. |
 | [`motion-graphics-and-animated-infographics`](skills/motion-graphics-and-animated-infographics/SKILL.md) | Produz e valida textos, elementos gráficos, gráficos de dados e diagramas animados. |
+| [`presentation-and-slide-deck-design`](skills/presentation-and-slide-deck-design/SKILL.md) | Planeja e projeta apresentações: narrativa, layout legível, notas do apresentador, acessibilidade e exportação. |
 | [`template-based-video-rendering`](skills/template-based-video-rendering/SKILL.md) | Cria templates reutilizáveis e renderiza vídeos em lote a partir de CSV, JSON ou API. |
 | [`media-asset-and-rights-management`](skills/media-asset-and-rights-management/SKILL.md) | Organiza e versiona ativos de mídia e verifica direitos, atribuições e restrições antes da publicação. |
+| [`image-production-and-editing`](skills/image-production-and-editing/SKILL.md) | Cria, edita e exporta imagens estáticas para web, redes e impressão, com retoque, remoção de fundo e registro de direitos. |
 | [`synthetic-media-provenance`](skills/synthetic-media-provenance/SKILL.md) | Registra e verifica a proveniência de mídia sintética e prepara a divulgação por canal. |
 | [`animated-character-consistency`](skills/animated-character-consistency/SKILL.md) | Cria ou padroniza personagens animados e verifica identidade, figurino e escala entre planos. |
 | [`social-content-publishing`](skills/social-content-publishing/SKILL.md) | Publica ou agenda conteúdo pronto em redes sociais quando houver integração autorizada. |
 | [`social-content-performance`](skills/social-content-performance/SKILL.md) | Analisa retenção, alcance e engajamento e gera relatórios sob demanda ou periódicos. |
+| [`email-marketing-campaigns`](skills/email-marketing-campaigns/SKILL.md) | Planeja campanhas de e-mail marketing com consentimento, segmentação, descadastro, entregabilidade e medição. |
 
 ## Fluxos combinados
 

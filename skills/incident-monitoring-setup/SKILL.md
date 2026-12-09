@@ -30,4 +30,8 @@ Implemente regras, roteamento e instruções de resposta no repositório. Use a 
 
 Se a API responde normalmente enquanto a idade da mensagem mais antiga aumenta, alerte sobre atraso de processamento. Use o limiar e a janela definidos para a fila, agrupe por serviço e ambiente e teste o disparo e a resolução em um destino autorizado.
 
+## Skills relacionadas
+
+- [forecasting-and-anomaly-detection](../forecasting-and-anomaly-detection/SKILL.md) para alertas com limiares adaptativos.
+
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
