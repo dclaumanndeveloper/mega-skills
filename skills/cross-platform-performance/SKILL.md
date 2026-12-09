@@ -40,3 +40,7 @@ Repita a carga em condições comparáveis. Compare métricas de desempenho e ef
 ### Exemplo
 
 Se um build em VM ocupa a CPU e o sensor de temperatura está indisponível, compare builds frios e quentes com a mesma concorrência. Verifique quotas de CPU, pressão de memória e paginação. Se a RAM adicional não tiver evidência de benefício, priorize o ajuste que reduziu o tempo medido e registre a ausência de dados térmicos.
+
+## Skills relacionadas
+
+- [home-and-office-network-optimization](../home-and-office-network-optimization/SKILL.md) para diagnosticar a rede local e o Wi-Fi.

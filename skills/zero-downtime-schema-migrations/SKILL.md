@@ -31,3 +31,7 @@ Planeje mudanças compatíveis com tráfego ativo e versões simultâneas. Confi
 ### Exemplo
 
 Para adicionar uma coluna obrigatória, crie-a inicialmente anulável. Implante a escrita do novo campo e preencha os registros antigos em lotes sem sobrescrever valores gravados pela aplicação. Confira que todos os escritores ativos preenchem o campo e que não restam nulos antes de validar a restrição pelo mecanismo do banco.
+
+## Skills relacionadas
+
+- [migration-risk-classification](../migration-risk-classification/SKILL.md) para classificar o risco de cada migração.

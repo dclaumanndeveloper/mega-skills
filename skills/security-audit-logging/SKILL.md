@@ -26,3 +26,7 @@ Em **modo somente leitura**, entregue a matriz, a cobertura observada e um plano
 Entregue a matriz de cobertura, o esquema, as configurações de acesso e retenção, as evidências de teste e o procedimento para recuperar entregas. Registre lacunas e controles ainda não verificados.
 
 Consulte `../incident-monitoring-setup/SKILL.md` para alertas e `../incident-response/SKILL.md` para investigação e recuperação. Em instalação parcial, use os mecanismos equivalentes do projeto.
+
+## Skills relacionadas
+
+- [security-detection-engineering](../security-detection-engineering/SKILL.md) para criar detecções a partir dos logs.

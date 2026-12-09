@@ -29,3 +29,8 @@ Dimensione a capacidade, proponha políticas e implemente testes no ambiente aut
 ### Exemplo
 
 Se um worker RabbitMQ acumular mensagens antigas, calcule o máximo de réplicas pela concorrência que o banco suporta. Teste se escalar reduz o atraso sem saturar as conexões. Na redução, verifique que os workers drenam mensagens ou permitem reentrega segura.
+
+## Skills relacionadas
+
+- [database-connection-pooling](../database-connection-pooling/SKILL.md) para dimensionar conexões com o banco.
+- [service-discovery-architecture](../service-discovery-architecture/SKILL.md) para descobrir instâncias que entram e saem.

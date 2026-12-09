@@ -20,3 +20,9 @@ description: "Use when publishing, importing, migrating, or validating a course 
 3. Registre testes aprovados, falhas e verificações pendentes, com evidências sem dados pessoais. Corrija as falhas e repita os testes afetados. Publique em produção quando isso estiver autorizado e os critérios de aceite forem atendidos. Após a publicação, verifique visibilidade, acesso de aluno e a primeira atividade. Se houver um problema crítico, execute o plano de reversão aplicável ou restrinja a visibilidade e preserve os registros gerados.
 
 Entregue o mapa de migração, a versão do pacote ou identificação do curso, o resultado dos testes e o estado da publicação. Quando faltar uma instância de teste, entregue o pacote ou plano com as verificações de plataforma marcadas como pendentes.
+
+## Skills relacionadas
+
+- [course-and-learning-path-design](../course-and-learning-path-design/SKILL.md) para estruturar trilhas e módulos antes de publicar.
+- [learning-credential-issuance](../learning-credential-issuance/SKILL.md) para emitir certificados e credenciais na conclusão.
+- [learning-analytics-and-course-improvement](../learning-analytics-and-course-improvement/SKILL.md) para analisar resultados e melhorar o curso.

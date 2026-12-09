@@ -24,3 +24,7 @@ description: "Use when documenting HTTP APIs, validating OpenAPI examples, or ge
 ## Skill relacionada
 
 - [api-contract-compatibility](../api-contract-compatibility/SKILL.md) para identificar alterações incompatíveis antes do release.
+
+## Skills relacionadas
+
+- [cli-design-and-development](../cli-design-and-development/SKILL.md) para projetar e publicar CLIs.

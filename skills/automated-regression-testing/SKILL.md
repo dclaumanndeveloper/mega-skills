@@ -30,3 +30,7 @@ Informe cenários cobertos, comandos, revisões e resultados por suíte. Registr
 ### Exemplo
 
 Se um PR altera uma biblioteca compartilhada, verifique a biblioteca e seus consumidores. Se um PR muda apenas documentação fora do escopo, o check final ainda é emitido e registra que nenhum teste era necessário.
+
+## Skills relacionadas
+
+- [test-driven-development](../test-driven-development/SKILL.md) para conduzir o desenvolvimento por testes.

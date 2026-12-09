@@ -25,3 +25,4 @@ description: "Use when evaluating or regression-testing coding, customer support
 - [Anthropic Skills — Skill Creator](https://github.com/anthropics/skills/tree/main/skills/skill-creator) para o ciclo de criação de casos, avaliação e refinamento.
 - [ai-system-improvement](../ai-system-improvement/SKILL.md) para aplicar melhorias a partir dos resultados.
 - [agent-project-onboarding](../agent-project-onboarding/SKILL.md) para preparar repositórios usados por agentes de programação.
+- [prompt-versioning-and-release](../prompt-versioning-and-release/SKILL.md) para versionar e publicar prompts.

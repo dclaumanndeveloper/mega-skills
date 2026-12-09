@@ -24,3 +24,4 @@ description: "Use when inspecting or exporting vertical and horizontal videos fo
 - [professional-video-editing](../professional-video-editing/SKILL.md) para corrigir problemas na montagem.
 - [narrated-animated-video](../narrated-animated-video/SKILL.md) para revisar movimentos e cenas da animação.
 - [video-localization-and-dubbing](../video-localization-and-dubbing/SKILL.md) para revisar versões de áudio e legendas por idioma.
+- [live-streaming-production](../live-streaming-production/SKILL.md) para conduzir transmissões ao vivo.

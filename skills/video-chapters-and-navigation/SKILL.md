@@ -23,3 +23,4 @@ description: "Use when creating YouTube chapters or timestamped video indexes fo
 - [YouTube — Capítulos de vídeo](https://support.google.com/youtube/answer/9884579) para formato e requisitos de capítulos.
 - [audio-transcription-and-validation](../audio-transcription-and-validation/SKILL.md) para marcações de tempo da transcrição.
 - [software-tutorial-video-production](../software-tutorial-video-production/SKILL.md) para organizar videoaulas por etapas.
+- [podcast-production-and-distribution](../podcast-production-and-distribution/SKILL.md) para capítulos e distribuição de podcasts.

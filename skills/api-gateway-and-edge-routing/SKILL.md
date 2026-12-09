@@ -33,4 +33,9 @@ Entregue o mapa de rotas, os achados, as mudanças validadas, a evidência dos t
 
 Se um serviço confia em um cabeçalho de usuário que o cliente também consegue enviar, faça o gateway remover o cabeçalho de entrada e reescrevê-lo a partir do token validado, e teste com uma requisição forjada que o serviço ignora o valor do cliente.
 
+## Skills relacionadas
+
+- [api-composition-and-bff](../api-composition-and-bff/SKILL.md) para compor respostas e criar BFFs.
+- [realtime-updates-and-streaming](../realtime-updates-and-streaming/SKILL.md) para entregar atualizações em tempo real.
+
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

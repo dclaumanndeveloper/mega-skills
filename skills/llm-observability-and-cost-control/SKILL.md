@@ -25,3 +25,5 @@ description: "Use when instrumenting or auditing LLM calls, agent runs, or RAG p
 - [Vercel AI Gateway](https://vercel.com/docs/ai-gateway) para observabilidade e acompanhamento de uso por modelo.
 - [agent-evaluation-and-regression](../agent-evaluation-and-regression/SKILL.md) para avaliar qualidade junto com custo e latência.
 - [rag-and-grounded-answers](../rag-and-grounded-answers/SKILL.md) para recuperação e respostas citadas.
+- [llm-caching-and-invalidation](../llm-caching-and-invalidation/SKILL.md) para reduzir custo com cache de LLM.
+- [llm-routing-and-fallback](../llm-routing-and-fallback/SKILL.md) para rotear entre modelos com fallback.

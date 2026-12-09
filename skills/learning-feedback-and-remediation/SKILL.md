@@ -19,3 +19,7 @@ description: "Use when assessment results call for actionable learner feedback, 
 4. Compare a evidência inicial e a nova resposta por critério. Registre o que foi demonstrado, o que exige outra prática e o que segue sem evidência. Se a nova atividade ainda não foi realizada, deixe a recuperação como pendente.
 
 Entregue o diagnóstico com evidências, o feedback, o plano de prática, a atividade de reavaliação e seus critérios. Registre as verificações realizadas e as decisões pendentes sobre tentativas ou notas.
+
+## Skills relacionadas
+
+- [ai-course-tutor-design](../ai-course-tutor-design/SKILL.md) para projetar tutores com IA que apoiam o aluno.

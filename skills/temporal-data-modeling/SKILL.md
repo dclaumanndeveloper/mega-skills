@@ -19,3 +19,8 @@ description: "Use when facts have business validity periods and historical queri
 4. Teste limites, lacunas, intervalos abertos, correções parciais, gravações concorrentes e consultas antes e depois do registro da correção. Confirme que o relatório original é reproduzível quando suas dependências estão disponíveis. Meça o custo das consultas e o crescimento do histórico. Use `database-modeling` para o esquema geral e `read-models-and-projections` se for necessário materializar consultas.
 
 Entregue o modelo, os contratos de escrita e consulta, o período coberto e as evidências de correção retroativa e reprodução histórica.
+
+## Skills relacionadas
+
+- [time-series-data-modeling](../time-series-data-modeling/SKILL.md) para modelar séries temporais.
+- [reference-data-management](../reference-data-management/SKILL.md) para gerir dados de referência com vigência.

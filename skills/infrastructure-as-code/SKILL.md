@@ -42,3 +42,7 @@ Para capacidade indisponível no provider, documente a dependência ou use uma i
 ### Exemplo
 
 Para adotar um banco existente, confirme o ID e importe para o endereço de recurso correto. Revise o plano para descobrir atributos que causariam substituição. Ajuste a configuração até que a adoção preserve a instância e valide o plano seguinte antes de propor mudanças.
+
+## Skills relacionadas
+
+- [infrastructure-security-policy-as-code](../infrastructure-security-policy-as-code/SKILL.md) para aplicar políticas de segurança como código.

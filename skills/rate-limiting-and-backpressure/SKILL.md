@@ -33,3 +33,7 @@ Controle a admissão de trabalho para manter os fluxos críticos dentro da capac
 ### Exemplo
 
 Aplique um limite por conta em uma API que cria pedidos e limite separadamente o trabalho simultâneo dos workers. Durante uma rajada de uma conta de teste, verifique 429 para essa conta, sucesso para as demais e estabilidade das conexões do banco.
+
+## Skills relacionadas
+
+- [business-flow-abuse-prevention](../business-flow-abuse-prevention/SKILL.md) para prevenir abuso de fluxos de negócio.

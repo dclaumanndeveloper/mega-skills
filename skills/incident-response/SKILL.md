@@ -41,3 +41,7 @@ Execute esta etapa depois da recuperação, com os envolvidos e o responsável d
 ### Exemplo
 
 Se erros aumentarem após um deploy, compare as versões e valide se uma migration tornou a anterior incompatível. Se a reversão for compatível e autorizada, execute-a e confirme o fluxo principal, a taxa de erros e o processamento da fila. Se a causa ainda estiver em investigação, registre a recuperação do serviço e a hipótese separadamente. Depois da recuperação, registre por que o alerta disparou tarde, crie a ação de ajustar o limite e um teste de carga e escreva um runbook para esvaziar a fila com segurança.
+
+## Skills relacionadas
+
+- [data-incident-response](../data-incident-response/SKILL.md) para tratar incidentes com dados publicados.

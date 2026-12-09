@@ -24,3 +24,4 @@ description: "Use when adding or auditing internationalization and localization 
 
 - [frontend-design](../frontend-design/SKILL.md) para ajustes de interface e responsividade.
 - [accessibility-audit-and-remediation](../accessibility-audit-and-remediation/SKILL.md) para revisar idioma do documento e conteúdo acessível.
+- [course-content-localization](../course-content-localization/SKILL.md) para localizar conteúdo de cursos.

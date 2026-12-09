@@ -20,3 +20,8 @@ description: "Use when designing a modular monolith or untangling in-process mod
 5. Registre o primeiro fluxo migrado, as dependências ainda existentes e as verificações de compatibilidade. Use `incremental-legacy-modernization` para planejar mudanças posteriores.
 
 Entregue o mapa de módulos e dados, os contratos do fluxo, a estratégia de transação e os resultados dos testes.
+
+## Skills relacionadas
+
+- [domain-driven-architecture](../domain-driven-architecture/SKILL.md) para modelar o domínio por contextos.
+- [hexagonal-architecture](../hexagonal-architecture/SKILL.md) para isolar o domínio com portas e adaptadores.

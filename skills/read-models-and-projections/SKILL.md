@@ -31,3 +31,7 @@ Projete o modelo de leitura a partir de uma consulta real. Mantenha a fonte de v
 ### Exemplo
 
 Uma visão de pedidos agrega pagamento, estoque e entrega. Teste reentregas e garanta que um status antigo não sobrescreva um novo. Reconstrua outra versão da visão, acompanhe as alterações durante o processo e compare com a fonte antes de trocar a consulta.
+
+## Skills relacionadas
+
+- [event-sourced-domain-state](../event-sourced-domain-state/SKILL.md) para derivar o estado do domínio a partir de eventos.

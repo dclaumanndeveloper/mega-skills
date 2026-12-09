@@ -19,3 +19,8 @@ description: "Use when designing document database schemas, choosing embedded da
 4. Teste pelo ponto de entrada real a consulta principal, documentos no limite de crescimento, atualizações concorrentes, dados antigos e referências inválidas. Use um pedido com preço congelado, descrição atualizada e histórico de eventos crescente para conferir as decisões de modelagem. Compare documentos examinados, latência e custo de escrita em volume representativo. Use `database-performance-optimization` para aprofundar a análise dos planos.
 
 Entregue o desenho das coleções, as decisões de incorporação e referência, as fronteiras de consistência, a estratégia para versões antigas e os resultados dos testes.
+
+## Skills relacionadas
+
+- [graph-data-modeling-and-queries](../graph-data-modeling-and-queries/SKILL.md) para modelar relações como grafo.
+- [geospatial-data-modeling-and-queries](../geospatial-data-modeling-and-queries/SKILL.md) para modelar dados geoespaciais.

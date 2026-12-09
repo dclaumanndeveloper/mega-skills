@@ -30,3 +30,7 @@ Coordene transações locais entre serviços com armazenamento próprio. Defina 
 ### Exemplo
 
 Se o checkout reservar estoque e confirmar o pagamento, mas a criação do envio expirar, confirme primeiro se o envio chegou a ser criado. Se a falha for recuperável, retome com a mesma identidade. Se o cancelamento for definitivo e permitido, coordene a liberação da reserva e o estorno conforme as regras do negócio. Preserve estado pendente se o estorno ficar indeterminado.
+
+## Skills relacionadas
+
+- [domain-state-machine-design](../domain-state-machine-design/SKILL.md) para modelar estados e transições do domínio.

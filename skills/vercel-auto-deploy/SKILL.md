@@ -30,3 +30,7 @@ Em um monorepo com Git integrado para `apps/web`, mantenha um único publicador 
 
 - [Integração Git da Vercel](https://vercel.com/docs/git)
 - [Deployments na Vercel](https://vercel.com/docs/deployments)
+
+## Skills relacionadas
+
+- [preview-environments](../preview-environments/SKILL.md) para criar ambientes de preview por PR.
