@@ -1,6 +1,6 @@
 ---
 name: usability-testing-and-ux-research
-description: "Use when planning and running usability tests or user research on an interface, then turning the observations into prioritized, verifiable fixes. Use para planejar e conduzir testes de usabilidade e pesquisa com usuários e transformar as observações em correções priorizadas e verificáveis."
+description: "Use when planning and running usability tests or user research on an interface, then turning the observations into prioritized, verifiable fixes (e.g. user interviews, why users drop off, is the interface easy to use, observation sessions). Use para planejar e conduzir testes de usabilidade e pesquisa com usuários e transformar as observações em correções priorizadas e verificáveis (p. ex.: entrevistas com usuários, por que abandonam o fluxo, a interface é fácil de usar, sessões de observação)."
 ---
 
 # Testes de usabilidade e pesquisa com usuários

@@ -1,6 +1,6 @@
 ---
 name: feature-flag-management
-description: Use when implementing and testing feature flags, managing authorized audience rollouts, or retiring flags and their old code paths. Use também para implementar feature flags, gerenciar liberações por público e remover flags antigas.
+description: "Use when implementing and testing feature flags, managing authorized audience rollouts, or retiring flags and their old code paths (e.g. feature toggles, gradual rollout to a percentage of users, kill switch, clean up obsolete flags). Use também para implementar feature flags, gerenciar liberações por público e remover flags antigas (p. ex.: feature toggles, liberação gradual para parte dos usuários, chave de desligamento, limpar flags obsoletas)."
 ---
 
 # Feature flags e liberação por público

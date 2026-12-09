@@ -1,6 +1,6 @@
 ---
 name: federated-analytics-queries
-description: "Use when analytics queries join independent data sources at read time and need bounds on consistency, transfer, or source load. Use ao projetar e validar consultas federadas."
+description: "Use when analytics queries join independent data sources at read time and need bounds on consistency, transfer, or source load (e.g. query across several databases or APIs without copying data, cross-source join, independent sources). Use ao projetar e validar consultas federadas (p. ex.: consulta que cruza vários bancos ou APIs sem copiar dados, junção entre fontes independentes)."
 ---
 
 # Consultas federadas entre fontes de dados

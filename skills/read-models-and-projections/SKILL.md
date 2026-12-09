@@ -1,6 +1,6 @@
 ---
 name: read-models-and-projections
-description: Use when evaluating, implementing, or testing event-driven read models, materialized projections, and rebuilds. Use também para avaliar, implementar ou testar modelos de leitura, projeções materializadas e reconstruções.
+description: "Use when evaluating, implementing, or testing event-driven read models, materialized projections, and rebuilds (e.g. CQRS read model, denormalized view built from events, projection lagging or stale, rebuild a projection). Use também para avaliar, implementar ou testar modelos de leitura, projeções materializadas e reconstruções (p. ex.: modelo de leitura CQRS, visão materializada a partir de eventos, projeção atrasada, reconstruir projeção)."
 ---
 
 # Modelos de leitura e projeções

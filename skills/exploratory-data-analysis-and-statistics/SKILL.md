@@ -1,6 +1,6 @@
 ---
 name: exploratory-data-analysis-and-statistics
-description: "Use when exploring a dataset to answer a question: profiling data, forming and testing hypotheses, choosing statistical methods, quantifying uncertainty, and reporting reproducible findings in notebooks or scripts. Use para explorar um conjunto de dados e responder a uma pergunta: perfil dos dados, hipóteses, escolha de métodos estatísticos, incerteza e relatório reprodutível em notebooks ou scripts."
+description: "Use when exploring a dataset to answer a question: profiling data, forming and testing hypotheses, choosing statistical methods, quantifying uncertainty, and reporting reproducible findings in notebooks or scripts (e.g. explore a dataset, statistical significance, hypothesis tests, confidence intervals in a notebook). Use para explorar um conjunto de dados e responder a uma pergunta: perfil dos dados, hipóteses, escolha de métodos estatísticos, incerteza e relatório reprodutível em notebooks ou scripts (p. ex.: explorar um conjunto de dados, significância estatística, testes de hipótese, intervalos de confiança em notebook)."
 ---
 
 # Análise exploratória de dados e estatística

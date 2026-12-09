@@ -1,6 +1,6 @@
 ---
 name: modular-monolith-design
-description: "Use when designing a modular monolith or untangling in-process module dependencies, shared data access, and transaction boundaries. Use ao criar ou reorganizar um monólito modular."
+description: "Use when designing a modular monolith or untangling in-process module dependencies, shared data access, and transaction boundaries (e.g. split into modules with clear boundaries, modules reading each other's tables). Use ao criar ou reorganizar um monólito modular (p. ex.: dividir em módulos com fronteiras claras, módulos que leem as tabelas uns dos outros)."
 ---
 
 # Arquitetura de monólitos modulares

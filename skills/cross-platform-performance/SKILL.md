@@ -1,6 +1,6 @@
 ---
 name: cross-platform-performance
-description: Use when diagnosing or improving machine performance across operating systems, measuring resource bottlenecks, or evaluating hardware upgrades. Use também para diagnosticar desempenho de máquina em diferentes sistemas, medir gargalos e avaliar upgrades.
+description: "Use when diagnosing or improving machine performance across operating systems, measuring resource bottlenecks, or evaluating hardware upgrades (e.g. slow computer, find the bottleneck in CPU, RAM or disk, is a hardware upgrade worth it, slow VM builds). Use também para diagnosticar desempenho de máquina em diferentes sistemas, medir gargalos e avaliar upgrades (p. ex.: computador lento, achar o gargalo de CPU, memória ou disco, vale trocar o hardware, builds lentos em VM)."
 ---
 
 # Aprimoramento de desempenho da máquina

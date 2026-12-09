@@ -1,6 +1,6 @@
 ---
 name: incremental-analytics-transformations
-description: "Use when routinely updating analytics tables from changed records and verifying parity with a full rebuild. Use ao projetar ou revisar transformações incrementais para analytics."
+description: "Use when routinely updating analytics tables from changed records and verifying parity with a full rebuild (e.g. incremental load, process only new or changed rows, deletes and updates, compare with full refresh). Use ao projetar ou revisar transformações incrementais para analytics (p. ex.: carga incremental, processar só linhas novas ou alteradas, exclusões e atualizações, comparar com recarga completa)."
 ---
 
 # Transformações incrementais para analytics

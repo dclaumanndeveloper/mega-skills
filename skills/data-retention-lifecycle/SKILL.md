@@ -1,6 +1,6 @@
 ---
 name: data-retention-lifecycle
-description: Use when auditing data retention, proposing lifecycle policies, or implementing approved archival, anonymization, and deletion routines. Use também para auditar retenção de dados, propor políticas de ciclo de vida e implementar arquivamento, anonimização ou exclusão aprovada.
+description: "Use when auditing data retention, proposing lifecycle policies, or implementing approved archival, anonymization, and deletion routines (e.g. delete or archive old data, retention policy, TTL, legal hold, erase personal data). Use também para auditar retenção de dados, propor políticas de ciclo de vida e implementar arquivamento, anonimização ou exclusão aprovada (p. ex.: apagar ou arquivar dados antigos, política de retenção, TTL, legal hold, eliminar dados pessoais)."
 ---
 
 # Retenção e ciclo de vida de dados

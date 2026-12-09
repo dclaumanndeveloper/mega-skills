@@ -1,6 +1,6 @@
 ---
 name: incident-evidence-preservation
-description: "Use when collecting, verifying, or retaining authorized digital evidence during a security incident. Use para coletar, preservar e verificar evidências digitais em incidentes de segurança."
+description: "Use when collecting, verifying, or retaining authorized digital evidence during a security incident (e.g. we were hacked, preserve logs and disk images, chain of custody, forensic evidence). Use para coletar, preservar e verificar evidências digitais em incidentes de segurança (p. ex.: fomos invadidos, preservar logs e imagens de disco, cadeia de custódia, evidência forense)."
 ---
 
 # Preservação de evidências digitais em incidentes

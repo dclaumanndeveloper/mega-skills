@@ -1,6 +1,6 @@
 ---
 name: data-pipeline-orchestration
-description: "Use when an analytics pipeline must run and publish based on the readiness of versioned dataset partitions. Use ao orquestrar pipelines por dependências de dados e critérios de prontidão."
+description: "Use when an analytics pipeline must run and publish based on the readiness of versioned dataset partitions (e.g. orchestrate ETL jobs, DAGs with dependencies and retries, Airflow-style scheduling, rerun without duplicates). Use ao orquestrar pipelines por dependências de dados e critérios de prontidão (p. ex.: orquestrar jobs de ETL, DAGs com dependências e novas tentativas, agendamento estilo Airflow, reexecutar sem duplicar)."
 ---
 
 # Orquestração de pipelines por disponibilidade dos dados
