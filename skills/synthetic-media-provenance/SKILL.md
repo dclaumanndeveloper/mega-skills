@@ -28,5 +28,6 @@ Ao publicar uma imagem gerada por IA, registre a ferramenta, o prompt e as ediç
 - [C2PA — Coalition for Content Provenance and Authenticity](https://c2pa.org/) para manifestos, assinaturas e verificação.
 - [media-asset-and-rights-management](../media-asset-and-rights-management/SKILL.md) para direitos de uso e registro de versões.
 - [video-quality-control-and-export](../video-quality-control-and-export/SKILL.md) para conferir o arquivo final.
+- [image-production-and-editing](../image-production-and-editing/SKILL.md) para imagens geradas por IA e sua divulgação.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

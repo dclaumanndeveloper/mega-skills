@@ -38,5 +38,6 @@ Para um workshop de meio dia sobre testes automatizados, defina que cada dupla t
 - [course-and-learning-path-design](../course-and-learning-path-design/SKILL.md) para a trilha em que a sessão se encaixa.
 - [hands-on-learning-lab-design](../hands-on-learning-lab-design/SKILL.md) para o ambiente das atividades práticas.
 - [learning-assessment-design](../learning-assessment-design/SKILL.md) para medir o que foi aprendido.
+- [presentation-and-slide-deck-design](../presentation-and-slide-deck-design/SKILL.md) para os slides que apoiam a sessão.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

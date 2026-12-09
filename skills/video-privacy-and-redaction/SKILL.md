@@ -29,5 +29,6 @@ Antes de compartilhar uma gravação de tela, localize dados de clientes na imag
 - [professional-video-editing](../professional-video-editing/SKILL.md) para edição e montagem.
 - [audio-transcription-and-validation](../audio-transcription-and-validation/SKILL.md) para conferir legendas e transcrições.
 - [video-quality-control-and-export](../video-quality-control-and-export/SKILL.md) para inspecionar os arquivos finais.
+- [computer-vision-pipelines](../computer-vision-pipelines/SKILL.md) para detecção de pessoas e objetos em imagens.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

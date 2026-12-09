@@ -38,5 +38,6 @@ Para checkout, registre a abertura no cliente e a conclusão após a confirmaç�
 ## Skills relacionadas
 
 - [data-visualization-and-dashboards](../data-visualization-and-dashboards/SKILL.md) para projetar painéis legíveis e corretos.
+- [recommendation-and-ranking-systems](../recommendation-and-ranking-systems/SKILL.md) para os eventos que alimentam as recomendações.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
