@@ -1,6 +1,6 @@
 ---
 name: web-end-to-end-testing
-description: "Use when designing, stabilizing, or running browser-based end-to-end tests for web applications locally or in CI, with tools such as Playwright or Cypress. Use para projetar, estabilizar e executar testes de ponta a ponta de aplicações web no navegador, localmente ou no CI."
+description: "Use when designing, stabilizing, or running browser-based end-to-end tests for web applications locally or in CI, with tools such as Playwright or Cypress (e.g. Playwright or Cypress tests, test the whole site like a user, browser tests failing in CI). Use para projetar, estabilizar e executar testes de ponta a ponta de aplicações web no navegador, localmente ou no CI (p. ex.: testes com Playwright ou Cypress, testar o site como um usuário, testes de navegador no pipeline)."
 ---
 
 # Testes de ponta a ponta para web

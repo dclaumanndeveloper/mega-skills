@@ -1,6 +1,6 @@
 ---
 name: incident-monitoring-setup
-description: Use when implementing incident monitoring and actionable alerts in a project or integrating and testing its existing alerting and notification stack. Use também para configurar monitoramento de incidentes, regras de alerta e roteamento de notificações.
+description: "Use when implementing incident monitoring and actionable alerts in a project or integrating and testing its existing alerting and notification stack (e.g. alerting rules, get notified when production is down, noisy alerts, Slack or paging notifications). Use também para configurar monitoramento de incidentes, regras de alerta e roteamento de notificações (p. ex.: regras de alerta, ser avisado quando produção cair, alertas barulhentos, notificações no Slack ou plantão)."
 ---
 
 # Monitoramento de incidentes no projeto

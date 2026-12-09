@@ -1,0 +1,145 @@
+skill	lang	split	query
+web-canvas-and-3d-graphics	en	dev	my three.js scene stutters on phones and I need to speed up the rendering
+web-canvas-and-3d-graphics	pt	dev	o gráfico 3D do site trava no celular, como melhorar o desempenho
+web-canvas-and-3d-graphics	en	test	build an interactive WebGL visualization with a fallback when the GPU is unsupported
+web-canvas-and-3d-graphics	pt	test	criar animação em canvas que não consome memória e tenha alternativa acessível
+web-end-to-end-testing	en	dev	set up Playwright tests for the checkout flow that run in CI without flaking
+web-end-to-end-testing	pt	dev	automatizar testes de navegador do fluxo de login com Cypress no pipeline
+web-end-to-end-testing	en	test	end-to-end browser tests are slow and fail randomly in CI, how do I structure them
+web-end-to-end-testing	pt	test	quero testar o site inteiro como um usuário, clicando nas telas
+usability-testing-and-ux-research	en	dev	run a usability test with five users on our signup flow and summarize the problems
+usability-testing-and-ux-research	pt	dev	preciso entender por que usuários abandonam o cadastro, fazer teste com pessoas reais
+usability-testing-and-ux-research	en	test	plan user interviews and observation sessions for the new dashboard
+usability-testing-and-ux-research	pt	test	como validar se a interface é fácil de usar antes de lançar
+subscription-billing	en	dev	implement monthly subscription plans with proration when users upgrade mid-cycle
+subscription-billing	pt	dev	cobrança recorrente por assinatura com upgrade e downgrade proporcional
+subscription-billing	en	test	usage-based billing that charges per API call with a base fee
+subscription-billing	pt	test	revisar as regras de renovação, teste grátis e cancelamento de assinaturas
+social-content-performance	en	dev	analyze which of my YouTube videos kept viewers watching and report retention
+social-content-performance	pt	dev	relatório de desempenho dos meus vídeos no Instagram e TikTok com alcance e engajamento
+social-content-performance	en	test	weekly report on reach and engagement across Facebook and TikTok posts
+social-content-performance	pt	test	quais Shorts tiveram melhor retenção nos primeiros segundos
+service-resilience-testing	en	dev	what happens to our API if the message broker goes down, test it safely
+service-resilience-testing	pt	dev	simular queda de uma dependência em homologação e ver se o sistema se recupera
+service-resilience-testing	en	test	verify timeouts, retries and circuit breakers actually work when a downstream service is slow
+service-resilience-testing	pt	test	testar a resiliência do serviço quando o banco ou a fila fica indisponível
+security-testing-automation	en	dev	add SAST and secret scanning to our CI pipeline and block risky merges
+security-testing-automation	pt	dev	configurar análise estática de segurança e DAST automatizados no pipeline
+security-testing-automation	en	test	too many false positives from the security scanner, tune it for our repo
+security-testing-automation	pt	test	rodar fuzzing e varredura de vulnerabilidades a cada pull request
+secrets-and-credential-management	en	dev	we committed an API key by mistake, rotate it and move secrets to a vault
+secrets-and-credential-management	pt	dev	como guardar senhas e tokens do projeto de forma segura e trocá-los periodicamente
+secrets-and-credential-management	en	test	set up a secret manager and rotate database credentials without downtime
+secrets-and-credential-management	pt	test	auditar quem tem acesso às chaves e certificados da aplicação
+read-models-and-projections	en	dev	build a denormalized view of orders from events and rebuild it when the logic changes
+read-models-and-projections	pt	dev	criar uma visão de leitura materializada a partir dos eventos do pedido
+read-models-and-projections	en	test	our CQRS projection falls behind and shows stale data, how to test and rebuild it
+read-models-and-projections	pt	test	reconstruir a projeção de consulta sem derrubar o sistema
+react-native-expo-performance	en	dev	my Expo app lists scroll slowly and the app feels janky on old Android phones
+react-native-expo-performance	pt	dev	o app React Native está lento e consome muita bateria, como medir e otimizar
+react-native-expo-performance	en	test	reduce startup time and bundle size of a React Native app
+react-native-expo-performance	pt	test	lista com milhares de itens trava no aplicativo Expo
+product-analytics-instrumentation	en	dev	design a tracking plan and add event tracking to understand our signup funnel
+product-analytics-instrumentation	pt	dev	quero medir os eventos do produto e montar funis de conversão confiáveis
+product-analytics-instrumentation	en	test	our analytics numbers don't match the database, audit the event tracking
+product-analytics-instrumentation	pt	test	definir quais eventos registrar e como validar o painel de métricas do produto
+modular-monolith-design	en	dev	our monolith is a tangled mess, organize it into well separated modules without microservices
+modular-monolith-design	pt	dev	separar o monólito em módulos com fronteiras claras sem virar microsserviços
+modular-monolith-design	en	test	modules read each other's database tables directly, how do I decouple them
+modular-monolith-design	pt	test	organizar o código em módulos independentes dentro da mesma aplicação
+multi-region-architecture	en	dev	run the app in two regions with failover if one region goes down
+multi-region-architecture	pt	dev	arquitetura em várias regiões com failover e dados na região do cliente
+multi-region-architecture	en	test	latency is high for users in Europe, replicate to another region and keep data consistent
+multi-region-architecture	pt	test	o que fazer com banco de dados quando a aplicação roda em duas regiões da nuvem
+incremental-legacy-modernization	en	dev	gradually replace our old legacy system without a big-bang rewrite
+incremental-legacy-modernization	pt	dev	modernizar o sistema legado aos poucos extraindo serviços do monólito
+incremental-legacy-modernization	en	test	extract the billing module from the monolith into its own service safely
+incremental-legacy-modernization	pt	test	como migrar um sistema antigo sem parar a operação nem reescrever tudo
+infrastructure-as-code	en	dev	write Terraform for our servers and import existing resources into state
+infrastructure-as-code	pt	dev	provisionar infraestrutura com Terraform e detectar o que foi alterado manualmente
+infrastructure-as-code	en	test	our cloud setup was clicked together by hand, convert it to code
+infrastructure-as-code	pt	test	revisar o plano do OpenTofu antes de aplicar na AWS
+incident-monitoring-setup	en	dev	set up alerts so we find out when the API is down before customers complain
+incident-monitoring-setup	pt	dev	configurar alertas e notificações de falha no Slack para produção
+incident-monitoring-setup	en	test	our alerts are noisy and not actionable, redesign the alert rules and routing
+incident-monitoring-setup	pt	test	criar monitoramento que avise quando a fila atrasa ou o serviço cai
+idempotency-and-reconciliation	en	dev	customers got charged twice when the request timed out and retried
+idempotency-and-reconciliation	pt	dev	evitar que o webhook processado duas vezes duplique o pedido
+idempotency-and-reconciliation	en	test	make our payment API safe to retry without duplicate side effects
+idempotency-and-reconciliation	pt	test	o resultado de uma chamada ficou incerto, como conferir e corrigir
+docker-compose-performance	en	dev	our docker containers are slow and keep running out of memory
+docker-compose-performance	pt	dev	otimizar o Dockerfile e o Docker Compose, a imagem está enorme e lenta
+docker-compose-performance	en	test	diagnose high CPU and memory usage of containers in production
+docker-compose-performance	pt	test	o compose no Windows com WSL está muito lento
+incremental-analytics-transformations	en	dev	update the daily summary table only with changed rows instead of rebuilding everything
+incremental-analytics-transformations	pt	dev	processar apenas os registros novos ou alterados na tabela de análise
+incremental-analytics-transformations	en	test	incremental models drift from a full refresh, how do I verify they match
+incremental-analytics-transformations	pt	test	carga incremental de dados que precisa tratar exclusões e atualizações
+incident-evidence-preservation	en	dev	we were hacked, preserve logs and evidence properly before we clean up
+incident-evidence-preservation	pt	dev	como coletar evidências de um incidente de segurança sem perder prova
+incident-evidence-preservation	en	test	chain of custody and hashing for forensic data collected during a breach
+incident-evidence-preservation	pt	test	guardar logs e imagens do servidor comprometido antes da contenção
+frontend-design	en	dev	this UI looks generic, redesign the interface with a distinctive visual identity
+frontend-design	pt	dev	criar a interface do zero com um visual profissional e responsivo
+frontend-design	en	test	build a landing page and dashboard that don't look like every other template
+frontend-design	pt	test	melhorar o design do site, está feio e sem personalidade
+federated-analytics-queries	en	dev	join data across two separate databases in one query without copying it
+federated-analytics-queries	pt	dev	consulta que cruza o banco de vendas com uma API externa
+federated-analytics-queries	en	test	limit the load and staleness when a query spans several independent data sources
+federated-analytics-queries	pt	test	consulta federada entre fontes de dados diferentes
+hexagonal-architecture	en	dev	business logic is tangled with the ORM and external APIs, apply ports and adapters
+hexagonal-architecture	pt	dev	separar a regra de negócio do framework e do banco usando arquitetura hexagonal
+hexagonal-architecture	en	test	make the domain testable with fake adapters instead of real databases
+hexagonal-architecture	pt	test	aplicar portas e adaptadores em um serviço acoplado ao framework
+frontend-performance-optimization	en	dev	our website is slow, improve Lighthouse score and Core Web Vitals
+frontend-performance-optimization	pt	dev	o site demora para carregar, otimizar LCP e tamanho do bundle
+frontend-performance-optimization	en	test	set a performance budget in CI so pages don't get slower over time
+frontend-performance-optimization	pt	test	reduzir o layout shift e o tempo de carregamento das imagens
+flaky-test-diagnosis-and-remediation	en	dev	a test passes sometimes and fails sometimes, find out why
+flaky-test-diagnosis-and-remediation	pt	dev	testes intermitentes quebram o pipeline de vez em quando
+flaky-test-diagnosis-and-remediation	en	test	stop intermittent failures in our integration tests that only happen in CI
+flaky-test-diagnosis-and-remediation	pt	test	o teste falha uma em cada dez execuções, como achar a causa
+differential-testing-and-migration-validation	en	dev	compare old and new implementation outputs when replacing a library
+differential-testing-and-migration-validation	pt	dev	validar que a migração para o novo sistema se comporta igual ao antigo
+differential-testing-and-migration-validation	en	test	prove the rewritten service returns the same results as the old one
+differential-testing-and-migration-validation	pt	test	trocar uma biblioteca e conferir que nada mudou no comportamento
+feature-flag-management	en	dev	roll out a new feature to 10% of users with a flag and a kill switch
+feature-flag-management	pt	dev	liberar funcionalidade para um grupo e remover a flag antiga depois
+feature-flag-management	en	test	we have dozens of stale feature toggles in code, clean them up
+feature-flag-management	pt	test	ligar e desligar recursos sem fazer deploy
+exploratory-data-analysis-and-statistics	en	dev	analyze this dataset, find patterns and test whether the difference is statistically significant
+exploratory-data-analysis-and-statistics	pt	dev	explorar os dados e verificar se o resultado é estatisticamente significativo
+exploratory-data-analysis-and-statistics	en	test	profile a messy CSV in a notebook and report findings with confidence intervals
+exploratory-data-analysis-and-statistics	pt	test	análise exploratória com hipóteses e testes estatísticos num notebook
+event-sourced-domain-state	en	dev	store every change as an event and rebuild the account balance from history
+event-sourced-domain-state	pt	dev	usar event sourcing para guardar o histórico de eventos como fonte de verdade
+event-sourced-domain-state	en	test	how to evolve event schemas and replay history in an event-sourced aggregate
+event-sourced-domain-state	pt	test	reconstruir o estado do agregado a partir do fluxo de eventos
+cross-platform-performance	en	dev	my computer is slow, find the bottleneck and tell me if a RAM upgrade helps
+cross-platform-performance	pt	dev	meu computador está lento, descobrir se é CPU, memória ou disco
+cross-platform-performance	en	test	builds are slow inside a VM, measure resource contention
+cross-platform-performance	pt	test	vale a pena colocar mais memória ou trocar para SSD, medir o desempenho
+distributed-transactions-and-sagas	en	dev	order, payment and shipping are separate services and one step fails, how to roll back
+distributed-transactions-and-sagas	pt	dev	implementar saga com compensação entre serviços de pedido e pagamento
+distributed-transactions-and-sagas	en	test	consistency across microservices without a distributed lock or two-phase commit
+distributed-transactions-and-sagas	pt	test	transação de negócio que atravessa vários serviços e precisa desfazer em caso de falha
+data-lineage-catalog	en	dev	who uses this column? map upstream and downstream dependencies before I change it
+data-lineage-catalog	pt	dev	criar um catálogo de dados com a linhagem das tabelas e dashboards
+data-lineage-catalog	en	test	impact analysis of changing a field across pipelines and dashboards
+data-lineage-catalog	pt	test	documentar de onde vêm os dados e quem consome cada tabela
+data-retention-lifecycle	en	dev	automatically delete or archive old customer data after the retention period
+data-retention-lifecycle	pt	dev	política de retenção e expurgo de dados pessoais com prazos
+data-retention-lifecycle	en	test	implement TTL and legal hold for records that must be kept or erased
+data-retention-lifecycle	pt	test	apagar dados antigos de forma segura respeitando a LGPD
+data-incident-response	en	dev	we corrupted production data, find what is wrong and fix it safely
+data-incident-response	pt	dev	dados incorretos chegaram aos clientes, como investigar e corrigir o incidente
+data-incident-response	en	test	data quality incident, trace the bad records back to their source and repair them
+data-incident-response	pt	test	um job gravou dados errados em produção, reverter e reprocessar
+control-plane-reconciliation	en	dev	desired state and actual state drift apart, build a reconciliation loop like a Kubernetes controller
+control-plane-reconciliation	pt	dev	implementar um controlador que reconcilia o estado desejado com o estado real
+control-plane-reconciliation	en	test	operator pattern: watch resources and converge to the declared configuration
+control-plane-reconciliation	pt	test	laço de reconciliação que corrige divergências de configuração automaticamente
+data-pipeline-orchestration	en	dev	schedule and orchestrate our ETL jobs with dependencies and retries like Airflow
+data-pipeline-orchestration	pt	dev	orquestrar pipelines de dados com dependências, reexecução e alertas
+data-pipeline-orchestration	en	test	a DAG task failed halfway, make the pipeline rerunnable without duplicates
+data-pipeline-orchestration	pt	test	agendar e monitorar os fluxos de carga de dados todo dia

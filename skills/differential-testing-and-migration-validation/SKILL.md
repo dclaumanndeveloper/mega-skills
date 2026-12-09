@@ -1,6 +1,6 @@
 ---
 name: differential-testing-and-migration-validation
-description: "Use when comparing implementations during refactoring, library replacement, or service and stack migrations. Use ao implementar testes diferenciais e validar migrações por comparação de comportamento."
+description: "Use when comparing implementations during refactoring, library replacement, or service and stack migrations (e.g. behavior parity after a rewrite or library swap, old versus new output comparison, validate a migration). Use ao implementar testes diferenciais e validar migrações por comparação de comportamento (p. ex.: equivalência após reescrita ou troca de biblioteca, comparação entre saída antiga e nova, validar migração)."
 ---
 
 # Testes diferenciais e validação de migrações

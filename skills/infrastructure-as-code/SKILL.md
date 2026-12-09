@@ -1,6 +1,6 @@
 ---
 name: infrastructure-as-code
-description: Use when provisioning, importing, or reviewing infrastructure with Terraform or OpenTofu across Hostinger VPS, Vercel, AWS, Azure, or Google Cloud. Use também para provisionar, importar, revisar e detectar desvios de infraestrutura como código com Terraform ou OpenTofu.
+description: "Use when provisioning, importing, or reviewing infrastructure with Terraform or OpenTofu across Hostinger VPS, Vercel, AWS, Azure, or Google Cloud (e.g. Terraform or OpenTofu, convert hand-made cloud setup to code, import existing resources, configuration drift). Use também para provisionar, importar, revisar e detectar desvios de infraestrutura como código com Terraform ou OpenTofu (p. ex.: Terraform ou OpenTofu, transformar infraestrutura criada à mão em código, importar recursos, desvios de configuração)."
 ---
 
 # Infraestrutura como código

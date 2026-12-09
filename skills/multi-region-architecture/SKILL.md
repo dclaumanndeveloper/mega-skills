@@ -1,6 +1,6 @@
 ---
 name: multi-region-architecture
-description: "Use when designing, reviewing, or testing multi-region application architecture, including traffic steering, state placement, consistency trade-offs, data residency, and regional failover. Use para projetar, revisar e testar arquitetura multirregião: roteamento de tráfego, posicionamento de estado, consistência, residência de dados e failover regional."
+description: "Use when designing, reviewing, or testing multi-region application architecture, including traffic steering, state placement, consistency trade-offs, data residency, and regional failover (e.g. run in two cloud regions, regional failover, data residency, latency for distant users). Use para projetar, revisar e testar arquitetura multirregião: roteamento de tráfego, posicionamento de estado, consistência, residência de dados e failover regional (p. ex.: rodar em duas regiões da nuvem, failover regional, residência de dados, latência para usuários distantes)."
 ---
 
 # Arquitetura multirregião

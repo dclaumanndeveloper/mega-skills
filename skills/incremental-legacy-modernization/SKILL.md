@@ -1,6 +1,6 @@
 ---
 name: incremental-legacy-modernization
-description: "Use when modularizing a legacy monolith or extracting a service incrementally while preserving contracts, data ownership, and rollback. Use ao modernizar sistemas legados por modularização ou extração de microsserviços."
+description: "Use when modularizing a legacy monolith or extracting a service incrementally while preserving contracts, data ownership, and rollback (e.g. replace a legacy system gradually, no big-bang rewrite, strangler pattern, extract a service from a monolith). Use ao modernizar sistemas legados por modularização ou extração de microsserviços (p. ex.: substituir sistema legado aos poucos, sem reescrever tudo, padrão strangler, extrair serviço do monólito)."
 ---
 
 # Modernização incremental e extração de microsserviços

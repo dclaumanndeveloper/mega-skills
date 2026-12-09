@@ -1,6 +1,6 @@
 ---
 name: subscription-billing
-description: "Use when reviewing, designing, implementing, or testing fixed-price subscriptions and usage-based billing. Use também para revisar, projetar, implementar e testar assinaturas de preço fixo e cobrança por uso."
+description: "Use when reviewing, designing, implementing, or testing fixed-price subscriptions and usage-based billing (e.g. recurring subscription plans, proration on upgrade or downgrade, free trial, renewal, per-usage charges). Use também para revisar, projetar, implementar e testar assinaturas de preço fixo e cobrança por uso (p. ex.: assinatura recorrente, cobrança proporcional em upgrade ou downgrade, teste grátis, renovação e cancelamento)."
 ---
 
 # Cobrança recorrente e assinaturas

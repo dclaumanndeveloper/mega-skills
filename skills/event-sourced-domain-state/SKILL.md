@@ -1,6 +1,6 @@
 ---
 name: event-sourced-domain-state
-description: "Use when domain write state must be reconstructed from an authoritative event stream. Use ao projetar ou revisar Event Sourcing para o estado de domínio."
+description: "Use when domain write state must be reconstructed from an authoritative event stream (e.g. event sourcing, rebuild state from history, replay and evolve event schemas). Use ao projetar ou revisar Event Sourcing para o estado de domínio (p. ex.: event sourcing, reconstruir estado pelo histórico, reproduzir e evoluir eventos)."
 ---
 
 # Event Sourcing para estado de domínio

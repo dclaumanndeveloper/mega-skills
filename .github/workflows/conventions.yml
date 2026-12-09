@@ -9,6 +9,8 @@ on:
       - 'scripts/check-overlap.py'
       - 'scripts/bundles.py'
       - 'bundles/**'
+      - 'scripts/retrieval-eval.py'
+      - 'evals/**'
   push:
     branches: [main]
     paths:
@@ -18,6 +20,8 @@ on:
       - 'scripts/check-overlap.py'
       - 'scripts/bundles.py'
       - 'bundles/**'
+      - 'scripts/retrieval-eval.py'
+      - 'evals/**'
 
 permissions:
   contents: read
@@ -33,3 +37,5 @@ jobs:
         run: python3 scripts/check-overlap.py
       - name: Validar pacotes temáticos
         run: python3 scripts/bundles.py
+      - name: Verificar recuperação das skills por pedidos realistas
+        run: python3 scripts/retrieval-eval.py --min-top3 0.90

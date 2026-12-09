@@ -1,6 +1,6 @@
 ---
 name: web-canvas-and-3d-graphics
-description: "Use when building or reviewing 2D and 3D graphics in the browser with Canvas, WebGL, WebGPU, or libraries such as Three.js, including render loop, performance, memory, fallbacks, and accessibility. Use para construir ou revisar gráficos 2D e 3D no navegador com Canvas, WebGL, WebGPU ou bibliotecas como Three.js: loop de renderização, desempenho, memória, alternativas e acessibilidade."
+description: "Use when building or reviewing 2D and 3D graphics in the browser with Canvas, WebGL, WebGPU, or libraries such as Three.js, including render loop, performance, memory, fallbacks, and accessibility (e.g. 3D scene lagging on phones, WebGL or Three.js rendering, canvas animation, GPU fallback). Use para construir ou revisar gráficos 2D e 3D no navegador com Canvas, WebGL, WebGPU ou bibliotecas como Three.js: loop de renderização, desempenho, memória, alternativas e acessibilidade (p. ex.: cena 3D travando no celular, renderização WebGL ou Three.js, animação em canvas, alternativa sem GPU)."
 ---
 
 # Gráficos 2D e 3D na web (Canvas, WebGL e WebGPU)

@@ -1,6 +1,6 @@
 ---
 name: security-testing-automation
-description: "Use when adding or tuning automated security testing in CI, including SAST, DAST, secret scanning, and fuzzing, with triage of false positives and merge gating. Use para configurar e ajustar testes de segurança automatizados no CI (SAST, DAST, varredura de segredos e fuzzing), com triagem de falsos positivos e bloqueio de merge."
+description: "Use when adding or tuning automated security testing in CI, including SAST, DAST, secret scanning, and fuzzing, with triage of false positives and merge gating (e.g. SAST, DAST and secret scanning in CI, security scanner false positives, fuzzing in the pipeline). Use para configurar e ajustar testes de segurança automatizados no CI (SAST, DAST, varredura de segredos e fuzzing), com triagem de falsos positivos e bloqueio de merge (p. ex.: SAST, DAST e varredura de segredos no CI, falsos positivos do scanner, fuzzing no pipeline)."
 ---
 
 # Automação de testes de segurança

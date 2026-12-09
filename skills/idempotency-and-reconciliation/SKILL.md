@@ -1,6 +1,6 @@
 ---
 name: idempotency-and-reconciliation
-description: Use when preventing duplicate effects or reconciling uncertain outcomes in HTTP APIs, webhooks, queues, and workers. Use também para revisar ou implementar idempotência, deduplicação e reconciliação em APIs, webhooks e filas.
+description: "Use when preventing duplicate effects or reconciling uncertain outcomes in HTTP APIs, webhooks, queues, and workers (e.g. charged twice after a retry, duplicate webhook or message, safe to retry, uncertain outcome after timeout). Use também para revisar ou implementar idempotência, deduplicação e reconciliação em APIs, webhooks e filas (p. ex.: cobrança duplicada após retentativa, webhook ou mensagem duplicada, seguro para repetir, resultado incerto após timeout)."
 ---
 
 # Idempotência e reconciliação de operações
