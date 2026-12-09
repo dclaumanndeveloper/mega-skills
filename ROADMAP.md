@@ -34,7 +34,7 @@ Quality and discoverability come before volume. Phases are ordered by what most 
 Decision: English becomes the canonical `SKILL.md` that installers read, and the Portuguese version stays next to it as `SKILL.pt-BR.md`. The convention check will require both. Translation is done in batches, most-used skills first.
 
 - [x] Update `scripts/check-conventions.py` for the paired layout
-- [ ] Translate in batches by area. Done so far (12 of 312): the whole `security` bundle (`cybersecurity-review`, `security-threat-modeling`, `secrets-and-credential-management`, `authentication-and-session-management`, `authorization-and-tenant-isolation`, `injection-and-ssrf-prevention`, `ci-cd-workflow-hardening`, `sbom-and-artifact-provenance`, `vulnerability-status-and-vex`, `security-audit-logging`, `security-testing-automation`, `cybersecurity-remediation`). Next: the `delivery` and `backend-and-data` bundles.
+- [ ] Translate in batches by area. Done so far: the whole `security` bundle (`cybersecurity-review`, `security-threat-modeling`, `secrets-and-credential-management`, `authentication-and-session-management`, `authorization-and-tenant-isolation`, `injection-and-ssrf-prevention`, `ci-cd-workflow-hardening`, `sbom-and-artifact-provenance`, `vulnerability-status-and-vex`, `security-audit-logging`, `security-testing-automation`, `cybersecurity-remediation`). Also done from the `delivery` bundle: `ci-failure-diagnosis-and-remediation`, `delivery-verification`, `monorepo-build-and-ci`, `release-versioning-and-publishing` (16 of 316 in total). Next: the rest of `delivery` and the `backend-and-data` bundle.
 - [ ] English README catalog
 
 ## 5. Coverage

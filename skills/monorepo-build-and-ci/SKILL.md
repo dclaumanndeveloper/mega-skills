@@ -3,31 +3,31 @@ name: monorepo-build-and-ci
 description: "Use when organizing JavaScript, TypeScript, or polyglot monorepos and improving build and CI performance. Use ao estruturar monorepos e implementar cache, grafo de dependências e execução seletiva no CI."
 ---
 
-# Organização e otimização de monorepos
+# Monorepo organization and optimization
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Leia a estrutura de aplicações e bibliotecas, os manifests, lockfiles, configurações de build e workflows do CI. Mapeie dependências diretas, transitivas e geradas, incluindo contratos e artefatos compartilhados entre linguagens.
-2. Identifique ciclos, imports fora dos limites dos pacotes e comandos que dependem do ambiente local. Meça tempos de instalação, build e testes com cache frio e quente. Identifique o caminho crítico do CI.
-3. Defina as fronteiras de pacotes, os comandos oficiais e as entradas e saídas de cada tarefa. Especifique quando mudanças em arquivos globais, ferramentas ou lockfiles precisam invalidar o cache ou ampliar os testes.
-4. Entregue o mapa de dependências, as métricas de referência e um plano de adoção com critérios de aceite e reversão. Para pedidos de auditoria, encerre após o diagnóstico.
+1. Read the structure of applications and libraries, the manifests, lockfiles, build configuration and CI workflows. Map direct, transitive and generated dependencies, including contracts and artifacts shared across languages.
+2. Identify cycles, imports outside package boundaries and commands that depend on the local environment. Measure install, build and test times with cold and warm caches. Identify the CI's critical path.
+3. Define the package boundaries, the official commands and the inputs and outputs of each task. Specify when changes to global files, tools or lockfiles must invalidate the cache or widen the tests.
+4. Deliver the dependency map, the baseline metrics and an adoption plan with acceptance and rollback criteria. For audit requests, stop after the diagnosis.
 
-## Parte 2 — Implementação e testes
+## Part 2 — Implementation and testing
 
-1. Em JavaScript e TypeScript, reutilize o gerenciador e o lockfile existentes. Configure os workspaces e declare dependências internas nos manifests. Alinhe referências de projetos TypeScript, geração de tipos e ordem de build quando a stack usar esses mecanismos.
-2. Em monorepos com várias linguagens, preserve os builds nativos e explicite suas entradas, saídas e dependências entre ecossistemas. Modele a geração de clientes e contratos como tarefas que precedem os builds consumidores.
-3. Encadeie tarefas pelo grafo e cacheie somente resultados reproduzíveis. Inclua nas chaves as fontes, configurações, dependências, versões de ferramentas e variáveis relevantes sem registrar segredos. Restrinja gravações em caches compartilhados conforme a confiança do workflow.
-4. Para execução seletiva no CI, use uma base Git válida, inclua os dependentes transitivos e trate alterações globais, renomeações e exclusões. Quando a base ou o grafo for insuficiente, execute o conjunto completo de verificações correspondente.
-5. Valide em checkout limpo e compare execução completa e seletiva em mudanças representativas. Teste alterações em bibliotecas compartilhadas, contratos gerados, lockfiles e configurações globais. Compare tempos com cache frio e quente e verifique se restaurar artefatos produz o mesmo resultado esperado.
-6. Entregue os comandos de desenvolvimento e CI, o mapa de tarefas e os resultados medidos. Documente diagnóstico de cache e o caminho para executar todas as verificações.
+1. In JavaScript and TypeScript, reuse the existing package manager and lockfile. Configure the workspaces and declare internal dependencies in the manifests. Align TypeScript project references, type generation and build order when the stack uses those mechanisms.
+2. In multi-language monorepos, preserve the native builds and make their inputs, outputs and cross-ecosystem dependencies explicit. Model client and contract generation as tasks that precede the consuming builds.
+3. Chain tasks through the graph and cache only reproducible results. Include in the keys the sources, configuration, dependencies, tool versions and relevant variables, without recording secrets. Restrict writes to shared caches according to the workflow's trust level.
+4. For selective execution in CI, use a valid Git base, include the transitive dependents and handle global changes, renames and deletions. When the base or the graph is insufficient, run the matching full set of checks.
+5. Validate on a clean checkout and compare full and selective runs on representative changes. Test changes to shared libraries, generated contracts, lockfiles and global configuration. Compare times with cold and warm caches and verify that restoring artifacts produces the same expected result.
+6. Deliver the development and CI commands, the task map and the measured results. Document cache diagnosis and the path to run all the checks.
 
-### Exemplo
+### Example
 
-Em um monorepo cujo CI roda tudo a cada commit, monte o grafo de dependências, execute só os pacotes afetados, use cache de build e compare o tempo e a cobertura com a execução completa.
+In a monorepo whose CI runs everything on every commit, build the dependency graph, run only the affected packages, use a build cache and compare time and coverage against the full run.
 
-## Skills relacionadas
+## Related skills
 
-- [project-review-router](../project-review-router/SKILL.md) para selecionar revisões por ecossistema.
-- [automated-regression-testing](../automated-regression-testing/SKILL.md) para verificações de regressão no CI.
+- [project-review-router](../project-review-router/SKILL.md) for selecting reviews by ecosystem.
+- [automated-regression-testing](../automated-regression-testing/SKILL.md) for regression checks in CI.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record what is pending.
