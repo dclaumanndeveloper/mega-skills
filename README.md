@@ -95,11 +95,11 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Dados | 40 |
 | Desenvolvimento | 52 |
 | Entrega e CI/CD | 13 |
-| Operação e desempenho | 15 |
+| Operação e desempenho | 16 |
 | IA e agentes | 18 |
 | Educação e treinamento | 12 |
 | Produção de conteúdo e mídia | 26 |
-| **Total do repositório** | **248** |
+| **Total do repositório** | **249** |
 
 ### Segurança
 
@@ -321,6 +321,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`infrastructure-as-code`](skills/infrastructure-as-code/SKILL.md) | Provisiona ou importa infraestrutura com Terraform ou OpenTofu e revisa o plano antes de aplicar. |
 | [`cloud-cost-optimization`](skills/cloud-cost-optimization/SKILL.md) | Audita custos de infraestrutura, estima economia e valida ajustes autorizados. |
 | [`autoscaling-and-capacity-management`](skills/autoscaling-and-capacity-management/SKILL.md) | Dimensiona serviços e implementa e testa políticas de escalonamento automático. |
+| [`kubernetes-operations`](skills/kubernetes-operations/SKILL.md) | Revisa e opera cargas no Kubernetes: manifestos, probes, recursos, rollouts, disponibilidade e diagnóstico de falhas. |
 | [`host-and-runtime-patch-management`](skills/host-and-runtime-patch-management/SKILL.md) | Planeja e executa a atualização de sistemas operacionais, runtimes e imagens base, com inventário, fim de suporte, janelas e reversão. |
 
 ### IA e agentes
