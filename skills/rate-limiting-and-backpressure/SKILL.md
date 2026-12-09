@@ -37,5 +37,6 @@ Aplique um limite por conta em uma API que cria pedidos e limite separadamente o
 ## Skills relacionadas
 
 - [business-flow-abuse-prevention](../business-flow-abuse-prevention/SKILL.md) para prevenir abuso de fluxos de negócio.
+- [ddos-waf-and-bot-protection](../ddos-waf-and-bot-protection/SKILL.md) para a defesa na borda contra ataques e bots.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

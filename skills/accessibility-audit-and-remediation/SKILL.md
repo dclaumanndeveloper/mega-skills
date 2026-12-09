@@ -25,7 +25,7 @@ Use WCAG 2.2 níveis A e AA como referência, salvo quando o projeto definir out
 
 - Corrija na origem, priorizando componentes compartilhados e controles HTML nativos. Use ARIA quando necessário para comunicar semântica ou estado. Preserve os fluxos, os dados e os contratos existentes.
 - Reexecute a jornada e os testes manuais pertinentes após a correção. Adicione testes direcionados para comportamentos observáveis, como navegação por teclado, retorno do foco, nomes acessíveis e mensagens de erro. Reutilize [automated-regression-testing](../automated-regression-testing/SKILL.md) para integrar os checks quando solicitado.
-- Registre critérios aprovados, reprovados, inaplicáveis e não verificados no escopo. Restrinja qualquer conclusão de conformidade às páginas, processos e critérios efetivamente avaliados.
+- Quando for exigido, publique uma declaração de acessibilidade com o padrão e a versão adotados, o escopo avaliado, o método, o nível de conformidade por critério, as limitações conhecidas, a data da avaliação e um canal para relatar barreiras, e atualize-a a cada nova avaliação. Registre critérios aprovados, reprovados, inaplicáveis e não verificados no escopo. Restrinja qualquer conclusão de conformidade às páginas, processos e critérios efetivamente avaliados.
 
 ## Entregar
 
