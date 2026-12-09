@@ -25,4 +25,8 @@ Em **modo somente leitura**, entregue a matriz `fluxo | regra | fonte de verdade
 
 Entregue as regras versionadas, os pontos de controle, as evidências dos testes, as métricas e o plano de implantação e reversão. Marque integrações e estados ainda não verificados.
 
-Consulte `../idempotency-and-reconciliation/SKILL.md` para repetição segura e `../rate-limiting-and-backpressure/SKILL.md` para limites de tráfego. Em instalação parcial, use as garantias equivalentes do armazenamento e das integrações.
+Consulte `../idempotency-and-reconciliation/SKILL.md` para repetição segura e `../rate-limiting-and-backpressure/SKILL.md` para limites de tráfego. ## Skills relacionadas
+
+- [ddos-waf-and-bot-protection](../ddos-waf-and-bot-protection/SKILL.md) para o abuso de tráfego e bots antes das regras de negócio.
+
+Em instalação parcial, use as garantias equivalentes do armazenamento e das integrações.

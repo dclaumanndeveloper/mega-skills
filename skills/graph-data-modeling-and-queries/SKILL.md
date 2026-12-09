@@ -8,7 +8,7 @@ description: "Use when designing graph data models or validating multi-hop queri
 ## Parte 1 — Leitura e diagnóstico
 
 1. Escolha as perguntas que dependem de percorrer relações. Compare o custo e a clareza de um grafo com o modelo atual e registre quais consultas justificam a mudança. Defina se o grafo será fonte oficial ou uma visão derivada e, nesse caso, indique a origem e a defasagem aceitável.
-2. Mapeie tipos de nó e aresta, identidade estável, propriedades, direção e cardinalidade. Defina quando relações paralelas representam fatos distintos. Registre como tratar ciclos, registros ausentes, alterações e exclusões.
+2. Para grafos de conhecimento, modele entidades e relações a partir de uma ontologia simples e versionada (tipos, relações permitidas e sinônimos), registre a fonte e a data de cada fato, resolva entidades duplicadas e, quando usado com busca em documentos (RAG), recupere o subgrafo relevante e cite as fontes dos fatos. Mapeie tipos de nó e aresta, identidade estável, propriedades, direção e cardinalidade. Defina quando relações paralelas representam fatos distintos. Registre como tratar ciclos, registros ausentes, alterações e exclusões.
 3. Especifique o contrato das consultas. Declare ponto inicial, tipos e direções permitidos, profundidade máxima e se o resultado representa nós únicos, caminhos ou menor distância. Defina desempate, política para resultados truncados e limites de tempo e expansão. Documente o escopo autorizado de nós, arestas e propriedades. Em modo somente leitura, entregue o modelo, as consultas propostas e os testes.
 
 ## Parte 2 — Implementação e validação

@@ -38,5 +38,6 @@ Antes de alterar `orders.total`, siga a coluna até o pipeline que a calcula, a 
 ## Skills relacionadas
 
 - [ml-model-lifecycle-and-registry](../ml-model-lifecycle-and-registry/SKILL.md) para a linhagem dos dados dos modelos registrados.
+- [data-product-ownership-and-data-mesh](../data-product-ownership-and-data-mesh/SKILL.md) para publicar e governar produtos de dados.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
