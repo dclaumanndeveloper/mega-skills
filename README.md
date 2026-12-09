@@ -90,16 +90,16 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 
 | Área | Skills |
 | --- | ---: |
-| Segurança | 38 |
-| Arquitetura | 35 |
+| Segurança | 40 |
+| Arquitetura | 36 |
 | Dados | 40 |
-| Desenvolvimento | 53 |
+| Desenvolvimento | 54 |
 | Entrega e CI/CD | 13 |
 | Operação e desempenho | 16 |
 | IA e agentes | 18 |
 | Educação e treinamento | 12 |
 | Produção de conteúdo e mídia | 26 |
-| **Total do repositório** | **251** |
+| **Total do repositório** | **255** |
 
 ### Segurança
 
@@ -116,6 +116,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`cloud-iam-least-privilege`](skills/cloud-iam-least-privilege/SKILL.md) | Revisa o acesso efetivo na nuvem e reduz permissões com testes e reversão. |
 | [`oauth-app-consent-governance`](skills/oauth-app-consent-governance/SKILL.md) | Revisa consentimentos OAuth de terceiros e valida redução, aprovação e revogação de acessos. |
 | [`authentication-and-session-management`](skills/authentication-and-session-management/SKILL.md) | Audita e implementa login, SSO, MFA, passkeys, recuperação de conta e revogação de sessões. |
+| [`enterprise-sso-and-user-provisioning`](skills/enterprise-sso-and-user-provisioning/SKILL.md) | Implementa e revisa SSO corporativo (SAML, OIDC) e provisionamento com SCIM e desligamento de usuários. |
 | [`authorization-and-tenant-isolation`](skills/authorization-and-tenant-isolation/SKILL.md) | Implementa RBAC, ABAC e isolamento de dados e operações entre organizações. |
 | [`security-threat-modeling`](skills/security-threat-modeling/SKILL.md) | Modela ameaças com evidências do projeto e orienta a implementação e validação de controles defensivos. |
 | [`sensitive-code-ownership`](skills/sensitive-code-ownership/SKILL.md) | Mapeia responsáveis por código sensível e corrige e valida a cobertura do CODEOWNERS. |
@@ -133,6 +134,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`ci-cd-workflow-hardening`](skills/ci-cd-workflow-hardening/SKILL.md) | Reforça permissões, isolamento de runners e identidades de deploy e valida a separação entre PRs e releases. |
 | [`infrastructure-security-policy-as-code`](skills/infrastructure-security-policy-as-code/SKILL.md) | Versiona controles de segurança e valida planos de infraestrutura e exceções antes da aplicação. |
 | [`security-audit-logging`](skills/security-audit-logging/SKILL.md) | Registra ações sensíveis e valida integridade, acesso e entrega das evidências de auditoria. |
+| [`security-compliance-controls-and-evidence`](skills/security-compliance-controls-and-evidence/SKILL.md) | Mapeia controles a SOC 2, ISO 27001 ou PCI DSS, avalia lacunas e reúne evidências de auditoria. |
 | [`incident-evidence-preservation`](skills/incident-evidence-preservation/SKILL.md) | Preserva evidências digitais e valida integridade, proveniência e cadeia de custódia. |
 | [`data-loss-prevention`](skills/data-loss-prevention/SKILL.md) | Classifica conteúdo e aplica políticas de saída por canal e destino em exportações e compartilhamentos. |
 | [`privacy-rights-and-consent-management`](skills/privacy-rights-and-consent-management/SKILL.md) | Atende pedidos de acesso, correção, portabilidade e eliminação de titulares e registra e propaga consentimentos e revogações. |
@@ -168,6 +170,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`service-discovery-architecture`](skills/service-discovery-architecture/SKILL.md) | Resolve e atualiza destinos de serviços em execução e valida sua retirada e substituição. |
 | [`workload-failure-isolation`](skills/workload-failure-isolation/SKILL.md) | Isola recursos entre cargas e verifica se fluxos críticos resistem à saturação. |
 | [`multi-region-architecture`](skills/multi-region-architecture/SKILL.md) | Projeta e testa a arquitetura multirregião, com roteamento de tráfego, posicionamento de estado, consistência, residência de dados e failover regional. |
+| [`cloud-migration-planning`](skills/cloud-migration-planning/SKILL.md) | Planeja e executa a migração de cargas para a nuvem: inventário, estratégia, ondas, virada e reversão. |
 | [`control-plane-reconciliation`](skills/control-plane-reconciliation/SKILL.md) | Provisiona recursos por estado desejado e valida a reconciliação do ciclo de vida. |
 | [`outbound-webhook-architecture`](skills/outbound-webhook-architecture/SKILL.md) | Define assinaturas, destinos e entrega confiável de webhooks de saída. |
 | [`migration-risk-classification`](skills/migration-risk-classification/SKILL.md) | Classifica migrações de banco, aplicações e infraestrutura por impacto, risco e reversibilidade. |
@@ -262,6 +265,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`differential-testing-and-migration-validation`](skills/differential-testing-and-migration-validation/SKILL.md) | Compara implementações e valida refatorações, trocas de bibliotecas e migrações entre serviços ou stacks. |
 | [`flaky-test-diagnosis-and-remediation`](skills/flaky-test-diagnosis-and-remediation/SKILL.md) | Diagnostica e corrige testes intermitentes unitários, de integração e de ponta a ponta no navegador. |
 | [`systematic-bug-diagnosis`](skills/systematic-bug-diagnosis/SKILL.md) | Investiga causas de bugs de aplicação e valida correções com testes de regressão. |
+| [`concurrency-and-race-condition-diagnosis`](skills/concurrency-and-race-condition-diagnosis/SKILL.md) | Diagnostica e previne condições de corrida, deadlocks e atualizações perdidas com testes de concorrência. |
 | [`application-error-handling`](skills/application-error-handling/SKILL.md) | Projeta e audita a classificação, a propagação, a retentativa, o registro e a comunicação de erros da aplicação. |
 | [`code-review-and-pr-feedback`](skills/code-review-and-pr-feedback/SKILL.md) | Revisa PRs, implementa feedback aplicável e valida correções por comentário. |
 | [`spec-to-implementation`](skills/spec-to-implementation/SKILL.md) | Transforma requisitos de funcionalidades novas ou existentes em alterações verificáveis. |
@@ -414,7 +418,7 @@ Para projetos com múltiplas camadas, use [`project-review-router`](skills/proje
 | **Pré-PR** | `cybersecurity-review` -> `api-contract-compatibility` -> `orm-schema-validation` -> `automated-regression-testing` |
 | **Pré-release** | `cybersecurity-review` -> `secrets-and-credential-management` -> `ci-cd-workflow-hardening` -> `sbom-and-artifact-provenance` -> `vulnerability-status-and-vex` -> `dependency-license-compliance` -> `zero-downtime-schema-migrations` -> `api-contract-compatibility` -> `release-readiness-review` |
 | **Auditoria de segurança e dados** | `cybersecurity-review` -> `injection-and-ssrf-prevention` -> `defensive-red-team` -> `secrets-and-credential-management` -> `orm-schema-validation` -> `data-retention-lifecycle` -> `privacy-rights-and-consent-management` (se houver dados pessoais) -> `security-testing-automation` |
-| **Monorepo híbrido** | Perfil da fase em todos os ecossistemas + skills dos componentes ativos (`idempotency-and-reconciliation`, `rate-limiting-and-backpressure`, `docker-compose-performance`, `accessibility-audit-and-remediation`, `frontend-performance-optimization`, `database-performance-optimization`, `cache-strategy-and-invalidation`, `web-end-to-end-testing`, `graphql-api-design-and-security`, `mobile-app-security`, `serverless-architecture`, `multi-region-architecture`, `application-error-handling`, `application-profiling`, `host-and-runtime-patch-management`, `kubernetes-operations`, `api-gateway-and-edge-routing`, `desktop-and-browser-extension-development`, `ai-system-improvement`, `llm-output-safety-guardrails`, `vector-search-and-embedding-indexes`, `annotation-and-label-quality`). |
+| **Monorepo híbrido** | Perfil da fase em todos os ecossistemas + skills dos componentes ativos (`idempotency-and-reconciliation`, `rate-limiting-and-backpressure`, `docker-compose-performance`, `accessibility-audit-and-remediation`, `frontend-performance-optimization`, `database-performance-optimization`, `cache-strategy-and-invalidation`, `web-end-to-end-testing`, `graphql-api-design-and-security`, `mobile-app-security`, `serverless-architecture`, `multi-region-architecture`, `application-error-handling`, `application-profiling`, `host-and-runtime-patch-management`, `kubernetes-operations`, `api-gateway-and-edge-routing`, `desktop-and-browser-extension-development`, `concurrency-and-race-condition-diagnosis`, `cloud-migration-planning`, `enterprise-sso-and-user-provisioning`, `security-compliance-controls-and-evidence`, `ai-system-improvement`, `llm-output-safety-guardrails`, `vector-search-and-embedding-indexes`, `annotation-and-label-quality`). |
 
 ## Adicionar uma skill
 
