@@ -144,8 +144,8 @@ Acesse <http://127.0.0.1:4317>. O painel atualiza a cada dois segundos e exibe:
 - **Visão geral**, com execuções, taxa de sucesso, duração média e quantas skills do catálogo já foram usadas, filtrada por período (7, 30, 90 dias ou todo o histórico).
 - **Execuções por dia**, nos últimos 30 dias, com alternativa em tabela.
 - **Em execução**, com agente, etapa, progresso numérico quando o agente conhece o total de etapas e um aviso quando a execução está sem atualização há mais de 30 minutos.
-- **Uso por skill**, com busca e ordenação por qualquer coluna, taxa de sucesso e data da última execução, além do uso **por agente**.
-- **Cobertura do catálogo**, com a lista de skills que nunca foram usadas.
+- **Uso por skill**, com busca e ordenação por qualquer coluna, taxa de sucesso, **tokens estimados** (cerca de 4 caracteres por token do `SKILL.md` que o agente carrega) e data da última execução, além do uso **por agente**.
+- **Cobertura do catálogo**, com a lista de skills que nunca foram usadas e a contagem estimada de tokens de cada skill do catálogo, da maior para a menor.
 - **Histórico recente**, com filtro por status e a linha do tempo de cada execução, incluindo o tempo entre as etapas.
 
 ### Configurar seus agentes
