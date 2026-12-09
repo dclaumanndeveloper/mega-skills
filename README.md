@@ -1,6 +1,6 @@
 # mega-skills
 
-Coleção de skills em português para agentes de IA. Os fluxos cobrem engenharia de software, segurança, bancos de dados, infraestrutura, operação, machine learning e produção de conteúdo.
+Coleção de skills em português para agentes de IA. Os fluxos cobrem engenharia de software, segurança, bancos de dados, infraestrutura, operação, machine learning, produção de conteúdo e gestão de engenharia.
 
 Cada skill fica em `skills/<nome>/SKILL.md` e define quando usar o fluxo, como executá-lo e o que verificar antes de entregar. Você pode usar uma skill isoladamente ou encadear várias no mesmo projeto.
 
@@ -106,7 +106,8 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | IA e agentes | 24 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 30 |
-| **Total do repositório** | **289** |
+| Produto e gestão de engenharia | 5 |
+| **Total do repositório** | **294** |
 
 ### Segurança
 
@@ -441,6 +442,16 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`social-content-publishing`](skills/social-content-publishing/SKILL.md) | Publica ou agenda conteúdo pronto em redes sociais quando houver integração autorizada. |
 | [`social-content-performance`](skills/social-content-performance/SKILL.md) | Analisa retenção, alcance e engajamento e gera relatórios sob demanda ou periódicos. |
 | [`email-marketing-campaigns`](skills/email-marketing-campaigns/SKILL.md) | Planeja campanhas de e-mail marketing com consentimento, segmentação, descadastro, entregabilidade e medição. |
+
+### Produto e gestão de engenharia
+
+| Skill | Quando usar |
+| --- | --- |
+| [`agile-planning-and-estimation`](skills/agile-planning-and-estimation/SKILL.md) | Planeja a entrega iterativa: backlog, priorização, fatiamento, estimativa em faixas, previsão e roadmap. |
+| [`engineering-metrics-and-delivery-performance`](skills/engineering-metrics-and-delivery-performance/SKILL.md) | Mede frequência, prazo, falhas e recuperação da entrega e conduz retrospectivas que geram ações. |
+| [`stakeholder-communication-and-status-reporting`](skills/stakeholder-communication-and-status-reporting/SKILL.md) | Comunica andamento, riscos e decisões às partes interessadas com relatórios de status e pedidos de decisão. |
+| [`build-vs-buy-and-vendor-evaluation`](skills/build-vs-buy-and-vendor-evaluation/SKILL.md) | Decide entre construir, comprar ou adotar código aberto e avalia fornecedores com custo total, risco e plano de saída. |
+| [`developer-onboarding-and-knowledge-transfer`](skills/developer-onboarding-and-knowledge-transfer/SKILL.md) | Integra pessoas a uma base de código e transfere conhecimento, reduzindo a dependência de pessoas-chave. |
 
 ## Fluxos combinados
 

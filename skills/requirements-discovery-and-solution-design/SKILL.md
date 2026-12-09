@@ -28,5 +28,6 @@ Antes de construir um fluxo de aprovação, entreviste quem o usa, registre requ
 - [spec-to-implementation](../spec-to-implementation/SKILL.md) para transformar a especificação em etapas verificáveis.
 - [architecture-documentation-and-decisions](../architecture-documentation-and-decisions/SKILL.md) para registrar decisões arquiteturais duráveis.
 - [usability-testing-and-ux-research](../usability-testing-and-ux-research/SKILL.md) para validar a solução com pessoas reais.
+- [agile-planning-and-estimation](../agile-planning-and-estimation/SKILL.md) para planejar e priorizar a entrega depois de definir o que construir.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
