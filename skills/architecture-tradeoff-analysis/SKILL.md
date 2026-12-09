@@ -3,31 +3,31 @@ name: architecture-tradeoff-analysis
 description: "Use when a team must choose between software architecture options, resolve conflicting quality requirements, or validate an uncertain architecture decision. Use ao comparar alternativas arquiteturais e validar seus trade-offs."
 ---
 
-# Avaliação de trade-offs arquiteturais
+# Architecture trade-off evaluation
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Defina a decisão, o escopo, os responsáveis e o prazo. Registre a arquitetura atual como referência quando existir. Identifique o que motivou a mudança e quais restrições de segurança, conformidade, compatibilidade, orçamento ou equipe limitam as opções.
-2. Converta requisitos em cenários com estímulo, condições de execução, resultado esperado e critério mensurável. Por exemplo, para um pico de tráfego, especifique a carga, a janela de medição e os limites de latência e erros. Para entrega independente, especifique quais equipes e componentes precisam publicar sem coordenação e qual atraso é aceitável.
-3. Separe critérios obrigatórios de preferências. Compare opções viáveis considerando qualidade, custo de mudança e operação, modos de falha, reversibilidade e capacidade da equipe. Diferencie medições, estimativas e hipóteses. Se usar pesos, registre sua origem e verifique se mudanças plausíveis de peso ou estimativa alteram a escolha. Um bom resultado agregado não compensa a violação de um requisito obrigatório.
-4. Identifique quais incertezas podem mudar a decisão e selecione o menor experimento representativo para testá-las. Em modo somente leitura, entregue a matriz, as lacunas de evidência e o plano de validação sem alterar código, configuração ou dados.
+1. Define the decision, scope, owners and deadline. Record the current architecture as a baseline when there is one. Identify what motivated the change and which security, compliance, compatibility, budget or team constraints limit the options.
+2. Turn requirements into scenarios with a stimulus, runtime conditions, an expected result and a measurable criterion. For example, for a traffic spike, specify the load, the measurement window and the latency and error limits. For independent delivery, specify which teams and components must publish without coordination and what delay is acceptable.
+3. Separate mandatory criteria from preferences. Compare viable options considering quality, cost of change and operation, failure modes, reversibility and team capacity. Distinguish measurements, estimates and hypotheses. If you use weights, record where they come from and check whether plausible changes to a weight or an estimate alter the choice. A good aggregate score does not make up for violating a mandatory requirement.
+4. Identify which uncertainties could change the decision and select the smallest representative experiment to test them. In read-only mode, deliver the matrix, the evidence gaps and the validation plan without changing code, configuration or data.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Prepare um protótipo ou ensaio reversível para o ponto de maior incerteza. Defina antes da execução o cenário, a referência, os critérios de parada e a evidência necessária. Proteja dados e recursos do ambiente do projeto e use dados autorizados ou sintéticos.
-2. Compare a referência e as opções sob condições equivalentes de carga, volume de dados, recursos e dependências. Registre versões, parâmetros, warm-up e número de repetições quando relevantes. Para latência, confira a distribuição e os percentis adequados. Para disponibilidade, ensaie os modos de falha relevantes. Para entrega, avalie também dependências operacionais e o esforço de reversão.
-3. Reavalie os resultados contra os critérios e documente limitações, variação entre rodadas e hipóteses ainda abertas. Quando a incerteza permitir conclusões diferentes, registre o empate ou a decisão provisória com seu prazo e a próxima evidência necessária. Separe a conclusão do experimento de qualquer autorização para implantar a opção.
-4. Registre a decisão em um ADR com contexto, opções, evidências, consequências, responsável e gatilhos observáveis de revisão. Use `architecture-documentation-and-decisions` para o registro e `load-and-capacity-testing` quando o experimento envolver carga.
+1. Prepare a prototype or a reversible trial for the point of greatest uncertainty. Before running it, define the scenario, the baseline, the stopping criteria and the evidence needed. Protect the project environment's data and resources and use authorized or synthetic data.
+2. Compare the baseline and the options under equivalent conditions of load, data volume, resources and dependencies. Record versions, parameters, warm-up and the number of repetitions when relevant. For latency, check the distribution and the appropriate percentiles. For availability, rehearse the relevant failure modes. For delivery, also assess operational dependencies and the effort to revert.
+3. Re-evaluate the results against the criteria and document limitations, variation between rounds and hypotheses still open. When the uncertainty allows different conclusions, record the tie or the provisional decision with its deadline and the next evidence needed. Keep the experiment's conclusion separate from any authorization to deploy the option.
+4. Record the decision in an ADR with context, options, evidence, consequences, owner and observable review triggers. Use `architecture-documentation-and-decisions` for the record and `load-and-capacity-testing` when the experiment involves load.
 
-Entregue a matriz de comparação, os resultados reproduzíveis, o ADR e as etapas de adoção ou revisão acordadas.
+Deliver the comparison matrix, the reproducible results, the ADR and the agreed adoption or review steps.
 
-### Exemplo
+### Example
 
-Para decidir entre fila gerenciada e broker próprio, escreva cenários mensuráveis (pico de 5 mil mensagens por segundo, perda zero, recuperação em 10 minutos), pontue as duas opções contra cada cenário, valide a mais incerta com um protótipo medido e registre a decisão com o custo de reverter.
+To decide between a managed queue and a self-run broker, write measurable scenarios (a peak of 5,000 messages per second, zero loss, recovery in 10 minutes), score both options against each scenario, validate the most uncertain one with a measured prototype and record the decision with the cost of reverting it.
 
-## Skills relacionadas
+## Related skills
 
-- [build-vs-buy-and-vendor-evaluation](../build-vs-buy-and-vendor-evaluation/SKILL.md) para decidir entre construir e comprar.
-- [stakeholder-communication-and-status-reporting](../stakeholder-communication-and-status-reporting/SKILL.md) para levar a decisão técnica às partes interessadas.
+- [build-vs-buy-and-vendor-evaluation](../build-vs-buy-and-vendor-evaluation/SKILL.md) to decide between building and buying.
+- [stakeholder-communication-and-status-reporting](../stakeholder-communication-and-status-reporting/SKILL.md) to bring the technical decision to stakeholders.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.
