@@ -3,31 +3,31 @@ name: modular-monolith-design
 description: "Use when designing a modular monolith or untangling in-process module dependencies, shared data access, and transaction boundaries (e.g. split into modules with clear boundaries, modules reading each other's tables). Use ao criar ou reorganizar um monólito modular (p. ex.: dividir em módulos com fronteiras claras, módulos que leem as tabelas uns dos outros)."
 ---
 
-# Arquitetura de monólitos modulares
+# Modular monolith architecture
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Confirme a unidade de implantação, os processos de execução e os limites dos módulos. Mapeie um fluxo real da entrada até o banco, incluindo importações, chamadas em execução, eventos e tarefas assíncronas. Identifique dependências cíclicas, componentes compartilhados, acessos diretos a tabelas e transações que atravessam módulos.
-2. Defina o responsável por cada regra e pelos dados que a sustentam. Diferencie interfaces para operações do domínio de leituras para relatórios e consultas. Registre as invariantes que exigem atomicidade e os casos em que dados defasados seriam aceitáveis. Use `domain-driven-architecture` quando os limites de negócio ainda estiverem em discussão.
-3. Proponha um grafo de dependências e uma interface pública por módulo afetado. Escolha um fluxo representativo, defina os contratos a preservar e liste os acessos legados que ainda precisam ser migrados. Em modo somente leitura, entregue o diagnóstico e a sequência proposta sem alterar código, dados ou configuração.
+1. Confirm the deployment unit, the runtime processes and the module boundaries. Map a real flow from the entry point to the database, including imports, runtime calls, events and asynchronous tasks. Identify cyclic dependencies, shared components, direct table access and transactions that cross modules.
+2. Define the owner of each rule and of the data that supports it. Distinguish interfaces for domain operations from reads for reports and queries. Record the invariants that require atomicity and the cases where stale data would be acceptable. Use `domain-driven-architecture` when the business boundaries are still under discussion.
+3. Propose a dependency graph and a public interface for each affected module. Choose a representative flow, define the contracts to preserve and list the legacy accesses that still need to be migrated. In read-only mode, deliver the diagnosis and the proposed sequence without changing code, data or configuration.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Exponha operações do módulo por contratos internos e encapsule implementações e escritas. Para quebrar ciclos, coloque a coordenação do fluxo num ponto que possa chamar os módulos sem criar dependências recíprocas. Mantenha dependências em processo compatíveis com a implantação conjunta e preserve a semântica observável.
-2. Migre um fluxo pelo ponto de entrada existente. Se a regra exigir escritas atômicas em módulos distintos, coordene a transação no caso de uso e faça as operações participarem da mesma transação local. Quando adotar eventos ou projeções, explicite o que acontece após o commit e como lidar com falhas e repetições. Um banco compartilhado pode atender vários módulos, com escritas sob responsabilidade do respectivo proprietário.
-3. Para consultas e relatórios entre módulos, preserve as garantias de atualização e os contratos de leitura. Use uma consulta de leitura explícita ou uma projeção quando fizer sentido e registre as dependências do esquema. Se restarem acessos diretos legados, documente responsáveis e critérios para removê-los.
-4. Teste as regras e os contratos dos módulos e repita o fluxo pelo ponto de entrada real com integração ao banco. Simule falha parcial e verifique o rollback das escritas que precisam ser atômicas. Teste concorrência e reprocessamento quando aplicáveis. Compare os resultados dos relatórios antes e depois. Use `architecture-tests-and-module-boundaries` para detectar ciclos e dependências proibidas e adote os controles em etapas para evitar novas violações.
-5. Registre o primeiro fluxo migrado, as dependências ainda existentes e as verificações de compatibilidade. Use `incremental-legacy-modernization` para planejar mudanças posteriores.
+1. Expose the module's operations through internal contracts and encapsulate implementations and writes. To break cycles, put the flow's coordination at a point that can call the modules without creating reciprocal dependencies. Keep in-process dependencies compatible with joint deployment and preserve observable semantics.
+2. Migrate one flow through the existing entry point. If the rule requires atomic writes across distinct modules, coordinate the transaction in the use case and make the operations join the same local transaction. When adopting events or projections, make explicit what happens after the commit and how to handle failures and repetition. A shared database can serve several modules, with writes under the responsibility of the respective owner.
+3. For queries and reports across modules, preserve the freshness guarantees and the read contracts. Use an explicit read query or a projection where it makes sense and record the schema dependencies. If legacy direct accesses remain, document owners and criteria for removing them.
+4. Test the modules' rules and contracts and repeat the flow through the real entry point with database integration. Simulate a partial failure and verify the rollback of the writes that must be atomic. Test concurrency and reprocessing when applicable. Compare the reports' results before and after. Use `architecture-tests-and-module-boundaries` to detect cycles and forbidden dependencies and adopt the controls in stages to prevent new violations.
+5. Record the first migrated flow, the dependencies that still exist and the compatibility checks. Use `incremental-legacy-modernization` to plan later changes.
 
-Entregue o mapa de módulos e dados, os contratos do fluxo, a estratégia de transação e os resultados dos testes.
+Deliver the map of modules and data, the flow's contracts, the transaction strategy and the test results.
 
-### Exemplo
+### Example
 
-Se módulos acessam as tabelas uns dos outros, defina uma interface pública por módulo, mova o acesso a dados para dentro de cada um e verifique as fronteiras com um teste de arquitetura.
+If modules access each other's tables, define a public interface per module, move data access inside each one and verify the boundaries with an architecture test.
 
-## Skills relacionadas
+## Related skills
 
-- [domain-driven-architecture](../domain-driven-architecture/SKILL.md) para modelar o domínio por contextos.
-- [hexagonal-architecture](../hexagonal-architecture/SKILL.md) para isolar o domínio com portas e adaptadores.
+- [domain-driven-architecture](../domain-driven-architecture/SKILL.md) to model the domain by contexts.
+- [hexagonal-architecture](../hexagonal-architecture/SKILL.md) to isolate the domain with ports and adapters.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

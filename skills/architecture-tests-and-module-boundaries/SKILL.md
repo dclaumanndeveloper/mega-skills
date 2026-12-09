@@ -3,31 +3,31 @@ name: architecture-tests-and-module-boundaries
 description: "Use when auditing or enforcing module boundaries in modular monoliths or multi-service monorepos. Use ao mapear dependências e automatizar testes de arquitetura no CI."
 ---
 
-# Testes de arquitetura e fronteiras entre módulos
+# Architecture tests and module boundaries
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Leia as decisões arquiteturais, manifests, configurações de build e pontos de entrada. Mapeie módulos, serviços, bibliotecas compartilhadas e interfaces públicas. Identifique dependências diretas e transitivas relevantes.
-2. Defina as dependências permitidas, a direção entre camadas, quais interfaces podem ser consumidas e quando ciclos são proibidos. Em monorepos, mapeie também os contratos publicados entre serviços e as dependências de código gerado.
-3. Compare as regras com o grafo atual. Registre cada violação com origem, destino e regra. Identifique dependências dinâmicas, configuração de runtime e outras relações que a análise estática pode deixar de observar.
-4. Entregue a matriz de dependências, os achados e o plano de adoção. Em pedidos de revisão, encerre após o relatório.
+1. Read the architecture decisions, manifests, build configurations and entry points. Map modules, services, shared libraries and public interfaces. Identify the relevant direct and transitive dependencies.
+2. Define the allowed dependencies, the direction between layers, which interfaces may be consumed and when cycles are forbidden. In monorepos, also map the contracts published between services and the generated-code dependencies.
+3. Compare the rules with the current graph. Record each violation with its source, target and rule. Identify dynamic dependencies, runtime configuration and other relationships that static analysis may miss.
+4. Deliver the dependency matrix, the findings and the adoption plan. For review requests, stop after the report.
 
-## Parte 2 — Implementação e testes
+## Part 2 — Implementation and testing
 
-1. Reutilize o runner ou analisador da stack, como ArchUnit ou dependency-cruiser. Resolva imports e aliases com a configuração real do build. Cubra as fontes de produção e defina regras próprias para testes e código gerado quando necessário.
-2. Em monólitos modulares, verifique ciclos, direção entre camadas e acessos diretos a implementações internas. Em monorepos com serviços, verifique que cada consumidor usa contratos ou pacotes públicos e que as bibliotecas compartilhadas respeitam as dependências permitidas.
-3. Quando houver violações legadas, registre uma referência por regra, origem e destino com justificativa, responsável e prazo. Configure o CI para identificar violações novas mesmo quando a quantidade total permanece igual. Remova registros resolvidos ao corrigir as violações.
-4. Teste um exemplo permitido e um proibido para cada regra prioritária. Confira que a análise resolve aliases e detecta ciclos e dependências indiretas no escopo definido. Combine análise estática com testes de integração ou evidências operacionais para regras que dependam do runtime.
-5. Execute as verificações localmente e no CI quando disponível. Entregue a configuração, os resultados, as exceções registradas e as instruções para reproduzir cada falha.
+1. Reuse the stack's runner or analyzer, such as ArchUnit or dependency-cruiser. Resolve imports and aliases with the real build configuration. Cover the production sources and define separate rules for tests and generated code when necessary.
+2. In modular monoliths, verify cycles, direction between layers and direct access to internal implementations. In monorepos with services, verify that each consumer uses public contracts or packages and that shared libraries respect the allowed dependencies.
+3. When there are legacy violations, record a baseline per rule, source and target with a justification, owner and deadline. Configure the CI to identify new violations even when the total count stays the same. Remove resolved entries as the violations are fixed.
+4. Test one allowed example and one forbidden example for each priority rule. Check that the analysis resolves aliases and detects cycles and indirect dependencies within the defined scope. Combine static analysis with integration tests or operational evidence for rules that depend on the runtime.
+5. Run the checks locally and in CI when available. Deliver the configuration, the results, the recorded exceptions and the instructions to reproduce each failure.
 
-### Exemplo
+### Example
 
-Em um monólito modular, declare que o módulo de faturamento só pode depender da interface pública de pedidos, escreva um teste de arquitetura que falha ao importar classes internas, registre as violações atuais como linha de base e passe a bloquear no CI apenas as novas.
+In a modular monolith, declare that the billing module may depend only on the orders public interface, write an architecture test that fails when internal classes are imported, record the current violations as a baseline and block only new ones in CI from then on.
 
-## Skills relacionadas
+## Related skills
 
-- [incremental-legacy-modernization](../incremental-legacy-modernization/SKILL.md) para migrar módulos e serviços gradualmente.
-- [monorepo-build-and-ci](../monorepo-build-and-ci/SKILL.md) para mapear builds e dependências em monorepos.
-- [modular-monolith-design](../modular-monolith-design/SKILL.md) para desenhar os módulos cujas fronteiras essas regras protegem.
+- [incremental-legacy-modernization](../incremental-legacy-modernization/SKILL.md) to migrate modules and services gradually.
+- [monorepo-build-and-ci](../monorepo-build-and-ci/SKILL.md) to map builds and dependencies in monorepos.
+- [modular-monolith-design](../modular-monolith-design/SKILL.md) to design the modules whose boundaries these rules protect.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.
