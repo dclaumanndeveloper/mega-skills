@@ -44,3 +44,7 @@ Resuma o escopo, a cobertura por ecossistema e as três etapas na ordem executad
 ### Exemplo de triagem
 
 O aviso oficial lista a versão resolvida no lockfile como afetada. A faixa da NVD diverge, então registre ambas e use a faixa do mantenedor para esse pacote. A aplicabilidade à versão está confirmada e a exposição em produção permanece indeterminada até verificar a configuração. Recomende a versão corrigida informada pelo mantenedor e confirme a nova resolução no lockfile após a atualização.
+
+## Skills relacionadas
+
+- [smart-contract-development-and-security](../smart-contract-development-and-security/SKILL.md) para revisar smart contracts.
