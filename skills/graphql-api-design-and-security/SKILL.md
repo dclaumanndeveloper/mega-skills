@@ -33,4 +33,8 @@ Entregue o esquema revisado, a política de limites, as regras de autorização,
 
 Em uma consulta de pedidos com itens e produtos, meça as consultas ao banco, aplique um carregador por entidade e confirme que a mesma consulta, feita por um usuário de outro tenant, retorna erro de autorização nos campos aninhados. Teste uma consulta com aninhamento além do limite e confirme a recusa.
 
+## Skills relacionadas
+
+- [rest-api-design](../rest-api-design/SKILL.md) para APIs HTTP/REST.
+
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

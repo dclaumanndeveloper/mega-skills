@@ -34,3 +34,4 @@ Para um contêiner que roda como root com o socket do Docker montado, rode como 
 ## Skills relacionadas
 
 - [untrusted-code-execution-sandboxing](../untrusted-code-execution-sandboxing/SKILL.md) para executar código não confiável em sandbox.
+- [linux-server-hardening-and-administration](../linux-server-hardening-and-administration/SKILL.md) para o host Linux que executa os contêineres.

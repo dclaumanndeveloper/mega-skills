@@ -17,7 +17,7 @@ Detecte os dados que precisam ser protegidos, automatize cópias, teste a recupe
 
 ## 2. Automatizar os backups
 
-- Use um executor persistente e autorizado. Configure frequência, retenção, verificação de integridade, criptografia e acesso mínimo. Mantenha uma cópia em domínio de falha separado, com proteção contra alterações ou exclusões quando disponível. Garanta acesso às chaves durante a recuperação.
+- Use um executor persistente e autorizado. Configure frequência, retenção, verificação de integridade, criptografia e acesso mínimo. Mantenha uma cópia em domínio de falha separado, com proteção contra alterações ou exclusões (cópias imutáveis ou desconectadas, com credenciais de backup separadas das de produção, para resistir a ransomware e a contas comprometidas) quando disponível. Garanta acesso às chaves durante a recuperação.
 - Registre origem, ambiente, ferramenta e versão, intervalo coberto, checksum, armazenamento e estado. Monitore falhas, idade da última cópia válida e lacunas nos logs. Verifique a política de retenção antes de excluir cópias.
 - Execute e verifique ao menos uma cópia quando houver acesso. Se o executor persistente estiver indisponível, entregue a configuração e informe que o agendamento permanece pendente.
 

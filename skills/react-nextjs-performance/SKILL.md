@@ -28,5 +28,6 @@ Se uma página do Next.js carrega lenta, meça o LCP e o tamanho do JavaScript, 
 
 - [Vercel Agent Skills — React Best Practices](https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices) para padrões de renderização e busca de dados. Esta skill acrescenta diagnóstico por roteador e comparação reproduzível antes e depois.
 - [frontend-performance-optimization](../frontend-performance-optimization/SKILL.md) para métricas e limites de desempenho no CI.
+- [frontend-state-and-data-fetching](../frontend-state-and-data-fetching/SKILL.md) para cache de dados e estados de carregamento.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
