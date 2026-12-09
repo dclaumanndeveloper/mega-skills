@@ -27,3 +27,7 @@ description: Use when designing, implementing, or testing continuous database ch
 ### Exemplo
 
 Para alimentar um índice a partir do PostgreSQL, obtenha um snapshot ligado à posição de captura. Aplique mudanças posteriores usando a chave e a versão do documento. Teste exclusões e reinícios e compare o estado do índice e do banco no mesmo ponto lógico.
+
+## Skills relacionadas
+
+- [lakehouse-table-maintenance](../lakehouse-table-maintenance/SKILL.md) para manter tabelas de lakehouse alimentadas por mudanças.

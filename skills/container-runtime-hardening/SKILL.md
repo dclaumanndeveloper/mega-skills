@@ -26,3 +26,7 @@ Em **modo somente leitura**, entregue a matriz `carga | acesso existente | acess
 Entregue as configurações versionadas, a matriz revisada, as evidências dos testes e o plano de reversão. Liste diferenças de suporte entre ambientes e exceções com prazo.
 
 Consulte `../docker-compose-performance/SKILL.md` para desempenho e `../sbom-and-artifact-provenance/SKILL.md` para origem e assinatura da imagem. Em instalação parcial, use a documentação do runtime e os controles equivalentes do projeto.
+
+## Skills relacionadas
+
+- [untrusted-code-execution-sandboxing](../untrusted-code-execution-sandboxing/SKILL.md) para executar código não confiável em sandbox.

@@ -19,3 +19,7 @@ description: "Use when analytical datasets need consistent row, column, or aggre
 4. Registre concessões, alterações, consultas e exportações conforme a política, minimizando dados sensíveis nos logs. Use `authorization-and-tenant-isolation` para a política central de identidade e `analytics-semantic-layer` para definições reutilizáveis de métricas.
 
 Entregue a matriz de acesso, os pontos de aplicação, o procedimento de revogação e as evidências dos testes por caminho de consumo.
+
+## Skills relacionadas
+
+- [differential-privacy-for-analytics](../differential-privacy-for-analytics/SKILL.md) para proteger resultados agregados com privacidade diferencial.

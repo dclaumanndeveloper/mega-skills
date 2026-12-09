@@ -19,3 +19,7 @@ description: "Use when selecting a database shard key, designing cross-shard rou
 4. Teste com carga representativa, incluindo chave quente, consultas entre shards, mapa antigo, falha durante cópia ou corte e reversão após novas escritas. Compare a distribuição de carga e a latência de cauda por shard. Verifique que cada operação teve um único destino de escrita válido, preservou as invariantes e continua visível pelas rotas autorizadas.
 
 Entregue a justificativa da chave, o mapa e o contrato de roteamento, a estratégia de rebalanceamento e os resultados dos testes. Use `distributed-transactions-and-sagas` quando uma operação de negócio exigir coordenação entre fronteiras independentes.
+
+## Skills relacionadas
+
+- [key-value-data-modeling](../key-value-data-modeling/SKILL.md) para modelar dados chave-valor.

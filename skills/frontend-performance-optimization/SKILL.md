@@ -36,3 +36,9 @@ Meça jornadas representativas, corrija gargalos comprovados e configure verific
 ### Exemplo
 
 Se a imagem principal for o elemento LCP e aparecer tarde na cascata, confirme quando o navegador a descobre. Ajuste a entrega da imagem e repita as medições. Verifique também CLS, peso transferido e a renderização em tela estreita antes de aplicar o limite no CI.
+
+## Skills relacionadas
+
+- [react-nextjs-performance](../react-nextjs-performance/SKILL.md) para otimizar aplicações React e Next.js.
+- [react-native-expo-performance](../react-native-expo-performance/SKILL.md) para otimizar aplicações React Native e Expo.
+- [technical-seo-and-indexing](../technical-seo-and-indexing/SKILL.md) para garantir rastreamento e indexação.

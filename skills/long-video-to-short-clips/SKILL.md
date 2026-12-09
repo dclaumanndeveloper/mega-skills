@@ -23,3 +23,4 @@ description: "Use when selecting timestamped excerpts or editing and exporting s
 - [audio-transcription-and-validation](../audio-transcription-and-validation/SKILL.md) para transcrição e marcações de tempo.
 - [professional-video-editing](../professional-video-editing/SKILL.md) para montagem e tratamento do áudio.
 - [video-quality-control-and-export](../video-quality-control-and-export/SKILL.md) para validação dos arquivos finais.
+- [social-video-editorial-planning](../social-video-editorial-planning/SKILL.md) para planejar a pauta dos cortes.

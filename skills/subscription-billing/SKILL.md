@@ -24,3 +24,7 @@ Use a Parte 1 para leitura e planejamento. Use a Parte 2 quando o pedido incluir
 ### Exemplo
 
 Para um plano com mensalidade e consumo adicional, simule um upgrade no meio do ciclo e um evento de uso entregue duas vezes. Confira o valor proporcional, a faixa de consumo, a fatura resultante e o momento em que o acesso muda. Reenvie um webhook e confirme que o resultado permanece consistente.
+
+## Skills relacionadas
+
+- [payment-checkout-integration](../payment-checkout-integration/SKILL.md) para integrar o checkout de pagamento.

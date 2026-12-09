@@ -25,3 +25,4 @@ description: "Use when designing or implementing transactional email, push notif
 
 - [transactional-outbox](../transactional-outbox/SKILL.md) para persistir eventos junto a mudanças de negócio.
 - [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md) para reenvios e confirmação de operações incertas.
+- [email-domain-authentication](../email-domain-authentication/SKILL.md) para autenticar o domínio do remetente (SPF, DKIM, DMARC).

@@ -45,3 +45,7 @@ ML-KEM é um mecanismo de encapsulamento de chaves. ML-DSA e SLH-DSA são algori
 - [NIST FIPS 204 — ML-DSA](https://csrc.nist.gov/pubs/fips/204/final)
 - [NIST FIPS 205 — SLH-DSA](https://csrc.nist.gov/pubs/fips/205/final)
 - [OWASP API Security](https://owasp.org/API-Security/)
+
+## Skills relacionadas
+
+- [post-quantum-microservices](../post-quantum-microservices/SKILL.md) para aplicar criptografia pós-quântica entre microsserviços.

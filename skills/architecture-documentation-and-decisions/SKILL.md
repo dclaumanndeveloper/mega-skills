@@ -24,3 +24,4 @@ description: "Use when documenting software architecture with C4 diagrams and ar
 
 - [architecture-tests-and-module-boundaries](../architecture-tests-and-module-boundaries/SKILL.md) para validar fronteiras no CI.
 - [incremental-legacy-modernization](../incremental-legacy-modernization/SKILL.md) para documentar decisões e etapas de modernização.
+- [architecture-tradeoff-analysis](../architecture-tradeoff-analysis/SKILL.md) para comparar alternativas antes de decidir.

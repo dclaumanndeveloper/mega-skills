@@ -31,3 +31,7 @@ Identifique a origem do gasto, proponha ajustes mensuráveis e preserve as metas
 ### Exemplo
 
 Se a fatura do banco subir, compare o volume de operações e o custo por pedido. Se o banco mantiver margem de capacidade nos picos, teste uma configuração menor mantendo as metas do serviço. Verifique latência e erros após a mudança e confirme a economia quando houver uma janela de faturamento comparável.
+
+## Skills relacionadas
+
+- [data-warehouse-cost-governance](../data-warehouse-cost-governance/SKILL.md) para controlar custos de data warehouse.

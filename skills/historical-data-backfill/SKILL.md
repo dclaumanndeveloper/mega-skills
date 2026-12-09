@@ -19,3 +19,8 @@ description: "Use when a data pipeline needs to fill historical gaps or recomput
 4. Teste falha no meio do lote, retomada, reexecução da mesma partição e escrita tardia durante o backfill. Confirme que a carga corrente e os consumidores mantêm resultados coerentes. Para reverter uma publicação, considere as escritas aceitas depois dela antes de restaurar a versão anterior. Registre os recortes publicados, divergências e relatórios que podem exigir atualização.
 
 Entregue o manifesto de execução, a cobertura histórica, os resultados de reconciliação e os procedimentos de publicação, retomada e reversão.
+
+## Skills relacionadas
+
+- [data-pipeline-orchestration](../data-pipeline-orchestration/SKILL.md) para orquestrar a execução dos pipelines.
+- [incremental-analytics-transformations](../incremental-analytics-transformations/SKILL.md) para manter transformações analíticas incrementais.

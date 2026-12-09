@@ -31,3 +31,7 @@ Identifique efeitos que precisam ocorrer uma única vez por intenção de negóc
 ### Exemplo
 
 Se um pagamento retornar timeout, mantenha o resultado em aberto e consulte o provedor pelo identificador original. Se a cobrança já estiver confirmada, registre a confirmação local. Reenvie somente quando o contrato e o estado verificado permitirem, mantendo a identidade da operação.
+
+## Skills relacionadas
+
+- [control-plane-reconciliation](../control-plane-reconciliation/SKILL.md) para reconciliar estado desejado e observado em planos de controle.

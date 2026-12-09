@@ -24,3 +24,7 @@ Entregue a matriz de ações e aprovações, a implementação ou configuração
 
 - [OpenAI Agents SDK — Human in the Loop](https://openai.github.io/openai-agents-python/human_in_the_loop/) para interrupção e retomada.
 - [authorization-and-tenant-isolation](../authorization-and-tenant-isolation/SKILL.md) e [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md) para permissões e efeitos externos.
+
+## Skills relacionadas
+
+- [multi-agent-engine](../multi-agent-engine/SKILL.md) para coordenar vários agentes.

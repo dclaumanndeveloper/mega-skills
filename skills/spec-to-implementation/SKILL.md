@@ -23,3 +23,4 @@ description: "Use when turning a specification into an implementation for a new 
 
 - [OpenAI Skills — Notion Spec to Implementation](https://github.com/openai/skills/tree/main/skills/.curated/notion-spec-to-implementation) para converter especificações em tarefas. Esta skill aceita fontes diferentes e acrescenta verificação de compatibilidade em mudanças.
 - [delivery-verification](../delivery-verification/SKILL.md) para conferir as evidências da entrega final.
+- [requirements-discovery-and-solution-design](../requirements-discovery-and-solution-design/SKILL.md) para descobrir requisitos antes de especificar.

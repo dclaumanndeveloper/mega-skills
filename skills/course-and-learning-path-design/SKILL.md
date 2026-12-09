@@ -23,3 +23,4 @@ description: "Use when designing a new course or reorganizing existing lessons i
 - [software-tutorial-video-production](../software-tutorial-video-production/SKILL.md) para produzir videoaulas reproduzíveis.
 - [video-chapters-and-navigation](../video-chapters-and-navigation/SKILL.md) para organizar navegação nos vídeos.
 - [accessible-media-production](../accessible-media-production/SKILL.md) para acessibilidade de vídeo e áudio.
+- [hands-on-learning-lab-design](../hands-on-learning-lab-design/SKILL.md) para projetar laboratórios práticos.

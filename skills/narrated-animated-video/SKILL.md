@@ -35,3 +35,7 @@ Reproduza cada plano narrativo com ação e inspecione quadros no começo, meio 
 ### Exemplo
 
 Para seis planos sobre o ciclo da água com um personagem recorrente, fixe o visual do personagem e grave a narração autorizada em português. Use as durações medidas para montar o animatic. Se a explicação da condensação aumentar após revisão, estenda esse plano ou adicione uma tomada de apoio e confira as transições sem alterar o ritmo da voz.
+
+## Skills relacionadas
+
+- [animated-character-consistency](../animated-character-consistency/SKILL.md) para manter personagens consistentes entre cenas.

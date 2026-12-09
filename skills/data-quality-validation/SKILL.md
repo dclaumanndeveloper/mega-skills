@@ -34,3 +34,8 @@ Inclua escopo, regras, resultados, prioridades e responsáveis conhecidos, repor
 ### Exemplo
 
 Após a carga de pedidos, confira se cada pedido aponta para um cliente válido e se o total corresponde aos itens segundo a regra de descontos e arredondamento. Aguarde a conclusão das cargas de clientes e itens antes de avaliar a partição. Teste uma referência quebrada e verifique se o alerta informa a partição afetada e o responsável sem expor dados do cliente.
+
+## Skills relacionadas
+
+- [data-incident-response](../data-incident-response/SKILL.md) para responder a dados publicados incorretos.
+- [product-analytics-instrumentation](../product-analytics-instrumentation/SKILL.md) para instrumentar eventos de produto com qualidade.

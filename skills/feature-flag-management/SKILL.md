@@ -29,3 +29,7 @@ Implemente controles para ativar funcionalidades por ambiente ou público. Teste
 ### Exemplo
 
 Para liberar um novo cálculo de preço, habilite primeiro para contas internas e confira os resultados de ambos os caminhos. Antes de ampliar, verifique erros e divergências de preço. Se precisar desabilitar, confirme que novos pedidos usam o cálculo anterior e encaminhe pedidos já gravados ao procedimento de reconciliação.
+
+## Skills relacionadas
+
+- [distributed-service-configuration](../distributed-service-configuration/SKILL.md) para distribuir configuração entre serviços.
