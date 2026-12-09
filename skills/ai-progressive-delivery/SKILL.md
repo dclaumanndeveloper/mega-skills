@@ -19,3 +19,7 @@ description: "Use when rolling out changes to AI models, prompts, retrieval, or 
 4. Se um limite de reversão for atingido, interrompa novas admissões da candidata e aplique o plano para sessões, filas e operações em andamento. Revalide a autorização vigente no momento de iniciar a ação, inclusive por executores com tarefas reservadas antes da pausa. Mantenha suspensas sessões e tarefas incompatíveis. Verifique a versão efetiva após a reversão, teste o grupo afetado, confirme que novas ações da candidata cessaram e concilie efeitos já iniciados. Registre a decisão, evidências e pendências antes de retomar ou ampliar.
 
 Reutilize `prompt-versioning-and-release`, `agent-evaluation-and-regression`, `llm-observability-and-cost-control` e `release-readiness-review` conforme o escopo. Entregue o plano de exposição, as comparações, o resultado do ensaio de reversão e o estado atual da implantação.
+
+### Exemplo
+
+Ao trocar o modelo de um assistente, libere para uma pequena parcela dos usuários, compare qualidade, custo e erros com a versão atual e defina o critério de reversão antes de ampliar.

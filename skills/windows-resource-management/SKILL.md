@@ -37,3 +37,5 @@ Repita a carga com condições comparáveis. Confira a métrica alvo, o tempo pe
 ### Exemplo
 
 Se o disco e `vmmemWSL` apresentarem picos ao mesmo tempo, verifique se o disco acompanha paginação do host, swap na distro ou I/O do processo Linux. Se a causa confirmada for concorrência excessiva no build, ajuste primeiro a concorrência do build. Meça novamente o tempo total, a latência de disco e a pressão de memória antes de considerar um limite global do WSL.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

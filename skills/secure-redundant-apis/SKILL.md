@@ -34,3 +34,5 @@ Implemente resiliência sem enfraquecer os controles de segurança. Use [post-qu
 ### Exemplo
 
 Se a API perder a resposta do banco durante a criação de um pedido, consulte a chave de idempotência no primário autorizado antes de repetir a operação. Caso a transação tenha sido confirmada, retorne o resultado persistido. Publique o evento pelo outbox e confirme o processamento no consumidor após persistir o resultado. Verifique que a rota alternativa mantém as mesmas decisões de acesso.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

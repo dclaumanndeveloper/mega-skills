@@ -20,7 +20,13 @@ description: "Use when diagnosing weak assertions, running mutation tests, or in
 4. Publique o relatório como artefato do CI. Se houver um limite obrigatório aprovado para a métrica, baseie-o na referência inicial e defina como tratar falhas de infraestrutura, relatórios incompletos e mudanças no escopo.
 5. Entregue os testes ajustados, a configuração do CI, a comparação antes e depois e os comandos de reprodução. Identifique módulos e condições que ficaram fora da validação.
 
+### Exemplo
+
+Se uma função tem cobertura alta mas poucos testes falham ao alterá-la, rode a análise de mutação, identifique os mutantes sobreviventes, reforce as asserções e integre a verificação ao CI.
+
 ## Skills relacionadas
 
 - [automated-regression-testing](../automated-regression-testing/SKILL.md) para estruturar a suíte de regressão.
 - [flaky-test-diagnosis-and-remediation](../flaky-test-diagnosis-and-remediation/SKILL.md) para investigar resultados intermitentes.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

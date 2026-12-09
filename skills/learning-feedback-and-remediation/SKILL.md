@@ -23,3 +23,5 @@ Entregue o diagnóstico com evidências, o feedback, o plano de prática, a ativ
 ## Skills relacionadas
 
 - [ai-course-tutor-design](../ai-course-tutor-design/SKILL.md) para projetar tutores com IA que apoiam o aluno.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

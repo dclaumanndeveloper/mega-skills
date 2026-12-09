@@ -33,3 +33,5 @@ Implemente um ambiente reproduzível para validar o commit de um PR. Use Docker 
 ### Exemplo
 
 Para um PR que altera uma API e um worker RabbitMQ, suba API, banco, broker e worker no Compose do CI. Aplique migrations com dados sintéticos e confirme que o evento publicado é consumido. Se houver preview remoto, associe a URL ao SHA testado e limpe seus recursos ao fechar o PR.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

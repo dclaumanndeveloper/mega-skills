@@ -25,3 +25,5 @@ Use a primeira parte para diagnosticar e planejar. Use a segunda quando o pedido
 ### Exemplo
 
 Ao receber um evento de pagamento, grave o ID do provedor e a atualização local do pedido na mesma transação. Se a resposta ou o ACK se perder, a próxima entrega encontra o registro concluído e retorna a confirmação apropriada sem atualizar o pedido novamente.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

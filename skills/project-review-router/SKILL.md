@@ -34,3 +34,5 @@ Detecte a stack, o escopo e a fase do pedido para selecionar e ordenar o menor c
 ### Exemplo
 
 Em um monorepo com Next.js, FastAPI, Prisma, RabbitMQ e Docker Compose em revisão pré-release somente leitura, selecione o perfil **Pré-release** acrescido de `idempotency-and-reconciliation` e `docker-compose-performance`, audite os lockfiles JS e Python e entregue o diagnóstico consolidado sem editar código.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

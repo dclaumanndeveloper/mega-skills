@@ -19,8 +19,14 @@ description: "Use when implementing or auditing provider prompt-prefix caching o
 4. Teste acertos e ausências de cache, expiração, troca de versão, atualização e exclusão de documentos e revogação de acesso. Exercite requisições concorrentes quando a implementação consolidar chamadas. Compare latência, custo e qualidade com as mesmas entradas, distinguindo acertos no provedor dos acertos na aplicação.
 5. Entregue a política, as evidências e as limitações por fluxo. Documente como invalidar ou desativar o cache.
 
+### Exemplo
+
+Para um assistente com um prompt longo e fixo, organize o prefixo estável no início para aproveitar o cache do provedor e invalide o cache de respostas quando o prompt ou a base de conhecimento mudar.
+
 ## Referência e skills relacionadas
 
 - [OpenAI — Prompt Caching](https://platform.openai.com/docs/guides/prompt-caching) para cache de prefixos e métricas de uso.
 - [llm-observability-and-cost-control](../llm-observability-and-cost-control/SKILL.md) para medir latência e custo.
 - [rag-and-grounded-answers](../rag-and-grounded-answers/SKILL.md) para versionar fontes e preservar permissões.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

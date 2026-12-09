@@ -19,3 +19,7 @@ description: "Use when a control plane must provision and manage resources async
 4. Teste com recursos descartáveis. Simule criação bem-sucedida com resposta perdida, nova geração durante a execução, alterações externas, dependência indisponível, dois reconciliadores, remoção interrompida e reinício. Confira que a geração vigente converge sem duplicatas e que impedimentos ficam visíveis. Interrompa o plano de controle em teste e verifique o comportamento dos recursos existentes e a retomada do reconciliador.
 
 Entregue o contrato de estado desejado e observado, o fluxo de reconciliação, as regras de concorrência e exclusão e as evidências dos testes.
+
+### Exemplo
+
+Em um serviço que cria instâncias de banco sob demanda, grave o estado desejado, deixe um controlador reconciliar o estado real de forma idempotente e teste a recuperação após falha no meio da criação.

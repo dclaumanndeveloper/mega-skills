@@ -25,3 +25,5 @@ Entregue a matriz de avaliação, a versão do aluno, o gabarito ou rubrica vers
 - [assessment-integrity-and-academic-honesty](../assessment-integrity-and-academic-honesty/SKILL.md) para proteger a integridade das avaliações.
 - [hands-on-lab-autograding](../hands-on-lab-autograding/SKILL.md) para corrigir laboratórios práticos automaticamente.
 - [learning-feedback-and-remediation](../learning-feedback-and-remediation/SKILL.md) para dar devolutiva e recuperação após a avaliação.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

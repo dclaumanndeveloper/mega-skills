@@ -23,6 +23,10 @@ Configure um pipeline exclusivo da Hostinger com gatilhos, credenciais, validaç
 
 Valide configuração, build e testes. Em destino autorizado, confira TLS, rota de saúde ou fluxo principal, assets, logs e revisão servida. Teste a recuperação em ambiente apropriado. Registre gatilho, artefato, destino, resultado, reversão e pendências. Ative gatilhos ou execute deploy de produção apenas dentro do escopo autorizado.
 
+## Entrega
+
+Entregue o pipeline configurado, a evidência de que a versão publicada é a esperada, o caminho de reversão e as verificações que ficaram pendentes.
+
 ### Exemplo
 
 Se o domínio usa um subdiretório que contém uploads, confirme o caminho e mantenha os uploads fora do conjunto de arquivos gerenciados. Se o teste pós-deploy falhar, restaure somente a release anterior sem sobrescrever dados recebidos desde o backup.

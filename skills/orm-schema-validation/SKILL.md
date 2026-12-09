@@ -40,3 +40,5 @@ Um serviço Prisma tem dois schemas e o dump homologado mostra uma coluna ausent
 ## Skills relacionadas
 
 - [database-modeling](../database-modeling/SKILL.md) para modelar o banco antes de validar o ORM.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

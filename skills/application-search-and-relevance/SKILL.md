@@ -19,3 +19,7 @@ description: "Use when implementing or tuning application search with database f
 3. Aplique isolamento por conta e permissões no servidor antes de retornar resultados, facetas, contagens ou sugestões. Trate revogações e exclusões enquanto o índice estiver atrasado. Se a projeção de permissões ficar desatualizada, confirme a autorização em uma fonte atual ou restrinja a resposta.
 4. Ajuste pesos, analisadores, sinônimos e tolerância a erros com as consultas de referência. Compare a qualidade antes e depois dos ajustes. Valide paginação, atualização, exclusão, reprocessamento, falha do serviço e ausência de acesso entre contas.
 5. Entregue as alterações, os resultados de relevância e latência e os procedimentos de operação. Acompanhe consultas sem resultado, erros e atraso do índice com cuidado para evitar a retenção desnecessária de dados pessoais de busca.
+
+### Exemplo
+
+Se a busca de produtos retorna resultados irrelevantes, comece pela busca textual do banco, monte um conjunto de consultas com resultados esperados, ajuste pesos e sinônimos e meça a relevância antes e depois.

@@ -39,3 +39,5 @@ Para seis planos sobre o ciclo da água com um personagem recorrente, fixe o vis
 ## Skills relacionadas
 
 - [animated-character-consistency](../animated-character-consistency/SKILL.md) para manter personagens consistentes entre cenas.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

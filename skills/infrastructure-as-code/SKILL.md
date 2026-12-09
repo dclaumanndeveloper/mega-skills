@@ -46,3 +46,5 @@ Para adotar um banco existente, confirme o ID e importe para o endereço de recu
 ## Skills relacionadas
 
 - [infrastructure-security-policy-as-code](../infrastructure-security-policy-as-code/SKILL.md) para aplicar políticas de segurança como código.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

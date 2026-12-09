@@ -28,3 +28,7 @@ Em **modo somente leitura**, entregue inventário, modelo de ameaça, proposta d
 Entregue configuração versionada, testes, registro de orçamento, modelo de ameaça e relatório de utilidade. Explique quais divulgações e populações a garantia cobre.
 
 Consulte `../analytics-data-access-governance/SKILL.md` para permissões e `../analytics-semantic-layer/SKILL.md` para definições das métricas. Em instalação parcial, use os controles e as definições do projeto.
+
+### Exemplo
+
+Para publicar contagens por região, limite a contribuição de cada pessoa, adicione ruído calibrado ao orçamento de privacidade compartilhado e registre o gasto de cada divulgação para não excedê-lo.

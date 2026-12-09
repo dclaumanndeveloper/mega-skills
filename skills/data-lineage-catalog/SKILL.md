@@ -34,3 +34,5 @@ Inclua mapa, inventário ou relatório de impacto, ambiente, fontes, revisão, d
 ### Exemplo
 
 Antes de alterar `orders.total`, siga a coluna até o pipeline que a calcula, a API que a publica e os dashboards que a agregam. Se um dashboard estiver ligado à tabela, mas sem evidência de uso da coluna, registre a dependência no nível da tabela e indique a verificação que falta antes da mudança.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

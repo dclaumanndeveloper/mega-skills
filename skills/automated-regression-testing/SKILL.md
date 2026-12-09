@@ -34,3 +34,5 @@ Se um PR altera uma biblioteca compartilhada, verifique a biblioteca e seus cons
 ## Skills relacionadas
 
 - [test-driven-development](../test-driven-development/SKILL.md) para conduzir o desenvolvimento por testes.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

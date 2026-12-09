@@ -21,7 +21,13 @@ description: "Use when organizing JavaScript, TypeScript, or polyglot monorepos 
 5. Valide em checkout limpo e compare execução completa e seletiva em mudanças representativas. Teste alterações em bibliotecas compartilhadas, contratos gerados, lockfiles e configurações globais. Compare tempos com cache frio e quente e verifique se restaurar artefatos produz o mesmo resultado esperado.
 6. Entregue os comandos de desenvolvimento e CI, o mapa de tarefas e os resultados medidos. Documente diagnóstico de cache e o caminho para executar todas as verificações.
 
+### Exemplo
+
+Em um monorepo cujo CI roda tudo a cada commit, monte o grafo de dependências, execute só os pacotes afetados, use cache de build e compare o tempo e a cobertura com a execução completa.
+
 ## Skills relacionadas
 
 - [project-review-router](../project-review-router/SKILL.md) para selecionar revisões por ecossistema.
 - [automated-regression-testing](../automated-regression-testing/SKILL.md) para verificações de regressão no CI.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

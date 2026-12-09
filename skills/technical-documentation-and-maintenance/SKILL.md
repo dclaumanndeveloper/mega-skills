@@ -25,3 +25,5 @@ description: "Use when writing, auditing, or maintaining technical documentation
 - [Anthropic Skills — Doc Coauthoring](https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring) para estruturar o conteúdo em torno das necessidades do leitor.
 - [reproducible-development-environments](../reproducible-development-environments/SKILL.md) para instalação reproduzível.
 - [architecture-documentation-and-decisions](../architecture-documentation-and-decisions/SKILL.md) para diagramas e decisões arquiteturais.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

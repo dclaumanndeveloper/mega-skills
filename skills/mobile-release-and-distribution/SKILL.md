@@ -19,8 +19,14 @@ description: "Use when planning, signing, building, or distributing Android and 
 4. Acompanhe o processamento na loja e confirme a disponibilidade para o grupo ou a faixa escolhida. Registre separadamente upload, processamento, revisão e distribuição. Valide a instalação e uma jornada básica com uma conta de teste quando disponível.
 5. Entregue a configuração, os comandos, os identificadores dos builds e as evidências por plataforma. Registre as validações pendentes e como interromper a distribuição de um build de teste se necessário.
 
+### Exemplo
+
+Para entregar uma versão a testadores, gere o build assinado para cada plataforma, publique na faixa de testes (Google Play) ou no TestFlight e confirme a instalação em um dispositivo real.
+
 ## Referência e skills relacionadas
 
 - [Vercel Agent Skills — Deploy to Vercel](https://github.com/vercel-labs/agent-skills/tree/main/skills/deploy-to-vercel) para o padrão de verificar o destino e o resultado de uma entrega, adaptado aqui ao TestFlight e ao Google Play.
 - [mobile-end-to-end-testing](../mobile-end-to-end-testing/SKILL.md) para validar jornadas no build instalável.
 - [secrets-and-credential-management](../secrets-and-credential-management/SKILL.md) para gestão das credenciais de assinatura e upload.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

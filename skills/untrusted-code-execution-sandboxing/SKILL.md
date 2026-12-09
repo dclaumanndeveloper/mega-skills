@@ -26,3 +26,7 @@ Em **modo somente leitura**, entregue a matriz `tarefa | entrada | acesso necess
 Entregue configuração versionada, matriz de acessos, evidências dos testes e procedimento de limpeza e reversão. Informe as garantias efetivamente verificadas e as limitações do executor.
 
 Consulte `../agent-prompt-injection-defense/SKILL.md` para origem das instruções e `../container-runtime-hardening/SKILL.md` para controles de contêineres. Em instalação parcial, use as políticas equivalentes do executor.
+
+### Exemplo
+
+Para executar código enviado por usuários, rode em um ambiente isolado sem rede e sem segredos, com limites de CPU, memória e tempo, e teste que um código que tenta ler arquivos ou abrir conexões é bloqueado.

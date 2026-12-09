@@ -44,3 +44,5 @@ Se um build em VM ocupa a CPU e o sensor de temperatura está indisponível, com
 ## Skills relacionadas
 
 - [home-and-office-network-optimization](../home-and-office-network-optimization/SKILL.md) para diagnosticar a rede local e o Wi-Fi.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

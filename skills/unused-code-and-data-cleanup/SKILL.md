@@ -35,3 +35,5 @@ Para cada candidato, reporte os achados no esquema mínimo `Severidade | Origem 
 ### Exemplo
 
 Se uma tabela não recebeu consultas no último mês, verifique jobs e dashboards trimestrais e a retenção antes de propor arquivamento. Se uma função privada não tiver referências estáticas ou dinâmicas e os testes dos módulos afetados passarem após removê-la, registre o diff e a evidência da regressão.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

@@ -20,6 +20,10 @@ description: "Use when AI agent actions require human approval before publicatio
 
 Entregue a matriz de ações e aprovações, a implementação ou configuração do fluxo, a trilha de auditoria e o resultado dos testes e os passos para investigar solicitações travadas. Use `llm-structured-outputs-and-tool-contracts` para contratos de ferramentas e `ai-incident-response` quando houver efeitos indevidos.
 
+### Exemplo
+
+Para um agente que pode publicar páginas, exija aprovação humana com o resumo exato da ação, registre quem aprovou e quando, e teste que uma aprovação expirada ou de outra ação não autoriza a publicação.
+
 ## Referências
 
 - [OpenAI Agents SDK — Human in the Loop](https://openai.github.io/openai-agents-python/human_in_the_loop/) para interrupção e retomada.
@@ -28,3 +32,5 @@ Entregue a matriz de ações e aprovações, a implementação ou configuração
 ## Skills relacionadas
 
 - [multi-agent-engine](../multi-agent-engine/SKILL.md) para coordenar vários agentes.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

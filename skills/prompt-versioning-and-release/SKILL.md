@@ -19,8 +19,14 @@ description: "Use when versioning, validating, releasing, or rolling back prompt
 4. Valide a promoção gradual em homologação. Use a versão fixa ao longo de cada execução e mantenha a anterior disponível. Teste a reversão da referência e verifique o tratamento de cache e sessões em andamento. Promova em produção quando a tarefa autorizar.
 5. Entregue versões, evidências de avaliação e instruções de promoção e reversão. Registre os cenários e ambientes que ficaram sem verificação.
 
+### Exemplo
+
+Ao alterar o prompt de um assistente, versione-o com os parâmetros, valide em um conjunto de avaliação, publique para uma parcela e mantenha a versão anterior para reversão imediata.
+
 ## Skills relacionadas
 
 - [agent-evaluation-and-regression](../agent-evaluation-and-regression/SKILL.md) para comparar versões com avaliações reproduzíveis.
 - [progressive-delivery](../progressive-delivery/SKILL.md) para critérios de promoção gradual.
 - [rag-and-grounded-answers](../rag-and-grounded-answers/SKILL.md) para validar o uso de documentos e citações.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

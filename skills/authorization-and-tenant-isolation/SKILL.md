@@ -19,7 +19,13 @@ description: "Use when auditing or implementing role-based and attribute-based a
 4. Teste a matriz em ambiente isolado com organizações e contas fictícias. Cubra acessos permitidos e negados, alterações de papel, revogação, operações em lote e separação de resultados de cache, busca e exportação. Inclua testes dos fluxos administrativos autorizados.
 5. Entregue as alterações, os resultados de testes e as políticas adotadas. Documente exceções, prazo de revogação e o plano de migração para vínculos existentes.
 
+### Exemplo
+
+Para uma API em que o identificador do pedido vem na URL, verifique a organização do usuário no servidor para cada acesso e teste que um usuário de outra organização recebe negação ao pedir o mesmo identificador.
+
 ## Skills relacionadas
 
 - [authentication-and-session-management](../authentication-and-session-management/SKILL.md) para identidade, login e sessões.
 - [subscription-entitlements-and-quotas](../subscription-entitlements-and-quotas/SKILL.md) para recursos e limites por plano.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

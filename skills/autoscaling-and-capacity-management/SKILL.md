@@ -34,3 +34,5 @@ Se um worker RabbitMQ acumular mensagens antigas, calcule o máximo de réplicas
 
 - [database-connection-pooling](../database-connection-pooling/SKILL.md) para dimensionar conexões com o banco.
 - [service-discovery-architecture](../service-discovery-architecture/SKILL.md) para descobrir instâncias que entram e saem.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

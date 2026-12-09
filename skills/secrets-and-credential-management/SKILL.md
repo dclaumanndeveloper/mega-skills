@@ -36,3 +36,5 @@ Inclua escopo, inventário sanitizado, achados priorizados no esquema mínimo `S
 ### Exemplo
 
 Para migrar um token usado no deploy e em um job noturno, cadastre a nova versão no armazenamento protegido. Atualize e valide ambos os consumidores, incluindo a execução representativa do job, antes de revogar o token anterior em uma rotação planejada.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

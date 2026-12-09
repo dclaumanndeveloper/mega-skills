@@ -41,3 +41,5 @@ Inclua scripts, comandos, configuração de CI e relatório com revisão, dados,
 ### Exemplo
 
 Se a API aceitar requisições rapidamente, mas o atraso da fila crescer, meça o tempo até o processamento terminar. Informe a carga em que o serviço inteiro atende aos critérios. No CI, execute um cenário curto e verifique se a regressão no tempo de conclusão produz falha no check.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

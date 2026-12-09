@@ -20,3 +20,7 @@ description: "Use when switching AI providers or moving provider-dependent sessi
 5. Ao concluir a janela acordada, confirme sessões, filas e índices remanescentes e execute a desativação autorizada. Revogue credenciais antigas que não tenham uso, revise pendências de retenção e registre dependências ainda ativas.
 
 Entregue a matriz de compatibilidade, o plano de migração e reversão, as mudanças de integração, os resultados dos testes e as pendências por ambiente ou fluxo.
+
+### Exemplo
+
+Para migrar de um provedor de modelos a outro, compare as respostas em um conjunto de avaliação, adapte chamadas de ferramentas e embeddings, reindexe se os vetores mudarem e mantenha o provedor antigo para reversão.

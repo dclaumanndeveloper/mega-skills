@@ -21,6 +21,12 @@ description: "Use when designing or implementing backend uploads, presigned dire
 5. Revalide a permissão antes de emitir uma URL assinada de leitura ou servir o conteúdo pelo backend. Encurte a validade do link conforme o caso e use resposta de anexo quando o conteúdo deva ser baixado. Documente retenção, exclusão e limpeza de sessões incompletas.
 6. Teste os dois fluxos conforme o escopo, incluindo arquivos inválidos, excesso de tamanho, interrupção e retomada, link expirado, finalização repetida, isolamento entre contas e tentativa de baixar antes da validação. Entregue as alterações e as evidências de teste.
 
+### Exemplo
+
+Para uploads de imagens, gere uma URL assinada de curta duração com tipo e tamanho limitados, valide o arquivo depois do envio e entregue downloads apenas a usuários autorizados.
+
 ## Skills relacionadas
 
 - [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md) para finalizações repetidas e reconciliação de estado.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

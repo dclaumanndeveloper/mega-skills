@@ -23,3 +23,5 @@ description: "Use when producing reproducible software tutorials for web and mob
 - [technical-documentation-and-maintenance](../technical-documentation-and-maintenance/SKILL.md) para validar comandos e materiais de apoio.
 - [video-privacy-and-redaction](../video-privacy-and-redaction/SKILL.md) para proteger dados na gravação.
 - [video-quality-control-and-export](../video-quality-control-and-export/SKILL.md) para revisar o vídeo final.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

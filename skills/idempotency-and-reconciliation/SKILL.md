@@ -35,3 +35,5 @@ Se um pagamento retornar timeout, mantenha o resultado em aberto e consulte o pr
 ## Skills relacionadas
 
 - [control-plane-reconciliation](../control-plane-reconciliation/SKILL.md) para reconciliar estado desejado e observado em planos de controle.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

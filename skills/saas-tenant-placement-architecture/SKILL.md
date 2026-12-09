@@ -19,3 +19,7 @@ description: "Use when a SaaS platform needs to place tenants in shared pools, d
 4. Teste mudança de pool compartilhado para ambiente dedicado, cache atrasado, worker reiniciado e destino incompatível com residência. Confira chamadas, eventos, filas e cópias de dados por organização. Se houver reversão, comprove que a rota escolhida continua autorizada e que os dados aceitos após o corte foram reconciliados antes de voltar. Ao encerrar a janela de reversão, aplique a política de retenção às cópias antigas e verifique a retirada das rotas legadas.
 
 Entregue a matriz de alocação, o contrato de roteamento, os critérios de capacidade e residência, o plano de transferência e as evidências dos testes. Para dimensionar réplicas dentro do ambiente escolhido, use `autoscaling-and-capacity-management`.
+
+### Exemplo
+
+Para um cliente grande com exigência de isolamento, defina em que modelo ele fica (pool compartilhado, célula ou instância dedicada), configure o roteamento e teste a migração de um tenant entre alocações.

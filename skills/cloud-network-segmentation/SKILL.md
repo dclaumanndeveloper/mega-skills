@@ -26,3 +26,7 @@ Em **modo somente leitura**, entregue topologia, matriz e mudanças propostas. R
 Entregue diagrama, matriz revisada, mudanças versionadas, evidências dos fluxos e procedimento de reversão. Registre exceções com responsável e prazo de revisão, além dos caminhos ainda não verificados.
 
 Consulte `../infrastructure-as-code/SKILL.md` para versionamento e implantação e `../container-runtime-hardening/SKILL.md` para controles no runtime de contêineres. Em instalação parcial, use os controles e analisadores equivalentes da plataforma.
+
+### Exemplo
+
+Se um ambiente de homologação alcança o banco de produção, restrinja as rotas e os grupos de segurança entre as redes, teste que a conexão é negada e que os fluxos legítimos continuam funcionando.

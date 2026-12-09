@@ -35,3 +35,5 @@ Para adicionar uma coluna obrigatória, crie-a inicialmente anulável. Implante 
 ## Skills relacionadas
 
 - [migration-risk-classification](../migration-risk-classification/SKILL.md) para classificar o risco de cada migração.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

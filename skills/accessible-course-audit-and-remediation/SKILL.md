@@ -19,3 +19,7 @@ description: "Use when a digital course, LMS assessment, PDF, or training video 
 3. Repita as jornadas afetadas na visão de aluno com teclado e leitor de tela, incluindo abrir anexos e ferramentas incorporadas, enviar respostas e consultar resultados. Confira permissões, datas, notas e regras de conclusão com `lms-course-publishing`. Em turmas ativas, preserve entregas, tentativas e histórico acadêmico ao trocar ou atualizar atividades.
 
 Entregue o relatório com escopo, achados, correções, evidências de reteste e pendências. Vincule qualquer declaração de conformidade aos critérios e às jornadas efetivamente avaliados.
+
+### Exemplo
+
+Em um módulo com vídeos sem legendas e um PDF digitalizado como imagem, registre cada barreira com evidência, corrija legendas e texto alternativo, gere uma versão do PDF com texto selecionável e confirme a leitura com um leitor de tela.

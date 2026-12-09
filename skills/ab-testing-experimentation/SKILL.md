@@ -27,3 +27,5 @@ Meça o efeito de uma mudança por comparação controlada. Use a infraestrutura
 ### Exemplo
 
 Para um novo checkout, atribua cada conta a uma variante estável e meça a proporção de contas elegíveis que concluíram o pedido na janela definida. Acompanhe erros de pagamento e latência. Se houver desequilíbrio de grupos ou falha de coleta, investigue a instrumentação antes de interpretar o resultado.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

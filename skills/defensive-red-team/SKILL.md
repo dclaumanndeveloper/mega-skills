@@ -32,3 +32,5 @@ Inclua escopo, cenários, ativos afetados, evidências sanitizadas e verificaç�
 ### Exemplo
 
 Revise os testes de isolamento da API e simule um alerta de possível acesso entre tenants usando um evento fictício. Verifique se o alerta identifica o serviço e o responsável e se o procedimento prevê contenção e verificação do impacto. Registre separadamente a evidência do controle de acesso e a prontidão observada no exercício.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

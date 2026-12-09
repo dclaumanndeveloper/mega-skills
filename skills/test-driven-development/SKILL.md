@@ -18,8 +18,14 @@ description: "Use when developing a new feature or changing legacy code with a r
 3. **Refatoração.** Com os testes verdes, simplifique código e testes preservando as asserções de comportamento. Reexecute as verificações afetadas. Em código legado difícil de isolar, introduza um ponto de substituição pequeno e confirme que o fluxo original continua funcionando.
 4. Valide o fluxo final e a suíte relevante. Entregue os testes, a implementação e os comandos e resultados que demonstram a falha inicial e a aprovação após a mudança. Declare as verificações que ficaram pendentes.
 
+### Exemplo
+
+Para uma regra de desconto, escreva um teste que falha, implemente o mínimo para passar, refatore com os testes verdes e repita para o próximo caso, começando pelos de borda.
+
 ## Referência e skills relacionadas
 
 - [Superpowers — Test-Driven Development](https://github.com/obra/superpowers/tree/main/skills/test-driven-development) para o ciclo vermelho, verde e refatoração.
 - [automated-regression-testing](../automated-regression-testing/SKILL.md) para estruturar a suíte de regressão.
 - [incremental-legacy-modernization](../incremental-legacy-modernization/SKILL.md) para mudanças estruturais em etapas.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

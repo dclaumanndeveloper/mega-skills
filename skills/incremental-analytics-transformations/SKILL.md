@@ -19,3 +19,7 @@ description: "Use when routinely updating analytics tables from changed records 
 4. Meça volume processado, tempo, custo e atraso. Quando a mudança não puder ser identificada com confiança, delimite o impacto e use `historical-data-backfill` para recomputar o recorte autorizado. Consulte `change-data-capture` para obter mudanças e `data-pipeline-orchestration` para coordenar entradas e publicação.
 
 Entregue a estratégia incremental, o contrato de checkpoint, os critérios de equivalência e os resultados comparados com a reconstrução completa.
+
+### Exemplo
+
+Para atualizar uma tabela diária só com os registros alterados, defina a chave e a marca de alteração, trate exclusões e compare periodicamente o resultado com uma reconstrução completa.

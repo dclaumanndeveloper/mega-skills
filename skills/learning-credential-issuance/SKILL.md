@@ -20,3 +20,7 @@ description: "Use when a course needs certificates or verifiable learning creden
 4. Teste com matrículas sintéticas a aprovação, a inelegibilidade, o evento duplicado ou fora de ordem, o timeout após uma emissão bem-sucedida, a correção de nome, a reemissão e a revogação. Leia o QR em um arquivo gerado e confira a resposta para links adulterados, substituídos ou revogados. Para credenciais assinadas, teste a verificação de integridade e o comportamento após rotação de chave conforme o padrão adotado.
 
 Entregue a regra de elegibilidade, a configuração de emissão, o modelo de certificado, o fluxo de verificação e os resultados dos testes. Marque como pendentes os testes que dependam de um LMS ou provedor ainda indisponível.
+
+### Exemplo
+
+Ao emitir certificados na conclusão do curso, gere um identificador verificável com QR, permita checar a autenticidade e defina o procedimento de correção, reemissão e revogação.

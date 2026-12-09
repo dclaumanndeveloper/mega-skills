@@ -18,9 +18,19 @@ description: "Use when developing features and fixes in parallel or reviewing an
 3. Para funcionalidades e correções, trabalhe na branch isolada e valide o diff e a suíte pertinente. Para PRs, confira o diff contra a base e rode os testes relevantes. Se precisar alterar a revisão, use uma branch própria e preserve o commit de referência.
 4. Ao concluir, informe o caminho, a branch ou o commit, e os resultados. Antes de remover uma worktree, confira arquivos modificados ou não rastreados, commits ainda não preservados e processos em execução. Use a remoção normal do Git quando autorizada e preserve a worktree se houver trabalho pendente.
 
+## Entrega
+
+Entregue os worktrees criados e removidos, o estado das branches, o resultado dos testes em cada um e qualquer trabalho não integrado que ainda exista.
+
+### Exemplo
+
+Para revisar um PR sem interromper o trabalho atual, crie um worktree separado para a branch do PR, rode os testes lá e remova o worktree ao terminar, sem tocar na branch de trabalho.
+
 ## Referência e skills relacionadas
 
 - [Superpowers — Using Git Worktrees](https://github.com/obra/superpowers/tree/main/skills/using-git-worktrees) para seleção do diretório e verificação inicial. Esta skill acrescenta revisão por commit de PR e isolamento de serviços locais.
 - [code-review-and-pr-feedback](../code-review-and-pr-feedback/SKILL.md) para revisão e tratamento de comentários.
 - [reproducible-development-environments](../reproducible-development-environments/SKILL.md) para preparação do ambiente.
 - [development-branch-integration](../development-branch-integration/SKILL.md) para integrar branches de desenvolvimento.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

@@ -33,3 +33,5 @@ Valide uma nova versão com tráfego limitado ou em um ambiente paralelo antes d
 ### Exemplo
 
 Se o projeto autorizar um canário de 5%, confirme a fração observada e aguarde a amostra combinada. Se o erro subir acima do limite, pause e verifique se a versão estável pode receber todo o tráfego. Em blue-green, teste a versão nova pelo endpoint protegido antes da troca e mantenha a versão anterior disponível até concluir a verificação.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

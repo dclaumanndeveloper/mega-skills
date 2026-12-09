@@ -20,3 +20,7 @@ description: "Use when a service publishes events to subscriber-managed HTTP end
 5. Teste com destinos controlados. Simule timeout após o recebimento, endpoint alterado, chave rotacionada, revogação com trabalho já reservado e um assinante lento enquanto os demais recebem normalmente. Verifique assinatura, identificadores, ausência de segredos nos registros e estado final por destinatário.
 
 Entregue o contrato de assinatura e entrega, a tabela de tentativas e estados, os controles de cadastro e revogação e os resultados dos testes. Use `transactional-inbox` quando o escopo incluir o receptor.
+
+### Exemplo
+
+Para enviar eventos a endpoints de clientes, assine cada entrega, registre o resultado por destinatário, reenvie com espera progressiva e desative endpoints que falham por muito tempo, avisando o dono.

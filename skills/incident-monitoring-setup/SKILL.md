@@ -29,3 +29,5 @@ Implemente regras, roteamento e instruções de resposta no repositório. Use a 
 ### Exemplo
 
 Se a API responde normalmente enquanto a idade da mensagem mais antiga aumenta, alerte sobre atraso de processamento. Use o limiar e a janela definidos para a fila, agrupe por serviço e ambiente e teste o disparo e a resolução em um destino autorizado.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

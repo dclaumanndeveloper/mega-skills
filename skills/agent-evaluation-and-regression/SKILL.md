@@ -26,3 +26,5 @@ description: "Use when evaluating or regression-testing coding, customer support
 - [ai-system-improvement](../ai-system-improvement/SKILL.md) para aplicar melhorias a partir dos resultados.
 - [agent-project-onboarding](../agent-project-onboarding/SKILL.md) para preparar repositórios usados por agentes de programação.
 - [prompt-versioning-and-release](../prompt-versioning-and-release/SKILL.md) para versionar e publicar prompts.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

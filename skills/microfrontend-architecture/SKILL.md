@@ -19,3 +19,7 @@ description: "Use when designing frontend composition with independently deploye
 4. Ensaie a publicação e a reversão só da rota piloto. Verifique se o roteamento volta à versão compatível sem republicar a aplicação inteira e se sessões abertas continuam utilizáveis ou recebem uma recuperação definida. Compare latência, tamanho dos arquivos, erros por versão e impacto nos demais fluxos. Use `monorepo-build-and-ci` para a automação de build quando aplicável.
 
 Entregue o mapa de composição, os contratos e a matriz de compatibilidade, a rota piloto ou proposta e as evidências de publicação, falha e reversão.
+
+### Exemplo
+
+Para dividir uma interface em módulos de equipes diferentes, defina a composição por rota, as dependências compartilhadas e o contrato entre módulos, e teste a publicação independente de um deles.

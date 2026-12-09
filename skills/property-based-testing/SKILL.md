@@ -24,3 +24,5 @@ description: "Use when testing business invariants with generated inputs or mode
 
 - [automated-regression-testing](../automated-regression-testing/SKILL.md) para integrar as verificações à suíte de regressão.
 - [mutation-testing-and-assertion-quality](../mutation-testing-and-assertion-quality/SKILL.md) para avaliar a capacidade de detecção das asserções.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

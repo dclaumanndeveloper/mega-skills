@@ -20,7 +20,13 @@ description: "Use when designing document database schemas, choosing embedded da
 
 Entregue o desenho das coleções, as decisões de incorporação e referência, as fronteiras de consistência, a estratégia para versões antigas e os resultados dos testes.
 
+### Exemplo
+
+Para pedidos com itens, decida entre embutir os itens (leitura em um acesso) e referenciá-los (itens ilimitados), confirme o limite de tamanho do documento e as atualizações atômicas necessárias.
+
 ## Skills relacionadas
 
 - [graph-data-modeling-and-queries](../graph-data-modeling-and-queries/SKILL.md) para modelar relações como grafo.
 - [geospatial-data-modeling-and-queries](../geospatial-data-modeling-and-queries/SKILL.md) para modelar dados geoespaciais.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

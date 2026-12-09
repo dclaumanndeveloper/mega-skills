@@ -28,3 +28,5 @@ description: "Use when documenting HTTP APIs, validating OpenAPI examples, or ge
 ## Skills relacionadas
 
 - [cli-design-and-development](../cli-design-and-development/SKILL.md) para projetar e publicar CLIs.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

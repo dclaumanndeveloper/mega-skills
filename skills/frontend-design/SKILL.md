@@ -33,6 +33,10 @@ Crie ou refine interfaces a partir da tarefa principal, do conteúdo e da identi
 - Confira semântica, rótulos, contraste, foco visível, ordem do teclado e redução de movimento. Garanta que cor e ícones tenham apoio textual quando carregarem informação essencial.
 - Valide o fluxo principal no navegador e confira tamanhos estreitos e largos com conteúdo representativo. Em um refinamento, compare as mesmas telas e ações antes e depois. Verifique legibilidade, quebra de texto, overflow, estados e uso por teclado. Informe o que foi verificado e o que ficou pendente.
 
+## Entrega
+
+Entregue a interface implementada, as decisões de composição e identidade visual, as verificações em tamanhos de tela e acessibilidade e o que não foi verificado.
+
 ### Exemplo
 
 Em um painel de faturas, descubra se a tarefa principal é comparar valores e vencimentos ou abrir documentos específicos. Se a comparação dominar, agrupe os filtros perto de uma tabela com valores alinhados e destaque legível para faturas vencidas. Conserve tipografia, tom e cores da marca. Em uma tela estreita, mantenha visíveis os campos decisivos e preserve o acesso aos demais detalhes. Confira abertura da fatura, filtros e estados de carregamento, vazio e erro.
