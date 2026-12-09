@@ -31,4 +31,8 @@ Entregue o desenho por componente, o modelo de consistência, o plano de failove
 
 Em uma API com banco primário em uma região, defina a região autoritativa para escritas, replique leituras para a região secundária, valide a saúde do banco no balanceador e teste a promoção da secundária, medindo o RPO.
 
+## Skills relacionadas
+
+- [business-continuity-and-disaster-recovery-planning](../business-continuity-and-disaster-recovery-planning/SKILL.md) para o plano de recuperação de desastres.
+
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
