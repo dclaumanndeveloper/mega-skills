@@ -3,38 +3,38 @@ name: secrets-and-credential-management
 description: "Use when auditing secret storage and access, configuring a secret manager, or planning and executing authorized credential and certificate rotation (e.g. leaked API key, store passwords and tokens safely, vault, rotate credentials and certificates). Use também para auditar segredos e permissões, configurar cofre de segredos e rotacionar credenciais ou certificados (p. ex.: chave de API vazada, guardar senhas e tokens com segurança, cofre de segredos, rotacionar credenciais)."
 ---
 
-# Gestão de segredos e credenciais
+# Secrets and credential management
 
-Audite o uso de segredos e implemente mudanças autorizadas no ambiente escolhido. Registre metadados e evidências sanitizadas ao longo do trabalho.
+Audit the use of secrets and implement authorized changes in the chosen environment. Record metadata and sanitized evidence throughout the work.
 
-**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
+**Execution mode:** for review or audit requests, stay in read-only mode (no editing files, changing CI, deploying or making changes to the environment) and deliver only a diagnosis and a prioritized plan. Move to implementation mode only when the request explicitly authorizes changes.
 
-## 1. Inventariar e auditar
+## 1. Inventory and audit
 
-- Confirme projeto, ambientes, responsáveis, gerenciador de segredos e identidades da aplicação ou do CI. Identifique referências a tokens, senhas, chaves e certificados no código, deploy, infraestrutura e serviços dependentes.
-- Registre tipo, identificador sanitizado, origem, consumidores, escopo, expiração e política de rotação. Use operações de leitura e metadados quando possível. Evite recuperar valores quando eles forem desnecessários. Mantenha valores fora de logs, relatórios, tickets, artefatos e parâmetros de linha de comando.
-- Use verificações defensivas com ocultação de valores para detectar possíveis exposições. Revise permissões excessivas, credenciais compartilhadas, segredos expirados e diferenças entre ambientes. Registre evidência sanitizada, impacto, prioridade e responsável.
-- Em exposição confirmada ou suspeita, preserve evidências e use [incident-response](../incident-response/SKILL.md). Coordene revogação ou contenção imediata conforme o risco e a autorização. Trate a remoção de valores do Git como trabalho próprio, pois cópias e histórico podem persistir.
+- Confirm the project, environments, owners, secrets manager and the identities of the application or CI. Identify references to tokens, passwords, keys and certificates in code, deploy, infrastructure and dependent services.
+- Record type, sanitized identifier, origin, consumers, scope, expiry and rotation policy. Use read and metadata operations where possible. Avoid retrieving values when they are unnecessary. Keep values out of logs, reports, tickets, artifacts and command-line parameters.
+- Use defensive checks that mask values to detect possible exposures. Review excessive permissions, shared credentials, expired secrets and differences between environments. Record sanitized evidence, impact, priority and owner.
+- On confirmed or suspected exposure, preserve evidence and use [incident-response](../incident-response/SKILL.md). Coordinate immediate revocation or containment according to risk and authorization. Treat removing values from Git as its own piece of work, since copies and history can persist.
 
-## 2. Configurar armazenamento e acesso
+## 2. Configure storage and access
 
-- Reutilize o serviço aprovado pelo projeto, como o armazenamento protegido do CI, Vault ou o gerenciador do provedor de nuvem. Separe ambientes e conceda a cada consumidor o acesso mínimo. Prefira identidade de workload e credenciais temporárias quando suportadas.
-- Versione referências e políticas. Injete valores pelo mecanismo protegido do ambiente. Preserve a disponibilidade ao migrar consumidores e teste falhas de acesso em ambiente apropriado. Proteja também os estados e planos das ferramentas de infraestrutura.
-- Para certificados, verifique cadeia, nomes, validade, renovação e pontos de terminação. Preserve a chave privada e confirme o certificado apresentado pelos endpoints que devem recebê-lo.
+- Reuse the service the project has approved, such as the CI's protected storage, Vault or the cloud provider's manager. Separate environments and grant each consumer the minimum access. Prefer workload identity and temporary credentials where supported.
+- Version references and policies. Inject values through the environment's protected mechanism. Preserve availability when migrating consumers and test access failures in a suitable environment. Also protect the state and plans of infrastructure tools.
+- For certificates, check the chain, names, validity, renewal and termination points. Protect the private key and confirm the certificate presented by the endpoints that must receive it.
 
-## 3. Executar rotação autorizada
+## 3. Perform an authorized rotation
 
-1. Confirme a credencial, ambiente, consumidores, janela, estratégia de recuperação e autorização. Verifique se o provedor permite versões simultâneas. Sem sobreposição, planeje a troca coordenada e confirme a interrupção esperada.
-2. Em rotação planejada com sobreposição, crie a nova versão no meio protegido, atualize os consumidores em etapas e teste autenticação e operações representativas. Inclua jobs agendados, réplicas e caminhos de failover quando aplicável.
-3. Verifique a migração dos consumidores antes de revogar a versão anterior. Se a validação falhar, interrompa a troca e use o mecanismo de recuperação planejado. Em caso de comprometimento, use uma credencial segura conforme a resposta ao incidente.
-4. Depois da revogação, confira a operação dos consumidores e o estado da credencial no provedor. Registre a próxima renovação ou configure alertas de vencimento quando solicitado.
+1. Confirm the credential, environment, consumers, window, recovery strategy and authorization. Check whether the provider allows simultaneous versions. Without overlap, plan a coordinated switch and confirm the expected interruption.
+2. In a planned rotation with overlap, create the new version in the protected store, update the consumers in stages and test authentication and representative operations. Include scheduled jobs, replicas and failover paths where applicable.
+3. Verify the migration of the consumers before revoking the previous version. If validation fails, stop the switch and use the planned recovery mechanism. In case of compromise, use a safe credential according to the incident response.
+4. After revocation, check the operation of the consumers and the state of the credential at the provider. Record the next renewal or configure expiry alerts when requested.
 
-## 4. Entregar
+## 4. Deliver
 
-Inclua escopo, inventário sanitizado, achados priorizados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, mudanças realizadas, verificações por consumidor e pendências. Informe se a credencial anterior continua ativa e por qual motivo, quando aplicável. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
+Include the scope, the sanitized inventory, the prioritized findings in the minimum schema `Severity | Origin | Evidence | Applicability/State | Recommended action`, the changes made, the checks per consumer and the pending items. State whether the previous credential is still active and why, where applicable. In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimum check and record what was left out of scope or pending instead of failing.
 
-### Exemplo
+### Example
 
-Para migrar um token usado no deploy e em um job noturno, cadastre a nova versão no armazenamento protegido. Atualize e valide ambos os consumidores, incluindo a execução representativa do job, antes de revogar o token anterior em uma rotação planejada.
+To migrate a token used in deploy and in a nightly job, register the new version in the protected store. Update and validate both consumers, including a representative run of the job, before revoking the previous token in a planned rotation.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record what is pending.

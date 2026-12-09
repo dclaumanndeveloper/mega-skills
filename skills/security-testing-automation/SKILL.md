@@ -3,32 +3,32 @@ name: security-testing-automation
 description: "Use when adding or tuning automated security testing in CI, including SAST, DAST, secret scanning, and fuzzing, with triage of false positives and merge gating (e.g. SAST, DAST and secret scanning in CI, security scanner false positives, fuzzing in the pipeline). Use para configurar e ajustar testes de segurança automatizados no CI (SAST, DAST, varredura de segredos e fuzzing), com triagem de falsos positivos e bloqueio de merge (p. ex.: SAST, DAST e varredura de segredos no CI, falsos positivos do scanner, fuzzing no pipeline)."
 ---
 
-# Automação de testes de segurança
+# Security testing automation
 
-Esta skill trata das **ferramentas de teste** que rodam no CI. Permissões e isolamento do pipeline ficam em `../ci-cd-workflow-hardening/SKILL.md`, a revisão manual em `../cybersecurity-review/SKILL.md` e os avisos de dependências em `../dependency-update-automation/SKILL.md`.
+This skill covers the **testing tools** that run in CI. Pipeline permissions and isolation live in `../ci-cd-workflow-hardening/SKILL.md`, manual review in `../cybersecurity-review/SKILL.md` and dependency advisories in `../dependency-update-automation/SKILL.md`.
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Inventarie linguagens, frameworks, serviços expostos e o pipeline atual. Registre quais verificações já existem (análise estática, varredura de segredos, DAST, fuzzing), onde rodam (PR, branch principal, agendadas), o que bloqueia o merge e quem triaria os resultados.
-2. Associe cada risco relevante à técnica adequada. SAST cobre padrões inseguros no código. A varredura de segredos cobre credenciais no histórico e no diff. DAST exercita a aplicação em execução em ambiente de teste. Fuzzing cobre parsers e entradas complexas. Registre o que cada ferramenta não detecta.
-3. Meça o ruído de cada ferramenta: tempo de execução, taxa de falsos positivos, achados antigos acumulados e regras que a equipe já ignora. Confirme se a execução em PRs de forks roda sem acesso a segredos e se há alvo isolado e autorizado para o DAST.
+1. Inventory languages, frameworks, exposed services and the current pipeline. Record which checks already exist (static analysis, secret scanning, DAST, fuzzing), where they run (PR, main branch, scheduled), what blocks the merge and who would triage the results.
+2. Map each relevant risk to the right technique. SAST covers insecure patterns in code. Secret scanning covers credentials in history and in the diff. DAST exercises the running application in a test environment. Fuzzing covers parsers and complex inputs. Record what each tool does not detect.
+3. Measure each tool's noise: run time, false-positive rate, accumulated old findings and rules the team already ignores. Confirm whether runs on fork PRs happen without access to secrets and whether there is an isolated, authorized target for DAST.
 
-Em **modo somente leitura**, entregue a matriz `risco | técnica | ferramenta e gatilho | cobertura atual | lacuna` e registre os achados em `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`.
+In **read-only mode**, deliver the matrix `risk | technique | tool and trigger | current coverage | gap` and record the findings as `Severity | Origin | Evidence | Applicability/State | Recommended action`.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Adicione as ferramentas de forma incremental, com versões fixadas e configuração versionada. Rode análise estática e varredura de segredos em cada PR sobre o diff e em agendamento sobre o histórico. Rode DAST e fuzzing em ambiente isolado, com dados sintéticos e somente contra alvos que você está autorizado a testar.
-2. Estabeleça uma linha de base: registre os achados existentes com responsável e prazo, e bloqueie o merge apenas para achados novos acima da severidade acordada. Comece em modo informativo, meça o ruído e só então torne a verificação obrigatória.
-3. Defina a triagem. Cada supressão exige motivo, responsável e data de revisão, fica no repositório e passa por revisão. Nunca desative uma regra para obter um pipeline verde sem registrar a justificativa. Encaminhe achados confirmados a `../cybersecurity-remediation/SKILL.md`.
-4. Trate segredos encontrados como comprometidos: revogue e rotacione conforme `../secrets-and-credential-management/SKILL.md` antes de limpar o histórico, e impeça que relatórios e logs do CI exponham o valor.
-5. Valide que as verificações funcionam. Introduza em uma branch descartável um defeito conhecido, como uma credencial falsa ou um padrão inseguro, e confirme que a ferramenta o detecta e que o merge é bloqueado. Confirme que um PR limpo passa e que a execução em fork não acessa segredos. Acompanhe tempo de pipeline, falsos positivos e achados corrigidos por período.
+1. Add the tools incrementally, with pinned versions and versioned configuration. Run static analysis and secret scanning on every PR over the diff and on a schedule over the history. Run DAST and fuzzing in an isolated environment, with synthetic data and only against targets you are authorized to test.
+2. Establish a baseline: record the existing findings with an owner and a deadline, and block the merge only for new findings above the agreed severity. Start in informational mode, measure the noise and only then make the check mandatory.
+3. Define the triage. Every suppression requires a reason, an owner and a review date, lives in the repository and goes through review. Never disable a rule to get a green pipeline without recording the justification. Send confirmed findings to `../cybersecurity-remediation/SKILL.md`.
+4. Treat secrets found as compromised: revoke and rotate according to `../secrets-and-credential-management/SKILL.md` before cleaning up the history, and keep CI reports and logs from exposing the value.
+5. Validate that the checks work. Introduce a known defect on a disposable branch, such as a fake credential or an insecure pattern, and confirm that the tool detects it and that the merge is blocked. Confirm that a clean PR passes and that a fork run cannot access secrets. Track pipeline time, false positives and findings fixed per period.
 
-## Entrega
+## Delivery
 
-Entregue a configuração versionada das ferramentas, a linha de base, a política de bloqueio e de supressão, as evidências dos testes de detecção e o plano de implantação gradual e reversão. Registre linguagens, serviços e gatilhos ainda sem cobertura.
+Deliver the versioned tool configuration, the baseline, the blocking and suppression policy, the evidence from the detection tests and the plan for gradual rollout and rollback. Record languages, services and triggers still without coverage.
 
-### Exemplo
+### Example
 
-Em um repositório sem análise estática, ative a ferramenta em modo informativo por duas semanas, registre os achados existentes como linha de base e passe a bloquear apenas achados novos de severidade alta. Prove a detecção com um padrão inseguro de teste em uma branch descartável.
+In a repository with no static analysis, enable the tool in informational mode for two weeks, record the existing findings as a baseline and start blocking only new high-severity findings. Prove detection with a test insecure pattern on a disposable branch.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record what is pending.
