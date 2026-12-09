@@ -9,6 +9,7 @@ on:
       - 'scripts/check-overlap.py'
       - 'scripts/bundles.py'
       - 'bundles/**'
+      - '.claude-plugin/**'
       - 'scripts/retrieval-eval.py'
       - 'evals/**'
   push:
@@ -20,6 +21,7 @@ on:
       - 'scripts/check-overlap.py'
       - 'scripts/bundles.py'
       - 'bundles/**'
+      - '.claude-plugin/**'
       - 'scripts/retrieval-eval.py'
       - 'evals/**'
 

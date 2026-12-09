@@ -27,7 +27,7 @@ Quality and discoverability come before volume. Phases are ordered by what most 
 - [x] "Start here" bundles by role in the README
 - [ ] Showcase README: search and per-category landing pages
 - [x] Thematic bundles installable on their own: 8 bundles in `bundles/bundles.json`, validated in CI by `scripts/bundles.py`
-- [x] Claude Code plugin manifest and marketplace (`.claude-plugin/`). Passes `claude plugin validate`; per-bundle plugins are still open.
+- [x] Claude Code plugin manifest and marketplace (`.claude-plugin/`). Passes `claude plugin validate`. One plugin per bundle plus the full plugin, generated from `bundles/bundles.json` and checked for drift in CI. Installing a bundle plugin was run locally, but the exact set of skills it loads was not inspected.
 
 ## 4. Bilingual content
 
