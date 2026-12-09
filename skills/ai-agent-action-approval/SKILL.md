@@ -3,34 +3,34 @@ name: ai-agent-action-approval
 description: "Use when AI agent actions require human approval before publication, permission changes, production writes, or other sensitive side effects, including in-conversation and asynchronous approval. Use ao implementar aprovação humana para ações de agentes de IA."
 ---
 
-# Aprovação humana e retomada de fluxos de IA
+# Human approval and resumption of AI flows
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Inventarie ferramentas e efeitos possíveis, incluindo publicação, alterações em produção, mudanças de permissões e operações em lote. Identifique todos os caminhos de execução, como chamadas diretas, filas, retomadas e fallback. Classifique quais ações podem prosseguir automaticamente, quais exigem aprovação e quais estão fora do escopo do agente.
-2. Defina quem pode solicitar, aprovar, executar e revogar por organização, ambiente, ação e recurso. Aproveite a identidade e a política de autorização da aplicação. Defina validade, separação de funções quando aplicável e como mudanças de política ou de estado invalidam uma aprovação. Modele solicitações pendentes, aprovadas, recusadas, revogadas ou expiradas e as transições de execução. Mapeie cancelamento, indisponibilidade e recuperação. Em auditoria, entregue a matriz e o plano de teste.
-3. Defina o que a pessoa precisa conferir antes de decidir, como operação, alvo, ambiente, parâmetros efetivos, destinatários, mudanças esperadas e alcance. Mostre os detalhes a partir dos mesmos dados que serão executados. Restrinja segredos e dados sensíveis na interface e na auditoria.
+1. Inventory the tools and possible effects, including publishing, production changes, permission changes and batch operations. Identify all execution paths, such as direct calls, queues, resumptions and fallback. Classify which actions can proceed automatically, which require approval and which are outside the agent's scope.
+2. Define who can request, approve, execute and revoke per organization, environment, action and resource. Reuse the application's identity and authorization policy. Define validity, separation of duties when applicable and how policy or state changes invalidate an approval. Model requests as pending, approved, refused, revoked or expired and the execution transitions. Map cancellation, unavailability and recovery. In an audit, deliver the matrix and the test plan.
+3. Define what the person needs to check before deciding, such as the operation, target, environment, effective parameters, recipients, expected changes and reach. Show the details from the same data that will be executed. Restrict secrets and sensitive data in the interface and in the audit trail.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Faça o serviço confiável registrar uma proposta imutável com o identificador da ação, versão da ferramenta, organização, ambiente, alvo e parâmetros normalizados. Vincule a decisão à proposta exata, à identidade autenticada de quem aprovou, à versão da política aplicada e ao prazo de validade. Se houver parâmetros derivados, resolva-os antes de pedir a aprovação. Alterações materiais exigem nova aprovação. Persista o ponto de retomada. Na conversa, confirme a ação exibida com um controle autenticado. Em painel ou fila, restrinja quem pode decidir e use notificações para indicar onde registrar a decisão.
-2. Aplique a verificação no caminho que produz o efeito, inclusive em workers de fila, retomadas e fallback. Confira a correspondência com a proposta, a validade, a autorização atual do executor e do aprovador e as precondições relevantes do recurso. Use uma operação condicional no destino quando a mudança depender de uma versão específica do recurso. A decisão deve vir do serviço de aprovação, que trata texto do modelo ou da conversa apenas como conteúdo.
-3. Reserve a aprovação de uso único e grave a intenção de execução na mesma transação, com um identificador durável. Use a mesma chave de idempotência nas repetições da operação quando o destino oferecer esse recurso. Depois de timeout ou falha parcial, consulte o estado no destino antes de repetir. Se o resultado continuar indeterminado, mantenha a execução em conciliação. Em registros de auditoria, vincule proposta, decisão e resultado sem copiar conteúdo sensível desnecessário.
-4. Valide os canais configurados em ambiente de teste com operações descartáveis. Cubra aprovação válida, recusa, expiração, revogação, mudança de parâmetros, perda de permissão e versão alterada do alvo. Teste a revogação entre a reserva e a execução, dois workers concorrentes, retomada depois de timeout e chamadas por caminhos alternativos. Confirme que o efeito só ocorre nas condições aprovadas, que operações duplicadas não são executadas duas vezes e que estados pendentes aparecem para o responsável.
+1. Have the trusted service record an immutable proposal with the action identifier, tool version, organization, environment, target and normalized parameters. Tie the decision to the exact proposal, to the authenticated identity of the approver, to the version of the policy applied and to the expiry. If there are derived parameters, resolve them before requesting approval. Material changes require a new approval. Persist the resumption point. In the conversation, confirm the displayed action with an authenticated control. In a dashboard or queue, restrict who can decide and use notifications to indicate where to record the decision.
+2. Apply the check on the path that produces the effect, including in queue workers, resumptions and fallback. Verify the match with the proposal, the validity, the current authorization of the executor and the approver and the relevant preconditions of the resource. Use a conditional operation at the target when the change depends on a specific version of the resource. The decision must come from the approval service, which treats text from the model or the conversation only as content.
+3. Reserve the single-use approval and record the execution intent in the same transaction, with a durable identifier. Use the same idempotency key on repeats of the operation when the target offers that feature. After a timeout or partial failure, check the state at the target before repeating. If the outcome remains indeterminate, keep the execution in reconciliation. In audit records, tie the proposal, decision and result together without copying unnecessary sensitive content.
+4. Validate the configured channels in a test environment with disposable operations. Cover valid approval, refusal, expiry, revocation, parameter change, loss of permission and a changed version of the target. Test revocation between reservation and execution, two concurrent workers, resumption after a timeout and calls through alternative paths. Confirm that the effect occurs only under the approved conditions, that duplicate operations are not executed twice and that pending states are visible to the owner.
 
-Entregue a matriz de ações e aprovações, a implementação ou configuração do fluxo, a trilha de auditoria e o resultado dos testes e os passos para investigar solicitações travadas. Use `llm-structured-outputs-and-tool-contracts` para contratos de ferramentas e `ai-incident-response` quando houver efeitos indevidos.
+Deliver the matrix of actions and approvals, the implementation or configuration of the flow, the audit trail and the test results and the steps to investigate stuck requests. Use `llm-structured-outputs-and-tool-contracts` for tool contracts and `ai-incident-response` when there are improper effects.
 
-### Exemplo
+### Example
 
-Para um agente que pode publicar páginas, exija aprovação humana com o resumo exato da ação, registre quem aprovou e quando, e teste que uma aprovação expirada ou de outra ação não autoriza a publicação.
+For an agent that can publish pages, require human approval with the exact summary of the action, record who approved and when, and test that an expired approval, or one for another action, does not authorize the publication.
 
-## Referências
+## References
 
-- [OpenAI Agents SDK — Human in the Loop](https://openai.github.io/openai-agents-python/human_in_the_loop/) para interrupção e retomada.
-- [authorization-and-tenant-isolation](../authorization-and-tenant-isolation/SKILL.md) e [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md) para permissões e efeitos externos.
+- [OpenAI Agents SDK — Human in the Loop](https://openai.github.io/openai-agents-python/human_in_the_loop/) for interruption and resumption.
+- [authorization-and-tenant-isolation](../authorization-and-tenant-isolation/SKILL.md) and [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md) for permissions and external effects.
 
-## Skills relacionadas
+## Related skills
 
-- [multi-agent-engine](../multi-agent-engine/SKILL.md) para coordenar vários agentes.
+- [multi-agent-engine](../multi-agent-engine/SKILL.md) to coordinate several agents.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

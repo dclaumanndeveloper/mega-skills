@@ -3,32 +3,32 @@ name: agent-evaluation-and-regression
 description: "Use when evaluating or regression-testing coding, customer support, or automation agents. Use ao avaliar agentes de programação, atendimento e automação e comparar versões."
 ---
 
-# Avaliação e testes de regressão para agentes de IA
+# Evaluation and regression testing for AI agents
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Leia os objetivos, prompts, ferramentas, contratos e avaliações existentes. Identifique modelo, versão, configuração, permissões e ambientes. Escolha tarefas representativas, incluindo casos frequentes, limites e falhas de integração.
-2. Para programação, defina requisitos verificáveis em repositórios e revisões de base fixos. Para atendimento, defina respostas fundamentadas, limites de acesso e critérios de escalonamento. Para automação, defina estados finais esperados, confirmações e efeitos permitidos.
-3. Para cada cenário, descreva entrada, estado inicial, resultado esperado e método de avaliação. Separe conclusão, qualidade, uso de ferramentas, custo e tempo. Defina critérios de regressão, número de repetições e tratamento de falhas de infraestrutura. Preserve casos de avaliação separados dos usados para ajustar o agente.
-4. Em pedidos de diagnóstico, entregue o inventário de cobertura, as lacunas e o plano de avaliação.
+1. Read the objectives, prompts, tools, contracts and existing evaluations. Identify the model, version, configuration, permissions and environments. Choose representative tasks, including frequent cases, limits and integration failures.
+2. For programming, define verifiable requirements in fixed repositories and base revisions. For customer support, define grounded answers, access limits and escalation criteria. For automation, define the expected end states, confirmations and permitted effects.
+3. For each scenario, describe the input, initial state, expected result and evaluation method. Separate completion, quality, tool use, cost and time. Define regression criteria, the number of repetitions and the handling of infrastructure failures. Keep evaluation cases separate from the ones used to tune the agent.
+4. For diagnosis requests, deliver the coverage inventory, the gaps and the evaluation plan.
 
-## Parte 2 — Implementação e testes
+## Part 2 — Implementation and testing
 
-1. Prepare cenários versionados com dados fictícios ou sanitizados, estado isolado por execução e integrações simuladas quando houver efeitos externos. Registre versões de modelo e ferramentas e parâmetros relevantes.
-2. Em programação, valide o diff, o comportamento e os testes do projeto. Em atendimento, confira exatidão, fundamentação e encaminhamento. Em automação, confira o estado final, as confirmações e o registro dos efeitos, inclusive em falhas ou retentativas.
-3. Priorize verificações determinísticas. Quando usar avaliação por modelo (LLM como juiz), prefira um juiz diferente do modelo avaliado, use critérios binários ou escalas ancoradas em exemplos, embaralhe a ordem das respostas para reduzir o viés de posição, meça a concordância com avaliadores humanos em uma amostra e recalibre quando a rubrica ou o juiz mudar. Aplique rubrica versionada e confira uma amostra com julgamento humano ou exemplos de referência. Registre discordâncias e proteja dados sensíveis nas evidências.
-4. Compare referência e candidata com os mesmos casos e condições. Repita execuções, mostre variação e resultados por cenário e trate separadamente falhas de infraestrutura. No CI, use um conjunto estável para PRs e reserve avaliações mais amplas para execuções periódicas quando necessário.
-5. Entregue cenários, configuração, resultados e exemplos reproduzíveis de regressão. Indique quais critérios foram atendidos e quais condições ficaram sem verificação.
+1. Prepare versioned scenarios with fictitious or sanitized data, isolated state per run and simulated integrations when there are external effects. Record model and tool versions and relevant parameters.
+2. In programming, validate the diff, the behavior and the project's tests. In customer support, check accuracy, grounding and routing. In automation, check the end state, the confirmations and the record of effects, including on failures or retries.
+3. Prioritize deterministic checks. When using model-based evaluation (LLM as judge), prefer a judge different from the model being evaluated, use binary criteria or scales anchored in examples, shuffle the order of answers to reduce position bias, measure agreement with human raters on a sample and recalibrate when the rubric or the judge changes. Apply a versioned rubric and check a sample against human judgment or reference examples. Record disagreements and protect sensitive data in the evidence.
+4. Compare the baseline and the candidate on the same cases and under the same conditions. Repeat runs, show variation and results per scenario and treat infrastructure failures separately. In CI, use a stable set for PRs and reserve broader evaluations for periodic runs when needed.
+5. Deliver the scenarios, configuration, results and reproducible regression examples. State which criteria were met and which conditions went unverified.
 
-### Exemplo
+### Example
 
-Para um agente de atendimento que passou a escalar tickets demais depois de uma troca de prompt, monte 40 conversas reais anonimizadas, rode a versão antiga e a nova três vezes cada, compare resolução correta, uso de ferramentas e custo por cenário e bloqueie o merge se a taxa de escalonamento indevido subir acima do limite definido.
+For a customer-support agent that started escalating too many tickets after a prompt change, assemble 40 anonymized real conversations, run the old and new versions three times each, compare correct resolution, tool use and cost per scenario and block the merge if the rate of improper escalation rises above the defined limit.
 
-## Referência e skills relacionadas
+## Reference and related skills
 
-- [Anthropic Skills — Skill Creator](https://github.com/anthropics/skills/tree/main/skills/skill-creator) para o ciclo de criação de casos, avaliação e refinamento.
-- [ai-system-improvement](../ai-system-improvement/SKILL.md) para aplicar melhorias a partir dos resultados.
-- [agent-project-onboarding](../agent-project-onboarding/SKILL.md) para preparar repositórios usados por agentes de programação.
-- [prompt-versioning-and-release](../prompt-versioning-and-release/SKILL.md) para versionar e publicar prompts.
+- [Anthropic Skills — Skill Creator](https://github.com/anthropics/skills/tree/main/skills/skill-creator) for the cycle of creating cases, evaluating and refining.
+- [ai-system-improvement](../ai-system-improvement/SKILL.md) to apply improvements based on the results.
+- [agent-project-onboarding](../agent-project-onboarding/SKILL.md) to prepare repositories used by programming agents.
+- [prompt-versioning-and-release](../prompt-versioning-and-release/SKILL.md) to version and publish prompts.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

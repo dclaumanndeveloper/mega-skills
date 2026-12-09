@@ -3,33 +3,33 @@ name: llm-observability-and-cost-control
 description: "Use when instrumenting or auditing LLM calls, agent runs, or RAG pipelines for latency, errors, token usage, and cost. Use ao medir e controlar custos e desempenho em aplicações de IA."
 ---
 
-# Observabilidade e controle de custos para aplicações de IA
+# Observability and cost control for AI applications
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Leia a integração com modelos, o gateway, as ferramentas, os pipelines RAG e a telemetria existente. Mapeie chamadas diretas, streaming, recuperação de documentos, ferramentas, retentativas e troca de provedor.
-2. Defina métricas por fluxo, ambiente e modelo, incluindo latência, tempo até a primeira resposta quando aplicável, erros, tokens e custo. Identifique quais dados vêm do provedor e quais são estimativas. Registre a tabela de preços, sua vigência e as unidades cobradas.
-3. Identifique dados sensíveis em prompts, respostas, documentos, argumentos e logs. Defina metadados permitidos, retenção e acesso à telemetria. Estabeleça orçamentos, critérios para alertas e a ação esperada em caso de excesso.
-4. Em pedidos de auditoria, entregue a medição de referência, as lacunas com evidências e o plano de instrumentação.
+1. Read the model integration, the gateway, the tools, the RAG pipelines and the existing telemetry. Map direct calls, streaming, document retrieval, tools, retries and provider switching.
+2. Define metrics per flow, environment and model, including latency, time to first response when applicable, errors, tokens and cost. Identify which data comes from the provider and which are estimates. Record the price table, its effective date and the billed units.
+3. Identify sensitive data in prompts, responses, documents, arguments and logs. Define allowed metadata, retention and access to the telemetry. Set budgets, alert criteria and the expected action when they are exceeded.
+4. For audit requests, deliver the baseline measurement, the gaps with evidence and the instrumentation plan.
 
-## Parte 2 — Implementação e testes
+## Part 2 — Implementation and testing
 
-1. Reutilize o SDK, o gateway ou a infraestrutura de observabilidade existente. Nas chamadas diretas, registre provedor, modelo efetivo, duração, resultado e uso informado. Nos fluxos com agentes e RAG, vincule recuperação, inferência e ferramentas ao rastreamento da execução.
-2. Conte separadamente requisições lógicas e tentativas faturáveis. Registre fallback, falha e cancelamento, inclusive em streaming. Quando o provedor não informar o uso, marque o valor como indisponível ou estimado conforme a evidência. Concilie amostras com a cobrança do provedor e registre diferenças de período ou cobertura.
-3. Mantenha conteúdo sensível fora da coleta padrão. Use atributos de baixa cardinalidade para métricas e limite a identificação de usuários ao necessário e permitido. Separe a amostragem de traces da contabilização de uso para evitar subestimar custos.
-4. Configure painéis e alertas de orçamento, com responsáveis e ação definida. Quando houver limite obrigatório, considere concorrência, atraso da contabilização e comportamento quando a verificação estiver indisponível. Valide a degradação do fluxo com a política adotada.
-5. Teste sucesso, retentativa, fallback, cancelamento, métricas de uso ausentes e filtragem de dados. Para agentes e RAG, confira a correlação entre etapas e a soma do custo sem duplicidade. Entregue resultados, painéis ou configuração e limites observados.
+1. Reuse the existing SDK, gateway or observability infrastructure. For direct calls, record the provider, the model actually used, duration, result and reported usage. In agent and RAG flows, tie retrieval, inference and tools to the execution trace.
+2. Count logical requests and billable attempts separately. Record fallback, failure and cancellation, including in streaming. When the provider does not report usage, mark the value as unavailable or estimated according to the evidence. Reconcile samples with the provider's billing and record differences in period or coverage.
+3. Keep sensitive content out of the default collection. Use low-cardinality attributes for metrics and limit user identification to what is necessary and permitted. Separate trace sampling from usage accounting to avoid underestimating costs.
+4. Configure budget dashboards and alerts, with owners and a defined action. When there is a mandatory limit, consider concurrency, accounting delay and the behavior when the check is unavailable. Validate the flow's degradation with the adopted policy.
+5. Test success, retry, fallback, cancellation, missing usage metrics and data filtering. For agents and RAG, check the correlation across steps and that the cost adds up without duplication. Deliver the results, dashboards or configuration and observed limits.
 
-### Exemplo
+### Example
 
-Para entender por que o custo subiu, registre tokens, latência e erros por rota, agrupe por versão de prompt, identifique a chamada mais cara e defina um orçamento com alerta.
+To understand why the cost went up, record tokens, latency and errors per route, group by prompt version, identify the most expensive call and set a budget with an alert.
 
-## Referência e skills relacionadas
+## Reference and related skills
 
-- [Vercel AI Gateway](https://vercel.com/docs/ai-gateway) para observabilidade e acompanhamento de uso por modelo.
-- [agent-evaluation-and-regression](../agent-evaluation-and-regression/SKILL.md) para avaliar qualidade junto com custo e latência.
-- [rag-and-grounded-answers](../rag-and-grounded-answers/SKILL.md) para recuperação e respostas citadas.
-- [llm-caching-and-invalidation](../llm-caching-and-invalidation/SKILL.md) para reduzir custo com cache de LLM.
-- [llm-routing-and-fallback](../llm-routing-and-fallback/SKILL.md) para rotear entre modelos com fallback.
+- [Vercel AI Gateway](https://vercel.com/docs/ai-gateway) for observability and usage tracking per model.
+- [agent-evaluation-and-regression](../agent-evaluation-and-regression/SKILL.md) to evaluate quality together with cost and latency.
+- [rag-and-grounded-answers](../rag-and-grounded-answers/SKILL.md) for retrieval and cited answers.
+- [llm-caching-and-invalidation](../llm-caching-and-invalidation/SKILL.md) to reduce cost with LLM caching.
+- [llm-routing-and-fallback](../llm-routing-and-fallback/SKILL.md) to route between models with fallback.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

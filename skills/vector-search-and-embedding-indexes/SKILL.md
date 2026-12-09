@@ -3,32 +3,32 @@ name: vector-search-and-embedding-indexes
 description: "Use when designing, operating, or tuning vector indexes for semantic and hybrid search, including embedding lifecycle, index parameters, metadata filtering, and re-indexing. Use para projetar, operar e ajustar índices vetoriais de busca semântica e híbrida: ciclo dos embeddings, parâmetros do índice, filtros por metadados e reindexação."
 ---
 
-# Busca vetorial e índices de embeddings
+# Vector search and embedding indexes
 
-Esta skill trata do **índice vetorial e do seu ciclo de vida**. A resposta fundamentada com citações fica em `../rag-and-grounded-answers/SKILL.md`, a busca textual em `../application-search-and-relevance/SKILL.md` e a troca de provedor em `../ai-provider-migration/SKILL.md`.
+This skill covers the **vector index and its lifecycle**. The grounded answer with citations is in `../rag-and-grounded-answers/SKILL.md`, text search is in `../application-search-and-relevance/SKILL.md` and switching providers is in `../ai-provider-migration/SKILL.md`.
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Defina o caso de uso e as metas: tipo de consulta, volume de vetores, taxa de escrita, latência por percentil, recall esperado e custo. Identifique o armazenamento (extensão do banco relacional, banco vetorial dedicado ou mecanismo de busca), a versão e as dimensões do modelo de embeddings.
-2. Levante a origem e o ciclo dos dados: como os documentos são divididos em trechos, que metadados acompanham cada vetor (origem, versão, idioma, tenant, permissões), como atualizações e exclusões chegam ao índice e qual é o atraso. Verifique se o modelo de embeddings e a versão ficam registrados em cada vetor.
-3. Meça a qualidade e o desempenho atuais com um conjunto de consultas de referência: recall e precisão dos primeiros resultados, latência, uso de memória e tempo de construção do índice. Identifique filtros por metadados que degradam o recall, resultados de outro tenant e vetores de documentos já excluídos ou sem permissão.
+1. Define the use case and the targets: query type, number of vectors, write rate, latency by percentile, expected recall and cost. Identify the storage (a relational database extension, a dedicated vector database or a search engine), the version and the embedding model's dimensions.
+2. Gather the origin and lifecycle of the data: how documents are split into chunks, what metadata accompanies each vector (origin, version, language, tenant, permissions), how updates and deletions reach the index and what the lag is. Check that the embedding model and its version are recorded on each vector.
+3. Measure the current quality and performance with a reference query set: recall and precision of the top results, latency, memory use and index build time. Identify metadata filters that degrade recall, results from another tenant and vectors of documents already deleted or without permission.
 
-Em **modo somente leitura**, entregue as medições de referência e a matriz `requisito | estado atual | lacuna` e registre os achados em `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`.
+In **read-only mode**, deliver the baseline measurements and the matrix `requirement | current state | gap` and record the findings in `Severity | Origin | Evidence | Applicability/State | Recommended action`.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Escolha o tipo de índice (exato, aproximado por grafo ou por quantização) pelo volume, pela memória disponível e pela meta de recall, e ajuste os parâmetros de construção e de consulta com experimentos medidos no conjunto de referência. Use a mesma métrica de distância com a qual o modelo foi treinado e normalize os vetores quando exigido.
-2. Combine busca vetorial e textual (híbrida) quando termos exatos importarem, como códigos e nomes, com uma estratégia de fusão e reclassificação avaliada em consultas reais. Aplique filtros por metadados e por permissão no próprio índice ou antes do retorno, e teste o recall com filtros seletivos.
-3. Garanta o isolamento e a exclusão: separe tenants por coleção, partição ou filtro obrigatório validado no servidor, e propague exclusões e revogações de acesso ao índice, inclusive em reconstruções, conforme `../privacy-rights-and-consent-management/SKILL.md`.
-4. Planeje a reindexação quando o modelo de embeddings, a divisão em trechos ou o esquema mudarem: construa um índice paralelo, compare a qualidade no conjunto de referência, troque o tráfego gradualmente e mantenha a reversão. Registre o modelo e a versão por vetor e nunca misture espaços vetoriais diferentes no mesmo índice.
-5. Valide com dados sintéticos ou autorizados: recall e latência após a carga em escala, inserção e exclusão concorrentes, consultas filtradas, falha durante a reindexação e recuperação a partir de backup. Monitore o atraso de indexação, o recall amostrado, a latência e o custo, e repita a avaliação quando os dados ou o modelo mudarem.
+1. Choose the index type (exact, graph-based approximate or quantization-based) by volume, available memory and the recall target, and tune the build and query parameters with measured experiments on the reference set. Use the same distance metric the model was trained with and normalize the vectors when required.
+2. Combine vector and text search (hybrid) when exact terms matter, such as codes and names, with a fusion and reranking strategy evaluated on real queries. Apply metadata and permission filters in the index itself or before returning, and test recall with selective filters.
+3. Ensure isolation and deletion: separate tenants by collection, partition or a mandatory filter validated on the server, and propagate deletions and access revocations to the index, including in rebuilds, according to `../privacy-rights-and-consent-management/SKILL.md`.
+4. Plan reindexing for when the embedding model, the chunking or the schema changes: build a parallel index, compare quality on the reference set, shift traffic gradually and keep the rollback. Record the model and version per vector and never mix different vector spaces in the same index.
+5. Validate with synthetic or authorized data: recall and latency after the load at scale, concurrent insertion and deletion, filtered queries, failure during reindexing and recovery from backup. Monitor indexing lag, sampled recall, latency and cost, and repeat the evaluation when the data or the model changes.
 
-## Entrega
+## Delivery
 
-Entregue a configuração do índice, o conjunto de referência e as métricas antes e depois, a política de filtros e de isolamento, o plano de reindexação e reversão e o monitoramento. Registre volumes, filtros e idiomas ainda não medidos.
+Deliver the index configuration, the reference set and the before and after metrics, the filter and isolation policy, the reindexing and rollback plan and the monitoring. Record the volumes, filters and languages not yet measured.
 
-### Exemplo
+### Example
 
-Ao trocar a divisão dos documentos em trechos, construa um índice paralelo, compare o recall em consultas de referência com e sem filtro de tenant, mude o tráfego aos poucos e mantenha o índice anterior até confirmar a qualidade.
+When changing how documents are split into chunks, build a parallel index, compare recall on reference queries with and without a tenant filter, shift traffic gradually and keep the previous index until the quality is confirmed.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.
