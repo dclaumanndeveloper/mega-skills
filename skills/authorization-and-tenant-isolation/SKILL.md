@@ -3,29 +3,29 @@ name: authorization-and-tenant-isolation
 description: "Use when auditing or implementing role-based and attribute-based authorization and tenant isolation. Use ao revisar ou implementar RBAC, ABAC e isolamento entre organizações."
 ---
 
-# Autorização e isolamento entre organizações
+# Authorization and tenant isolation
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Leia os pontos de entrada, os modelos de identidade, vínculos e papéis, e as políticas existentes. Inclua APIs, tarefas assíncronas, exportações, arquivos, índices de busca e cache. Identifique a origem confiável da identidade e da organização ativa.
-2. Monte uma matriz de sujeito, ação, recurso e organização. Use RBAC para permissões por papel e ABAC para condições de contexto, como vínculo ativo, propriedade e estado do recurso. Registre regras de precedência, compartilhamento explícito, contas de serviço e operações administrativas.
-3. Localize onde cada decisão é aplicada e como mudanças de vínculo e papel são propagadas. Entregue a matriz, as lacunas com evidências e critérios de aceite. Em pedidos de auditoria, encerre após o relatório.
+1. Read the entry points, the identity, membership and role models, and the existing policies. Include APIs, asynchronous jobs, exports, files, search indexes and caches. Identify the trusted source of identity and of the active organization.
+2. Build a matrix of subject, action, resource and organization. Use RBAC for role permissions and ABAC for context conditions such as active membership, ownership and resource state. Record precedence rules, explicit sharing, service accounts and administrative operations.
+3. Find where each decision is enforced and how membership and role changes propagate. Deliver the matrix, the gaps with evidence and acceptance criteria. For audit requests, finish after the report.
 
-## Parte 2 — Implementação e testes
+## Part 2 — Implementation and testing
 
-1. Reutilize a camada de autorização da stack. Valide o vínculo com a organização e aplique a política no servidor. Derive identidade e atributos de fontes confiáveis e trate identificadores recebidos como seletores de recursos sujeitos à autorização. Adote negação por padrão para ações sem regra aplicável.
-2. Aplique o escopo da organização em leituras e escritas, inclusive agregações e operações em lote. Preserve o escopo em cache, filas, busca e armazenamento. Se houver políticas por linha no banco, verifique a identidade usada pela aplicação, a configuração do pool e os papéis que podem contornar essa proteção.
-3. Verifique autorização ao agendar e executar tarefas que operam em nome de usuários, conforme a política definida. Para arquivos privados, autorize a emissão de links e limite sua validade. Defina prazo de propagação da revogação e invalide permissões em cache segundo esse prazo.
-4. Teste a matriz em ambiente isolado com organizações e contas fictícias. Cubra acessos permitidos e negados, alterações de papel, revogação, operações em lote e separação de resultados de cache, busca e exportação. Inclua testes dos fluxos administrativos autorizados.
-5. Entregue as alterações, os resultados de testes e as políticas adotadas. Documente exceções, prazo de revogação e o plano de migração para vínculos existentes.
+1. Reuse the stack's authorization layer. Validate membership in the organization and enforce the policy on the server. Derive identity and attributes from trusted sources and treat received identifiers as resource selectors subject to authorization. Deny by default for actions with no applicable rule.
+2. Apply organization scope to reads and writes, including aggregations and batch operations. Preserve the scope in caches, queues, search and storage. If the database has row-level policies, check the identity the application uses, the pool configuration and the roles that can bypass that protection.
+3. Check authorization when scheduling and running jobs that act on behalf of users, according to the defined policy. For private files, authorize link issuance and limit link lifetime. Define a revocation propagation deadline and invalidate cached permissions within it.
+4. Test the matrix in an isolated environment with fictitious organizations and accounts. Cover allowed and denied access, role changes, revocation, batch operations and the separation of cache, search and export results. Include tests of the authorized administrative flows.
+5. Deliver the changes, the test results and the adopted policies. Document exceptions, the revocation deadline and the migration plan for existing memberships.
 
-### Exemplo
+### Example
 
-Para uma API em que o identificador do pedido vem na URL, verifique a organização do usuário no servidor para cada acesso e teste que um usuário de outra organização recebe negação ao pedir o mesmo identificador.
+For an API where the order identifier comes in the URL, check the user's organization on the server for every access and test that a user from another organization is denied when requesting the same identifier.
 
-## Skills relacionadas
+## Related skills
 
-- [authentication-and-session-management](../authentication-and-session-management/SKILL.md) para identidade, login e sessões.
-- [subscription-entitlements-and-quotas](../subscription-entitlements-and-quotas/SKILL.md) para recursos e limites por plano.
+- [authentication-and-session-management](../authentication-and-session-management/SKILL.md) for identity, login and sessions.
+- [subscription-entitlements-and-quotas](../subscription-entitlements-and-quotas/SKILL.md) for plan-based features and limits.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record what is pending.
