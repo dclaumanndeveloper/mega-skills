@@ -99,15 +99,15 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | --- | ---: |
 | Segurança | 42 |
 | Arquitetura | 36 |
-| Dados | 44 |
-| Desenvolvimento | 70 |
+| Dados | 45 |
+| Desenvolvimento | 73 |
 | Entrega e CI/CD | 13 |
 | Operação e desempenho | 16 |
 | IA e agentes | 24 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 30 |
-| Produto e gestão de engenharia | 5 |
-| **Total do repositório** | **294** |
+| Produto e gestão de engenharia | 6 |
+| **Total do repositório** | **299** |
 
 ### Segurança
 
@@ -206,6 +206,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`database-maintenance-and-version-upgrades`](skills/database-maintenance-and-version-upgrades/SKILL.md) | Planeja manutenção rotineira de bancos e upgrades de versão com ensaio, reversão e verificação. |
 | [`zero-downtime-schema-migrations`](skills/zero-downtime-schema-migrations/SKILL.md) | Revisa, implementa e ensaia mudanças de esquema com tráfego ativo. |
 | [`data-quality-validation`](skills/data-quality-validation/SKILL.md) | Diagnostica problemas de qualidade de dados e configura verificações contínuas com alertas. |
+| [`exploratory-data-analysis-and-statistics`](skills/exploratory-data-analysis-and-statistics/SKILL.md) | Explora dados para responder perguntas: perfil, hipóteses, métodos estatísticos, incerteza e relatório reprodutível. |
 | [`web-scraping-and-data-collection`](skills/web-scraping-and-data-collection/SKILL.md) | Coleta dados da web com limites legais e éticos, robots.txt, limite de taxa, parsing resiliente e proveniência. |
 | [`cross-system-data-reconciliation`](skills/cross-system-data-reconciliation/SKILL.md) | Diagnostica divergências entre sistemas e configura conciliação recorrente e reparos autorizados. |
 | [`entity-resolution-and-record-linkage`](skills/entity-resolution-and-record-linkage/SKILL.md) | Vincula registros que representam a mesma entidade e valida correspondências ambíguas. |
@@ -253,6 +254,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`project-review-router`](skills/project-review-router/SKILL.md) | Detecta stack e fase do pedido e seleciona e ordena as skills para revisão encadeada. |
 | [`skill-catalog-validation-and-maintenance`](skills/skill-catalog-validation-and-maintenance/SKILL.md) | Verifica arquivos de skills, links, subtotais, instalação e correspondência com o catálogo remoto. |
 | [`frontend-design`](skills/frontend-design/SKILL.md) | Cria e refina interfaces com identidade visual, acessibilidade e responsividade. |
+| [`ui-prototyping-and-design-handoff`](skills/ui-prototyping-and-design-handoff/SKILL.md) | Leva a ideia ao design aprovado: wireframes, protótipo clicável, revisão e entrega à engenharia com estados e especificações. |
 | [`design-system-and-component-library`](skills/design-system-and-component-library/SKILL.md) | Cria ou consolida design systems com tokens, componentes acessíveis e testes de regressão visual. |
 | [`react-component-composition`](skills/react-component-composition/SKILL.md) | Cria e refatora APIs de componentes React com composição, slots, variantes e testes de interação. |
 | [`frontend-state-and-data-fetching`](skills/frontend-state-and-data-fetching/SKILL.md) | Organiza estado e busca de dados no frontend: cache do servidor, carregamento e erro, mutações e formulários. |
@@ -280,6 +282,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`webrtc-and-video-calls`](skills/webrtc-and-video-calls/SKILL.md) | Constrói chamadas de áudio e vídeo com WebRTC: sinalização, STUN/TURN, topologia SFU, qualidade e segurança. |
 | [`real-time-collaborative-editing`](skills/real-time-collaborative-editing/SKILL.md) | Projeta edição simultânea por vários usuários com CRDT ou OT, presença, desfazer e testes de convergência. |
 | [`scheduled-jobs-and-background-processing`](skills/scheduled-jobs-and-background-processing/SKILL.md) | Implementa tarefas periódicas e processamento assíncrono com filas, workers e recuperação de falhas. |
+| [`workflow-automation-and-integrations`](skills/workflow-automation-and-integrations/SKILL.md) | Automatiza fluxos entre sistemas com low-code ou scripts: gatilhos, mapeamento, erros, credenciais e monitoramento. |
 | [`cache-strategy-and-invalidation`](skills/cache-strategy-and-invalidation/SKILL.md) | Audita e implementa cache e invalidação no navegador, na CDN e no backend. |
 | [`offline-first-and-data-sync`](skills/offline-first-and-data-sync/SKILL.md) | Implementa consulta e edição offline, sincronização e resolução de conflitos em aplicações web. |
 | [`automated-regression-testing`](skills/automated-regression-testing/SKILL.md) | Cria ou amplia testes e configura checks obrigatórios de merge. |
@@ -306,6 +309,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`api-documentation-and-sdks`](skills/api-documentation-and-sdks/SKILL.md) | Documenta APIs HTTP com OpenAPI e exemplos executáveis e gera e valida SDKs de integração. |
 | [`graphql-api-design-and-security`](skills/graphql-api-design-and-security/SKILL.md) | Projeta e protege APIs GraphQL com esquema, desempenho de resolvers, limites de custo, autorização por campo e persisted queries. |
 | [`rest-api-design`](skills/rest-api-design/SKILL.md) | Projeta e revisa APIs HTTP/REST: recursos, métodos, erros, paginação, filtros, idempotência e convenções. |
+| [`api-product-and-developer-portal`](skills/api-product-and-developer-portal/SKILL.md) | Oferece uma API como produto: portal do desenvolvedor, chaves, planos e cotas, versões e métricas de uso. |
 | [`cli-design-and-development`](skills/cli-design-and-development/SKILL.md) | Cria e moderniza CLIs para pessoas e automações com saídas previsíveis e testes de instalação. |
 | [`reproducible-development-environments`](skills/reproducible-development-environments/SKILL.md) | Padroniza ambientes nativos e em contêineres e valida a instalação a partir de um clone limpo. |
 | [`technical-documentation-and-maintenance`](skills/technical-documentation-and-maintenance/SKILL.md) | Cria e revisa guias técnicos de instalação, contribuição e manutenção, inclusive governança de projetos abertos, com validação dos exemplos. |
@@ -448,6 +452,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Skill | Quando usar |
 | --- | --- |
 | [`agile-planning-and-estimation`](skills/agile-planning-and-estimation/SKILL.md) | Planeja a entrega iterativa: backlog, priorização, fatiamento, estimativa em faixas, previsão e roadmap. |
+| [`customer-feedback-and-voice-of-customer`](skills/customer-feedback-and-voice-of-customer/SKILL.md) | Coleta e analisa feedback de clientes (NPS, tickets, avaliações) e o transforma em prioridades de produto. |
 | [`engineering-metrics-and-delivery-performance`](skills/engineering-metrics-and-delivery-performance/SKILL.md) | Mede frequência, prazo, falhas e recuperação da entrega e conduz retrospectivas que geram ações. |
 | [`stakeholder-communication-and-status-reporting`](skills/stakeholder-communication-and-status-reporting/SKILL.md) | Comunica andamento, riscos e decisões às partes interessadas com relatórios de status e pedidos de decisão. |
 | [`build-vs-buy-and-vendor-evaluation`](skills/build-vs-buy-and-vendor-evaluation/SKILL.md) | Decide entre construir, comprar ou adotar código aberto e avalia fornecedores com custo total, risco e plano de saída. |

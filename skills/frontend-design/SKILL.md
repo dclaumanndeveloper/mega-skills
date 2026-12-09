@@ -40,3 +40,9 @@ Entregue a interface implementada, as decisões de composição e identidade vis
 ### Exemplo
 
 Em um painel de faturas, descubra se a tarefa principal é comparar valores e vencimentos ou abrir documentos específicos. Se a comparação dominar, agrupe os filtros perto de uma tabela com valores alinhados e destaque legível para faturas vencidas. Conserve tipografia, tom e cores da marca. Em uma tela estreita, mantenha visíveis os campos decisivos e preserve o acesso aos demais detalhes. Confira abertura da fatura, filtros e estados de carregamento, vazio e erro.
+
+## Skills relacionadas
+
+- [ui-prototyping-and-design-handoff](../ui-prototyping-and-design-handoff/SKILL.md) para o caminho da ideia ao design aprovado.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

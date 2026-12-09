@@ -13,7 +13,7 @@ Identifique a origem do gasto, proponha ajustes mensuráveis e preserve as metas
 
 - Confirme contas, projetos, ambientes, período, moeda e acesso autorizado. Use faturas, exportações de billing e métricas de uso em leitura. Reutilize tags e centros de custo. Marque gastos compartilhados e alocações estimadas.
 - Registre se a base inclui impostos, descontos, créditos, preços negociados e compromissos amortizados. Trate períodos incompletos e dados ainda não faturados como provisórios. Compare períodos equivalentes.
-- Quebre a variação por serviço, unidade de cobrança, volume e preço efetivo. Quando houver dados, calcule custo por unidade relevante, como pedido concluído ou requisição bem-sucedida, e identifique a cobertura. Avalie compute, banco, armazenamento, transferência de dados, logs e recursos temporários conforme a evidência.
+- Atribua o custo a quem o gera (showback ou chargeback): marque os recursos com equipe, produto e ambiente, trate o custo compartilhado com uma regra de rateio documentada e publique o custo por equipe para que cada uma responda por ele. Quebre a variação por serviço, unidade de cobrança, volume e preço efetivo. Quando houver dados, calcule custo por unidade relevante, como pedido concluído ou requisição bem-sucedida, e identifique a cobertura. Avalie compute, banco, armazenamento, transferência de dados, logs e recursos temporários conforme a evidência.
 - Consulte a tabela e o contrato vigentes para estimar economia. Inclua custos de transição, cobranças mínimas, compromissos, tráfego e efeitos de sazonalidade. Registre pressupostos e apresente faixas quando a estimativa depender de uso futuro.
 
 ## 2. Priorizar e aplicar ajustes autorizados

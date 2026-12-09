@@ -34,5 +34,6 @@ Em um fluxo de cadastro com abandono alto, teste cinco pessoas na tarefa "crie u
 - [requirements-discovery-and-solution-design](../requirements-discovery-and-solution-design/SKILL.md) para decidir o que construir antes de testar.
 - [accessibility-audit-and-remediation](../accessibility-audit-and-remediation/SKILL.md) para barreiras de acessibilidade identificadas nos testes.
 - [product-analytics-instrumentation](../product-analytics-instrumentation/SKILL.md) para medir em produção o efeito das correções.
+- [customer-feedback-and-voice-of-customer](../customer-feedback-and-voice-of-customer/SKILL.md) para ouvir clientes em escala além dos testes.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
