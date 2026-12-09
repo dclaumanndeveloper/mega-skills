@@ -3,36 +3,36 @@ name: slo-and-error-budget
 description: Use when defining reliability indicators and objectives, reporting error budgets, or implementing SLO dashboards, burn-rate alerts, and release checks. Use também para definir SLIs e SLOs, auditar orçamento de erros e configurar alertas ou gates de release.
 ---
 
-# Metas de confiabilidade e orçamento de falhas
+# Reliability targets and error budget
 
-Defina indicadores a partir de jornadas críticas e implemente verificações que ajudem a decidir quando corrigir o serviço, ampliar um deploy ou pausar uma release.
+Define indicators from critical journeys and implement checks that help decide when to fix the service, widen a deploy or pause a release.
 
-**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
+**Execution mode:** for review or audit requests, stay in read-only mode (no file edits, CI changes, deployments or environment changes) and deliver only a diagnosis and a prioritized plan. Move to implementation mode only when the request explicitly authorizes changes.
 
-## 1. Definir e medir
+## 1. Define and measure
 
-- Identifique serviço, ambiente, jornada, responsável e impacto para quem usa. Defina o indicador (SLI), a população elegível, os eventos bons, a fonte, a janela e as regras de exclusão. Em fluxos assíncronos, meça o resultado concluído dentro do prazo quando esse for o compromisso.
-- Meça a linha de base. Proponha meta (SLO) e janela com base no impacto e na capacidade observada. Registre se a janela é móvel ou de calendário. Para indicadores por eventos, com N eventos elegíveis, o orçamento é N × (1 − meta), e seu consumo é eventos ruins ÷ orçamento. Para burn rate, divida a proporção de eventos ruins na janela avaliada pela fração de falhas permitida. Trate ausência de tráfego, perda de telemetria e atraso de ingestão como estados explícitos.
-- Entregue o relatório com definição, meta, período, volumes, resultado, orçamento usado e restante, cobertura e limitações.
+- Identify the service, environment, journey, owner and impact on those who use it. Define the indicator (SLI), the eligible population, the good events, the source, the window and the exclusion rules. For asynchronous flows, measure the result completed within the deadline when that is the commitment.
+- Measure the baseline. Propose a target (SLO) and window based on the impact and the observed capacity. Record whether the window is rolling or calendar-based. For event-based indicators, with N eligible events, the budget is N × (1 − target), and its consumption is bad events ÷ budget. For burn rate, divide the proportion of bad events in the evaluated window by the permitted fraction of failures. Treat the absence of traffic, loss of telemetry and ingestion lag as explicit states.
+- Deliver the report with the definition, target, period, volumes, result, budget used and remaining, coverage and limitations.
 
-## 2. Implementar métricas, painéis e alertas
+## 2. Implement metrics, dashboards and alerts
 
-- Reutilize [microservices-observability](../microservices-observability/SKILL.md) para instrumentar sinais. Versione consultas e painéis. Mostre meta, eventos bons e ruins, orçamento e burn rate por janela. Use contadores ou agregações que preservem o denominador e evitem duplicatas.
-- Configure alertas de consumo rápido e sustentado com janelas longas e curtas que precisem concordar para o disparo quando aplicável. Defina limiares conforme a fração do orçamento consumida em cada janela. Em tráfego baixo, avalie tamanho da amostra e use verificações sintéticas complementares quando adequado. Use [incident-monitoring-setup](../incident-monitoring-setup/SKILL.md) para roteamento e testes de entrega autorizados.
-- Teste com séries ou eventos controlados. Cubra período saudável, pico transitório, consumo sustentado, ausência de dados e recuperação. Confira as contagens com a fonte e verifique o painel e os alertas no ambiente autorizado.
+- Reuse [microservices-observability](../microservices-observability/SKILL.md) to instrument signals. Version queries and dashboards. Show the target, good and bad events, budget and burn rate per window. Use counters or aggregations that preserve the denominator and avoid duplicates.
+- Configure fast and sustained burn alerts with long and short windows that must agree for the alert to fire, where applicable. Define thresholds according to the fraction of the budget consumed in each window. With low traffic, evaluate the sample size and use complementary synthetic checks when appropriate. Use [incident-monitoring-setup](../incident-monitoring-setup/SKILL.md) for routing and authorized delivery tests.
+- Test with controlled series or events. Cover a healthy period, a transient spike, sustained consumption, missing data and recovery. Check the counts against the source and verify the dashboard and the alerts in the authorized environment.
 
-## 3. Integrar à revisão de release
+## 3. Integrate with release review
 
-- Defina com o responsável quando alertar, pausar ou bloquear a publicação, quais releases têm exceção, quem autoriza e quando a liberação pode voltar. Para falta de evidência, aplique a política do projeto e registre o resultado como pendente. Preserve o fluxo autorizado para correções urgentes de confiabilidade ou segurança.
-- Integre o resultado ao caminho real de publicação quando previsto em [release-readiness-review](../release-readiness-review/SKILL.md). Confirme ambiente, janela e atualidade da medição antes da decisão. Teste um candidato que passa e outro que deve pausar ou bloquear segundo a política.
-- Entregue configuração, evidências, decisões por ambiente e pendências de ativação, reportando desvios e riscos no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Registre quais verificações foram executadas e quais dependem de acesso ou integração. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
+- Define with the owner when to alert, pause or block publishing, which releases have an exception, who authorizes and when releasing can resume. For a lack of evidence, apply the project's policy and record the result as pending. Preserve the authorized flow for urgent reliability or security fixes.
+- Integrate the result into the real publishing path when provided for in [release-readiness-review](../release-readiness-review/SKILL.md). Confirm the environment, the window and the freshness of the measurement before the decision. Test one candidate that passes and another that should pause or block according to the policy.
+- Deliver the configuration, evidence, decisions per environment and activation items still pending, reporting deviations and risks in the minimal schema `Severity | Origin | Evidence | Applicability/State | Recommended action`. Record which checks were run and which depend on access or integration. In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimal check and record what was left out of scope or pending instead of failing.
 
-### Exemplo
+### Example
 
-Para concluir 99,9% dos checkouts elegíveis em até dois segundos em uma janela móvel de 30 dias, conte como bom apenas o checkout confirmado dentro do prazo. Com 100 mil eventos elegíveis, o orçamento é de 100 falhas. Se houver 50 resultados ruins, metade do orçamento foi consumida. Use as janelas de alerta para distinguir um pico breve de uma degradação sustentada.
+To complete 99.9% of eligible checkouts within two seconds over a rolling 30-day window, count as good only the checkout confirmed within the deadline. With 100,000 eligible events, the budget is 100 failures. If there are 50 bad results, half the budget has been consumed. Use the alert windows to tell a brief spike from a sustained degradation.
 
-## Skills relacionadas
+## Related skills
 
-- [engineering-metrics-and-delivery-performance](../engineering-metrics-and-delivery-performance/SKILL.md) para combinar metas de confiabilidade com métricas de entrega.
+- [engineering-metrics-and-delivery-performance](../engineering-metrics-and-delivery-performance/SKILL.md) to combine reliability targets with delivery metrics.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

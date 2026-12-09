@@ -3,38 +3,38 @@ name: cloud-cost-optimization
 description: Use when auditing infrastructure spending, estimating savings, or implementing and validating authorized cloud cost optimizations. Use também para auditar custos de infraestrutura em nuvem, estimar economia e otimizar gastos autorizados.
 ---
 
-# Otimização de custos de infraestrutura
+# Infrastructure cost optimization
 
-Identifique a origem do gasto, proponha ajustes mensuráveis e preserve as metas de desempenho e confiabilidade do serviço.
+Identify the source of spending, propose measurable adjustments and preserve the service's performance and reliability targets.
 
-**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
+**Execution mode:** for review or audit requests, stay in read-only mode (no file edits, CI changes, deployments or environment changes) and deliver only a diagnosis and a prioritized plan. Move to implementation mode only when the request explicitly authorizes changes.
 
-## 1. Auditar e estabelecer a referência
+## 1. Audit and establish the baseline
 
-- Confirme contas, projetos, ambientes, período, moeda e acesso autorizado. Use faturas, exportações de billing e métricas de uso em leitura. Reutilize tags e centros de custo. Marque gastos compartilhados e alocações estimadas.
-- Registre se a base inclui impostos, descontos, créditos, preços negociados e compromissos amortizados. Trate períodos incompletos e dados ainda não faturados como provisórios. Compare períodos equivalentes.
-- Atribua o custo a quem o gera (showback ou chargeback): marque os recursos com equipe, produto e ambiente, trate o custo compartilhado com uma regra de rateio documentada e publique o custo por equipe para que cada uma responda por ele. Quebre a variação por serviço, unidade de cobrança, volume e preço efetivo. Quando houver dados, calcule custo por unidade relevante, como pedido concluído ou requisição bem-sucedida, e identifique a cobertura. Avalie compute, banco, armazenamento, transferência de dados, logs e recursos temporários conforme a evidência.
-- Consulte a tabela e o contrato vigentes para estimar economia. Inclua custos de transição, cobranças mínimas, compromissos, tráfego e efeitos de sazonalidade. Registre pressupostos e apresente faixas quando a estimativa depender de uso futuro.
+- Confirm accounts, projects, environments, period, currency and authorized access. Use invoices, billing exports and usage metrics in read mode. Reuse tags and cost centers. Mark shared spending and estimated allocations.
+- Record whether the basis includes taxes, discounts, credits, negotiated prices and amortized commitments. Treat incomplete periods and data not yet billed as provisional. Compare equivalent periods.
+- Attribute the cost to whoever generates it (showback or chargeback): tag resources with team, product and environment, handle shared cost with a documented allocation rule and publish the cost per team so each one answers for it. Break the variation down by service, billing unit, volume and effective price. When data exists, calculate cost per relevant unit, such as a completed order or a successful request, and identify the coverage. Assess compute, database, storage, data transfer, logs and temporary resources according to the evidence.
+- Consult the current price table and contract to estimate savings. Include transition costs, minimum charges, commitments, traffic and seasonality effects. Record assumptions and present ranges when the estimate depends on future usage.
 
-## 2. Priorizar e aplicar ajustes autorizados
+## 2. Prioritize and apply authorized adjustments
 
-- Registre para cada proposta proprietário, base de comparação, economia estimada, esforço, risco, dependências, condições de aceitação e reversão. Considere a capacidade medida em [load-and-capacity-testing](../load-and-capacity-testing/SKILL.md) e as metas de [slo-and-error-budget](../slo-and-error-budget/SKILL.md).
-- Considere redimensionamento, autoscaling, janelas de execução, retenção de logs e remoção de recursos confirmados como ociosos. Use [unused-code-and-data-cleanup](../unused-code-and-data-cleanup/SKILL.md) e [data-retention-lifecycle](../data-retention-lifecycle/SKILL.md) quando a proposta afetar dados. Preserve capacidade de recuperação e requisitos de retenção.
-- Aplique mudanças no ambiente autorizado e pelo fluxo normal do projeto. Revise o plano de [infraestrutura como código](../infrastructure-as-code/SKILL.md) quando aplicável. Faça ajustes em etapas e verifique a saúde após cada etapa. Confirme explicitamente exclusões irreversíveis e compromissos financeiros antes de executar.
+- Record for each proposal the owner, comparison basis, estimated savings, effort, risk, dependencies, acceptance conditions and rollback. Consider the capacity measured in [load-and-capacity-testing](../load-and-capacity-testing/SKILL.md) and the targets from [slo-and-error-budget](../slo-and-error-budget/SKILL.md).
+- Consider resizing, autoscaling, execution windows, log retention and removal of resources confirmed as idle. Use [unused-code-and-data-cleanup](../unused-code-and-data-cleanup/SKILL.md) and [data-retention-lifecycle](../data-retention-lifecycle/SKILL.md) when the proposal affects data. Preserve recoverability and retention requirements.
+- Apply changes in the authorized environment and through the project's normal flow. Review the [infrastructure as code](../infrastructure-as-code/SKILL.md) plan when applicable. Make adjustments in stages and verify health after each stage. Explicitly confirm irreversible deletions and financial commitments before executing.
 
-## 3. Validar e entregar
+## 3. Validate and deliver
 
-- Compare desempenho, erros, capacidade e confiabilidade antes e depois em condições comparáveis. Se o ajuste exceder os limites acordados, reverta conforme o plano autorizado.
-- Compare custo absoluto e custo unitário em janelas equivalentes. Acompanhe o atraso do faturamento e mantenha a economia como estimada até obter evidência faturada. Registre economia recorrente e efeito líquido após custos de transição, quando mensuráveis.
-- Entregue relatório priorizado, fontes, mudanças realizadas, verificações, economia estimada ou observada e pendências, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Se solicitado, configure orçamentos e alertas no destino autorizado e valide a entrega. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
+- Compare performance, errors, capacity and reliability before and after under comparable conditions. If the adjustment exceeds the agreed limits, revert according to the authorized plan.
+- Compare absolute cost and unit cost over equivalent windows. Track billing lag and keep the savings as estimated until there is billed evidence. Record recurring savings and the net effect after transition costs, when measurable.
+- Deliver a prioritized report, sources, changes made, checks, estimated or observed savings and pending items, reporting findings in the minimal schema `Severity | Origin | Evidence | Applicability/State | Recommended action`. If requested, configure budgets and alerts at the authorized destination and validate delivery. In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimal check and record what was left out of scope or pending instead of failing.
 
-### Exemplo
+### Example
 
-Se a fatura do banco subir, compare o volume de operações e o custo por pedido. Se o banco mantiver margem de capacidade nos picos, teste uma configuração menor mantendo as metas do serviço. Verifique latência e erros após a mudança e confirme a economia quando houver uma janela de faturamento comparável.
+If the database bill goes up, compare the volume of operations and the cost per order. If the database keeps spare capacity at peaks, test a smaller configuration while keeping the service's targets. Verify latency and errors after the change and confirm the savings when there is a comparable billing window.
 
-## Skills relacionadas
+## Related skills
 
-- [data-warehouse-cost-governance](../data-warehouse-cost-governance/SKILL.md) para controlar custos de data warehouse.
-- [sustainable-software-and-carbon-aware-computing](../sustainable-software-and-carbon-aware-computing/SKILL.md) para medir e reduzir emissões junto do custo.
+- [data-warehouse-cost-governance](../data-warehouse-cost-governance/SKILL.md) to control data warehouse costs.
+- [sustainable-software-and-carbon-aware-computing](../sustainable-software-and-carbon-aware-computing/SKILL.md) to measure and reduce emissions alongside cost.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

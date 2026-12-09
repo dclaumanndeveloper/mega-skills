@@ -3,38 +3,38 @@ name: autoscaling-and-capacity-management
 description: Use when sizing service replicas, designing autoscaling policies, or implementing and validating automatic scaling of APIs and workers. Use também para dimensionar réplicas, revisar políticas de autoscaling e testar escalonamento automático de APIs e workers.
 ---
 
-# Escalonamento automático de serviços
+# Automatic service scaling
 
-Dimensione a capacidade, proponha políticas e implemente testes no ambiente autorizado. Preserve as metas do serviço e a capacidade das dependências.
+Size capacity, propose policies and implement tests in the authorized environment. Preserve the service's targets and the capacity of its dependencies.
 
-**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
+**Execution mode:** for review or audit requests, stay in read-only mode (no file edits, CI changes, deployments or environment changes) and deliver only a diagnosis and a prioritized plan. Move to implementation mode only when the request explicitly authorizes changes.
 
-## Dimensionar
+## Size
 
-- Identifique plataforma, workload, tráfego, sazonalidade, capacidade medida por réplica, inicialização e tempo de provisão. Use [load-and-capacity-testing](../load-and-capacity-testing/SKILL.md) e [slo-and-error-budget](../slo-and-error-budget/SKILL.md) como referências.
-- Defina réplicas mínimas e máximas com margem para picos. Considere quotas, orçamento e os limites de conexão, concorrência e vazão do banco, broker e serviços externos. Inclua no cálculo pools, concorrência por processo e sobreposição durante deploys. Registre a base de medição e as incertezas.
-- Escolha sinais com relação demonstrável com a demanda. Para APIs, avalie requisições em voo ou utilização quando representativa. Para workers, avalie idade e profundidade da fila, taxa de chegada e processamento. Verifique se a plataforma consegue observar os sinais quando não houver réplicas antes de habilitar escala a zero.
+- Identify the platform, workload, traffic, seasonality, measured capacity per replica, startup and provisioning time. Use [load-and-capacity-testing](../load-and-capacity-testing/SKILL.md) and [slo-and-error-budget](../slo-and-error-budget/SKILL.md) as references.
+- Define minimum and maximum replicas with a margin for spikes. Consider quotas, budget and the connection, concurrency and throughput limits of the database, broker and external services. Include pools, per-process concurrency and overlap during deploys in the calculation. Record the measurement basis and the uncertainties.
+- Choose signals with a demonstrable relationship to demand. For APIs, assess in-flight requests or utilization when representative. For workers, assess queue age and depth, arrival rate and processing rate. Check that the platform can observe the signals when there are no replicas before enabling scale to zero.
 
-## Implementar
+## Implement
 
-- Versione a política usando os recursos da plataforma. Configure estabilização, limites de variação e comportamento para métrica indisponível. Verifique a interação entre autoscaling, limites de infraestrutura e políticas de implantação.
-- Ao aumentar capacidade, aguarde prontidão antes de encaminhar tráfego. Ao reduzir, pare de aceitar novas tarefas, drene trabalho em andamento e confirme mensagens somente após persistir o resultado. Garanta que trabalho interrompido possa ser retomado ou reentregue com idempotência.
-- Preserve isolamento, credenciais e configuração por ambiente. Ative a política no destino autorizado e confirme limites efetivos. Quando o provedor já controla as réplicas, use os controles compatíveis e registre as limitações.
+- Version the policy using the platform's features. Configure stabilization, rate-of-change limits and behavior for an unavailable metric. Verify the interaction between autoscaling, infrastructure limits and deployment policies.
+- When adding capacity, wait for readiness before routing traffic. When reducing, stop accepting new tasks, drain work in progress and acknowledge messages only after persisting the result. Ensure that interrupted work can be resumed or redelivered idempotently.
+- Preserve isolation, credentials and configuration per environment. Enable the policy on the authorized target and confirm the effective limits. When the provider already controls the replicas, use the compatible controls and record the limitations.
 
-## Testar e entregar
+## Test and deliver
 
-- Em teste, reproduza subida e queda de demanda, atraso de inicialização, indisponibilidade da métrica e saturação de uma dependência. Confira quantas réplicas foram solicitadas, quantas ficaram prontas, tempo de reação, erros, latência, atraso de fila e uso das dependências. Verifique se a redução preserva as tarefas em andamento.
-- Compare com a linha de base e confirme recuperação e reversão. Entregue dimensionamento, configuração, resultados, monitoramento e verificações pendentes por ambiente, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
+- In testing, reproduce demand rising and falling, startup delay, metric unavailability and saturation of a dependency. Check how many replicas were requested, how many became ready, reaction time, errors, latency, queue lag and use of the dependencies. Verify that scaling down preserves tasks in progress.
+- Compare with the baseline and confirm recovery and rollback. Deliver the sizing, configuration, results, monitoring and checks pending per environment, reporting findings in the minimal schema `Severity | Origin | Evidence | Applicability/State | Recommended action`. In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimal check and record what was left out of scope or pending instead of failing.
 
-### Exemplo
+### Example
 
-Se um worker RabbitMQ acumular mensagens antigas, calcule o máximo de réplicas pela concorrência que o banco suporta. Teste se escalar reduz o atraso sem saturar as conexões. Na redução, verifique que os workers drenam mensagens ou permitem reentrega segura.
+If a RabbitMQ worker accumulates old messages, calculate the maximum replicas from the concurrency the database supports. Test whether scaling out reduces the lag without saturating connections. When scaling in, verify that the workers drain messages or allow safe redelivery.
 
-## Skills relacionadas
+## Related skills
 
-- [database-connection-pooling](../database-connection-pooling/SKILL.md) para dimensionar conexões com o banco.
-- [service-discovery-architecture](../service-discovery-architecture/SKILL.md) para descobrir instâncias que entram e saem.
-- [forecasting-and-anomaly-detection](../forecasting-and-anomaly-detection/SKILL.md) para prever a carga que dimensiona a capacidade.
-- [sustainable-software-and-carbon-aware-computing](../sustainable-software-and-carbon-aware-computing/SKILL.md) para reduzir o consumo de energia do dimensionamento.
+- [database-connection-pooling](../database-connection-pooling/SKILL.md) to size database connections.
+- [service-discovery-architecture](../service-discovery-architecture/SKILL.md) to discover instances that come and go.
+- [forecasting-and-anomaly-detection](../forecasting-and-anomaly-detection/SKILL.md) to forecast the load that sizes capacity.
+- [sustainable-software-and-carbon-aware-computing](../sustainable-software-and-carbon-aware-computing/SKILL.md) to reduce the energy consumption of the sizing.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.
