@@ -1,6 +1,6 @@
 ---
 name: technical-documentation-and-maintenance
-description: "Use when writing, auditing, or maintaining technical documentation for installation, contribution, and project maintenance. Use ao criar ou revisar documentação técnica e validar instruções com o projeto."
+description: "Use when writing, auditing, or maintaining technical documentation for installation, contribution, and project maintenance, including governance files of open source projects. Use ao criar ou revisar documentação técnica e validar instruções com o projeto, incluindo arquivos de governança de projetos de código aberto."
 ---
 
 # Documentação técnica e guias de manutenção
@@ -16,8 +16,9 @@ description: "Use when writing, auditing, or maintaining technical documentation
 1. Crie ou atualize guias de instalação, contribuição e manutenção conforme o escopo. Organize por tarefa e explicite pré-requisitos, diretório de execução, configuração, comandos e resultado esperado.
 2. Reutilize scripts e convenções do projeto. Preserve instruções ainda válidas e a voz do autor ao editar guias existentes. Vincule a fonte de verdade para evitar duplicação. Use valores fictícios em exemplos de credenciais e dados.
 3. Valide instalação e primeiros passos em um clone limpo ou ambiente isolado, usando os comandos publicados. Confira exemplos, caminhos, âncoras, links e resultados. Registre as plataformas verificadas e os passos que dependem de acesso ou infraestrutura indisponível.
-4. Para manutenção, valide procedimentos rotineiros em ambiente apropriado e descreva pré-condições, efeitos e verificações de sucesso. Quando a tarefa incluir automação, integre verificações de referências e exemplos ao CI existente.
-5. Entregue os guias, o resumo das mudanças e as evidências por tarefa. Registre as limitações de verificação e onde atualizar instruções quando scripts ou versões mudarem.
+4. Em projetos de código aberto, confirme os arquivos de governança: licença do próprio projeto (escolhida com os requisitos de dependências, conforme `../dependency-license-compliance/SKILL.md`), `CONTRIBUTING`, código de conduta, política de segurança (`SECURITY`, conforme `../coordinated-vulnerability-disclosure/SKILL.md`), modelos de issue e de PR, `CODEOWNERS` (conforme `../sensitive-code-ownership/SKILL.md`) e o processo de triagem, de revisão e de lançamento. Não escolha licença nem assuma direitos autorais pelo usuário: apresente as opções e decisões a confirmar.
+5. Para manutenção, valide procedimentos rotineiros em ambiente apropriado e descreva pré-condições, efeitos e verificações de sucesso. Quando a tarefa incluir automação, integre verificações de referências e exemplos ao CI existente.
+6. Entregue os guias, o resumo das mudanças e as evidências por tarefa. Registre as limitações de verificação e onde atualizar instruções quando scripts ou versões mudarem.
 
 ## Referência e skills relacionadas
 

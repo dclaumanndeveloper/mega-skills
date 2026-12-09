@@ -91,15 +91,15 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Área | Skills |
 | --- | ---: |
 | Segurança | 38 |
-| Arquitetura | 34 |
+| Arquitetura | 35 |
 | Dados | 40 |
-| Desenvolvimento | 52 |
+| Desenvolvimento | 53 |
 | Entrega e CI/CD | 13 |
 | Operação e desempenho | 16 |
 | IA e agentes | 18 |
 | Educação e treinamento | 12 |
 | Produção de conteúdo e mídia | 26 |
-| **Total do repositório** | **249** |
+| **Total do repositório** | **251** |
 
 ### Segurança
 
@@ -156,6 +156,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`domain-driven-architecture`](skills/domain-driven-architecture/SKILL.md) | Define contextos delimitados, donos de regras e contratos e valida os limites em um fluxo de negócio. |
 | [`hexagonal-architecture`](skills/hexagonal-architecture/SKILL.md) | Isola dependências de infraestrutura com portas e adaptadores e valida o caso de uso pelo fluxo real. |
 | [`serverless-architecture`](skills/serverless-architecture/SKILL.md) | Projeta, revisa e migra cargas para funções serverless, com limites, concorrência, cold start, idempotência e custo. |
+| [`api-gateway-and-edge-routing`](skills/api-gateway-and-edge-routing/SKILL.md) | Projeta e revisa gateway, proxy reverso e ingress: rotas, TLS, autenticação na borda, timeouts e implantação gradual. |
 | [`architecture-tradeoff-analysis`](skills/architecture-tradeoff-analysis/SKILL.md) | Compara alternativas de arquitetura com critérios mensuráveis, experimentos e ADRs. |
 | [`modular-monolith-design`](skills/modular-monolith-design/SKILL.md) | Organiza módulos em um monólito, preservando interfaces, propriedade dos dados e transações. |
 | [`saas-tenant-placement-architecture`](skills/saas-tenant-placement-architecture/SKILL.md) | Define a alocação e o roteamento de clientes SaaS em ambientes compartilhados ou dedicados. |
@@ -244,6 +245,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`react-native-expo-performance`](skills/react-native-expo-performance/SKILL.md) | Mede e corrige gargalos em Expo e React Native com validação em dispositivos. |
 | [`mobile-end-to-end-testing`](skills/mobile-end-to-end-testing/SKILL.md) | Implementa testes de ponta a ponta em Android e iOS, localmente e no CI. |
 | [`web-end-to-end-testing`](skills/web-end-to-end-testing/SKILL.md) | Projeta, estabiliza e executa testes de ponta a ponta de aplicações web no navegador, localmente e no CI. |
+| [`desktop-and-browser-extension-development`](skills/desktop-and-browser-extension-development/SKILL.md) | Desenvolve e revisa apps desktop e extensões de navegador: isolamento, permissões, IPC, assinatura e atualização. |
 | [`technical-seo-and-indexing`](skills/technical-seo-and-indexing/SKILL.md) | Audita e implementa rastreamento, indexação, metadados e validação de migrações de sites. |
 | [`application-search-and-relevance`](skills/application-search-and-relevance/SKILL.md) | Implementa busca interna no banco ou em motor dedicado e avalia relevância, latência e permissões. |
 | [`transactional-notifications-and-delivery`](skills/transactional-notifications-and-delivery/SKILL.md) | Implementa e-mail transacional, push e avisos no aplicativo com filas, deduplicação e acompanhamento de entrega. |
@@ -272,7 +274,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`graphql-api-design-and-security`](skills/graphql-api-design-and-security/SKILL.md) | Projeta e protege APIs GraphQL com esquema, desempenho de resolvers, limites de custo, autorização por campo e persisted queries. |
 | [`cli-design-and-development`](skills/cli-design-and-development/SKILL.md) | Cria e moderniza CLIs para pessoas e automações com saídas previsíveis e testes de instalação. |
 | [`reproducible-development-environments`](skills/reproducible-development-environments/SKILL.md) | Padroniza ambientes nativos e em contêineres e valida a instalação a partir de um clone limpo. |
-| [`technical-documentation-and-maintenance`](skills/technical-documentation-and-maintenance/SKILL.md) | Cria e revisa guias técnicos de instalação, contribuição e manutenção com validação dos exemplos. |
+| [`technical-documentation-and-maintenance`](skills/technical-documentation-and-maintenance/SKILL.md) | Cria e revisa guias técnicos de instalação, contribuição e manutenção, inclusive governança de projetos abertos, com validação dos exemplos. |
 | [`agent-project-onboarding`](skills/agent-project-onboarding/SKILL.md) | Configura e migra instruções de projetos para agentes de IA e valida sua descoberta por escopo. |
 | [`load-and-capacity-testing`](skills/load-and-capacity-testing/SKILL.md) | Mede capacidade sob carga e configura verificações de regressão de desempenho no CI. |
 | [`service-resilience-testing`](skills/service-resilience-testing/SKILL.md) | Planeja e executa testes de falha controlados e verifica a recuperação dos serviços. |
@@ -412,7 +414,7 @@ Para projetos com múltiplas camadas, use [`project-review-router`](skills/proje
 | **Pré-PR** | `cybersecurity-review` -> `api-contract-compatibility` -> `orm-schema-validation` -> `automated-regression-testing` |
 | **Pré-release** | `cybersecurity-review` -> `secrets-and-credential-management` -> `ci-cd-workflow-hardening` -> `sbom-and-artifact-provenance` -> `vulnerability-status-and-vex` -> `dependency-license-compliance` -> `zero-downtime-schema-migrations` -> `api-contract-compatibility` -> `release-readiness-review` |
 | **Auditoria de segurança e dados** | `cybersecurity-review` -> `injection-and-ssrf-prevention` -> `defensive-red-team` -> `secrets-and-credential-management` -> `orm-schema-validation` -> `data-retention-lifecycle` -> `privacy-rights-and-consent-management` (se houver dados pessoais) -> `security-testing-automation` |
-| **Monorepo híbrido** | Perfil da fase em todos os ecossistemas + skills dos componentes ativos (`idempotency-and-reconciliation`, `rate-limiting-and-backpressure`, `docker-compose-performance`, `accessibility-audit-and-remediation`, `frontend-performance-optimization`, `database-performance-optimization`, `cache-strategy-and-invalidation`, `web-end-to-end-testing`, `graphql-api-design-and-security`, `mobile-app-security`, `serverless-architecture`, `multi-region-architecture`, `application-error-handling`, `application-profiling`, `host-and-runtime-patch-management`, `ai-system-improvement`, `llm-output-safety-guardrails`, `vector-search-and-embedding-indexes`, `annotation-and-label-quality`). |
+| **Monorepo híbrido** | Perfil da fase em todos os ecossistemas + skills dos componentes ativos (`idempotency-and-reconciliation`, `rate-limiting-and-backpressure`, `docker-compose-performance`, `accessibility-audit-and-remediation`, `frontend-performance-optimization`, `database-performance-optimization`, `cache-strategy-and-invalidation`, `web-end-to-end-testing`, `graphql-api-design-and-security`, `mobile-app-security`, `serverless-architecture`, `multi-region-architecture`, `application-error-handling`, `application-profiling`, `host-and-runtime-patch-management`, `kubernetes-operations`, `api-gateway-and-edge-routing`, `desktop-and-browser-extension-development`, `ai-system-improvement`, `llm-output-safety-guardrails`, `vector-search-and-embedding-indexes`, `annotation-and-label-quality`). |
 
 ## Adicionar uma skill
 
