@@ -30,5 +30,6 @@ Para o e-mail de confirmação de pedido, envie por um provedor com o domínio a
 - [transactional-outbox](../transactional-outbox/SKILL.md) para persistir eventos junto a mudanças de negócio.
 - [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md) para reenvios e confirmação de operações incertas.
 - [email-domain-authentication](../email-domain-authentication/SKILL.md) para autenticar o domínio do remetente (SPF, DKIM, DMARC).
+- [email-marketing-campaigns](../email-marketing-campaigns/SKILL.md) para campanhas em massa de marketing.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

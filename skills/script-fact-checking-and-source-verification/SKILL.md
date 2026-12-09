@@ -27,5 +27,6 @@ Em um roteiro com estatísticas, verifique cada afirmação em uma fonte primár
 - [animated-video-script-and-storyboard](../animated-video-script-and-storyboard/SKILL.md) para incorporar correções antes da produção.
 - [audio-transcription-and-validation](../audio-transcription-and-validation/SKILL.md) para localizar afirmações na gravação.
 - [video-quality-control-and-export](../video-quality-control-and-export/SKILL.md) para conferir o vídeo corrigido.
+- [editorial-content-production](../editorial-content-production/SKILL.md) para textos escritos de conteúdo.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
