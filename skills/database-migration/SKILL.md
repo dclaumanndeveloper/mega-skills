@@ -3,40 +3,40 @@ name: database-migration
 description: Use when moving existing data between database instances or engines, rehearsing a migration, validating copied data, or performing an authorized cutover. Use também para migrar dados entre instâncias ou motores de banco, ensaiar carga, validar paridade e conduzir virada autorizada.
 ---
 
-# Migração de dados entre bancos
+# Data migration between databases
 
-Planeje, ensaie e verifique a transferência de dados. Preserve a origem e trate a mudança de tráfego como uma etapa com critérios próprios de aceitação.
+Plan, rehearse, and verify the data transfer. Preserve the source and set separate acceptance criteria for cutting over traffic.
 
-## 1. Definir escopo e estratégia
+## 1. Define scope and strategy
 
-- Identifique origem e destino, motores e versões, volume, taxa de escrita, dependências, janela de indisponibilidade e perda de dados tolerada. Confirme ambiente e autorização para cada conexão. Proteja credenciais, dumps, logs e dados pessoais.
-- Inventarie tabelas ou coleções, chaves, dependências, objetos de banco, permissões, jobs e consumidores. Registre o que precisa ser convertido, recriado ou validado na aplicação.
-- No mesmo motor, avalie ferramentas nativas, backup e restore ou replicação. Confirme compatibilidade de versões, extensões, collation e caminhos de upgrade suportados.
-- Entre motores diferentes, mapeie tipos, precisão, nulos, timestamps, Unicode, collation, IDs, restrições e semântica de consultas. Para modelos de dados diferentes, defina a transformação e os invariantes do domínio. Teste valores de fronteira e registre conversões com perda ou rejeições.
-- Escolha uma cópia com pausa de escrita ou uma carga inicial consistente seguida de captura de alterações. Para sincronização incremental, confirme suporte a inserções, atualizações, exclusões e evolução de schema. Vincule o snapshot a um checkpoint e preserve os logs necessários até a conclusão.
+- Identify source and destination, engines and versions, data volume, write rate, dependencies, acceptable downtime, and tolerable data loss. Confirm the environment and authorization for each connection. Protect credentials, dumps, logs, and personal data.
+- Inventory tables or collections, keys, dependencies, database objects, permissions, jobs, and consumers. Record what needs conversion, recreation, or application-level validation.
+- For the same engine, evaluate native tools, backup and restore, or replication. Confirm version compatibility, extensions, collation, and supported upgrade paths.
+- Across engines, map types, precision, nulls, timestamps, Unicode, collation, IDs, constraints, and query semantics. For different data models, define transformations and domain invariants. Test boundary values and record lossy conversions and rejected records.
+- Choose between copying with writes paused and taking a consistent initial snapshot followed by change capture. For incremental synchronization, confirm support for inserts, updates, deletes, and schema evolution. Tie the snapshot to a checkpoint and retain the required logs until completion.
 
-## 2. Ensaiar e validar
+## 2. Rehearse and validate
 
-- Configure o destino isolado e execute o pipeline com dados representativos. Meça duração, espaço, impacto na origem e atraso. Torne lotes retomáveis e reaplicáveis sem duplicar efeitos. Registre checkpoints e reconcilie registros rejeitados antes de prosseguir.
-- Compare origem e destino no mesmo ponto lógico. Confira contagens por partição ou tabela, somas ou hashes normalizados quando comparáveis, chaves, referências e amostras representativas. Entre motores diferentes, compare valores após as transformações esperadas. Valide consultas, permissões e fluxos da aplicação no destino.
-- Teste a recuperação e o retorno antes da migração real. Use [backup-and-recovery](../backup-and-recovery/SKILL.md) para validar cópias recuperáveis e [orm-schema-validation](../orm-schema-validation/SKILL.md) quando o projeto usar ORM.
+- Set up an isolated destination and run the pipeline with representative data. Measure duration, storage, impact on the source, and lag. Make batches resumable and safe to replay without duplicating effects. Record checkpoints and reconcile rejected records before proceeding.
+- Compare source and destination at the same logical point. Check counts by partition or table, sums or normalized hashes where comparable, keys, references, and representative samples. Across engines, compare values after expected transformations. Validate queries, permissions, and application workflows on the destination.
+- Test recovery and rollback before the actual migration. Use [backup-and-recovery](../backup-and-recovery/SKILL.md) to validate recoverable backups and [orm-schema-validation](../orm-schema-validation/SKILL.md) when the project uses an ORM.
 
-## 3. Transferir tráfego e escritas
+## 3. Cut over traffic and writes
 
-- Confirme autorização para o ambiente e a janela. Registre o último ponto consistente e as condições para avançar ou abortar. Pause ou drene escritas e jobs quando a estratégia exigir. Valide o checkpoint final e reconcilie a diferença antes de liberar o destino.
-- Garanta uma única origem de escrita durante a troca, salvo quando houver um protocolo de coexistência testado. Redirecione os consumidores conforme a ordem planejada. Verifique integridade, erros, latência e tarefas dependentes após a troca.
-- Se o destino já recebeu escritas, preserve e reconcilie essas alterações antes de voltar a origem ao serviço. Quando a sincronização reversa estiver indisponível, defina previamente como recuperar ou continuar no destino. Mantenha a origem e os backups pelo período acordado.
+- Confirm authorization for the environment and window. Record the last consistent point and the conditions for proceeding or aborting. Pause or drain writes and jobs when required. Validate the final checkpoint and reconcile differences before enabling the destination.
+- Use a single write source during cutover unless a coexistence protocol has been tested. Redirect consumers in the planned order. Verify integrity, errors, latency, and dependent jobs after cutover.
+- If the destination has received writes, preserve and reconcile them before returning the source to service. If reverse synchronization is unavailable, decide in advance how to recover or continue on the destination. Retain the source and backups for the agreed period.
 
-## 4. Entregar
+## 4. Deliverables
 
-Inclua mapeamento, comandos ou configuração, resultados do ensaio, evidências de paridade, divergências aceitas, checkpoints, tempo medido e plano de troca e recuperação. Informe quais etapas foram ensaiadas ou executadas e o estado de cada ambiente. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
+Deliver mappings, commands or configuration, rehearsal results, parity evidence, accepted differences, checkpoints, measured timings, and cutover and recovery plans. Report which steps were rehearsed or executed and the state of each environment. In a partial installation, use equivalent minimum checks for unavailable related skills and record pending or out-of-scope work.
 
-### Exemplo
+### Example
 
-Para mover MySQL para PostgreSQL, teste a conversão de timestamps e tipos numéricos antes da carga completa. Valide a cópia e aplique as alterações acumuladas. Antes de redirecionar as escritas, confirme a paridade no checkpoint final e o procedimento para reconciliar dados que chegarem após a troca.
+To move from MySQL to PostgreSQL, test timestamp and numeric conversions before the full load. Validate the copy and apply accumulated changes. Before redirecting writes, confirm parity at the final checkpoint and verify the procedure for reconciling writes received after cutover.
 
-## Skills relacionadas
+## Related skills
 
-- [database-maintenance-and-version-upgrades](../database-maintenance-and-version-upgrades/SKILL.md) para upgrades de versão no mesmo servidor e manutenção rotineira.
+- [database-maintenance-and-version-upgrades](../database-maintenance-and-version-upgrades/SKILL.md) for in-place version upgrades and routine maintenance.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
