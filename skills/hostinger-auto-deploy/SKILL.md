@@ -3,30 +3,30 @@ name: hostinger-auto-deploy
 description: Use when configuring or maintaining independent automatic deployments to Hostinger shared hosting or a Hostinger VPS. Use também para configurar ou manter deploy automático na Hostinger hPanel ou VPS.
 ---
 
-# Deploy automático na Hostinger
+# Automated deployments to Hostinger
 
-Configure um pipeline exclusivo da Hostinger com gatilhos, credenciais, validações e reversão próprios. Confirme conta, site, domínio, ambiente, revisão e caminho de destino antes de ativar o deploy.
+Configure a dedicated Hostinger pipeline with its own triggers, credentials, checks, and rollback. Verify the account, site, domain, environment, revision, and target path before enabling deployment.
 
-## 1. Identificar o alvo
+## 1. Identify the target
 
-- Detecte stack, comando de build, diretório do artefato, runtime, serviços persistentes e migrations. Confirme pelo plano ou configuração se o destino é hPanel ou VPS. Se o tipo permanecer ambíguo, confirme antes de editar a configuração de deploy.
-- Verifique suporte a runtime, Git, SSH ou SFTP no plano real. Para apps Node.js hospedados, use o fluxo gerenciado quando disponível. Para sites estáticos ou PHP, confirme o document root do domínio ou subdiretório exato. Preserve uploads, configurações, segredos, dados e arquivos de outros sites.
+- Identify the stack, build command, artifact directory, runtime, persistent services, and migrations. Confirm from the plan or configuration whether the target is hPanel or VPS. Resolve ambiguity before editing deployment configuration.
+- Verify runtime, Git, SSH, or SFTP support on the actual plan. Use managed deployment for hosted Node.js apps when available. For static or PHP sites, confirm the exact document root or subdirectory. Preserve uploads, configuration, secrets, data, and files belonging to other sites.
 
-## 2. Configurar o pipeline
+## 2. Configure the pipeline
 
-- Use integração de deploy do plano quando adequada. Para CI externo, valide o build e os testes, identifique o artefato pelo commit e execute deploy a partir de branch ou tag autorizada. Serialize implantações para o mesmo destino. Mantenha segredos em armazenamento protegido, com credenciais de escopo mínimo e verificação da chave do host para SSH ou SFTP. Restrinja credenciais de produção a código revisado.
-- No hPanel, publique somente o artefato esperado e preserve arquivos compartilhados. Se a plataforma permitir, prepare a versão antes de ativar. Em sincronização direta, faça backup verificado, inspecione a lista de mudanças e aplique remoções somente a arquivos comprovadamente gerenciados pelo pipeline.
-- No VPS, reutilize o gerenciador de processos ou Compose do projeto. Prepare uma release separada com artefato versionado e configuração protegida. Valide antes da troca, ative a release por troca atômica quando suportada e mantenha o artefato anterior. Se usar Compose, fixe imagens por versão ou digest, preserve volumes e registre como voltar à revisão anterior.
-- Planeje migrations conforme compatibilidade com as versões anterior e nova. Preserve os dados. Se a reversão do código depender de recuperação do banco, descreva essa dependência no plano.
+- Use the plan's deployment integration where appropriate. With external CI, validate builds and tests, identify artifacts by commit, and deploy from an authorized branch or tag. Serialize deployments to the same target. Use protected secret storage, least-privilege credentials, and host key verification for SSH or SFTP. Restrict production credentials to reviewed code.
+- For hPanel, publish only the expected artifact and preserve shared files. Stage the release before activation where supported. For direct synchronization, verify a backup, inspect the change list, and delete only files known to be pipeline-managed.
+- For a VPS, reuse the project's process manager or Compose setup. Stage a separate release with a versioned artifact and protected configuration. Validate before cutover, switch atomically where supported, and retain the previous artifact. For Compose, pin images by tag or digest, preserve volumes, and document how to restore the prior revision.
+- Plan migrations for compatibility with both releases. Preserve data and document any database recovery required for code rollback.
 
-## 3. Verificar
+## 3. Verify
 
-Valide configuração, build e testes. Em destino autorizado, confira TLS, rota de saúde ou fluxo principal, assets, logs e revisão servida. Teste a recuperação em ambiente apropriado. Registre gatilho, artefato, destino, resultado, reversão e pendências. Ative gatilhos ou execute deploy de produção apenas dentro do escopo autorizado.
+Validate configuration, build, and tests. On an authorized target, verify TLS, a health endpoint or principal workflow, assets, logs, and the served revision. Test recovery in a suitable environment. Record trigger, artifact, target, results, rollback, and pending checks. Enable triggers or deploy to production only within the authorized scope.
 
-## Entrega
+## Deliverables
 
-Entregue o pipeline configurado, a evidência de que a versão publicada é a esperada, o caminho de reversão e as verificações que ficaram pendentes.
+Deliver the configured pipeline, evidence of the expected deployed version, rollback instructions, and outstanding checks.
 
-### Exemplo
+### Example
 
-Se o domínio usa um subdiretório que contém uploads, confirme o caminho e mantenha os uploads fora do conjunto de arquivos gerenciados. Se o teste pós-deploy falhar, restaure somente a release anterior sem sobrescrever dados recebidos desde o backup.
+For a domain whose subdirectory contains uploads, confirm the path and exclude uploads from managed files. If post-deployment validation fails, restore the previous release while preserving data received since the backup.

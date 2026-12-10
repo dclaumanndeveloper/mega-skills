@@ -3,36 +3,36 @@ name: vercel-auto-deploy
 description: Use when configuring or maintaining independent Vercel preview and production deployments through Git integration or custom CI. Use também para configurar ou manter deploy automático e previews na Vercel.
 ---
 
-# Deploy automático na Vercel
+# Automated deployments to Vercel
 
-Configure o deploy exclusivamente para a Vercel. Confirme equipe, projeto, repositório, diretório raiz, revisão e ambiente a cada implantação.
+Configure a dedicated Vercel deployment workflow. Verify the team, project, repository, root directory, revision, and environment on each deployment.
 
-## 1. Identificar a configuração
+## 1. Identify the configuration
 
-- Detecte framework, gerenciador de pacotes, comando de build, saída esperada, integração Git e branch de produção reais. Em monorepo, confirme o diretório raiz e os pacotes compartilhados que a compilação usa.
-- Defina previews conforme a política de branches e PRs. Use a branch de produção configurada no projeto. Confira variáveis distintas para Preview e Production e mantenha segredos fora do código, artefatos e logs.
+- Detect the framework, package manager, build command, expected output, Git integration, and actual production branch. For monorepos, verify the root directory and shared build dependencies.
+- Configure previews according to branch and PR policy. Use the project's configured production branch. Verify separate Preview and Production variables and keep secrets out of code, artifacts, and logs.
 
-## 2. Escolher o responsável pelo deploy
+## 2. Choose the deployment owner
 
-- Prefira a integração Git para projetos compatíveis. Aproveite CI para testes e use verificações de implantação e proteção de branch quando a política exigir. Respeite a política de previews vindos de forks. Código de origem não confiável deve rodar sem credenciais privilegiadas.
-- Use CLI em CI quando o projeto precisar controlar o build ou o fluxo de promoção. Defina um único publicador por ambiente e gatilho. Resolva disparos duplicados com a integração existente antes de ativar o novo workflow.
-- Em CI customizado, fixe a versão da CLI, confirme os IDs de organização e projeto e disponibilize o token somente às etapas autenticadas em ambiente protegido. Se usar build prebuilt, puxe configuração e variáveis do ambiente correspondente e confira as limitações documentadas. Serialize promoções para o mesmo destino.
+- Prefer Git integration for compatible projects. Use CI for tests and follow project policy for deployment checks and branch protection. Respect fork-preview policy and isolate privileged credentials from untrusted code.
+- Use the CLI in CI when build or promotion needs extra control. Assign one publisher per environment and trigger. Resolve duplicate triggers with the existing integration before enabling the workflow.
+- For custom CI, pin the CLI version, verify organization and project IDs, and scope the token to authenticated steps in a protected environment. For prebuilt deployments, pull configuration and variables for the matching environment and check documented limits. Serialize promotions to the same target.
 
-## 3. Verificar e promover
+## 3. Verify and promote
 
-- Verifique build, status do deployment, revisão, URL e smoke tests pertinentes. Para promoção após testes, prepare um deployment de produção sem atribuir os domínios, verifique-o e promova o mesmo deployment autorizado.
-- Preserve um deployment de produção válido para rollback. Verifique domínio, estado da atribuição automática após reversão e compatibilidade com mudanças de dados. Ative gatilhos, promova ou reverta produção conforme autorização.
-- Entregue configuração, gatilhos, projeto e ambiente verificados, URLs quando disponíveis e instruções de reversão. Registre se o pipeline foi apenas preparado ou efetivamente verificado no destino.
+- Verify build, deployment status, revision, URL, and relevant smoke tests. For promotion after testing, create a production deployment without assigning domains, verify it, and promote that same authorized deployment.
+- Retain a valid production deployment for rollback. Check domains, automatic assignment after rollback, and compatibility with data changes. Enable triggers, promote, or roll back production within authorization.
+- Deliver configuration, triggers, verified project and environment, available URLs, and rollback instructions. Record whether the pipeline was prepared or verified on the target.
 
-### Exemplo
+### Example
 
-Em um monorepo com Git integrado para `apps/web`, mantenha um único publicador para a branch de produção. Use CI para testar o código e proteja credenciais de deploy de execuções vindas de forks.
+For a Git-integrated monorepo with `apps/web`, retain one publisher for the production branch. Run CI tests and keep deployment credentials out of fork runs.
 
-- [Integração Git da Vercel](https://vercel.com/docs/git)
-- [Deployments na Vercel](https://vercel.com/docs/deployments)
+- [Vercel Git integration](https://vercel.com/docs/git)
+- [Vercel deployments](https://vercel.com/docs/deployments)
 
-## Skills relacionadas
+## Related skills
 
-- [preview-environments](../preview-environments/SKILL.md) para criar ambientes de preview por PR.
+- [preview-environments](../preview-environments/SKILL.md) for per-PR preview environments.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
