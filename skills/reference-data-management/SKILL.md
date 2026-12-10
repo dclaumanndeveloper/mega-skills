@@ -3,29 +3,29 @@ name: reference-data-management
 description: "Use when shared reference codes or lookup tables need ownership, versioned mappings, historical interpretation, or coordinated rollout. Use para governar códigos e tabelas de referência compartilhados, versionar mapeamentos e preservar a interpretação histórica."
 ---
 
-# Gestão de tabelas de referência compartilhadas
+# Shared reference data management
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and assessment
 
-1. Inventarie listas de códigos e classificações compartilhadas entre bancos, APIs, arquivos e relatórios. Identifique a fonte oficial, o responsável por cada lista, os consumidores, as versões publicadas e os locais onde os valores estão fixos no código.
-2. Registre o identificador estável, o código por sistema, a descrição, o significado, o estado e a vigência. Procure códigos reutilizados, sinônimos, lacunas e significados conflitantes. Defina se cada consumidor resolve o valor pela versão publicada, pela data de negócio ou por ambas.
-3. Classifique renomeações, inclusões, desativações, fusões e divisões. Mapeie o impacto sobre novas gravações, leitura histórica e relatórios. Defina como tratar códigos desconhecidos, fora de vigência ou ambíguos e quando encaminhá-los para revisão.
+1. Inventory code lists and classifications shared across databases, APIs, files, and reports. Identify the authoritative source, owner, consumers, published versions, and values hard-coded in each system.
+2. Record the stable identifier, system-specific code, description, meaning, status, and effective period. Look for reused codes, synonyms, gaps, and conflicting meanings. Decide whether each consumer resolves a value by published version, business date, or both.
+3. Classify renames, additions, deactivations, mergers, and splits. Map impacts on new writes, historical reads, and reports. Define how to handle unknown, expired, or ambiguous codes and when to send them for review.
 
-Em **modo somente leitura**, entregue inventário, matriz de consumidores e plano de publicação. Registre achados em `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`.
+In **read-only mode**, deliver the inventory, consumer matrix, and rollout plan. Record findings using `Severity | Source | Evidence | Applicability/Status | Recommended action`.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Publique versões imutáveis da lista e dos mapeamentos, com vigência, fonte, responsável e justificativa da mudança. Preserve versões necessárias ao replay e mantenha códigos desativados disponíveis para leitura histórica. Atribua um identificador novo quando mudar o significado e preserve a interpretação dos códigos já usados.
-2. Versione correspondências por origem, destino, contexto e vigência. Em uma divisão de categoria, exija informação suficiente para escolher o destino. Se o contexto não resolver, preserve o código de origem e sinalize a pendência. Quando houver regra de rateio exclusivamente para relatórios, identifique-a como tal e confira a preservação dos totais.
-3. Publique as versões lado a lado e ensaie a convivência de produtores e consumidores antigos e novos. Identifique a versão nas integrações ou fixe-a no contrato e no manifesto do lote. Defina como leitores tratam valores novos e como caches fixam ou invalidam a versão. Ative novas escritas após confirmar a compatibilidade dos leitores afetados.
-4. Valide unicidade e integridade dos vínculos, intervalos conflitantes, códigos desativados, atrasos na chegada de dados e mapeamentos ambíguos. Compare relatórios usando a versão original e ensaie a reversão do roteamento sem reinterpretar valores já gravados. Acompanhe rejeições e uso por versão antes de aposentar compatibilidade antiga.
+1. Publish immutable versions of each list and mapping with effective dates, provenance, owner, and rationale. Retain versions needed for replay and keep retired codes available for historical reads. Assign a new identifier when meaning changes and preserve how already used codes are interpreted.
+2. Version mappings by source, destination, context, and effective period. When a category splits, require enough information to select the destination. If context is insufficient, retain the source code and flag the record for review. Label reporting-only allocation rules and verify that totals are preserved.
+3. Publish versions side by side and rehearse coexistence of old and new producers and consumers. Include the version in integrations or pin it in the contract and batch manifest. Define how readers handle new values and how caches pin or invalidate versions. Enable new writes after confirming affected reader compatibility.
+4. Verify uniqueness and referential integrity, conflicting intervals, retired codes, late-arriving data, and ambiguous mappings. Compare reports with the original version and rehearse rolling back routing while preserving the meaning of stored values. Monitor rejections and use by version before retiring backward compatibility.
 
-## Entrega e limites
+## Deliverables and limits
 
-Entregue a fonte versionada, os mapeamentos, o histórico de alterações, a matriz de compatibilidade, as evidências de teste e o procedimento de publicação e reversão.
+Deliver the versioned source, mappings, change history, compatibility matrix, test evidence, and rollout and rollback procedures.
 
-Consulte `../data-contract-design-and-validation/SKILL.md` para garantias entre sistemas e `../temporal-data-modeling/SKILL.md` para vigência e correções retroativas. Em instalação parcial, use os contratos e mecanismos históricos disponíveis no projeto.
+See `../data-contract-design-and-validation/SKILL.md` for cross-system guarantees and `../temporal-data-modeling/SKILL.md` for effective dates and retroactive corrections. In a partial installation, use the project's available contracts and history mechanisms.
 
-### Exemplo
+### Example
 
-Ao mudar a tabela de códigos de status, versione o mapeamento, preserve a interpretação dos registros históricos e coordene a publicação entre os sistemas que usam os códigos.
+When changing a status code table, version the mapping, preserve the interpretation of historical records, and coordinate publication across all systems that use the codes.
