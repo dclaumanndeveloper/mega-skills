@@ -3,33 +3,33 @@ name: cli-design-and-development
 description: "Use when creating or modernizing command-line tools for people, scripts, and agents. Use ao criar ou modernizar CLIs com contratos previsíveis e testes de instalação."
 ---
 
-# Criação e modernização de CLIs
+# Creating and modernizing CLIs
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Identifique as tarefas, os sistemas suportados, o modo de distribuição e os consumidores da CLI. Em projetos existentes, inventarie comandos, flags, configurações, formatos de saída e códigos de saída que scripts já usam.
-2. Defina a hierarquia de comandos, os argumentos, os padrões e a precedência entre flags, variáveis de ambiente e arquivos de configuração. Planeje ajuda, exemplos e saídas legíveis para pessoas e máquinas.
-3. Mapeie operações que alteram estado e defina as que precisam de confirmação ou de simulação. Para mudanças incompatíveis, documente o comportamento anterior, a transição e os consumidores afetados. Em pedidos de revisão, encerre com o diagnóstico e o plano.
+1. Identify tasks, supported platforms, distribution methods, and CLI consumers. For existing tools, inventory commands, flags, configuration, output formats, and exit codes used by scripts.
+2. Define the command hierarchy, arguments, defaults, and precedence among flags, environment variables, and configuration files. Plan help, examples, and output for people and machines.
+3. Map operations that change state and determine which require confirmation or a dry run. For breaking changes, document prior behavior, the transition, and affected consumers. For reviews, deliver the assessment and plan.
 
-## Parte 2 — Implementação e testes
+## Part 2 — Implementation and testing
 
-1. Reutilize o parser e as interfaces existentes quando adequados. Em CLIs novas, implemente primeiro um fluxo completo. Em modernizações, preserve os contratos utilizados e trate alterações incompatíveis com aliases, descontinuação ou versão nova conforme o plano.
-2. Implemente ajuda e validação de argumentos. Use stdout para o resultado e stderr para mensagens de diagnóstico. Quando oferecer JSON, mantenha uma estrutura estável e livre de prompts, cores e barras de progresso. Documente os códigos de saída.
-3. Permita execução não interativa com parâmetros explícitos. Se uma informação necessária estiver ausente, retorne um erro acionável. Quando oferecer dry-run, informe efeitos previstos sem executá-los. Proteja credenciais e aplique as confirmações previstas nas operações com efeitos externos.
-4. Empacote e teste a instalação a partir de um ambiente limpo. Execute os testes invocando a CLI real e cubra ajuda, entradas inválidas, saída JSON, códigos de saída, interrupção e falhas parciais pertinentes. Em modernizações, repita comandos usados por consumidores existentes.
-5. Entregue a CLI, exemplos, instruções de migração quando aplicáveis e os resultados por plataforma. Registre as plataformas ou integrações que ficaram sem validação.
+1. Reuse existing parsers and interfaces where appropriate. For new CLIs, implement one complete workflow first. When modernizing, preserve established contracts and handle breaking changes through aliases, deprecation, or a new version as planned.
+2. Implement help and argument validation. Write results to stdout and diagnostics to stderr. Keep JSON output stable and free of prompts, color codes, and progress bars. Document exit codes.
+3. Support noninteractive use with explicit parameters. Return actionable errors for missing required information. A dry run should report planned effects without applying them. Protect credentials and enforce the planned confirmations for external effects.
+4. Package and test installation in a clean environment. Invoke the real CLI and cover help, invalid input, JSON output, exit codes, interruption, and relevant partial failures. For existing CLIs, rerun commands used by current consumers.
+5. Deliver the CLI, examples, migration instructions where applicable, and results by platform. Report unverified platforms and integrations.
 
-### Exemplo
+### Example
 
-Ao criar uma CLI de deploy, defina comandos `deploy`, `status` e `rollback`, precedência entre flag, variável de ambiente e arquivo de configuração, saída legível por padrão e em JSON com `--json`, códigos de saída documentados, `--dry-run` para operações que alteram estado e testes de instalação em um ambiente limpo.
+For a deployment CLI, define `deploy`, `status`, and `rollback`; set precedence among flags, environment variables, and configuration files; provide readable defaults and `--json`; document exit codes; provide `--dry-run` for state changes; and test installation in a clean environment.
 
-## Referência e skill relacionada
+## Reference and related skills
 
-- [OpenAI Skills — CLI Creator](https://github.com/openai/skills/tree/main/skills/.curated/cli-creator) para desenho e implementação. Esta skill acrescenta modernização de contratos existentes e testes de instalação e automação.
-- [release-versioning-and-publishing](../release-versioning-and-publishing/SKILL.md) para empacotamento e publicação.
+- [OpenAI Skills — CLI Creator](https://github.com/openai/skills/tree/main/skills/.curated/cli-creator) for CLI design and implementation. This skill adds compatibility planning and installation and automation tests.
+- [release-versioning-and-publishing](../release-versioning-and-publishing/SKILL.md) for packaging and publishing.
 
-## Skills relacionadas
+## Related skills
 
-- [shell-scripting-and-automation](../shell-scripting-and-automation/SKILL.md) para escrever scripts de shell seguros.
+- [shell-scripting-and-automation](../shell-scripting-and-automation/SKILL.md) for writing safe shell scripts.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
