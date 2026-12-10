@@ -3,31 +3,31 @@ name: internationalization-and-localization
 description: "Use when adding or auditing internationalization and localization in new or existing applications. Use ao planejar, implementar ou revisar suporte a idiomas e formatos regionais."
 ---
 
-# Internacionalização e localização de aplicações
+# Application internationalization and localization
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Leia a stack, as rotas, a configuração de renderização e os pontos que produzem conteúdo para usuários, incluindo frontend, respostas da API, e-mails e documentos. Em projetos existentes, inventarie textos fixos, frases concatenadas e formatos dependentes do ambiente. Em projetos novos, use os primeiros fluxos para definir as convenções de catálogo e formatação.
-2. Defina os idiomas e regiões suportados com tags BCP 47. Registre a precedência de escolha entre rota, preferência explícita e idioma do navegador, além do idioma padrão e da cadeia de fallback. Defina moeda e fuso horário a partir dos dados do negócio ou das preferências do usuário.
-3. Defina quem mantém as traduções, quais mensagens precisam de contexto e como o CI vai validar chaves, variáveis e plurais. Priorize jornadas críticas e planeje a migração por módulo em projetos existentes, preservando URLs e contratos consumidos por integrações.
-4. Entregue o inventário, as regras de seleção e fallback e os critérios de aceite. Quando o pedido for de auditoria, encerre após o relatório.
+1. Review the stack, routes, rendering configuration, and user-facing content sources, including the frontend, API responses, emails, and documents. For existing projects, inventory hard-coded text, concatenated phrases, and environment-dependent formatting. For new projects, use the first workflows to set catalog and formatting conventions.
+2. Define supported languages and regions with BCP 47 tags. Document precedence among the route, explicit preference, and browser language, along with the default and fallback chain. Set currency and time zone from business data or user preferences.
+3. Assign translation ownership, identify messages that need context, and define how CI verifies keys, variables, and plurals. Prioritize critical journeys and plan a module-by-module migration for existing projects. Preserve URLs and integration contracts.
+4. Deliver the inventory, language selection and fallback rules, and acceptance criteria. For audit requests, stop after the report.
 
-## Parte 2 — Implementação e testes
+## Part 2 — Implementation and testing
 
-1. Reutilize a biblioteca e as convenções da stack. Em projetos novos, configure os catálogos e a resolução de idioma antes de expandir as telas. Em projetos existentes, migre textos por jornada e preserve o comportamento no idioma padrão durante a transição.
-2. Extraia frases completas com chaves estáveis, variáveis tipadas e pluralização adequada ao idioma. Use APIs de internacionalização para números, moedas e datas. Preserve códigos de erro, valores monetários, instantes e demais dados em formatos estáveis nos contratos da API.
-3. Propague o idioma selecionado aos pontos que geram conteúdo. Em SSR, alinhe a seleção entre servidor e navegador e a inclua na chave de cache ou configure a variação da resposta. Atualize os atributos de idioma e direção do documento e valide layouts da direita para a esquerda quando houver idiomas desse tipo.
-4. Teste seleção e troca de idioma, fallback, chaves ausentes, paridade de variáveis, regras de plural, textos longos, moeda, fuso e viradas de data. Confira páginas, mensagens de erro e notificações nos idiomas suportados. Use pseudolocalização para revelar textos fixos e problemas de layout.
-5. Entregue as alterações, os resultados dos testes e a lista de traduções pendentes, com instruções para adicionar um idioma e verificar sua cobertura.
+1. Reuse the stack's library and conventions. In new projects, configure catalogs and language resolution before adding screens. In existing projects, migrate text by journey while preserving default-language behavior during the transition.
+2. Extract complete sentences with stable keys, typed variables, and language-appropriate plural rules. Use internationalization APIs for numbers, currencies, and dates. Keep error codes, monetary values, timestamps, and other API contract data in stable formats.
+3. Pass the selected language to each content generator. For server-side rendering, align language selection between server and browser and include it in the cache key or configure response variation. Set the document's language and direction attributes and verify right-to-left layouts when applicable.
+4. Test language selection and switching, fallback, missing keys, variable parity, plural rules, long text, currency, time zones, and date boundaries. Check pages, error messages, and notifications across supported languages. Use pseudolocalization to expose hard-coded text and layout problems.
+5. Deliver changes, test results, and outstanding translations, with instructions for adding a language and verifying coverage.
 
-### Exemplo
+### Example
 
-Para internacionalizar uma tela, extraia os textos para arquivos de tradução, use formatação de datas, números e moedas por localidade e teste um idioma com textos mais longos e outro com escrita da direita para a esquerda.
+To internationalize a screen, extract text into translation files, format dates, numbers, and currencies by locale, and test one language with longer strings and another with right-to-left writing.
 
-## Skills relacionadas
+## Related skills
 
-- [frontend-design](../frontend-design/SKILL.md) para ajustes de interface e responsividade.
-- [accessibility-audit-and-remediation](../accessibility-audit-and-remediation/SKILL.md) para revisar idioma do documento e conteúdo acessível.
-- [course-content-localization](../course-content-localization/SKILL.md) para localizar conteúdo de cursos.
+- [frontend-design](../frontend-design/SKILL.md) for interface and responsive layout adjustments.
+- [accessibility-audit-and-remediation](../accessibility-audit-and-remediation/SKILL.md) for reviewing document language and accessible content.
+- [course-content-localization](../course-content-localization/SKILL.md) for localizing course material.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
