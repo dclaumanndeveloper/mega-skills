@@ -3,35 +3,35 @@ name: rabbitmq-implementation
 description: Use when implementing RabbitMQ producers and consumers, configuring a broker, or improving the reliability and performance of an existing RabbitMQ integration. Use também para implementar ou otimizar produtores, consumidores, filas e confiabilidade no RabbitMQ.
 ---
 
-# Implementação eficiente de RabbitMQ
+# Efficient RabbitMQ implementation
 
-Implemente ou otimize a integração com base no contrato de entrega e na carga real. Cubra execução local com Docker Compose e os requisitos de produção.
+Implement or optimize the integration using its delivery contract and representative load. Cover local Docker Compose and production requirements.
 
-## 1. Mapear e definir a topologia
+## 1. Map and define topology
 
-- Detecte linguagem, cliente AMQP, versão do RabbitMQ, método de implantação e topologia existente. Identifique produtores, consumidores, tamanho e volume de mensagens, latência, durabilidade e ordenação exigidas. Preserve contratos existentes ou prepare uma migração compatível.
-- Defina exchanges, bindings, routing keys, filas, schemas versionados e identificadores estáveis. Use configurações compatíveis com a versão instalada. Considere quorum queues para filas duráveis que precisem de alta disponibilidade. Dimensione o cluster e valide o comportamento quando o quórum é perdido.
-- Em Docker Compose local, configure versão da imagem, healthcheck, armazenamento e credenciais apropriados ao projeto. Em produção, configure TLS, identidades de aplicação, permissões por vhost, administração restrita, limites e monitoramento. Preserve dados ao atualizar a topologia. Para propriedades imutáveis, planeje nova fila e transferência controlada.
+- Detect the language, AMQP client, RabbitMQ version, deployment method, and existing topology. Identify producers, consumers, message size and volume, latency, durability, and ordering requirements. Preserve existing contracts or plan a compatible migration.
+- Define exchanges, bindings, routing keys, queues, versioned schemas, and stable IDs. Match settings to the installed version. Consider quorum queues for durable queues requiring high availability. Size the cluster and verify behavior when quorum is lost.
+- For local Docker Compose, configure the image version, health check, storage, and suitable credentials. In production, set up TLS, application identities, per-vhost permissions, restricted administration, limits, and monitoring. Preserve data when changing topology. For immutable properties, plan a new queue and controlled transfer.
 
-## 2. Implementar produtores e consumidores
+## 2. Implement producers and consumers
 
-- Reutilize conexões e gerencie canais conforme as regras do cliente. Use publisher confirms com limite de publicações em voo. Para publicações que precisam chegar a uma fila, use `mandatory` e correlacione os retornos com a publicação. Considere confirmação e roteamento antes de registrar sucesso.
-- Quando a gravação no banco precisar gerar um evento, use outbox transacional ou mecanismo equivalente. Em timeout de confirmação ou perda da conexão, trate a entrega como indeterminada. Republicações usam o mesmo identificador e os consumidores toleram duplicatas.
-- Use ACK manual após persistir o efeito e o registro de deduplicação na mesma transação quando estiverem no mesmo banco. Para efeitos externos, use uma chave de idempotência suportada pelo destino ou reconcilie o estado antes de repetir. Após reconexão, recupere canais, topologia e assinaturas conforme o cliente.
-- Ajuste prefetch e concorrência conforme latência do handler, capacidade das dependências e necessidade de ordenação. Limite o buffer do produtor e respeite sinais de bloqueio do broker. Use retries limitados com espera para falhas transitórias. Direcione falhas permanentes ou tentativas esgotadas a uma DLQ e verifique a política de dead-letter e a durabilidade necessária antes de depender dessa entrega.
+- Reuse connections and manage channels according to the client rules. Use publisher confirms and bound in-flight publications. Where a publication must reach a queue, use `mandatory` and correlate returns with their publications. Verify confirmation and routing before reporting success.
+- Use a transactional outbox or equivalent when a database write must emit an event. Treat delivery as uncertain after confirm timeout or connection loss. Reuse IDs on republish and make consumers tolerate duplicates.
+- Acknowledge manually after persisting the effect and deduplication record in the same transaction when they share a database. For external effects, use an idempotency key supported by the destination or reconcile state before retrying. Restore channels, topology, and subscriptions after reconnect according to the client.
+- Tune prefetch and concurrency for handler latency, dependency capacity, and ordering. Bound producer buffers and honor broker blocking signals. Use bounded retries with backoff for transient failures. Route permanent failures or exhausted retries to a DLQ and verify dead-letter policy and durability before relying on delivery.
 
-## 3. Medir e operar
+## 3. Measure and operate
 
-- Registre uma linha de base de taxa de publicação e consumo, latência de confirmação e processamento, mensagens prontas e não confirmadas, reentregas, DLQ, conexões e alarmes de disco e memória. Ajuste prefetch, concorrência ou janela de publicação com carga representativa e verifique regressões.
-- Teste publicação sem rota, timeout de confirmação, duplicata, queda após persistir o efeito e antes do ACK, consumidor lento e mensagem inválida. Em ambiente apropriado, verifique recuperação do broker e impacto da perda de um nó quando houver cluster.
-- Entregue código, configuração e passos de execução. Documente garantias por etapa, métricas e alertas, procedimento de reprocessamento da DLQ e limites verificados. Inclua pendências de produção e instruções de reversão quando alterar uma integração existente.
+- Baseline publish and consume rates, confirmation and processing latency, ready and unacknowledged messages, redeliveries, DLQ, connections, and disk and memory alarms. Tune prefetch, concurrency, or the publish window with representative load and check regressions.
+- Test unroutable messages, confirm timeouts, duplicates, crashes after persistence and before ACK, slow consumers, and invalid messages. In a suitable environment, verify broker recovery and the impact of losing a node in clustered deployments.
+- Deliver code, configuration, and run instructions. Document guarantees at each stage, metrics and alerts, DLQ replay, and verified limits. Include outstanding production checks and rollback instructions when changing an existing integration.
 
-### Exemplo
+### Example
 
-Grave o pedido e a linha de outbox na mesma transação. O publicador aguarda o confirm e observa retornos de roteamento. Se o confirm expirar, mantenha o evento pendente e reutilize o identificador na nova tentativa. O consumidor registra o efeito e o identificador juntos antes do ACK. Uma reentrega após falha encontra o registro existente e confirma a mensagem, preservando o efeito já aplicado.
+Write an order and its outbox row in one transaction. Have the publisher wait for confirmation and check routing returns. On confirm timeout, keep the event pending and reuse its ID on retry. Have the consumer persist the effect with the ID before ACK. A redelivery after failure then finds the existing record and acknowledges it without repeating the effect.
 
-### Referências
+### References
 
-- [Publisher confirms e ACKs](https://www.rabbitmq.com/docs/confirms)
-- [Confiabilidade](https://www.rabbitmq.com/docs/reliability)
+- [Publisher confirms and acknowledgments](https://www.rabbitmq.com/docs/confirms)
+- [Reliability](https://www.rabbitmq.com/docs/reliability)
 - [Quorum queues](https://www.rabbitmq.com/docs/quorum-queues)
