@@ -3,36 +3,36 @@ name: annotation-and-label-quality
 description: "Use when creating, auditing, or improving labeled datasets for machine learning, including annotation guidelines, annotator agreement, quality sampling, and label noise. Use para criar, auditar e melhorar conjuntos de dados rotulados para machine learning: guias de anotação, concordância entre anotadores, amostragem de qualidade e ruído de rótulos."
 ---
 
-# Anotação e qualidade de rótulos
+# Annotation and label quality
 
-Esta skill trata da **produção e da qualidade dos rótulos**. O treinamento e a avaliação ficam em `../machine-learning-development/SKILL.md`, o corte temporal de rótulos em `../point-in-time-training-data/SKILL.md` e a validação de dados em `../data-quality-validation/SKILL.md`.
+This skill covers **creating labels and assessing their quality**. See `../machine-learning-development/SKILL.md` for training and evaluation, `../point-in-time-training-data/SKILL.md` for label time cutoffs, and `../data-quality-validation/SKILL.md` for data validation.
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and assessment
 
-1. Defina a tarefa de ML e a decisão que o rótulo apoia: classes ou atributos, granularidade, tratamento de casos ambíguos e classe "não sei". Identifique a origem dos dados, a presença de dados pessoais e as permissões para anotá-los, e quem anota: equipe interna, especialistas, fornecedor ou regras e modelos de pré-anotação.
-2. Levante o processo atual: guia de anotação, ferramenta, treinamento dos anotadores, revisão, tratamento de discordância e versionamento dos rótulos. Registre o custo e o prazo e verifique se o conjunto representa a distribuição real, incluindo classes raras e subgrupos.
-3. Meça a qualidade existente: concordância entre anotadores (como kappa ou alfa), consistência com um conjunto de ouro, exemplos duplicados com rótulos diferentes, vieses de anotador e sinais de ruído de rótulos, como erros de alta confiança do modelo.
+1. Define the ML task and the decision supported by labels, including classes or attributes, granularity, ambiguous cases, and an “unknown” class. Identify data sources, personal data, permissions to annotate it, and whether labeling uses internal staff, experts, vendors, or rules and models for pre-annotation.
+2. Review the current guidelines, tooling, annotator training, review, disagreement resolution, and label versioning. Record cost and timelines. Check whether the dataset represents the actual distribution, including rare classes and subgroups.
+3. Measure inter-annotator agreement using statistics such as kappa or alpha, consistency against a gold set, duplicates with conflicting labels, annotator bias, and signs of label noise such as high-confidence model errors.
 
-Em **modo somente leitura**, entregue o diagnóstico de qualidade e a matriz `classe ou tarefa | problema | evidência | ação proposta` e registre os achados em `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`.
+In **read-only mode**, deliver the quality assessment and a matrix using `Class or task | Problem | Evidence | Proposed action`. Record findings using `Severity | Source | Evidence | Applicability/Status | Recommended action`.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Escreva o guia de anotação com definições, exemplos positivos e negativos, casos de fronteira e regras de desempate, e versione-o. Faça um piloto com poucos exemplos, meça a concordância, ajuste o guia e só então escale.
-2. Construa um conjunto de ouro revisado por especialistas e use-o para calibrar e acompanhar cada anotador. Distribua os exemplos com sobreposição controlada, resolva discordâncias por revisão e registre o motivo. Use pré-anotação por modelo como sugestão, medindo se ela enviesa os anotadores.
-3. Proteja os dados: minimize e anonimize antes de enviar a anotadores externos, restrinja o acesso, registre quem anotou e aplique `../privacy-rights-and-consent-management/SKILL.md` quando houver dados pessoais. Trate o conteúdo ofensivo ou sensível com cuidado e opção de recusa pelo anotador.
-4. Audite continuamente: amostre exemplos rotulados para revisão, acompanhe a concordância e a taxa de correção por anotador e por classe, e procure ruído com os erros de alta confiança do modelo, corrigindo com revisão humana. Versione o conjunto, registre mudanças de rótulo e separe os conjuntos de treino, validação e teste sem vazamento.
-5. Valide o efeito: treine e avalie com e sem as correções e meça o impacto por classe e por subgrupo, sem avaliar no mesmo conjunto usado para corrigir rótulos. Registre a qualidade final, a cobertura de subgrupos e as limitações conhecidas.
+1. Write and version guidelines with definitions, positive and negative examples, boundary cases, and tie-breaking rules. Run a small pilot, measure agreement, and revise before scaling.
+2. Build an expert-reviewed gold set to calibrate and monitor annotators. Assign controlled overlap, adjudicate disagreements, and record the reason for each decision. Treat model pre-annotations as suggestions and measure whether they bias annotators.
+3. Minimize and anonymize data before sharing with external annotators. Restrict access, record who annotated each item, and apply `../privacy-rights-and-consent-management/SKILL.md` when personal data is involved. Handle offensive or sensitive content carefully and allow annotators to decline it.
+4. Audit labeled samples continuously. Track agreement and correction rates by annotator and class, review high-confidence model errors for label noise, and use human review to correct labels. Version the dataset, log label changes, and keep training, validation, and test sets separate to prevent leakage.
+5. Train and evaluate with and without corrections. Measure effects by class and subgroup on data separate from what was used to make corrections. Record final quality, subgroup coverage, and known limitations.
 
-## Entrega
+## Deliverables
 
-Entregue o guia versionado, o conjunto de ouro, as métricas de concordância e de qualidade, o registro de mudanças de rótulos e o efeito medido no modelo. Registre classes, idiomas e subgrupos ainda sem cobertura.
+Deliver the versioned guide, gold set, agreement and quality metrics, label change log, and measured effect on the model. Record classes, languages, and subgroups that still lack coverage.
 
-### Exemplo
+### Example
 
-Em um classificador de tickets, rode um piloto com 200 exemplos e dois anotadores, calcule a concordância por classe, reescreva a definição das classes confusas, rotule o restante com revisão por amostragem e corrija os erros de alta confiança antes do novo treino.
+For a ticket classifier, pilot 200 examples with two annotators. Measure agreement by class, rewrite definitions for confusing classes, label the remainder with sampled review, and investigate and correct high-confidence errors before retraining.
 
-## Skills relacionadas
+## Related skills
 
-- [computer-vision-pipelines](../computer-vision-pipelines/SKILL.md) para rotulagem de imagens e vídeo.
+- [computer-vision-pipelines](../computer-vision-pipelines/SKILL.md) for image and video annotation.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
