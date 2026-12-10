@@ -3,40 +3,40 @@ name: email-marketing-campaigns
 description: "Use when planning or running email marketing campaigns and newsletters: audience segmentation, consent and unsubscribe, content, deliverability, testing, and measurement. Use para planejar ou executar campanhas de e-mail marketing e newsletters: segmentação, consentimento e descadastro, conteúdo, entregabilidade, testes e medição."
 ---
 
-# Campanhas de e-mail marketing
+# Email marketing campaigns
 
-Esta skill trata de **mensagens em massa de marketing**. Mensagens transacionais ficam em [transactional-notifications-and-delivery](../transactional-notifications-and-delivery/SKILL.md), a autenticação do domínio em [email-domain-authentication](../email-domain-authentication/SKILL.md), consentimento e direitos dos titulares em [privacy-rights-and-consent-management](../privacy-rights-and-consent-management/SKILL.md) e experimentos em [ab-testing-experimentation](../ab-testing-experimentation/SKILL.md). Aponte onde a revisão jurídica é necessária.
+Use this skill for bulk marketing messages and newsletters. See [transactional-notifications-and-delivery](../transactional-notifications-and-delivery/SKILL.md) for transactional email, [email-domain-authentication](../email-domain-authentication/SKILL.md) for domain authentication, [privacy-rights-and-consent-management](../privacy-rights-and-consent-management/SKILL.md) for consent and data rights, and [ab-testing-experimentation](../ab-testing-experimentation/SKILL.md) for experiments. Identify where legal review is needed.
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Review and planning
 
-1. Defina o objetivo da campanha (ativar, converter, reter, informar), o público, a oferta e a métrica de sucesso. Separe a lista de marketing dos e-mails transacionais, com remetentes e fluxos próprios.
-2. Verifique a base legal e o consentimento de cada contato: origem, data, finalidade e prova do aceite. Não use listas compradas ou contatos sem permissão e respeite as preferências e a supressão de quem saiu.
-3. Segmente por comportamento e interesse declarado, não só por dados demográficos, e defina o que cada segmento recebe e com que frequência, para evitar fadiga.
-4. Planeje o conteúdo: assunto e texto de pré-visualização, uma chamada para a ação principal, versão em texto, personalização com valores padrão e rodapé com identificação do remetente e descadastro visível.
-5. Revise a entregabilidade: autenticação do domínio configurada, histórico de reputação, limpeza de endereços inválidos ou inativos e aquecimento gradual de um novo domínio ou IP.
+1. Define the campaign goal, audience, offer, and success metric. Keep marketing lists, senders, and workflows separate from transactional email.
+2. Verify the legal basis and each contact's consent, including its source, date, purpose, and evidence. Exclude purchased lists and contacts without permission. Respect preferences and suppression lists.
+3. Segment by behavior and stated interests as well as relevant demographics. Define content and frequency for each segment to avoid fatigue.
+4. Plan the subject, preview text, primary call to action, plain-text version, personalization fallbacks, and footer with sender identification and a visible unsubscribe link.
+5. Review domain authentication, sender reputation, invalid or inactive addresses, and gradual warm-up for a new domain or IP.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Implemente o descadastro simples em um clique, inclusive o cabeçalho de descadastro de um clique exigido pelos grandes provedores, e processe o pedido imediatamente, sem pedir login.
-2. Construa o e-mail em HTML simples e responsivo, com imagens opcionais e texto alternativo, e teste a renderização nos principais clientes, no modo escuro e com imagens bloqueadas.
-3. Envie primeiro a uma amostra, acompanhe rejeições, reclamações de spam (mantenha bem abaixo de cerca de 0,3%) e descadastros, e só então a lista completa, em lotes. Interrompa o envio se os indicadores piorarem.
-4. Teste uma variável por vez (assunto, horário, chamada para a ação) com amostras suficientes e critério definido antes, conforme [ab-testing-experimentation](../ab-testing-experimentation/SKILL.md).
-5. Meça conversão e receita por campanha em vez de depender só da taxa de abertura, que é imprecisa por causa de proteções de privacidade dos clientes de e-mail, e atribua com links marcados.
-6. Mantenha a higiene da lista: remova endereços com rejeição permanente, reduza o envio a quem não interage há meses e registre o consentimento e as alterações.
+1. Implement one-click unsubscribe, including the header required by major mailbox providers. Process requests immediately without requiring sign-in.
+2. Build responsive HTML with optional images and alternative text. Test major email clients, dark mode, and blocked images.
+3. Send to a sample first. Monitor bounces, spam complaints, and unsubscribes. Keep complaints well below approximately 0.3% and send the remaining list in batches only after reviewing results. Pause if indicators deteriorate.
+4. Test one variable at a time, such as subject, timing, or call to action. Define sample size and success criteria in advance using [ab-testing-experimentation](../ab-testing-experimentation/SKILL.md).
+5. Measure conversions and revenue by campaign using tagged links. Account for privacy protections that make open rates unreliable.
+6. Remove permanently bounced addresses, reduce sending to long-inactive contacts, and record consent and list changes.
 
-## Entrega
+## Delivery
 
-Entregue o plano da campanha, os segmentos e as bases legais, o e-mail testado nos clientes principais, a configuração de descadastro e autenticação, o relatório de resultados por segmento e as ações de higiene da lista.
+Deliver the campaign plan, segments and legal bases, email rendering results, unsubscribe and authentication configuration, results by segment, and list hygiene actions.
 
-### Exemplo
+### Example
 
-Para uma campanha de reativação, selecione contatos com consentimento válido e sem compra há seis meses, envie a uma amostra de 5%, confirme reclamações abaixo do limite, ofereça descadastro em um clique e compare a receita com o grupo de controle.
+For a reactivation campaign, select contacts with valid consent who have not purchased in six months. Send to a 5% sample, check that complaints stay below the threshold, offer one-click unsubscribe, and compare revenue against a control group.
 
-## Skills relacionadas
+## Related skills
 
-- [transactional-notifications-and-delivery](../transactional-notifications-and-delivery/SKILL.md) para mensagens transacionais separadas das de marketing.
-- [email-domain-authentication](../email-domain-authentication/SKILL.md) para SPF, DKIM e DMARC.
-- [privacy-rights-and-consent-management](../privacy-rights-and-consent-management/SKILL.md) para consentimento e supressão.
-- [conversion-optimization-and-landing-pages](../conversion-optimization-and-landing-pages/SKILL.md) para a página de captação que alimenta as campanhas.
+- [transactional-notifications-and-delivery](../transactional-notifications-and-delivery/SKILL.md) for separate transactional flows.
+- [email-domain-authentication](../email-domain-authentication/SKILL.md) for SPF, DKIM, and DMARC.
+- [privacy-rights-and-consent-management](../privacy-rights-and-consent-management/SKILL.md) for consent and suppression.
+- [conversion-optimization-and-landing-pages](../conversion-optimization-and-landing-pages/SKILL.md) for the landing pages that feed campaigns.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply equivalent minimum checks and record open items.

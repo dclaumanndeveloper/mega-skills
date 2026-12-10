@@ -3,31 +3,31 @@ name: requirements-discovery-and-solution-design
 description: "Use when clarifying requirements, comparing designs for a new feature, or redesigning an existing workflow. Use ao descobrir requisitos e desenhar ou validar soluções."
 ---
 
-# Descoberta de requisitos e desenho de soluções
+# Requirements discovery and solution design
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Review and diagnosis
 
-1. Leia a solicitação, o código e a documentação relevante. Identifique quem usa o fluxo, qual resultado precisa alcançar e quais restrições técnicas, operacionais ou de negócio se aplicam.
-2. Para funcionalidades novas, descreva a jornada e as integrações esperadas. Para redesenhos, mapeie o fluxo atual, seus consumidores, dados existentes e pontos de atrito. Registre evidências e os comportamentos que precisam ser preservados.
-3. Diferencie requisitos confirmados, hipóteses e decisões em aberto. Esclareça as dúvidas que alteram o escopo ou o resultado esperado. Para pedidos somente de diagnóstico, entregue o mapa do problema e as decisões pendentes.
+1. Read the request, code, and relevant documentation. Identify the people using the workflow, the outcome they need, and applicable technical, operational, and business constraints.
+2. For new features, describe the expected journey and integrations. For redesigns, map the current flow, its consumers, existing data, and friction points. Record evidence and behaviors that must be preserved.
+3. Distinguish confirmed requirements, assumptions, and open decisions. Clarify questions that change scope or the expected outcome. For diagnostic requests, deliver the problem map and open decisions.
 
-## Parte 2 — Desenho e validação
+## Part 2 — Design and validation
 
-1. Compare abordagens viáveis quando houver uma escolha real. Avalie esforço, experiência do usuário, custo de operação e possibilidade de reversão. Em redesenhos, avalie compatibilidade, migração e coexistência de versões.
-2. Registre a opção escolhida e os motivos. Descreva jornada, contratos, estados e erros relevantes. Defina critérios de aceite observáveis para fluxos principais, exceções e compatibilidade.
-3. Quando uma incerteza exigir validação prática, faça um protótipo no escopo autorizado. Defina uma pergunta e um resultado esperado antes do teste. Registre o que o protótipo demonstrou e o que ficou pendente.
-4. Entregue uma especificação curta com escopo, decisões, critérios de aceite e dependências. Use a especificação como entrada para a implementação quando essa etapa fizer parte do pedido.
+1. Compare viable approaches when a meaningful choice exists. Evaluate effort, user experience, operating costs, and reversibility. For redesigns, assess compatibility, migration, and coexistence of versions.
+2. Record the chosen option and its rationale. Describe the journey, contracts, states, and relevant failures. Define observable acceptance criteria for primary flows, exceptions, and compatibility.
+3. When uncertainty requires practical validation, build a prototype within the authorized scope. Define the question and expected result before testing. Record what the prototype demonstrated and what remains open.
+4. Deliver a short specification covering scope, decisions, acceptance criteria, and dependencies. Use it as input for implementation when that phase is part of the request.
 
-### Exemplo
+### Example
 
-Antes de construir um fluxo de aprovação, entreviste quem o usa, registre requisitos e restrições, compare duas soluções com seus riscos e valide a escolhida com um protótipo ou cenário de uso.
+Before building an approval workflow, interview its users, capture requirements and constraints, compare two options and their risks, and validate the chosen option with a prototype or usage scenario.
 
-## Referência e skills relacionadas
+## Reference and related skills
 
-- [Superpowers — Brainstorming](https://github.com/obra/superpowers/tree/main/skills/brainstorming) para explorar necessidades e comparar abordagens.
-- [spec-to-implementation](../spec-to-implementation/SKILL.md) para transformar a especificação em etapas verificáveis.
-- [architecture-documentation-and-decisions](../architecture-documentation-and-decisions/SKILL.md) para registrar decisões arquiteturais duráveis.
-- [usability-testing-and-ux-research](../usability-testing-and-ux-research/SKILL.md) para validar a solução com pessoas reais.
-- [agile-planning-and-estimation](../agile-planning-and-estimation/SKILL.md) para planejar e priorizar a entrega depois de definir o que construir.
+- [Superpowers — Brainstorming](https://github.com/obra/superpowers/tree/main/skills/brainstorming) for exploring needs and comparing approaches.
+- [spec-to-implementation](../spec-to-implementation/SKILL.md) for converting the specification into verifiable steps.
+- [architecture-documentation-and-decisions](../architecture-documentation-and-decisions/SKILL.md) for durable architecture decision records.
+- [usability-testing-and-ux-research](../usability-testing-and-ux-research/SKILL.md) for validating with real users.
+- [agile-planning-and-estimation](../agile-planning-and-estimation/SKILL.md) for planning and prioritizing delivery after defining what to build.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply equivalent minimum checks and record open items.
