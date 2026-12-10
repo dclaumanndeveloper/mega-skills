@@ -3,23 +3,23 @@ name: accessible-course-audit-and-remediation
 description: "Use when a digital course, LMS assessment, PDF, or training video needs an accessibility review or presents a barrier for learners using assistive technologies. Use ao auditar ou corrigir a acessibilidade de cursos digitais."
 ---
 
-# Acessibilidade de cursos digitais
+# Digital course accessibility
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and assessment
 
-1. Inventarie páginas, anexos, vídeos, avaliações e ferramentas externas. Mapeie as jornadas de matrícula, acesso ao material, entrega, consulta de nota e conclusão. Identifique a versão do curso, os perfis de acesso e o que pode ser corrigido no conteúdo, no tema do LMS ou com o fornecedor.
-2. Use a [WCAG 2.2](https://www.w3.org/TR/WCAG22/) como referência para critérios aplicáveis dos níveis A e AA. Combine verificações automatizadas com testes manuais usando uma conta de aluno. Registre navegador, tecnologia assistiva e escopo testado. Percorra as jornadas usando teclado e leitor de tela. Verifique foco visível e desobstruído, ordem de navegação, armadilhas de teclado e retorno de foco ao fechar diálogos ou sair de componentes incorporados. Teste zoom, refluxo, contraste, títulos, nomes de controles, instruções e mensagens de erro.
-3. Em PDFs, verifique se o texto pode ser lido, além de idioma, marcação semântica, ordem de leitura, imagens, tabelas e campos de formulário. Em vídeos, confira controles por teclado, precisão e sincronização das legendas, identificação de falantes, sons relevantes e acesso à informação visual necessária. Em avaliações, teste as acomodações do temporizador quando aplicáveis, o comportamento ao expirar, a preservação das respostas ao retomar, o envio, a pontuação e o retorno de notas e feedback.
-4. Registre localização, passos de reprodução, impacto, critério aplicável, evidência e responsável por cada achado. Dê prioridade a barreiras que impedem uma etapa obrigatória. Se a auditoria cobrir uma amostra, delimite a cobertura e mantenha as verificações restantes como pendentes. Uma varredura automatizada sem alertas não comprova conformidade.
+1. Inventory pages, attachments, videos, assessments, and external tools. Map enrollment, material access, submission, grade lookup, and completion. Identify course version, roles, and whether fixes belong in course content, the LMS theme, or the vendor's product.
+2. Use [WCAG 2.2](https://www.w3.org/TR/WCAG22/) for applicable level A and AA criteria. Combine automated and manual checks with a learner account. Record browser, assistive technology, and scope. Navigate with keyboard and screen reader. Check visible, unobscured focus, navigation order, keyboard traps, and focus return after dialogs or embedded components. Test zoom, reflow, contrast, headings, control names, instructions, and errors.
+3. Verify readable PDF text, language, tags, reading order, images, tables, and form fields. For video, verify keyboard controls, caption accuracy and synchronization, speaker labels, meaningful sounds, and access to essential visual information. For assessments, verify timer accommodations, expiry, preserving answers on resumption, submission, scores, grades, and feedback.
+4. Record location, reproduction steps, impact, applicable criterion, evidence, and owner per finding. Prioritize barriers blocking mandatory steps. Document sample coverage and pending checks. Automated scans alone are insufficient to establish conformance.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Corrija em uma cópia de teste. Use `accessibility-audit-and-remediation` para componentes web e `accessible-media-production` para legendas descritivas e audiodescrição. Corrija PDFs na fonte quando disponível. Em digitalizações, revise o reconhecimento de texto e valide estrutura, ordem de leitura e equivalência do conteúdo, inclusive se disponibilizar uma versão em HTML.
-2. Para ferramentas externas, corrija a configuração ou encaminhe o defeito ao fornecedor com evidência reproduzível. Quando houver uma barreira obrigatória, disponibilize um fluxo acessível equivalente antes da publicação e confirme que ele pode ser encontrado na plataforma de destino antes de entrar no componente com a barreira. Para avaliações, preserve os mesmos objetivos, acomodações de tempo, critérios de correção, acesso a feedback e efeitos sobre a conclusão do curso. Mantenha o fluxo afetado pendente se a equivalência ainda não tiver sido validada.
-3. Repita as jornadas afetadas na visão de aluno com teclado e leitor de tela, incluindo abrir anexos e ferramentas incorporadas, enviar respostas e consultar resultados. Confira permissões, datas, notas e regras de conclusão com `lms-course-publishing`. Em turmas ativas, preserve entregas, tentativas e histórico acadêmico ao trocar ou atualizar atividades.
+1. Fix issues in a test copy. Use `accessibility-audit-and-remediation` for web components and `accessible-media-production` for descriptive captions and audio description. Fix PDFs at the source where possible. Review OCR for scanned materials and verify structure, reading order, and equivalent content, including any HTML version.
+2. Fix external tool configuration or report reproducible evidence to the vendor. For a mandatory step with a barrier, provide an equivalent accessible route before publication and verify that it is discoverable before learners reach the barrier. Preserve the assessment objectives, time accommodations, scoring, feedback, and completion effects. Keep the affected route pending until equivalence is verified.
+3. Rerun affected journeys as a learner with keyboard and screen reader, including attachments, embedded tools, submissions, and results. Check permissions, dates, grades, and completion with `lms-course-publishing`. Preserve submissions, attempts, and academic history in active cohorts.
 
-Entregue o relatório com escopo, achados, correções, evidências de reteste e pendências. Vincule qualquer declaração de conformidade aos critérios e às jornadas efetivamente avaliados.
+Deliver the scope, findings, fixes, retest evidence, and pending checks. Limit conformance claims to criteria and journeys actually assessed.
 
-### Exemplo
+### Example
 
-Em um módulo com vídeos sem legendas e um PDF digitalizado como imagem, registre cada barreira com evidência, corrija legendas e texto alternativo, gere uma versão do PDF com texto selecionável e confirme a leitura com um leitor de tela.
+For a module with uncaptioned videos and an image-only scanned PDF, record each barrier, correct captions and alternative text, provide a PDF with selectable text, and verify it with a screen reader.
