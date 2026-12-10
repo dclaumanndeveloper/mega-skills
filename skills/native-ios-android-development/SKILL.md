@@ -3,35 +3,35 @@ name: native-ios-android-development
 description: "Use when building or reviewing native mobile apps with Swift/SwiftUI on iOS or Kotlin/Jetpack Compose on Android: architecture, lifecycle, state, concurrency, permissions, background work, and quality. Use para construir ou revisar apps móveis nativos com Swift/SwiftUI no iOS ou Kotlin/Jetpack Compose no Android: arquitetura, ciclo de vida, estado, concorrência, permissões, trabalho em segundo plano e qualidade."
 ---
 
-# Desenvolvimento móvel nativo (iOS e Android)
+# Native mobile development for iOS and Android
 
-Esta skill trata do **código de apps nativos**. Segurança do app fica em `../mobile-app-security/SKILL.md`, testes de ponta a ponta em `../mobile-end-to-end-testing/SKILL.md`, build e distribuição em `../mobile-release-and-distribution/SKILL.md`, React Native e Expo em `../react-native-expo-performance/SKILL.md`, uso offline em `../offline-first-and-data-sync/SKILL.md` e acessibilidade em `../mobile-accessibility/SKILL.md`.
+This skill covers **native app code**. See `../mobile-app-security/SKILL.md` for app security, `../mobile-end-to-end-testing/SKILL.md` for end-to-end testing, `../mobile-release-and-distribution/SKILL.md` for builds and distribution, `../react-native-expo-performance/SKILL.md` for React Native and Expo, `../offline-first-and-data-sync/SKILL.md` for offline use, and `../mobile-accessibility/SKILL.md` for accessibility.
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and assessment
 
-1. Identifique as plataformas e versões mínimas, a linguagem (Swift, Kotlin), o framework de interface (SwiftUI/UIKit, Jetpack Compose/Views), o gerenciador de dependências e a arquitetura em uso. Para novos projetos, confirme se um framework multiplataforma não atende melhor.
-2. Revise a arquitetura: separação entre interface, estado e dados (por exemplo, MVVM ou fluxo unidirecional), injeção de dependências, módulos e testabilidade, sem lógica de negócio em telas.
-3. Revise o ciclo de vida e o estado: rotação, processo morto e restauração de estado, navegação, estado de interface imutável e observável e vazamentos por referências a telas.
-4. Revise concorrência e rede: Swift Concurrency e `async/await` ou coroutines e Flow, cancelamento, thread principal livre, retentativas, caches e comportamento sem conexão ou com conexão ruim.
-5. Revise permissões e trabalho em segundo plano: pedir permissões no contexto, com a justificativa e o tratamento de recusa, limites do sistema para trabalho em segundo plano (BGTaskScheduler, WorkManager), notificações e consumo de bateria e dados.
-6. Revise a qualidade: crashes e ANRs em ferramentas de relatório, desempenho de inicialização e rolagem, tamanho do app e conformidade com as diretrizes das lojas (Human Interface Guidelines, Material).
+1. Identify platforms and minimum versions, languages (Swift and Kotlin), UI frameworks (SwiftUI or UIKit, Jetpack Compose or Views), dependency manager, and existing architecture. For new projects, check whether a cross-platform framework better meets the requirements.
+2. Review separation of UI, state, and data, such as MVVM or unidirectional data flow. Check dependency injection, modules, testability, and whether business logic stays outside screens.
+3. Review lifecycle and state, including rotation, process death and state restoration, navigation, immutable and observable UI state, and leaks caused by screen references.
+4. Review concurrency and networking, including Swift Concurrency and `async/await` or coroutines and Flow, cancellation, main-thread responsiveness, retries, caches, and behavior on weak or unavailable connections.
+5. Review contextual permission requests, explanations, denial handling, system limits on background work (BGTaskScheduler and WorkManager), notifications, and battery and data use.
+6. Review crash and ANR reports, startup and scrolling performance, app size, and platform guidelines such as Human Interface Guidelines and Material.
 
-Em **modo somente leitura**, entregue os achados, no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem alterar o projeto.
+In **read-only mode**, deliver findings using `Severity | Source | Evidence | Applicability/Status | Recommended action`. Leave the project untouched.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Siga as convenções oficiais da plataforma e a arquitetura do projeto, com mudanças pequenas e testáveis. Mantenha a lógica fora das telas, com estado imutável e efeitos controlados.
-2. Escreva testes unitários da lógica e de interface de componentes (por exemplo, XCTest e Swift Testing, JUnit e testes de Compose) e rode em simuladores e em dispositivos reais representativos, incluindo versões antigas do sistema.
-3. Meça desempenho com as ferramentas da plataforma (Instruments, Android Studio Profiler, Macrobenchmark) antes e depois, e trate crashes a partir dos relatórios de produção.
-4. Valide o ciclo de vida: rotação, processo encerrado pelo sistema, interrupções, modo econômico, permissões negadas e conexão instável.
-5. Documente a arquitetura, o processo de build e as decisões específicas de plataforma, e registre o que depende de dispositivo ou conta de loja indisponível.
+1. Follow official platform conventions and the project's architecture. Make small, testable changes. Keep business logic outside screens, use immutable state, and control side effects.
+2. Write unit tests for logic and UI tests for components using tools such as XCTest and Swift Testing, JUnit, and Compose tests. Run on representative simulators and physical devices, including older OS versions.
+3. Measure performance before and after with platform tools such as Instruments, Android Studio Profiler, or Macrobenchmark. Address crashes using production reports.
+4. Verify rotation, system process termination, interruptions, power saving, permission denial, and unstable connectivity.
+5. Document architecture, build steps, and platform-specific decisions. Record checks that depend on unavailable devices or store accounts.
 
-## Entrega
+## Deliverables
 
-Entregue as alterações, os testes, as medições, os achados por plataforma e o que não foi verificado em dispositivos ou versões específicas.
+Deliver changes, tests, measurements, platform-specific findings, and any device or version combinations still unverified.
 
-### Exemplo
+### Example
 
-Se um app Android perde o formulário ao girar a tela, mova o estado para um `ViewModel` com estado salvo, teste a rotação e a morte do processo e confirme em um dispositivo real que os dados voltam.
+If rotating an Android device clears a form, move its state into a `ViewModel` with saved state. Test rotation and process death, then verify on a physical device that the form data is restored.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
