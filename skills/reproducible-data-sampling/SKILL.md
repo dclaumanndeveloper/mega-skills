@@ -3,23 +3,23 @@ name: reproducible-data-sampling
 description: "Use when a data audit or validation requires a reproducible sample, coverage of rare groups, or a population estimate with uncertainty. Use ao planejar e validar amostragem de dados."
 ---
 
-# Amostragem reproduzível para auditoria de dados
+# Reproducible sampling for data audits
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and assessment
 
-1. Defina a pergunta, a população, a unidade de análise e o período. Distinga pedidos de itens e pessoas de eventos. Identifique a versão da base, exclusões, duplicatas, dados ausentes e unidades agrupadas que compartilham a mesma origem.
-2. Escolha amostragem aleatória, estratificada ou por conglomerados conforme o desenho. Para estimativas, defina probabilidades de inclusão, precisão desejada, nível de confiança e tamanho da amostra. Para investigar anomalias já conhecidas, use uma seleção direcionada e limite as conclusões aos casos selecionados.
-3. Defina tamanhos da população e da amostra por estrato, inclusive para grupos raros. Separe análise por grupo da estimativa global. Registre limitações de cobertura ou de resposta. Em modo somente leitura, entregue o desenho, as hipóteses e o plano de execução.
+1. Define the question, population, unit of analysis, and period. Distinguish orders from line items and people from events. Identify the dataset version, exclusions, duplicates, missing data, and units clustered by a shared source.
+2. Choose random, stratified, or cluster sampling as appropriate. For estimates, define inclusion probabilities, target precision, confidence level, and sample size. For known anomalies, use targeted selection and limit conclusions to selected cases.
+3. Define population and sample sizes by stratum, including rare groups. Analyze groups separately from the overall population estimate. Document coverage or nonresponse limitations. In read-only mode, deliver the design, assumptions, and execution plan.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Selecione sobre snapshot ou versão fixada e aplique um método determinístico com semente ou hash de uma chave estável, conforme a ferramenta. Registre filtros, chave, desempate, semente, método, versão e contagens. Restrinja o acesso ao manifesto e selecione apenas os campos necessários.
-2. Confira unicidade da unidade, cobertura e distribuição por estrato. Repita a seleção com os mesmos parâmetros e verifique as mesmas unidades. Teste estrato menor que a meta, duplicatas, chave ausente e mudanças na ordem de leitura.
-3. Para uma estimativa probabilística, aplique pesos coerentes com as probabilidades de inclusão. Por exemplo, em amostragem aleatória simples dentro de cada estrato, use o tamanho da população dividido pelo tamanho amostrado naquele estrato. Calcule incerteza com um método compatível com estratos, conglomerados e frações amostrais quando relevantes. Evite aplicar estimativas populacionais a uma seleção direcionada.
-4. Valide com um conjunto pequeno de resultado conhecido. Confira que a inclusão adicional de um grupo raro não desloca a estimativa global por causa de sua participação na amostra. Quando a unidade for o pedido e a seleção partir de seus itens, teste se pedidos maiores não ganham probabilidade indevida. Use `data-quality-validation` para as regras verificadas e registre as limitações de inferência.
+1. Sample from a pinned snapshot or version using a deterministic method with a seed or stable-key hash, as supported by the tooling. Record filters, key, tie-breaker, seed, method, version, and counts. Restrict manifest access and select only necessary fields.
+2. Verify unit uniqueness, coverage, and distribution across strata. Rerun with the same settings and verify the same units. Test undersized strata, duplicate records, missing keys, and changes in read order.
+3. For probability estimates, weight observations consistently with inclusion probabilities. For simple random sampling within each stratum, divide stratum population size by stratum sample size. Estimate uncertainty using methods that account for strata, clusters, and sampling fractions where relevant. Limit population inference to probability samples.
+4. Validate with a small dataset with a known result. Verify that oversampling rare groups does not skew the global estimate. When orders are the unit but selection starts from line items, check that larger orders do not receive disproportionate inclusion probability. Use `data-quality-validation` for the rules under audit and report inference limitations.
 
-Entregue o plano, o manifesto reproduzível, a cobertura, os pesos e as estimativas com suas limitações.
+Deliver the design, reproducible manifest, coverage, weights, estimates, and limitations.
 
-### Exemplo
+### Example
 
-Para auditar 2 milhões de transações, defina a população e o período, use uma amostra estratificada com semente registrada, inclua os grupos raros por estrato, calcule o intervalo de confiança da taxa de erro e salve a lista dos identificadores sorteados para que outra pessoa reproduza a amostra.
+To audit two million transactions, define the population and period, draw a stratified sample using a recorded seed, include rare groups by stratum, calculate a confidence interval for the error rate, and save the selected IDs so someone else can reproduce the sample.
