@@ -3,30 +3,30 @@ name: differential-testing-and-migration-validation
 description: "Use when comparing implementations during refactoring, library replacement, or service and stack migrations (e.g. behavior parity after a rewrite or library swap, old versus new output comparison, validate a migration). Use ao implementar testes diferenciais e validar migrações por comparação de comportamento (p. ex.: equivalência após reescrita ou troca de biblioteca, comparação entre saída antiga e nova, validar migração)."
 ---
 
-# Testes diferenciais e validação de migrações
+# Differential testing and migration validation
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Review and planning
 
-1. Leia os contratos, os testes e os pontos de entrada das duas implementações. Identifique a versão de referência, a candidata e as diferenças planejadas. Use a especificação do projeto para decidir qual comportamento deve prevalecer em caso de divergência.
-2. Selecione entradas representativas, casos de fronteira, erros e, quando pertinente, sequências de operações. Defina como inicializar estados equivalentes e quais saídas, mudanças de estado e efeitos observáveis devem ser comparados.
-3. Documente normalizações justificadas para valores variáveis, como identificadores gerados e horários. Defina tolerâncias para diferenças esperadas de precisão, formato ou ordenação. Preserve diferenças que alterem significados ou contratos.
-4. Planeje a execução isolada e os critérios de aceite. Para migrações entre serviços, inclua estados iniciais, dependências externas e indicadores para decidir avanço ou reversão. Em pedidos de diagnóstico, encerre com o plano e as evidências disponíveis.
+1. Review the contracts, tests, and entry points of both implementations. Identify the baseline, candidate, and intended differences. Use the project specification to decide which behavior should prevail when results disagree.
+2. Select representative inputs, boundary cases, errors, and sequences of operations where relevant. Define equivalent initial states and the outputs, state changes, and observable effects to compare.
+3. Document justified normalization for variable values such as generated identifiers and timestamps. Define tolerances for expected precision, formatting, and ordering differences. Preserve differences that affect meaning or contracts.
+4. Plan isolated execution and acceptance criteria. For service migrations, include initial states, external dependencies, and conditions for proceeding or rolling back. For diagnostic requests, deliver the plan and available evidence.
 
-## Parte 2 — Implementação e testes
+## Part 2 — Implementation and testing
 
-1. Para refatorações e trocas de bibliotecas, execute ambas as versões com a mesma entrada por suas interfaces usuais. Use adaptadores estreitos quando os formatos de chamada diferirem e preserve os resultados originais para diagnóstico.
-2. Para migrações entre serviços ou stacks, inicialize conjuntos de dados equivalentes em ambientes separados. Use dados sintéticos ou amostras autorizadas e sanitizadas. Capture efeitos como gravações e eventos em destinos isolados, sem duplicar operações em sistemas compartilhados.
-3. Compare saídas, erros, estado e efeitos com as regras aprovadas. Controle relógio e aleatoriedade quando necessário. Registre cada divergência com entrada, versões, resultados brutos e normalizados e comando de reprodução.
-4. Classifique divergências como mudança esperada, defeito da referência, regressão da candidata ou inconclusiva. Converta casos relevantes em testes de regressão e execute a comparação novamente após os ajustes.
-5. Entregue o relatório com amostra, cobertura, divergências e limitações. Para migrações, indique se os critérios de aceite foram atingidos e quais evidências ainda faltam antes da promoção.
+1. For refactoring and library replacements, run both versions with the same inputs through their normal interfaces. Use narrow adapters if call formats differ and retain original results for diagnosis.
+2. For service or stack migrations, initialize equivalent datasets in separate environments. Use synthetic data or authorized, sanitized samples. Capture writes and events in isolated destinations to avoid duplicate effects in shared systems.
+3. Compare outputs, errors, state, and side effects using the agreed rules. Control clocks and randomness where necessary. Record discrepancies with inputs, versions, raw and normalized results, and a reproduction command.
+4. Classify each discrepancy as an intended change, baseline defect, candidate regression, or inconclusive. Turn relevant cases into regression tests and rerun comparisons after corrections.
+5. Deliver the report with sample, coverage, discrepancies, and limitations. For migrations, state whether acceptance criteria were met and what evidence is still needed before promotion.
 
-### Exemplo
+### Example
 
-Ao substituir uma biblioteca de datas, execute a implementação antiga e a nova sobre as mesmas entradas, compare os resultados e investigue cada divergência antes de remover a antiga.
+When replacing a date library, run both implementations on the same inputs, compare results, and investigate every discrepancy before removing the old library.
 
-## Skills relacionadas
+## Related skills
 
-- [property-based-testing](../property-based-testing/SKILL.md) para gerar entradas e sequências de operações.
-- [api-contract-compatibility](../api-contract-compatibility/SKILL.md) para verificar compatibilidade dos contratos.
+- [property-based-testing](../property-based-testing/SKILL.md) for generating inputs and operation sequences.
+- [api-contract-compatibility](../api-contract-compatibility/SKILL.md) for checking contract compatibility.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply equivalent minimum checks and record open items.
