@@ -3,34 +3,34 @@ name: browser-monitoring
 description: Use when setting up synthetic browser checks for authorized websites, diagnosing local browser resource usage, or implementing browser monitoring reports and alerts. Use também para monitoramento sintético de sites, diagnóstico de consumo no navegador local e alertas de jornada.
 ---
 
-# Monitoramento de navegador
+# Browser monitoring
 
-Use um fluxo para verificar sites pelo navegador e outro para diagnosticar abas, extensões e processos locais. Entregue um relatório sob demanda, configure monitoramento contínuo ou faça ambos conforme o pedido.
+Check websites through a browser or diagnose local tabs, extensions, and processes. Deliver an on-demand report, continuous monitoring, or both as requested.
 
-**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
+**Execution mode.** In reviews and audits, work in read-only mode and deliver a diagnosis and prioritized plan. Modify files, CI, deployments, or environments only when authorized.
 
-## 1. Monitorar sites
+## 1. Monitor websites
 
-- Confirme URLs, ambientes, fluxos autorizados, navegador e condições que indicam sucesso. Use Playwright, Selenium ou o executor sintético já adotado. Use contextos isolados e dados de teste. Para etapas com efeitos externos, use ambiente de teste ou uma operação expressamente autorizada com efeitos controlados. Quando o teste escrever dados, use identificadores de teste e limpeza ou idempotência conforme o ambiente.
-- Combine disponibilidade HTTP com verificações de interface. Procure um elemento ou estado funcional após cada etapa crítica. Registre erros JavaScript, requisições falhas relevantes e tempos de navegação e interação. Use condições observáveis de prontidão e timeouts por etapa.
-- Registre URL sanitizada, etapa, horário, navegador, duração, mensagem e evidência da falha. Capture screenshot ou trace quando útil e permitido. Remova ou restrinja dados pessoais, cookies, tokens, parâmetros sensíveis, conteúdo de páginas autenticadas e informações de pagamento. Use credenciais de teste sob gestão de segredos.
+- Confirm URLs, environments, authorized journeys, browsers, and success conditions. Reuse Playwright, Selenium, or the existing synthetic runner. Use isolated contexts and test data. Run steps with external effects in a test environment or with express authorization and controlled effects. Use test IDs and cleanup or idempotency for writes.
+- Combine HTTP availability checks with UI checks. Verify a functional element or state after each critical step. Record JavaScript errors, relevant failed requests, and navigation and interaction timings. Use observable readiness conditions and per-step timeouts.
+- Record sanitized URL, step, time, browser, duration, error, and evidence. Capture screenshots or traces when useful and permitted. Remove or restrict personal data, cookies, tokens, sensitive parameters, authenticated content, and payment details. Manage test credentials through secret storage.
 
-## 2. Diagnosticar o navegador local
+## 2. Diagnose a local browser
 
-- Identifique navegador, versão, sistema, perfil afetado e sintoma. Use o gerenciador de tarefas do navegador e o monitor do sistema para medir CPU, memória, GPU e rede quando disponíveis. Reproduza a mesma carga por uma janela definida e observe tendência, picos e efeitos após períodos de repouso.
-- Correlacione abas, extensões e processos com o sintoma. Compare perfil normal e perfil de teste limpo quando autorizado. Considere processos compartilhados, cache e pressão de memória do sistema antes de atribuir vazamento a uma aba. Preserve abas, sessão e configurações. Confirme autorização para fechar abas ou alterar extensões.
-- Para monitoramento local contínuo, prefira métricas agregadas de processo. Colete detalhes por aba ou extensão somente no escopo autorizado e registre limites de acesso da ferramenta.
+- Identify browser, version, OS, affected profile, and symptoms. Measure CPU, memory, GPU, and networking where available using browser and OS process monitors. Repeat the same workload within a defined window and observe trends, spikes, and effects after idle periods.
+- Correlate tabs, extensions, and processes with symptoms. Compare the normal profile with a clean test profile when authorized. Account for shared processes, caching, and system memory pressure before attributing a leak to one tab. Preserve tabs, sessions, and settings. Confirm authorization before closing tabs or changing extensions.
+- For continuous local monitoring, prefer process aggregates. Collect tab or extension detail only within the authorized scope and document tool access limits.
 
-## 3. Configurar execução contínua
+## 3. Configure continuous execution
 
-- Use um runner persistente autorizado, como o serviço sintético existente, CI agendado ou tarefa do sistema. Defina frequência, timeout, limites de concorrência e retenção. Para medições locais, documente se o navegador e o computador precisam permanecer ativos.
-- Defina alertas com limiar, janela, destino e ação esperada. Agrupe falhas repetidas, sinalize recuperação e trate ausência de execução como indisponibilidade do monitor. Diferencie indisponibilidade HTTP, regressão da jornada e falhas do runner, da rede ou das credenciais.
-- Teste uma execução saudável, uma falha controlada e recuperação. Valide a entrega de alertas em canal autorizado. Se faltar runner persistente, entregue a verificação sob demanda e a configuração preparada, indicando que a execução contínua fica pendente.
+- Use an authorized persistent runner such as an existing synthetic service, scheduled CI, or system job. Set frequency, timeout, concurrency, and retention. For local monitoring, record whether the browser and machine must stay active.
+- Set alert thresholds, windows, destinations, and expected actions. Group repeated failures, report recovery, and treat absent runs as monitor unavailability. Distinguish HTTP outages and journey regressions from runner, network, and credential failures.
+- Test a healthy run, a controlled failure, and recovery. Verify delivery to an authorized alert channel. If no persistent runner is available, deliver the on-demand check and prepared configuration and report continuous execution as pending.
 
-## 4. Entregar
+## 4. Deliver
 
-Informe o que foi verificado, quando, resultados, impacto e limitações, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Para monitor contínuo, informe frequência, último resultado confirmado e estado da configuração e dos alertas.
+Report what was checked, when, results, impact, and limits using `Severity | Source | Evidence | Applicability/Status | Recommended action`. For continuous monitoring, report frequency, last confirmed result, configuration state, and alert status.
 
-### Exemplo
+### Example
 
-Se o checkout responde HTTP 200 mas o resumo do pedido nunca aparece, registre a falha funcional nessa etapa e confira erros relevantes. Use uma conta de teste e encerre o fluxo antes da cobrança se a compra não estiver autorizada. Se a memória local cresce ao repetir o fluxo, compare a mesma carga em um perfil de teste e registre os processos envolvidos antes de atribuir a causa.
+If checkout returns HTTP 200 without showing the order summary, record the functional failure and inspect relevant errors. Use a test account and stop before charging unless the purchase is authorized. If local memory grows during repeated runs, compare the same load in a clean profile and identify the processes involved before assigning a cause.
