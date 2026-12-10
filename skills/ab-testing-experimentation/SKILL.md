@@ -3,35 +3,35 @@ name: ab-testing-experimentation
 description: Use when designing, instrumenting, running authorized A/B tests, or analyzing randomized experiments and their guardrail metrics. Use também para planejar, instrumentar, executar ou analisar testes A/B e experimentos controlados.
 ---
 
-# Experimentação e testes A/B
+# Experimentation and A/B testing
 
-Meça o efeito de uma mudança por comparação controlada. Use a infraestrutura de experimentação existente e [feature-flag-management](../feature-flag-management/SKILL.md) para controlar a liberação.
+Measure the effect of a change with a controlled comparison. Use existing experimentation infrastructure and [feature-flag-management](../feature-flag-management/SKILL.md) for rollout control.
 
-## 1. Planejar
+## 1. Plan
 
-- Registre hipótese, controle, variantes, população elegível, unidade de randomização, proporções e janela de atribuição. Considere interferência entre usuários ou contas e escolha grupos que preservem a independência necessária.
-- Defina antes do início a métrica principal e seu denominador, efeito mínimo relevante, tamanho de amostra, duração mínima, métricas de proteção como erros e latência, e critérios de parada. Escolha análise de horizonte fixo ou método sequencial adequado para decisões intermediárias. Planeje o tratamento de múltiplas comparações quando aplicável.
+- Record the hypothesis, control, variants, eligible population, randomization unit, allocation ratios, and assignment window. Consider interference between users or accounts and group them to preserve the required independence.
+- Before launch, define the primary metric and denominator, minimum meaningful effect, sample size, minimum duration, guardrails such as errors and latency, and stopping criteria. Choose a fixed-horizon analysis or a suitable sequential method for interim decisions. Plan for multiple comparisons where applicable.
 
-## 2. Instrumentar e executar
+## 2. Instrument and run
 
-- Implemente atribuição aleatória estável por experimento e unidade. Registre atribuição e exposição como eventos distintos, com deduplicação, versão e identificador autorizado. Registre resultados na janela acordada. Minimize dados pessoais e preserve autorização e isolamento em todas as variantes.
-- Teste em ambiente isolado os dois caminhos, persistência da atribuição, ausência de eventos, duplicação e isolamento entre variantes. Verifique a disponibilidade das métricas e, se necessário, use um teste A/A para validar a instrumentação.
-- Inicie em produção somente com autorização para projeto, público, porcentagem e janela. Verifique a distribuição observada contra a esperada, perda de dados e cruzamento entre variantes. Pause diante de divergências relevantes ou degradação nos limites de proteção. Registre a interrupção e desative a variante conforme autorização.
+- Implement stable random assignment by experiment and unit. Track assignment and exposure as distinct events with deduplication, version, and authorized identifiers. Record outcomes in the agreed window. Minimize personal data and preserve authorization and isolation across variants.
+- In an isolated environment, test both paths, assignment persistence, missing events, duplicates, and isolation between variants. Verify metric availability and use an A/A test if needed to validate instrumentation.
+- Start in production only with authorization for the project, audience, percentage, and window. Compare observed and expected allocation and check for data loss and crossover. Pause if discrepancies are material or guardrails are breached. Record the interruption and disable the variant within the authorized scope.
 
-## 3. Analisar e decidir
+## 3. Analyze and decide
 
-- Confira qualidade e maturidade dos eventos antes de estimar o efeito. Faça a análise principal pela atribuição original quando esse for o desenho definido, sem excluir seletivamente usuários que não concluíram o fluxo. Analise segmentos exploratórios como hipóteses.
-- Relate tamanho dos grupos, efeito absoluto e relativo, intervalo de confiança ou incerteza equivalente, qualidade da medição e resultados das métricas de proteção. Preserve a unidade de randomização na análise. Verifique importância prática e registre como inconclusivo quando a evidência for insuficiente.
-- Entregue código ou configuração, verificações executadas, relatório e decisão proposta. Distinga experimentos preparados, iniciados, pausados e concluídos. Promova ou encerre o rollout conforme a autorização e registre o estado final. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
+- Check event quality and completeness before estimating effects. Use original assignment for the primary analysis when specified by the design. Include users who did not complete the flow. Treat exploratory segment results as hypotheses.
+- Report group sizes, absolute and relative effects, a confidence interval or equivalent uncertainty measure, measurement quality, and guardrail results. Preserve the randomization unit. Assess practical significance and mark the result inconclusive when evidence is insufficient.
+- Deliver code or configuration, completed checks, the report, and the proposed decision. Distinguish prepared, started, paused, and completed experiments. Advance or end rollout as authorized and record the final state.
 
-### Exemplo
+### Example
 
-Para um novo checkout, atribua cada conta a uma variante estável e meça a proporção de contas elegíveis que concluíram o pedido na janela definida. Acompanhe erros de pagamento e latência. Se houver desequilíbrio de grupos ou falha de coleta, investigue a instrumentação antes de interpretar o resultado.
+For a new checkout, assign each account to a stable variant and measure the proportion of eligible accounts that complete an order within the defined window. Track payment errors and latency. Investigate instrumentation before interpreting an imbalance or collection failure.
 
-## Skills relacionadas
+## Related skills
 
-- [exploratory-data-analysis-and-statistics](../exploratory-data-analysis-and-statistics/SKILL.md) para a análise exploratória que gera as hipóteses a testar.
-- [product-pricing-and-packaging](../product-pricing-and-packaging/SKILL.md) para testes de preço.
-- [conversion-optimization-and-landing-pages](../conversion-optimization-and-landing-pages/SKILL.md) para testes em páginas e funis de conversão.
+- [exploratory-data-analysis-and-statistics](../exploratory-data-analysis-and-statistics/SKILL.md) for forming hypotheses from exploratory analysis.
+- [product-pricing-and-packaging](../product-pricing-and-packaging/SKILL.md) for pricing tests.
+- [conversion-optimization-and-landing-pages](../conversion-optimization-and-landing-pages/SKILL.md) for page and funnel experiments.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply equivalent minimum checks for unavailable skills and record out-of-scope or pending items.
