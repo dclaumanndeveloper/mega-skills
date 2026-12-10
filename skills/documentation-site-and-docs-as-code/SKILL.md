@@ -3,38 +3,38 @@ name: documentation-site-and-docs-as-code
 description: "Use when building or improving a documentation site kept next to the code: information architecture (tutorials, how-to guides, reference, explanation), tool choice, navigation and search, versioned releases, translations, link and example checks in CI, preview per pull request and publishing (e.g. docs are out of date, nobody finds anything, set up Docusaurus or MkDocs, docs for each release). Use para criar ou melhorar um site de documentação mantido junto ao código: arquitetura de informação (tutoriais, guias práticos, referência, explicação), escolha da ferramenta, navegação e busca, versões por release, traduções, verificação de links e exemplos no CI, pré-visualização por pull request e publicação (p. ex.: documentação desatualizada, ninguém encontra nada, configurar Docusaurus ou MkDocs, documentação de cada release)."
 ---
 
-# Site de documentação e documentação como código
+# Documentation sites and docs as code
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and assessment
 
-1. Identifique quem lê a documentação, o que precisa fazer e por onde chega (busca, README, link em erro). Leia a documentação existente, o repositório, a ferramenta de geração, o CI e o processo de publicação. Reúna os sinais disponíveis: buscas sem resultado, perguntas repetidas no suporte e páginas mais acessadas.
-2. Classifique cada página por tipo de conteúdo: tutorial (aprender fazendo), guia prático (resolver uma tarefa), referência (consultar fatos) e explicação (entender o porquê). Aponte páginas que misturam tipos, conteúdo duplicado, páginas órfãs e termos diferentes para o mesmo conceito.
-3. Mapeie como a documentação acompanha o código: onde mora cada arquivo, quem aprova mudanças, se a mudança de código exige a de documentação, como as versões do produto se refletem no site e quais páginas são geradas (referência de API, CLI, configuração) ou escritas à mão.
-4. Verifique a saúde do site: links quebrados, exemplos que não executam, comandos obsoletos, páginas sem responsável ou sem data de revisão, acessibilidade, desempenho e o que a busca devolve para as dez consultas mais comuns.
-5. Entregue o diagnóstico com evidências, a estrutura proposta e os critérios de aceite. Em pedidos de auditoria, encerre com o relatório.
+1. Identify the readers, what they need to do, and where they arrive from, such as search, the README, or an error message. Review the existing documentation, repository, generator, CI, and publishing process. Gather available signals such as searches with no results, recurring support questions, and frequently visited pages.
+2. Classify each page as a tutorial for learning by doing, a how-to guide for completing a task, a reference for looking up facts, or an explanation for understanding why. Flag pages that mix categories, duplicate content, have no incoming links, or use inconsistent terms.
+3. Map how documentation follows the code. Record file locations, approvers, when code changes require documentation updates, how releases map to the site, and which pages are generated or written by hand. Include API, CLI, and configuration references in the inventory.
+4. Check site health, including broken links, examples that fail, obsolete commands, pages without owners or review dates, accessibility, performance, and search results for the ten most common queries.
+5. Deliver the assessment with evidence, the proposed structure, and acceptance criteria. For audit requests, stop after the report.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Reutilize a ferramenta e o repositório já adotados. Para um site novo, escolha o gerador pelas necessidades verificadas (Markdown, versões, busca, tradução, componentes) e pela facilidade de manter, e registre os motivos. Mantenha a documentação no mesmo repositório do código ou num repositório com publicação automatizada a partir dele.
-2. Organize a navegação pelos tipos de conteúdo e pelas tarefas do leitor, com um início rápido que leve ao primeiro resultado, uma página por assunto, títulos descritivos e links entre tutoriais, guias e referência. Defina o glossário e os termos fixos do projeto e use-os em todas as páginas.
-3. Gere o que puder ser gerado a partir da fonte de verdade (especificação de API, opções de CLI, esquema de configuração) e escreva à mão apenas o que exige explicação. Separe claramente o conteúdo gerado e não o edite diretamente.
-4. Versione a documentação junto com as releases: publique a versão atual como padrão, mantenha as versões ainda suportadas, avise nas páginas de versões antigas e redirecione URLs que mudaram para não quebrar links externos. Para traduções, defina o idioma de origem, o que é traduzido, como marcar a tradução desatualizada e o responsável.
-5. Configure a busca, indexe só as versões e idiomas corretos e revise os resultados das consultas mais comuns. Garanta títulos, descrições e metadados para mecanismos de busca, mapa do site e página de erro 404 útil.
-6. Automatize no CI: compilação do site, verificação de links internos e externos, execução dos exemplos de código e dos comandos documentados, verificação de acessibilidade e pré-visualização a cada pull request. Faça a mudança de código exigir a atualização da documentação afetada, por exemplo por modelo de PR e lista de verificação.
-7. Atribua um responsável e uma data de revisão a cada área, e use as métricas de busca e de suporte para priorizar a manutenção. Publique por um fluxo automatizado, com o processo de reversão descrito.
-8. Valide em um ambiente limpo: compile o site do zero, siga o início rápido como um novo leitor, procure as consultas mais comuns, abra páginas de versões antigas e de outros idiomas e confirme que um link quebrado de teste falha o CI.
-9. Entregue a estrutura, a configuração, os fluxos de CI e publicação, as evidências de validação, o plano de migração do conteúdo existente e as páginas que ficaram pendentes.
+1. Reuse the existing tool and repository. For a new site, choose a generator based on confirmed needs such as Markdown, versioning, search, translation, and components, as well as ease of maintenance. Record the reasons. Keep docs in the same repository as the code or automate publishing to a separate repository from the source repository.
+2. Organize navigation by content type and reader task. Include a quickstart that reaches a first result, one page per topic, descriptive headings, and links between tutorials, guides, and references. Define a glossary and use consistent project terms on every page.
+3. Generate what you can from sources of truth such as API specifications, CLI options, and configuration schemas. Write explanations by hand. Identify generated content and make changes at the source.
+4. Version documentation with releases. Publish the current version as the default, retain supported versions, mark older pages, and redirect moved URLs to preserve external links. For translations, specify the source language, scope, how to flag outdated translations, and ownership.
+5. Configure search to index the intended versions and languages and review the common queries. Provide page titles, descriptions, search engine metadata, a sitemap, and a helpful 404 page.
+6. Use CI to build the site, check internal and external links, run examples and documented commands, check accessibility, and preview each pull request. Require affected docs to be updated with code changes, for example through a PR template and checklist.
+7. Assign an owner and review date to each area. Use search and support metrics to prioritize maintenance. Automate publishing and document rollback.
+8. Validate in a clean environment. Build the site from scratch, follow the quickstart as a new reader, test common searches, open older versions and other languages, and confirm that a deliberately broken link fails CI.
+9. Deliver the structure, configuration, CI and publishing workflows, validation evidence, migration plan, and list of pending pages.
 
-### Exemplo
+### Example
 
-Para uma biblioteca cuja documentação está espalhada em um README gigante, separe o conteúdo em tutorial, guias práticos, referência gerada do código e uma página de conceitos. Publique com versões por release, verifique links e exemplos no CI, gere uma pré-visualização por pull request e confirme que a busca devolve a página certa para as dez perguntas mais comuns.
+For a library with documentation scattered through one large README, create a tutorial, how-to guides, reference generated from the code, and a concepts page. Publish documentation per release, validate links and examples in CI, generate previews for pull requests, and confirm that search returns the right pages for the ten most common questions.
 
-## Skills relacionadas
+## Related skills
 
-- [technical-documentation-and-maintenance](../technical-documentation-and-maintenance/SKILL.md) para o conteúdo e a redação de cada guia.
-- [api-documentation-and-sdks](../api-documentation-and-sdks/SKILL.md) para a referência de API gerada do contrato.
-- [api-product-and-developer-portal](../api-product-and-developer-portal/SKILL.md) para o portal de uma API oferecida como produto.
-- [course-content-localization](../course-content-localization/SKILL.md) para adaptar conteúdo a outros idiomas e regiões.
-- [accessibility-audit-and-remediation](../accessibility-audit-and-remediation/SKILL.md) para a acessibilidade do site.
+- [technical-documentation-and-maintenance](../technical-documentation-and-maintenance/SKILL.md) for the content and wording of each guide.
+- [api-documentation-and-sdks](../api-documentation-and-sdks/SKILL.md) for generating API reference from the contract.
+- [api-product-and-developer-portal](../api-product-and-developer-portal/SKILL.md) for the portal of an API offered as a product.
+- [course-content-localization](../course-content-localization/SKILL.md) for adapting content across languages and regions.
+- [accessibility-audit-and-remediation](../accessibility-audit-and-remediation/SKILL.md) for site accessibility.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
