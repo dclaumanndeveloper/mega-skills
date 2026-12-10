@@ -3,27 +3,27 @@ name: event-schema-evolution
 description: "Use when reviewing, planning, implementing, or testing a change to a published event or CDC schema across producer and consumer versions. Use também para revisar, planejar, implementar e testar mudanças em esquemas de eventos publicados ou CDC entre versões de produtores e consumidores."
 ---
 
-# Evolução de esquemas de eventos e dados
+# Evolution of event and data schemas
 
-Use a etapa de leitura para revisar contratos e entregar um plano. Use a implementação quando o pedido incluir alterações no projeto. Reutilize [api-contract-compatibility](../api-contract-compatibility/SKILL.md) para a comparação de contratos.
+Use the reading step to review contracts and deliver a plan. Use implementation when the request includes changes to the project. Reuse [api-contract-compatibility](../api-contract-compatibility/SKILL.md) for contract comparison.
 
-## Parte 1 — Leitura, revisão e planejamento
+## Part 1 — Reading, review and planning
 
-- Trabalhe em modo de leitura. Identifique schemas efetivamente publicados, formato, versão, política do registro, produtores, consumidores, tópicos ou filas e janela de retenção. Inclua CDC, mensagens em trânsito, DLQ, reprocessamento e consumidores externos conhecidos. Registre a origem de cada evidência e as dependências ainda desconhecidas.
-- Compare o candidato com as versões que coexistirão ou que ainda podem ser reprocessadas. No sentido backward, verifique se o consumidor novo lê eventos antigos. No sentido forward, verifique se consumidores antigos leem eventos novos. Quando a política for transitiva, confira todas as versões exigidas. Use o comparador do formato e valide semântica, defaults, precisão, enums e chaves com exemplos.
-- Classifique as mudanças. Para as incompatíveis, proponha coexistência de campos, leitores compatíveis, adaptação no consumidor ou uma nova versão de evento. Defina ordem de atualização, métricas de adoção, critérios de retirada e rollback. Entregue matriz produtor × consumidor, evidências, pendências e plano.
+- Work in read mode. Identify the schemas actually published, format, version, registry policy, producers, consumers, topics or queues and the retention window. Include CDC, in-flight messages, DLQ, reprocessing and known external consumers. Record the source of each piece of evidence and the dependencies still unknown.
+- Compare the candidate with the versions that will coexist or can still be reprocessed. In the backward direction, verify that the new consumer reads old events. In the forward direction, verify that old consumers read new events. When the policy is transitive, check all required versions. Use the format's comparator and validate semantics, defaults, precision, enums and keys with examples.
+- Classify the changes. For incompatible ones, propose field coexistence, compatible readers, consumer adaptation or a new event version. Define update order, adoption metrics, retirement criteria and rollback. Deliver a producer × consumer matrix, evidence, open items and plan.
 
-Em **modo somente leitura**, entregue contratos de eventos e riscos de compatibilidade no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem alterar o projeto.
+In **read-only mode**, deliver event contracts and compatibility risks in the format `Severity | Origin | Evidence | Applicability/State | Recommended action`, without changing the project.
 
-## Parte 2 — Implementação e testes
+## Part 2 — Implementation and testing
 
-- Implemente a transição no código e nos schemas versionados. Preserve os contratos publicados. Atualize schemas, serializadores, leitores e fixtures. Se coexistirem campos, defina fonte de verdade, precedência e tratamento de divergências. Se coexistirem envelopes, preserve a identidade lógica para evitar efeitos duplicados.
-- Configure no CI o check de compatibilidade contra a referência publicada e testes com as combinações aplicáveis de produtores e consumidores. Cubra eventos antigos do histórico, campos ausentes, valores de fronteira e rollback durante a coexistência. Teste uma mudança compatível e outra que deva reprovar. Uma referência obrigatória ausente deve sinalizar verificação pendente e impedir a liberação conforme a política.
-- Para CDC, confirme o comportamento do conector diante do DDL e a sequência com [change-data-capture](../change-data-capture/SKILL.md). Em ambiente autorizado, verifique publicação, leitura, replay e métricas de adoção. Preserve leitores necessários pelo prazo de retenção ou documente o mecanismo que converte o histórico antes de remover a versão antiga.
-- Entregue alterações, matriz de compatibilidade verificada, testes, ordem de implantação e procedimento de reversão. Informe quais etapas foram executadas e quais ainda dependem de acesso ou autorização.
+- Implement the transition in code and in versioned schemas. Preserve the published contracts. Update schemas, serializers, readers and fixtures. If fields coexist, define the source of truth, precedence and handling of divergences. If envelopes coexist, preserve the logical identity to avoid duplicate effects.
+- Configure the compatibility check in CI against the published baseline and tests with the applicable producer and consumer combinations. Cover old events from history, missing fields, boundary values and rollback during coexistence. Test one compatible change and one that must fail. A missing mandatory baseline must flag a pending check and block release per policy.
+- For CDC, confirm the connector's behavior in the face of DDL and the sequence with [change-data-capture](../change-data-capture/SKILL.md). In an authorized environment, verify publishing, reading, replay and adoption metrics. Preserve the readers needed for the retention period or document the mechanism that converts the history before removing the old version.
+- Deliver the changes, the verified compatibility matrix, the tests, the rollout order and the rollback procedure. State which steps were run and which still depend on access or authorization.
 
-### Exemplo
+### Example
 
-Para trocar um identificador numérico por texto, preserve o campo existente durante a transição e introduza um campo de texto compatível com o formato. Teste consumidores novos com eventos antigos e consumidores antigos com eventos novos antes de liberar. Só retire o caminho antigo após confirmar a adoção e o tratamento dos eventos retidos.
+To replace a numeric identifier with text, preserve the existing field during the transition and introduce a text field compatible with the format. Test new consumers with old events and old consumers with new events before release. Remove the old path only after confirming adoption and the handling of retained events.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

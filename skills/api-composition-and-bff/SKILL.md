@@ -3,23 +3,23 @@ name: api-composition-and-bff
 description: "Use when web or mobile needs a Backend for Frontend or request-time API composition from several services. Use quando uma jornada exige composição de APIs por canal e respostas parciais sob falha."
 ---
 
-# Composição de APIs por canal
+# API composition per channel
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Escolha uma jornada e mapeie as chamadas atuais por canal, quem fornece cada campo e quais dependências podem rodar em paralelo. Identifique chamadas repetidas, cadeias sequenciais e diferenças entre web e mobile. Meça latência, volume e taxa de erros no fluxo de referência.
-2. Defina o contrato de resposta. Classifique os campos como obrigatórios, opcionais ou condicionados à autorização. Documente como distinguir dado ausente, indisponível, desatualizado ou sem permissão, evitando revelar a existência de recursos protegidos. Combine com o cliente como cada estado será exibido.
-3. Defina o orçamento de tempo de ponta a ponta e os limites por dependência. Registre o comportamento em falha e quando usar cache autorizado. Delimite o que pertence à adaptação por canal e o que permanece nos serviços de domínio. Use `read-models-and-projections` se a jornada exigir uma visão materializada. Em modo somente leitura, entregue diagnóstico e proposta.
+1. Choose a journey and map the current calls per channel, who supplies each field and which dependencies can run in parallel. Identify repeated calls, sequential chains and differences between web and mobile. Measure latency, volume and error rate on the reference flow.
+2. Define the response contract. Classify fields as required, optional or conditioned on authorization. Document how to tell missing, unavailable, stale or not-permitted data apart, avoiding revealing the existence of protected resources. Agree with the client how each state will be displayed.
+3. Define the end-to-end time budget and the per-dependency limits. Record the behavior on failure and when to use authorized cache. Delimit what belongs to channel adaptation and what stays in the domain services. Use `read-models-and-projections` if the journey needs a materialized view. In read-only mode, deliver the diagnosis and the proposal.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Implemente o BFF ou o endpoint de composição usando os clientes existentes. Consulte apenas os dados necessários. Execute chamadas independentes com concorrência limitada e propague o prazo restante e o cancelamento. Quando houver repetição de chamadas, restrinja-a às operações seguras dentro do orçamento. Para limites globais de sobrecarga, use `rate-limiting-and-backpressure`.
-2. Preserve identidade e escopo com mecanismos confiáveis da aplicação. Propague credenciais com escopo mínimo e mantenha a autorização do recurso no serviço responsável. Se usar cache privado, inclua conta, organização e contexto de permissão na chave e valide o acesso na reutilização. Separe os dados privados do cache compartilhado.
-3. Para uma dependência opcional, devolva a parte disponível e sinalize a ausência conforme o contrato. Quando falhar uma dependência obrigatória, retorne o erro definido para a jornada. Por exemplo, a página de produto pode abrir sem recomendações, mas um checkout exige preço válido. Evite usar valores vazios ou desatualizados de forma que pareçam respostas válidas.
-4. Teste o caminho real em web e mobile quando aplicáveis. Cubra resposta completa, timeout opcional, falha obrigatória, cancelamento, acesso entre contas e alteração de permissões durante a validade do cache. Verifique quantidade de chamadas, latência de cauda, sucesso parcial e carga no serviço de origem. Use `api-contract-compatibility` para validar clientes existentes.
+1. Implement the BFF or composition endpoint using the existing clients. Query only the data needed. Run independent calls with bounded concurrency and propagate the remaining deadline and cancellation. When calls are retried, restrict it to safe operations within the budget. For global overload limits, use `rate-limiting-and-backpressure`.
+2. Preserve identity and scope with the application's trusted mechanisms. Propagate credentials with minimal scope and keep resource authorization in the responsible service. If you use a private cache, include account, organization and permission context in the key and validate access on reuse. Keep private data out of the shared cache.
+3. For an optional dependency, return the available part and signal the absence per the contract. When a required dependency fails, return the error defined for the journey. For example, the product page can open without recommendations, but a checkout requires a valid price. Avoid using empty or stale values in a way that makes them look like valid responses.
+4. Test the real path on web and mobile where applicable. Cover a complete response, an optional timeout, a required failure, cancellation, cross-account access and permission changes during the cache's validity. Verify call count, tail latency, partial success and load on the origin service. Use `api-contract-compatibility` to validate existing clients.
 
-Entregue o mapa de chamadas, o contrato por canal, a matriz de falhas, a implementação ou proposta e os resultados comparados com a referência.
+Deliver the call map, the per-channel contract, the failure matrix, the implementation or proposal and the results compared with the baseline.
 
-### Exemplo
+### Example
 
-Para a tela inicial do aplicativo, que hoje faz cinco chamadas em sequência, crie um BFF que chama perfil, pedidos e recomendações em paralelo com orçamento de 800 ms, devolve a tela sem as recomendações se esse serviço falhar e marca o campo como indisponível em vez de omiti-lo.
+For the app's home screen, which today makes five sequential calls, create a BFF that calls profile, orders and recommendations in parallel with an 800 ms budget, returns the screen without the recommendations if that service fails and marks the field as unavailable instead of omitting it.

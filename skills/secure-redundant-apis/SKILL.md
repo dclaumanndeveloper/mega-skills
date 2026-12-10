@@ -3,36 +3,36 @@ name: secure-redundant-apis
 description: Use when building a secure highly available API or hardening an existing API across application replicas, databases, queues, and failover paths. Use também para implementar ou reforçar APIs seguras com redundância entre réplicas, banco, filas e failover.
 ---
 
-# APIs seguras e redundantes
+# Secure and redundant APIs
 
-Implemente resiliência sem enfraquecer os controles de segurança. Use [post-quantum-api-security](../post-quantum-api-security/SKILL.md) para autenticação, autorização, segurança de transporte, gestão de chaves e avaliação pós-quântica.
+Implement resilience without weakening security controls. Use [post-quantum-api-security](../post-quantum-api-security/SKILL.md) for authentication, authorization, transport security, key management and post-quantum assessment.
 
-## 1. Definir objetivos e escopo
+## 1. Define objectives and scope
 
-- Detecte a stack e mapeie balanceador, réplicas, banco, filas, cache, identidade, DNS, segredos e demais dependências críticas. Identifique onde uma falha única afeta múltiplas réplicas.
-- Use os objetivos de disponibilidade, recuperação (RTO) e perda aceitável de dados (RPO) para escolher zonas, regiões e estratégia de replicação. Registre pressupostos quando os objetivos estiverem em aberto. Defina impedimentos para escrita e quais operações podem degradar para leitura.
-- Para APIs novas, implemente o fluxo principal com o contrato e os mecanismos de recuperação desde o início. Para APIs existentes, preserve os contratos utilizados pelos consumidores, introduza mudanças em etapas e defina critérios de reversão.
+- Detect the stack and map load balancer, replicas, database, queues, cache, identity, DNS, secrets and other critical dependencies. Identify where a single failure affects multiple replicas.
+- Use the availability, recovery (RTO) and acceptable data loss (RPO) objectives to choose zones, regions and the replication strategy. Record assumptions when objectives are open. Define write blockers and which operations can degrade to read-only.
+- For new APIs, implement the main flow with the contract and the recovery mechanisms from the start. For existing APIs, preserve the contracts consumers use, introduce changes in stages and define rollback criteria.
 
-## 2. Implementar redundância por camada
+## 2. Implement redundancy per layer
 
-| Camada | Implementação |
+| Layer | Implementation |
 | --- | --- |
-| API e balanceador | Execute réplicas em domínios de falha compatíveis com o objetivo. Mantenha estado necessário em armazenamento compartilhado apropriado. Separe prontidão de vivacidade, retire réplicas indisponíveis da rotação e permita que conexões em andamento terminem durante atualização. |
-| Banco | Use replicação e failover suportados. Isole o antigo primário antes de aceitar escritas no novo, conforme o mecanismo da plataforma. Considere atraso de replicação e consistência exigida em leituras críticas. Mantenha backups e teste restauração. |
-| Fila | Configure redundância e durabilidade conforme os requisitos. Confirme a mensagem após persistir o resultado. Use identificadores estáveis e deduplicação persistente no consumidor. Use outbox transacional ou mecanismo equivalente quando uma gravação e sua publicação precisarem permanecer consistentes. |
-| Dependências de segurança | Verifique identidade, distribuição de chaves e segredos, políticas de rede e certificados nas rotas principal e alternativa. Mantenha autenticação e autorização durante degradação. Se a decisão de acesso não puder ser validada, recuse a operação protegida. |
+| API and load balancer | Run replicas in failure domains compatible with the objective. Keep necessary state in suitable shared storage. Separate readiness from liveness, take unavailable replicas out of rotation and let in-flight connections finish during an update. |
+| Database | Use supported replication and failover. Isolate the old primary before accepting writes on the new one, per the platform's mechanism. Consider replication lag and the consistency required for critical reads. Keep backups and test restoration. |
+| Queue | Configure redundancy and durability per the requirements. Acknowledge the message after persisting the result. Use stable identifiers and persistent deduplication in the consumer. Use a transactional outbox or an equivalent mechanism when a write and its publication must stay consistent. |
+| Security dependencies | Verify identity, key and secret distribution, network policies and certificates on the primary and alternate routes. Keep authentication and authorization during degradation. If the access decision cannot be validated, refuse the protected operation. |
 
-- Aplique timeouts, limites de concorrência e tentativas limitadas para falhas transitórias. Para mutações repetíveis, vincule a chave de idempotência ao cliente ou tenant, à operação e ao conteúdo da solicitação. Persista o resultado e o efeito local de forma atômica quando possível. Se um timeout deixar o resultado de um commit ou efeito externo indeterminado, reconcilie o estado antes de repetir.
-- Onde houver suporte e requisito, configure o perfil pós-quântico conforme a skill de referência. Confirme a negociação em cada trecho e também no caminho de failover. Se o perfil for obrigatório, recuse conexões incompatíveis.
+- Apply timeouts, concurrency limits and bounded retries for transient failures. For repeatable mutations, bind the idempotency key to the client or tenant, the operation and the request content. Persist the result and the local effect atomically when possible. If a timeout leaves the result of a commit or external effect indeterminate, reconcile the state before repeating.
+- Where supported and required, configure the post-quantum profile per the reference skill. Confirm the negotiation on every hop and also on the failover path. If the profile is mandatory, refuse incompatible connections.
 
-## 3. Verificar e entregar
+## 3. Verify and deliver
 
-- Em ambiente de teste, verifique indisponibilidade de réplica, troca de primário, atraso de replicação e reentrega de mensagens conforme a arquitetura. Teste reinício durante uma escrita, solicitação repetida e restauração de backup quando aplicável. Meça o tempo de recuperação e compare a perda de dados observada com o objetivo.
-- Verifique autorização, isolamento entre tenants, validade de certificados e negociação TLS durante o failover. Monitore erros, latência, saturação, atraso de réplica e idade da fila sem registrar segredos.
-- Entregue código, configuração e instruções para executar, testar e recuperar o serviço. Registre evidências, objetivos medidos, lacunas e dependências do ambiente. Execute testes de falha em ambiente compartilhado somente com autorização para aquele alvo. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
+- In a test environment, verify replica unavailability, primary switchover, replication lag and message redelivery per the architecture. Test a restart during a write, a repeated request and backup restoration when applicable. Measure recovery time and compare the observed data loss with the objective.
+- Verify authorization, isolation between tenants, certificate validity and TLS negotiation during failover. Monitor errors, latency, saturation, replica lag and queue age without logging secrets.
+- Deliver code, configuration and instructions to run, test and recover the service. Record evidence, measured objectives, gaps and environment dependencies. Run failure tests in a shared environment only with authorization for that target. In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimal check and record what was left out of scope or pending instead of failing.
 
-### Exemplo
+### Example
 
-Se a API perder a resposta do banco durante a criação de um pedido, consulte a chave de idempotência no primário autorizado antes de repetir a operação. Caso a transação tenha sido confirmada, retorne o resultado persistido. Publique o evento pelo outbox e confirme o processamento no consumidor após persistir o resultado. Verifique que a rota alternativa mantém as mesmas decisões de acesso.
+If the API loses the database's response while creating an order, check the idempotency key on the authorized primary before repeating the operation. If the transaction was committed, return the persisted result. Publish the event through the outbox and confirm processing in the consumer after persisting the result. Verify that the alternate route keeps the same access decisions.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

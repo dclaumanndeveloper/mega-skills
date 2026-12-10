@@ -3,40 +3,40 @@ name: api-gateway-and-edge-routing
 description: "Use when designing, reviewing, or changing an API gateway, reverse proxy, or ingress: routing, TLS termination, authentication at the edge, timeouts, retries, header handling, and rollout of route changes. Use para projetar, revisar ou alterar API gateway, proxy reverso ou ingress: roteamento, terminação de TLS, autenticação na borda, timeouts, retentativas, cabeçalhos e implantação de mudanças de rota."
 ---
 
-# API gateway e roteamento de borda
+# API gateway and edge routing
 
-Esta skill trata da **camada de entrada entre clientes e serviços** (gateway, proxy reverso, ingress). Limites de taxa e backpressure ficam em `../rate-limiting-and-backpressure/SKILL.md`, cabeçalhos de segurança do navegador em `../browser-security-headers/SKILL.md`, cache e CDN em `../cache-strategy-and-invalidation/SKILL.md`, autenticação da aplicação em `../authentication-and-session-management/SKILL.md` e autorização em `../authorization-and-tenant-isolation/SKILL.md`.
+This skill covers the **entry layer between clients and services** (gateway, reverse proxy, ingress). Rate limits and backpressure live in `../rate-limiting-and-backpressure/SKILL.md`, browser security headers in `../browser-security-headers/SKILL.md`, cache and CDN in `../cache-strategy-and-invalidation/SKILL.md`, application authentication in `../authentication-and-session-management/SKILL.md` and authorization in `../authorization-and-tenant-isolation/SKILL.md`.
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Levante a topologia: o que fica na frente de quê (CDN, balanceador, gateway, ingress, serviços), onde o TLS termina, quem define cada cabeçalho e como as configurações são versionadas e implantadas.
-2. Mapeie as rotas: host, caminho, método, destino, versão da API, prioridade entre regras, redirecionamentos e rotas de saúde ou administrativas. Procure regras sobrepostas, rotas esquecidas e serviços internos expostos por engano.
-3. Revise o que o gateway decide: autenticação e validação de token na borda, repasse de identidade aos serviços de forma que o cliente não possa forjá-la (cabeçalhos como `X-Forwarded-*` e de usuário), limites de tamanho de corpo e de cabeçalhos, CORS e proteção contra requisições malformadas (WAF, quando houver).
-4. Revise a resiliência: timeouts por rota (cliente, gateway e serviço coerentes), retentativas apenas para operações idempotentes, disjuntores, limites de conexão, health checks, comportamento no encerramento de instâncias e streaming ou WebSocket.
-5. Revise a observabilidade: identificador de correlação propagado, logs de acesso sem dados sensíveis, métricas por rota (latência, erros, saturação) e alertas, conforme `../microservices-observability/SKILL.md`.
+1. Survey the topology: what sits in front of what (CDN, load balancer, gateway, ingress, services), where TLS terminates, who sets each header and how configurations are versioned and deployed.
+2. Map the routes: host, path, method, destination, API version, priority among rules, redirects and health or administrative routes. Look for overlapping rules, forgotten routes and internal services exposed by mistake.
+3. Review what the gateway decides: authentication and token validation at the edge, passing identity to the services in a way the client cannot forge (headers such as `X-Forwarded-*` and user headers), limits on body and header size, CORS and protection against malformed requests (WAF, when present).
+4. Review resilience: per-route timeouts (client, gateway and service consistent), retries only for idempotent operations, circuit breakers, connection limits, health checks, behavior when instances shut down and streaming or WebSocket.
+5. Review observability: propagated correlation identifier, access logs without sensitive data, per-route metrics (latency, errors, saturation) and alerts, per `../microservices-observability/SKILL.md`.
 
-Em **modo somente leitura**, entregue o mapa de rotas, os achados no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada` e o plano de mudança, sem alterar a configuração.
+In **read-only mode**, deliver the route map, the findings in the format `Severity | Origin | Evidence | Applicability/State | Recommended action` and the change plan, without altering the configuration.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Valide a configuração antes de aplicar (lint, teste de sintaxe, `diff` e ambiente de homologação) e mantenha as rotas como código versionado.
-2. Faça mudanças pequenas e reversíveis: nova rota, ajuste de timeout, remoção de exposição indevida ou migração de TLS, uma por vez, com critério de sucesso e de reversão definidos antes.
-3. Implante rotas novas de forma gradual (percentual de tráfego, canário ou por cabeçalho) e acompanhe taxa de erro e latência antes de ampliar. Para migrações de versão, mantenha a rota antiga até o tráfego cair, conforme `../api-contract-compatibility/SKILL.md`.
-4. Teste: roteamento por host e caminho, precedência de regras, cabeçalhos forjados pelo cliente, corpo acima do limite, timeouts em cascata, serviço indisponível e renovação de certificado.
-5. Documente a topologia, as rotas e o procedimento de reversão, e remova regras e certificados obsoletos.
+1. Validate the configuration before applying (lint, syntax test, `diff` and a staging environment) and keep the routes as versioned code.
+2. Make small, reversible changes: a new route, a timeout adjustment, removal of an improper exposure or a TLS migration, one at a time, with success and rollback criteria defined beforehand.
+3. Roll out new routes gradually (traffic percentage, canary or by header) and watch the error rate and latency before widening. For version migrations, keep the old route until traffic drops, per `../api-contract-compatibility/SKILL.md`.
+4. Test: routing by host and path, rule precedence, headers forged by the client, a body above the limit, cascading timeouts, an unavailable service and certificate renewal.
+5. Document the topology, the routes and the rollback procedure, and remove obsolete rules and certificates.
 
-## Entrega
+## Delivery
 
-Entregue o mapa de rotas, os achados, as mudanças validadas, a evidência dos testes e da implantação gradual, o plano de reversão e o que ficou sem verificar.
+Deliver the route map, the findings, the validated changes, the evidence from the tests and the gradual rollout, the rollback plan and what remained unverified.
 
-### Exemplo
+### Example
 
-Se um serviço confia em um cabeçalho de usuário que o cliente também consegue enviar, faça o gateway remover o cabeçalho de entrada e reescrevê-lo a partir do token validado, e teste com uma requisição forjada que o serviço ignora o valor do cliente.
+If a service trusts a user header that the client can also send, make the gateway strip the incoming header and rewrite it from the validated token, and test with a forged request that the service ignores the client's value.
 
-## Skills relacionadas
+## Related skills
 
-- [api-composition-and-bff](../api-composition-and-bff/SKILL.md) para compor respostas e criar BFFs.
-- [realtime-updates-and-streaming](../realtime-updates-and-streaming/SKILL.md) para entregar atualizações em tempo real.
-- [ddos-waf-and-bot-protection](../ddos-waf-and-bot-protection/SKILL.md) para WAF, DDoS e proteção contra bots na borda.
+- [api-composition-and-bff](../api-composition-and-bff/SKILL.md) to compose responses and build BFFs.
+- [realtime-updates-and-streaming](../realtime-updates-and-streaming/SKILL.md) to deliver real-time updates.
+- [ddos-waf-and-bot-protection](../ddos-waf-and-bot-protection/SKILL.md) for WAF, DDoS and bot protection at the edge.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.
