@@ -3,30 +3,30 @@ name: spec-to-implementation
 description: "Use when turning a specification into an implementation for a new or existing feature. Use ao transformar requisitos de funcionalidades novas ou existentes em alterações verificáveis."
 ---
 
-# Do requisito à implementação
+# From specification to implementation
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Review and planning
 
-1. Leia a especificação, a issue ou a conversa que define o objetivo e consulte as instruções, o código e os testes relevantes. Identifique requisitos, critérios de aceite, dependências e decisões pendentes.
-2. Para funcionalidades novas, mapeie os pontos de entrada, contratos e dados necessários. Para mudanças em funcionalidades existentes, observe o fluxo atual, chamadas dependentes e dados legados. Registre quais comportamentos devem mudar e quais os consumidores precisam continuar usando.
-3. Separe requisitos explícitos de hipóteses. Resolva decisões reversíveis com base nas convenções do projeto e registre a escolha. Peça esclarecimento quando uma decisão mudar substancialmente o escopo ou o comportamento esperado.
-4. Divida o trabalho em etapas verificáveis. Relacione cada requisito à mudança esperada, às dependências e à verificação planejada. Para pedidos somente de planejamento, entregue o plano e os pontos que ainda exigem decisão.
+1. Read the specification, issue, or conversation that defines the goal. Review relevant instructions, code, and tests. Identify requirements, acceptance criteria, dependencies, and open decisions.
+2. For new features, map entry points, contracts, and data. For changes to existing features, review current flows, dependent callers, and legacy data. Record which behavior must change and which behavior callers still rely on.
+3. Distinguish explicit requirements from assumptions. Resolve reversible choices using project conventions and record the decision. Clarify choices that materially change scope or expected behavior.
+4. Break work into verifiable steps. Map each requirement to the expected change, dependencies, and planned checks. For planning-only requests, deliver the plan and open decisions.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Implemente pela interface normal do projeto, reutilizando componentes, contratos e infraestrutura existentes quando adequados. Para funcionalidades novas, valide primeiro um fluxo completo. Para mudanças, verifique os efeitos sobre consumidores e registros anteriores.
-2. Trabalhe na ordem das dependências. Execute as verificações relevantes após cada mudança e mantenha atualizada a relação entre requisito, alteração e evidência. Se surgir uma divergência com a especificação, registre a decisão antes de alterar o escopo.
-3. Valide os critérios de aceite no estado final. Cubra cenários de sucesso e falha que afetem o requisito. Quando houver migração, repetição de operações ou coexistência de versões, verifique a consistência e a compatibilidade pertinentes.
-4. Entregue as alterações, as evidências por requisito, as decisões tomadas e as verificações pendentes. Registre o commit, o ambiente ou o artefato usado na validação quando relevante.
+1. Work through the project's normal interface and reuse existing components, contracts, and infrastructure where appropriate. Validate one complete flow first for new features. For changes, check effects on callers and existing records.
+2. Work in dependency order. Run relevant checks after each change and keep requirements, changes, and evidence linked. Record decisions about divergences before changing scope.
+3. Verify acceptance criteria against the final state. Cover success and failure cases that affect requirements. Check relevant consistency and compatibility for migrations, retries, and concurrent versions.
+4. Deliver changes, evidence by requirement, decisions, and pending checks. Record the commit, environment, or artifact used for validation when relevant.
 
-### Exemplo
+### Example
 
-Dada a especificação de um filtro de pedidos, extraia os requisitos verificáveis, implemente em passos pequenos com testes para cada critério e confirme no fim que todos os requisitos estão atendidos.
+Given a specification for an order filter, extract verifiable requirements, implement them in small steps with tests for each criterion, and confirm the final implementation meets them all.
 
-## Referência e skills relacionadas
+## Reference and related skills
 
-- [OpenAI Skills — Notion Spec to Implementation](https://github.com/openai/skills/tree/main/skills/.curated/notion-spec-to-implementation) para converter especificações em tarefas. Esta skill aceita fontes diferentes e acrescenta verificação de compatibilidade em mudanças.
-- [delivery-verification](../delivery-verification/SKILL.md) para conferir as evidências da entrega final.
-- [requirements-discovery-and-solution-design](../requirements-discovery-and-solution-design/SKILL.md) para descobrir requisitos antes de especificar.
+- [OpenAI Skills — Notion Spec to Implementation](https://github.com/openai/skills/tree/main/skills/.curated/notion-spec-to-implementation) for turning specifications into tasks. This skill accepts different sources and adds compatibility checks for changes.
+- [delivery-verification](../delivery-verification/SKILL.md) for checking final delivery evidence.
+- [requirements-discovery-and-solution-design](../requirements-discovery-and-solution-design/SKILL.md) for discovering requirements before writing the specification.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply equivalent minimum checks and record open items.
