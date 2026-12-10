@@ -3,38 +3,38 @@ name: shell-scripting-and-automation
 description: "Use when writing, reviewing, or hardening shell scripts (Bash, POSIX sh, PowerShell) for automation: safety, portability, quoting, error handling, idempotence, and testing. Use para escrever, revisar e reforçar scripts de shell (Bash, POSIX sh, PowerShell) em automações: segurança, portabilidade, aspas, tratamento de erros, idempotência e testes."
 ---
 
-# Scripts de shell e automação
+# Shell scripting and automation
 
-Esta skill trata de **scripts de shell** usados em automação, CI e operação. Ferramentas de linha de comando com contrato público ficam em `../cli-design-and-development/SKILL.md`, ambientes de desenvolvimento em `../reproducible-development-environments/SKILL.md`, WSL em `../windows-wsl-setup/SKILL.md`, pipelines em `../ci-cd-workflow-hardening/SKILL.md` e injeção em `../injection-and-ssrf-prevention/SKILL.md`. Se o script cresce em lógica, dados estruturados ou testes extensos, considere uma linguagem de programação.
+This skill covers **shell scripts** for automation, CI, and operations. See `../cli-design-and-development/SKILL.md` for command-line tools with public contracts, `../reproducible-development-environments/SKILL.md` for development environments, `../windows-wsl-setup/SKILL.md` for WSL, `../ci-cd-workflow-hardening/SKILL.md` for pipelines, and `../injection-and-ssrf-prevention/SKILL.md` for injection prevention. Consider a general-purpose language when the script grows to handle complex logic, structured data, or extensive tests.
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and assessment
 
-1. Identifique o interpretador (Bash, `sh` POSIX, PowerShell), as versões e os sistemas alvo (Linux, macOS, Windows, Alpine/BusyBox, contêineres). Registre o que o script faz, com que permissões roda e se altera dados ou serviços.
-2. Revise a robustez: `set -euo pipefail` entendendo suas limitações, tratamento explícito de erros e códigos de saída, limpeza com `trap`, uso de variáveis não definidas e comportamento com falhas em pipelines e substituições de comando.
-3. Revise o uso de aspas e de entradas: variáveis e globs sem aspas, divisão de palavras, nomes com espaços ou que começam com `-`, injeção de comandos por `eval`, `sh -c` ou argumentos vindos do usuário, e arquivos temporários previsíveis (use `mktemp`).
-4. Revise a segurança: segredos em argumentos de comando, no histórico ou em logs, `curl | sh` sem verificação, `PATH` não confiável, `sudo` desnecessário e permissões de arquivos criados. Veja `../secrets-and-credential-management/SKILL.md`.
-5. Revise a portabilidade e a idempotência: recursos específicos de Bash em `sh`, diferenças entre GNU e BSD, fim de linha e codificação, e se rodar duas vezes é seguro (verificar antes de criar ou apagar).
+1. Identify the interpreter (Bash, POSIX `sh`, or PowerShell), versions, and target platforms, including Linux, macOS, Windows, Alpine/BusyBox, and containers as applicable. Record the purpose, permissions, and effects on data or services.
+2. Review error and exit-status handling, cleanup with `trap`, unset variables, and failures in pipelines and command substitutions. Understand the limits of `set -euo pipefail` before relying on it.
+3. Review quoting, globbing, word splitting, names with spaces or leading hyphens, unsafe interpretation of user input, and predictable temporary filenames. Use `mktemp` where supported.
+4. Check for secrets exposed through arguments, history, or logs, execution of unverified downloads, untrusted `PATH` entries, unnecessary privilege escalation, and insecure file permissions. See `../secrets-and-credential-management/SKILL.md`.
+5. Review portability and idempotence. Check Bash-specific features in POSIX scripts, GNU and BSD differences, line endings, encoding, and whether running the script twice is safe. Verify state before creating or deleting resources.
 
-Em **modo somente leitura**, entregue os achados no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem executar o script nem alterar arquivos.
+In **read-only mode**, deliver findings using `Severity | Source | Evidence | Applicability/Status | Recommended action`. Perform the review without running the script or changing files.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Rode o analisador estático da linguagem (por exemplo, ShellCheck e `shfmt` para shell, PSScriptAnalyzer para PowerShell) e corrija ou justifique cada aviso.
-2. Escreva com aspas em todas as expansões, `--` antes de argumentos variáveis, validação de entradas, mensagens de erro claras em `stderr` e códigos de saída significativos. Dê suporte a um modo de simulação (`--dry-run`) para operações destrutivas.
-3. Torne o script idempotente e seguro para reexecução, com limpeza por `trap` e arquivos temporários seguros.
-4. Teste em um diretório isolado ou contêiner nos interpretadores e sistemas declarados, incluindo nomes com espaços e caracteres especiais, falha no meio, ausência de dependências e reexecução. Para testes automatizados, use uma ferramenta como Bats.
-5. Integre a verificação ao CI e documente o uso, as dependências e os efeitos do script.
+1. Run the appropriate static analysis and formatting checks, such as ShellCheck and `shfmt` for shell or PSScriptAnalyzer for PowerShell. Resolve or justify warnings.
+2. Quote expansions, use `--` before variable operands where supported, validate inputs, and provide clear errors on `stderr` and useful exit codes. Support `--dry-run` for destructive operations.
+3. Make the script safe to rerun. Use `trap` for cleanup where supported and create temporary files safely.
+4. Test in an isolated directory or container on declared platforms and interpreters. Cover spaces and special characters in filenames, mid-run failure, missing dependencies, and repeated execution. Use a tool such as Bats for automated shell tests.
+5. Integrate checks into CI and document usage, dependencies, and effects.
 
-## Entrega
+## Deliverables
 
-Entregue o script corrigido, o resultado dos analisadores e dos testes por sistema, as limitações conhecidas e o que ficou sem verificar.
+Deliver the corrected script, analysis results, test results by platform, known limitations, and outstanding checks.
 
-### Exemplo
+### Example
 
-Se um script de limpeza usa `rm -rf $DIR/*` com `DIR` possivelmente vazio, use `"${DIR:?}"` com aspas, valide que o caminho está dentro do esperado, ofereça `--dry-run` e teste com um diretório de nome com espaços.
+For a cleanup script, require a nonempty target directory, quote it, and verify that it is within the approved root before removing files. Offer `--dry-run` and test with a directory name containing spaces.
 
-## Skills relacionadas
+## Related skills
 
-- [workflow-automation-and-integrations](../workflow-automation-and-integrations/SKILL.md) para automações que ligam vários sistemas.
+- [workflow-automation-and-integrations](../workflow-automation-and-integrations/SKILL.md) for workflows that connect systems.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
