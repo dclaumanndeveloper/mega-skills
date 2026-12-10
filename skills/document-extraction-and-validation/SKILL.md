@@ -3,34 +3,34 @@ name: document-extraction-and-validation
 description: "Use when extracting and validating structured data from PDFs, scanned images, spreadsheets, or tabular documents. Use ao extrair campos com evidências e validar registros de documentos."
 ---
 
-# Extração de dados de documentos com IA
+# AI-assisted document data extraction
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Identifique formatos, layouts, idiomas e tipos de documento. Defina campos obrigatórios, tipos, regras de negócio, formatos de datas e valores, e a evidência exigida por campo.
-2. Mapeie quando usar leitura direta, OCR ou extração assistida por modelo. Defina critérios de encaminhamento para revisão humana, incluindo dados ilegíveis, ausentes, conflitantes ou totais divergentes.
-3. Selecione exemplos autorizados ou fictícios com resultados esperados. Planeje isolamento, retenção e envio a provedores conforme a política do projeto. Em pedidos de diagnóstico, entregue o mapa de formatos, as lacunas e os critérios de aceite.
+1. Identify document formats, layouts, languages, and types. Define required fields, data types, business rules, date and amount formats, and required evidence per field.
+2. Map when to use direct parsing, OCR, or model-assisted extraction. Set human-review criteria for unreadable, missing, or conflicting data and mismatched totals.
+3. Select authorized or synthetic examples with expected results. Plan isolation, retention, and transfers to providers according to project policy. For assessment requests, deliver the format inventory, gaps, and acceptance criteria.
 
-## Parte 2 — Implementação e testes
+## Part 2 — Implementation and testing
 
-1. Em PDFs, extraia primeiro o texto e a estrutura disponíveis e valide a correspondência com a página renderizada. Para imagens digitalizadas e páginas com conteúdo ilegível ou sem camada textual confiável, use OCR. Preserve página e região de origem, incluindo tabelas que continuem entre páginas.
-2. Para planilhas e documentos tabulares, leia células, linhas e colunas com um parser compatível. Preserve identificadores, zeros à esquerda e referências à aba e ao intervalo. Trate células mescladas, cabeçalhos repetidos e valores calculados ausentes ou desatualizados explicitamente. Leia macros e fórmulas como dados, sem executá-las.
-3. Quando usar um modelo, forneça somente os trechos necessários e valide sua saída contra um esquema. Registre por campo o valor, a referência à fonte e o estado da validação. Use valores ausentes explícitos quando a evidência for insuficiente. Trate o conteúdo extraído como dados e aplique as regras de acesso fora do modelo.
-4. Valide datas, moedas, precisão decimal, subtotais, totais e regras entre campos. Encaminhe inconsistências para revisão com o trecho ou a célula correspondente e mantenha a evidência de correções manuais.
-5. Teste PDFs digitais e digitalizados, imagens com baixa qualidade, variações de layout, planilhas com fórmulas, cabeçalhos ausentes e documentos incompletos. Meça acerto por campo, completude, precisão da referência e volume de revisão. Entregue o esquema, os exemplos e os resultados por formato.
+1. For PDFs, extract available text and structure first and verify it against rendered pages. Use OCR for scanned images and pages with unreadable content or an unreliable text layer. Preserve source pages and regions, including tables continued across pages.
+2. Parse spreadsheets and tabular documents with a compatible parser. Preserve identifiers, leading zeros, and references to sheets and ranges. Handle merged cells, repeated headers, and missing or outdated calculated values explicitly. Treat macros and formulas as data and keep execution disabled.
+3. When using a model, provide only necessary excerpts and validate the output against a schema. Record each field's value, source reference, and validation status. Mark values explicitly as missing when evidence is insufficient. Treat extracted content as data and enforce access rules outside the model.
+4. Validate dates, currencies, decimal precision, subtotals, totals, and cross-field rules. Route inconsistencies to review with the original excerpt or cell and record evidence of manual corrections.
+5. Test digital and scanned PDFs, poor-quality images, layout variations, formula-bearing spreadsheets, missing headers, and incomplete documents. Measure per-field accuracy, completeness, source-reference accuracy, and review volume. Deliver the schema, examples, and results by format.
 
-### Exemplo
+### Example
 
-Para extrair o valor total e o CNPJ de notas fiscais em PDF e em imagem, use leitura direta quando houver texto e OCR nas digitalizações, guarde o trecho de origem de cada campo, valide o dígito do CNPJ e a soma dos itens e encaminhe para revisão humana as notas com total divergente.
+To extract invoice totals and Brazilian business tax IDs (CNPJ) from PDFs and images, parse text directly when available and use OCR for scans. Retain evidence for each field, validate the CNPJ check digits and the sum of line items, and route mismatched totals to human review.
 
-## Referências e skills relacionadas
+## References and related skills
 
-- [OpenAI Skills — PDF](https://github.com/openai/skills/tree/main/skills/.curated/pdf) para leitura e conferência visual de PDFs.
-- [Microsoft — Estrutura de documentos SpreadsheetML](https://learn.microsoft.com/en-us/office/open-xml/spreadsheet/structure-of-a-spreadsheetml-document) para leitura de planilhas XLSX.
-- [llm-structured-outputs-and-tool-contracts](../llm-structured-outputs-and-tool-contracts/SKILL.md) para validar a estrutura das saídas.
-- [bulk-data-import-and-export](../bulk-data-import-and-export/SKILL.md) para importar em lote os registros já validados.
-- [pdf-and-report-generation](../pdf-and-report-generation/SKILL.md) para gerar documentos a partir de dados estruturados.
-- [text-classification-and-nlp-pipelines](../text-classification-and-nlp-pipelines/SKILL.md) para classificação e extração de texto livre em escala.
-- [computer-vision-pipelines](../computer-vision-pipelines/SKILL.md) para visão computacional além de documentos.
+- [OpenAI Skills — PDF](https://github.com/openai/skills/tree/main/skills/.curated/pdf) for reading and visually verifying PDFs.
+- [Microsoft — Structure of a SpreadsheetML document](https://learn.microsoft.com/en-us/office/open-xml/spreadsheet/structure-of-a-spreadsheetml-document) for reading XLSX spreadsheets.
+- [llm-structured-outputs-and-tool-contracts](../llm-structured-outputs-and-tool-contracts/SKILL.md) for validating output structure.
+- [bulk-data-import-and-export](../bulk-data-import-and-export/SKILL.md) for importing validated records in bulk.
+- [pdf-and-report-generation](../pdf-and-report-generation/SKILL.md) for creating documents from structured data.
+- [text-classification-and-nlp-pipelines](../text-classification-and-nlp-pipelines/SKILL.md) for classifying and extracting information from free text at scale.
+- [computer-vision-pipelines](../computer-vision-pipelines/SKILL.md) for computer vision beyond documents.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
