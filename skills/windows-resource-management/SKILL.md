@@ -3,39 +3,39 @@ name: windows-resource-management
 description: Use when diagnosing Windows resource usage, reporting CPU, memory, disk, or network bottlenecks, or applying measured performance adjustments to Windows and WSL. Use também para diagnosticar consumo de recursos no Windows e WSL e aplicar ajustes reversíveis de desempenho.
 ---
 
-# Controle de recursos do Windows
+# Windows resource management
 
-Meça o consumo, identifique o gargalo e aplique mudanças reversíveis que atendam à carga de trabalho. Entregue um relatório com o antes, o depois e o impacto observado.
+Measure resource usage, find the bottleneck, and make reversible changes that suit the workload. Deliver a report with before-and-after measurements and observed impact.
 
-**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
+**Execution mode.** For reviews and audits, stay in read-only mode and deliver an assessment and prioritized plan. Change files, CI, deployments, or the environment only when implementation is explicitly authorized.
 
-## 1. Medir e diagnosticar
+## 1. Measure and diagnose
 
-- Confirme o sintoma, a carga que o produz, a versão do Windows, o hardware e se o computador é gerenciado. Use o Gerenciador de Tarefas para triagem. Use Monitor de Recursos ou Monitor de Desempenho para correlacionar processos com recursos ao longo do tempo. Se usar PowerShell, descubra os nomes dos contadores disponíveis na instalação, que podem variar com o idioma.
-- Registre duração, intervalo de amostragem, carga, eventos de segundo plano e horário. Compare períodos de repouso e de uso representativo. Repita cargas instáveis quando possível.
+- Confirm the symptom, workload, Windows version, hardware, and whether the computer is managed. Use Task Manager for triage and Resource Monitor or Performance Monitor to correlate processes with resource use over time. In PowerShell, discover installed counter names, which can vary by language.
+- Record duration, sampling interval, workload, background events, and time. Compare idle and representative usage and repeat variable workloads where possible.
 
-| Recurso | Evidência a coletar |
+| Resource | Evidence to collect |
 | --- | --- |
-| CPU | Uso total e por processo, duração dos picos e tempo da tarefa |
-| Memória | Memória disponível, comprometida, consumo por processo e atividade de paginação |
-| Disco | Espaço livre, latência, atividade, fila e processos com I/O. Correlacione com paginação, sincronização e workloads em segundo plano. |
-| Rede | Taxa de transferência por processo ou interface, latência e erros quando disponíveis |
-| Inicialização | Aplicativos habilitados, impacto observado e dependências de serviços ou tarefas agendadas |
+| CPU | Total and per-process usage, spike duration, and task completion time |
+| Memory | Available and committed memory, per-process usage, and paging |
+| Disk | Free space, latency, activity, queue, and per-process I/O. Correlate with paging, sync, and background workloads. |
+| Network | Throughput by process or interface, latency, and errors where available |
+| Startup | Enabled apps, measured impact, and service or scheduled-task dependencies |
 
-- Para `vmmemWSL`, use `wsl --list --verbose` para identificar distribuições em execução. Identifique processos e contêineres na distro e compare memória disponível, cache, swap e atividade de disco com as medições do Windows. Exemplos de ferramentas Linux incluem `free -h`, `vmstat` e `ps`. Registre quais fontes sustentam a atribuição do gargalo.
+- For `vmmemWSL`, run `wsl --list --verbose` to identify active distributions. Inspect processes and containers inside Linux and compare available memory, cache, swap, and disk activity with Windows measurements. Use tools such as `free -h`, `vmstat`, and `ps`. Record evidence supporting attribution.
 
-## 2. Aplicar ajustes
+## 2. Apply adjustments
 
-- Priorize o processo ou configuração ligado à evidência. Ajuste a carga, concorrência ou agenda pelo aplicativo quando possível. Para inicialização, confirme a função e o impacto antes de desabilitar itens opcionais. Preserve serviços essenciais, controles de segurança e políticas administradas.
-- Para WSL 2, avalie limites de memória ou processadores em `%UserProfile%\.wslconfig` conforme a capacidade do host e o mínimo da carga Linux. Preserve as demais opções, registre o valor anterior e considere que o arquivo afeta as distribuições WSL 2 do usuário. Monitore swap, latência e falhas por falta de memória. Consulte [windows-wsl-setup](../windows-wsl-setup/SKILL.md) para diagnóstico da instalação.
-- Aplique alterações autorizadas uma de cada vez ou em grupos que precisem mudar juntos. Registre valores anteriores e como revertê-los. Antes de parar serviços, encerrar o WSL ou reiniciar, preserve o trabalho e confirme que a interrupção foi autorizada. Em máquina gerenciada, encaminhe mudanças que dependam de política ou elevação ao administrador se essa autorização estiver indisponível.
+- Prioritize the process or configuration implicated by evidence. Tune workload, concurrency, or scheduling in the application when possible. Check purpose and measured impact before disabling optional startup items. Preserve essential services, security controls, and managed policies.
+- For WSL 2, assess memory or processor limits in `%UserProfile%\.wslconfig` against host capacity and Linux workload needs. Preserve other settings, record previous values, and account for the effect on all of the user's WSL 2 distributions. Monitor swap, latency, and OOM failures. See [windows-wsl-setup](../windows-wsl-setup/SKILL.md) for installation diagnosis.
+- Apply authorized changes one at a time or as a group when required. Record original values and rollback steps. Save ongoing work and confirm permission before stopping services, shutting down WSL, or restarting. On managed machines, route changes requiring unavailable elevation or policy authority to the administrator.
 
-## 3. Verificar e relatar
+## 3. Verify and report
 
-Repita a carga com condições comparáveis. Confira a métrica alvo, o tempo percebido pelo usuário e efeitos em outros recursos. Reverta o ajuste se a carga piorar e a reversão for segura. Informe causa confirmada ou hipótese em aberto, valores antes e depois, alterações, reversão e pendências no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
+Repeat the workload under comparable conditions. Check the target metric, user-observed completion time, and effects on other resources. Roll back if performance worsens and reversal is safe. Report confirmed causes or open hypotheses, before-and-after values, changes, rollback, and pending work using `Severity | Source | Evidence | Applicability/Status | Recommended action`. In a partial installation, apply equivalent minimum checks for unavailable related skills and record pending or out-of-scope work.
 
-### Exemplo
+### Example
 
-Se o disco e `vmmemWSL` apresentarem picos ao mesmo tempo, verifique se o disco acompanha paginação do host, swap na distro ou I/O do processo Linux. Se a causa confirmada for concorrência excessiva no build, ajuste primeiro a concorrência do build. Meça novamente o tempo total, a latência de disco e a pressão de memória antes de considerar um limite global do WSL.
+If disk activity and `vmmemWSL` spike together, determine whether the disk activity comes from host paging, Linux swap, or process I/O. If build concurrency is the measured cause, tune the build first. Measure completion time, disk latency, and memory pressure again before considering a global WSL limit.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
