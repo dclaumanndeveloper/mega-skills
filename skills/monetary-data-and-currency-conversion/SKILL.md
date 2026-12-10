@@ -3,30 +3,30 @@ name: monetary-data-and-currency-conversion
 description: "Use when standardizing money types, exchange rates, rounding, allocations, or reproducible currency conversion across systems. Use para padronizar valores monetários, câmbio, arredondamento, rateios e conversões reproduzíveis entre sistemas."
 ---
 
-# Valores monetários, câmbio e arredondamento
+# Monetary amounts, exchange rates, and rounding
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Review and diagnosis
 
-1. Mapeie onde cada valor nasce, é calculado, armazenado, serializado e exibido. Distinga moedas de origem, cobrança, liquidação e relatório. Confirme códigos de moeda, escalas e exceções do provedor por operação. Identifique misturas de moedas, valores sem unidade e campos que usam ponto flutuante.
-2. Defina a política por operação. Registre a fonte da cotação, a direção do par, o instante efetivo, a validade e como tratar ausência, expiração, feriados e revisões. Separe a taxa de uma transação da taxa usada para apresentar relatórios.
-3. Documente a precisão intermediária, o modo de arredondamento e a etapa em que ele ocorre. Identifique exigências específicas por item, tributo, total ou meio de pagamento. Defina como distribuir resíduos de rateio e qual política se aplica a estornos integrais e parciais.
+1. Map where each amount originates and where it is calculated, stored, serialized, and displayed. Distinguish source, charge, settlement, and reporting currencies. Confirm currency codes, scales, and provider exceptions per operation. Identify mixed currencies, amounts without units, and floating-point fields.
+2. Define a policy per operation. Record the quote source, currency pair direction, effective time, validity, and how to handle missing or expired quotes, holidays, and revisions. Keep transaction exchange rates separate from reporting rates.
+3. Document intermediate precision, rounding mode, and when rounding occurs. Identify requirements per line item, tax, total, or payment method. Define how to distribute allocation residuals and which policies apply to full and partial refunds.
 
-Em **modo somente leitura**, entregue o inventário e a matriz de políticas com os testes propostos. Registre achados em `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`.
+In **read-only mode**, deliver the inventory, policy matrix, and proposed tests. Record findings as `Severity | Origin | Evidence | Applicability/Status | Recommended action`.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Padronize a representação com valor e moeda. Use inteiros em unidades menores ou decimais exatos com escala especificada. Preserve a precisão nas APIs e nos clientes, valide limites e rejeite soma ou comparação direta entre moedas diferentes. Na migração, interprete valores antigos pela unidade comprovada e sinalize os ambíguos.
-2. Centralize a conversão conforme a política da operação. Preserve valor e moeda de origem e destino, taxa, direção, fonte, referência ou versão da cotação, instante efetivo e regra de arredondamento. Mantenha casas intermediárias suficientes e arredonde no ponto definido. Quando exigido, calcule e registre cada trecho do câmbio. Trate a ausência de cotação explicitamente e reproduza valores históricos com os dados registrados.
-3. Faça rateios na unidade menor aplicável. Distribua o resíduo com regra determinística e desempate por identificador estável. Verifique que as parcelas somam exatamente o total e respeitam os limites das linhas. Para estornos, persista os valores realmente aplicados e use a taxa original, uma nova taxa ou os valores informados pelo provedor conforme o contrato. Defina quem absorve a diferença residual.
-4. Em estornos parciais, valide em uma operação atômica o saldo disponível nas moedas limitadas pelo contrato. Reserve o valor enquanto o resultado estiver pendente e repita solicitações com a mesma identidade. Confira o estado no provedor antes de liberar saldo ou reenviar quando o resultado for incerto.
-5. Teste moedas com zero e três casas, empates de arredondamento positivos e negativos, limites numéricos, direção invertida de taxa, expiração, cotação ausente, rateio com itens reordenados e estornos simultâneos. Confira que os mesmos insumos reproduzem o mesmo valor e que a soma dos estornos e resíduos respeita os limites contratuais.
+1. Standardize the representation as amount and currency. Use integer minor units or exact decimals with an explicit scale. Preserve precision in APIs and clients, validate bounds, and reject direct addition or comparison across currencies. During migration, interpret legacy values using verified units and flag ambiguous ones.
+2. Centralize conversion under the operation's policy. Preserve source and destination amounts and currencies, rate, direction, provider, quote reference or version, effective time, and rounding rule. Retain sufficient intermediate precision and round at the defined step. When required, calculate and record each conversion leg. Handle missing quotes explicitly and reproduce historical amounts using recorded inputs.
+3. Allocate amounts in the applicable minor unit. Distribute residuals deterministically and break ties with a stable identifier. Verify that allocations sum exactly to the total and respect line limits. For refunds, persist actual amounts and use the original rate, a new rate, or provider amounts as required by the contract. Define who absorbs any residual difference.
+4. For partial refunds, validate available balances atomically in each currency constrained by the contract. Reserve the amount while the outcome is pending and retry with the same identity. Check provider status before releasing the reservation or resending if the result is uncertain.
+5. Test currencies with zero and three decimal places, positive and negative rounding ties, numeric bounds, reverse rate direction, expired and missing quotes, allocations with reordered items, and concurrent refunds. Confirm that identical inputs reproduce identical amounts and that cumulative refunds and residuals respect contractual limits.
 
-## Entrega e limites
+## Delivery and limits
 
-Entregue a matriz de políticas, os tipos e contratos atualizados, as mudanças de conversão ou rateio e as evidências dos testes. Registre exceções, decisões pendentes e diferenças de precisão entre sistemas.
+Deliver the policy matrix, updated types and contracts, conversion or allocation changes, and test evidence. Record exceptions, open decisions, and differences in precision between systems.
 
-Consulte `../financial-ledger-and-audit-trail/SKILL.md` para lançamentos e `../cross-system-data-reconciliation/SKILL.md` para conciliação. Em instalação parcial, use os contratos e procedimentos equivalentes do projeto.
+See `../financial-ledger-and-audit-trail/SKILL.md` for ledger entries and `../cross-system-data-reconciliation/SKILL.md` for reconciliation. In a partial installation, use equivalent project contracts and procedures.
 
-### Exemplo
+### Example
 
-Para somar valores em duas moedas, guarde o valor em unidades menores com a moeda, converta com uma taxa registrada com data, defina o arredondamento e teste um rateio que não perca centavos.
+To add amounts in two currencies, store each amount in minor units with its currency, convert using a recorded and dated exchange rate, specify rounding, and test that the allocation preserves the total.
