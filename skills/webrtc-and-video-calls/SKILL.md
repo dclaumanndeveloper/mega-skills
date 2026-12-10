@@ -3,40 +3,40 @@ name: webrtc-and-video-calls
 description: "Use when building or reviewing real-time audio and video calls with WebRTC, including signaling, STUN and TURN, media topology (mesh, SFU, MCU), quality adaptation, and security. Use para construir ou revisar chamadas de áudio e vídeo em tempo real com WebRTC: sinalização, STUN e TURN, topologia de mídia (malha, SFU, MCU), adaptação de qualidade e segurança."
 ---
 
-# WebRTC e videochamadas
+# WebRTC and video calls
 
-Esta skill trata do **transporte de mídia entre participantes**. Eventos de aplicação por WebSocket ou SSE ficam em [realtime-updates-and-streaming](../realtime-updates-and-streaming/SKILL.md), a produção de transmissões ao vivo para plateias (codificador, RTMP, moderação) em [live-streaming-production](../live-streaming-production/SKILL.md) e a edição simultânea de documentos em [real-time-collaborative-editing](../real-time-collaborative-editing/SKILL.md).
+This skill covers **media transport between participants**. See [realtime-updates-and-streaming](../realtime-updates-and-streaming/SKILL.md) for application events over WebSocket or SSE, [live-streaming-production](../live-streaming-production/SKILL.md) for audience broadcasts with encoding, RTMP, and moderation, and [real-time-collaborative-editing](../real-time-collaborative-editing/SKILL.md) for simultaneous document editing.
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Defina o caso de uso: chamada um a um, reunião em grupo, sala com palco e plateia, atendimento ou telemedicina. Registre o número de participantes por sala, as plataformas (navegadores, aplicativos móveis, dispositivos), o uso de compartilhamento de tela e gravação e as exigências de latência.
-2. Escolha a topologia pelo tamanho: conexão direta entre pares para duas pessoas, SFU (servidor que encaminha os fluxos) para grupos, e MCU (servidor que mistura) só quando o cliente não aguenta receber vários fluxos. Avalie serviço gerenciado ou servidor de código aberto antes de construir a infraestrutura de mídia.
-3. Planeje a sinalização, que o WebRTC não define: troca de ofertas, respostas e candidatos ICE, controle de sala, reconexão e encerramento. Autentique e autorize cada participante no servidor e limite quem entra em cada sala.
-4. Planeje a travessia de rede: STUN para descobrir o endereço público e TURN como retransmissão para redes restritivas, com credenciais temporárias, em portas e protocolos que passem por firewalls corporativos. Estime a banda do TURN, pois parte relevante das chamadas depende dele.
-5. Defina a qualidade: codecs e resoluções por dispositivo, adaptação à banda (simulcast ou camadas escaláveis), cancelamento de eco e de ruído, e o comportamento quando a rede cai, como priorizar o áudio.
+1. Define the use case, such as a one-on-one call, group meeting, stage and audience, support session, or telehealth consultation. Record participant count, target browsers, apps and devices, screen sharing and recording needs, and latency requirements.
+2. Choose a topology based on room size. Use peer-to-peer for two people, an SFU to forward streams for groups, and an MCU to mix streams only when clients cannot receive multiple streams. Evaluate managed or open source servers before building media infrastructure.
+3. Define application-level signaling for offers, answers, and ICE candidates, along with room control, reconnection, and closure. Authenticate and authorize participants on the server and restrict room membership.
+4. Plan network traversal. Use STUN to discover public addresses and TURN to relay media on restrictive networks. Use short-lived TURN credentials and choose ports and protocols compatible with corporate firewalls. Estimate bandwidth for calls that require TURN.
+5. Define codecs and resolutions by device, bandwidth adaptation with simulcast or scalable layers, echo and noise cancellation, and behavior when connectivity degrades, such as prioritizing audio.
 
-Em **modo somente leitura**, entregue o diagnóstico e os achados no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem alterar o projeto.
+In **read-only mode**, deliver the assessment and findings using `Severity | Source | Evidence | Applicability/Status | Recommended action`. Leave the project untouched.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Implemente a sinalização com mensagens validadas e idempotentes, trate chegada de candidatos antes da resposta e reconexão sem derrubar a sala. Use o menor conjunto de servidores STUN e TURN que atenda à região dos usuários.
-2. Solicite câmera e microfone apenas quando o usuário agir, explique o motivo, trate recusa, troca de dispositivo e ausência de dispositivo, e libere as trilhas ao sair para apagar o indicador do navegador.
-3. Proteja a chamada: a mídia WebRTC já é criptografada em trânsito, mas autorize a sala no servidor, expire as credenciais do TURN, restrinja o TURN para não servir de proxy aberto e valide origem. Se houver gravação, informe os participantes, proteja o armazenamento e trate consentimento conforme [privacy-rights-and-consent-management](../privacy-rights-and-consent-management/SKILL.md).
-4. Observe a qualidade com as estatísticas da conexão: perda de pacotes, jitter, atraso, taxa de bits e tipo de candidato usado (direto ou retransmitido). Registre-as por chamada, sem conteúdo, e alerte sobre degradação.
-5. Teste com condições de rede simuladas (perda, atraso, banda baixa, troca de Wi-Fi para móvel), NAT e firewall restritivos, vários navegadores e dispositivos, salas no tamanho máximo, entrada e saída repetidas e queda do servidor de mídia. Meça CPU e banda por participante.
+1. Implement signaling with validated, idempotent messages. Handle ICE candidates arriving before the answer and reconnect without tearing down the room. Use the smallest set of STUN and TURN servers that serves the user regions.
+2. Request camera and microphone access after a user action and explain why. Handle denied permissions, unavailable devices, and device changes. Release media tracks on exit so the browser indicator clears.
+3. Secure calls with WebRTC media encryption in transit, server-side room authorization, expiring TURN credentials, relay restrictions that prevent use as an open proxy, and origin validation. When recording, inform participants, protect storage, and handle consent using [privacy-rights-and-consent-management](../privacy-rights-and-consent-management/SKILL.md).
+4. Monitor connection statistics such as packet loss, jitter, latency, bitrate, and candidate type, including direct versus relayed connections. Record metrics per call without media content and alert on degradation.
+5. Test simulated packet loss, delay, low bandwidth, and Wi-Fi to cellular handover. Cover restrictive NAT and firewalls, different browsers and devices, maximum room size, repeated joins and leaves, and media server failure. Measure CPU and bandwidth per participant.
 
-## Entrega
+## Deliverables
 
-Entregue a topologia escolhida com justificativa, o desenho da sinalização, a configuração de STUN e TURN, os limites de participantes testados, as métricas de qualidade acompanhadas, as decisões de segurança e privacidade e as limitações por navegador ou dispositivo.
+Deliver the topology and rationale, signaling design, STUN and TURN configuration, tested participant limits, quality metrics, security and privacy decisions, and browser or device limitations.
 
-### Exemplo
+### Example
 
-Para uma sala de consulta online com até quatro pessoas, use um SFU gerenciado, emita credenciais TURN temporárias por sala, priorize o áudio quando a banda cair e teste a chamada em rede móvel com perda de 10% antes de liberar.
+For an online consultation with up to four people, use a managed SFU, issue short-lived TURN credentials for the room, prioritize audio as bandwidth drops, and test the call on a mobile network with 10% packet loss before release.
 
-## Skills relacionadas
+## Related skills
 
-- [realtime-updates-and-streaming](../realtime-updates-and-streaming/SKILL.md) para eventos da aplicação e sinalização por WebSocket.
-- [live-streaming-production](../live-streaming-production/SKILL.md) para transmissões a grandes plateias.
-- [rate-limiting-and-backpressure](../rate-limiting-and-backpressure/SKILL.md) para proteger a sinalização contra abuso.
+- [realtime-updates-and-streaming](../realtime-updates-and-streaming/SKILL.md) for application events and WebSocket signaling.
+- [live-streaming-production](../live-streaming-production/SKILL.md) for broadcasts to large audiences.
+- [rate-limiting-and-backpressure](../rate-limiting-and-backpressure/SKILL.md) for protecting signaling from abuse.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.

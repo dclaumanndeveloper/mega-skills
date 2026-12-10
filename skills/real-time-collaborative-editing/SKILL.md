@@ -3,37 +3,37 @@ name: real-time-collaborative-editing
 description: "Use when designing or reviewing multi-user simultaneous editing of shared documents or state, including conflict resolution (CRDT or operational transformation), presence, and undo. Use ao projetar ou revisar a edição simultânea por vários usuários de documentos ou estado compartilhado: resolução de conflitos (CRDT ou OT), presença e desfazer."
 ---
 
-# Edição colaborativa em tempo real
+# Real-time collaborative editing
 
-Esta skill trata da **semântica da edição simultânea**. O transporte por WebSocket ou SSE fica em [realtime-updates-and-streaming](../realtime-updates-and-streaming/SKILL.md) e a edição de um único usuário sem conexão em [offline-first-and-data-sync](../offline-first-and-data-sync/SKILL.md). Para campos simples de um registro, uma versão esperada com rejeição de conflito basta e esta skill não é necessária.
+This skill covers **concurrent editing semantics**. See [realtime-updates-and-streaming](../realtime-updates-and-streaming/SKILL.md) for WebSocket or SSE transport and [offline-first-and-data-sync](../offline-first-and-data-sync/SKILL.md) for single-user offline editing. For simple record fields, checking the expected version and rejecting conflicts is sufficient.
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Identifique o que será editado em conjunto: texto, lista ordenada, árvore, quadro, planilha ou campos de formulário. Defina o número de editores simultâneos, o tamanho dos documentos, o suporte offline e quais conflitos importam, como duas pessoas reescrevendo o mesmo parágrafo.
-2. Escolha o modelo de convergência pelo tipo de dado: CRDT, que converge sem servidor central e serve bem a edição offline, ou transformação operacional, com um servidor que ordena as operações. Avalie bibliotecas maduras antes de implementar o algoritmo e registre a escolha com os custos de memória, de histórico e de migração.
-3. Defina o que a aplicação promete: intenção preservada ou última escrita vence, comportamento de exclusões concorrentes, limites de tamanho do histórico e permissões por trecho. Mapeie autenticação e revogação de acesso durante a sessão.
-4. Entregue o modelo de dados, a estratégia de convergência, o protocolo de sincronização e os critérios de aceite.
+1. Identify what people will edit together, such as text, ordered lists, trees, boards, spreadsheets, or form fields. Define concurrency, document size, offline support, and relevant conflicts such as two people rewriting the same paragraph.
+2. Choose a convergence model that fits the data. Consider a CRDT for convergence without a central server and offline editing, or operational transformation with a server that orders operations. Evaluate mature libraries before implementing an algorithm. Document memory, history, and migration costs.
+3. Define whether edits preserve intent or use last-write-wins, how concurrent deletions behave, how large history can grow, and how permissions apply to parts of a document. Map authentication and access revocation during a session.
+4. Deliver the data model, convergence strategy, synchronization protocol, and acceptance criteria.
 
-## Parte 2 — Implementação e testes
+## Part 2 — Implementation and testing
 
-1. Persista o estado e o histórico necessário, compacte-o por política e versione o formato para permitir migração sem perder edições pendentes.
-2. Implemente a presença (cursores, seleção, quem está online) como dado efêmero fora do documento, com tempo de expiração e sem armazenar dados pessoais além do necessário.
-3. Defina o desfazer por usuário, de modo que desfazer não remova edições de outras pessoas, e o restaurar de versões anteriores.
-4. Valide autorização no servidor para cada operação e limite a taxa e o tamanho para impedir abuso. Trate reconexão, retomada a partir do último estado confirmado e clientes que ficaram muito tempo desconectados.
-5. Teste a convergência com muitos editores simulados, ordem e atrasos aleatórios, partições de rede, edições offline que voltam depois e exclusões concorrentes. Afirme que todas as réplicas terminam com o mesmo estado.
+1. Persist state and required history, compact it according to policy, and version the format to support migration without losing pending edits.
+2. Keep presence data such as cursors, selections, and online status ephemeral and outside the document. Set an expiration and store only necessary personal data.
+3. Define per-user undo that preserves other people's edits and provide a way to restore earlier versions.
+4. Authorize each operation on the server and impose rate and size limits to prevent abuse. Handle reconnection, resumption from the last confirmed state, and clients returning after long periods offline.
+5. Test convergence with many simulated editors, randomized ordering and delays, network partitions, offline edits replayed after reconnection, and concurrent deletions. Assert that all replicas end in the same state.
 
-## Entrega
+## Deliverables
 
-Entregue o modelo escolhido com justificativa, as alterações, os testes de convergência com sementes reproduzíveis, os limites medidos de tamanho e de usuários e o procedimento de recuperação de um documento corrompido.
+Deliver the selected model and rationale, changes, convergence tests with reproducible seeds, measured document size and user limits, and the recovery procedure for a corrupted document.
 
-### Exemplo
+### Example
 
-Para um editor de notas compartilhado, use uma biblioteca CRDT para o texto, mantenha cursores como presença efêmera, faça o desfazer valer só para as edições da própria pessoa e teste com cinco clientes simulados editando o mesmo parágrafo com rede instável.
+For a shared notes editor, use a CRDT library for text and keep cursors as ephemeral presence data. Limit undo to the current user's edits and test five simulated clients editing the same paragraph on an unstable network.
 
-## Skills relacionadas
+## Related skills
 
-- [realtime-updates-and-streaming](../realtime-updates-and-streaming/SKILL.md) para o canal de transporte e a retomada de conexões.
-- [offline-first-and-data-sync](../offline-first-and-data-sync/SKILL.md) para edição offline de um único usuário.
-- [authorization-and-tenant-isolation](../authorization-and-tenant-isolation/SKILL.md) para permissões por documento e por trecho.
+- [realtime-updates-and-streaming](../realtime-updates-and-streaming/SKILL.md) for transport and connection resumption.
+- [offline-first-and-data-sync](../offline-first-and-data-sync/SKILL.md) for single-user offline editing.
+- [authorization-and-tenant-isolation](../authorization-and-tenant-isolation/SKILL.md) for document and section permissions.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
