@@ -3,41 +3,41 @@ name: build-vs-buy-and-vendor-evaluation
 description: "Use when deciding whether to build, buy, or adopt open source for a capability, and when evaluating vendors or tools: requirements, total cost, risks, security, exit strategy, and a recorded decision. Use para decidir entre construir, comprar ou adotar código aberto para uma capacidade e avaliar fornecedores ou ferramentas: requisitos, custo total, riscos, segurança, estratégia de saída e decisão registrada."
 ---
 
-# Construir ou comprar e avaliação de fornecedores
+# Build versus buy and vendor evaluation
 
-Esta skill trata da **decisão de adotar uma solução externa ou construir**. A comparação técnica de arquiteturas fica em [architecture-tradeoff-analysis](../architecture-tradeoff-analysis/SKILL.md), licenças de dependências em [dependency-license-compliance](../dependency-license-compliance/SKILL.md), o planejamento de migração em [cloud-migration-planning](../cloud-migration-planning/SKILL.md), os controles de conformidade em [security-compliance-controls-and-evidence](../security-compliance-controls-and-evidence/SKILL.md) e o registro de decisões em [architecture-documentation-and-decisions](../architecture-documentation-and-decisions/SKILL.md). Aponte onde a revisão jurídica ou de compras é necessária.
+Use this skill to decide whether to build a capability or adopt an external solution. See [architecture-tradeoff-analysis](../architecture-tradeoff-analysis/SKILL.md) for technical comparisons, [dependency-license-compliance](../dependency-license-compliance/SKILL.md) for licenses, [cloud-migration-planning](../cloud-migration-planning/SKILL.md) for migration planning, [security-compliance-controls-and-evidence](../security-compliance-controls-and-evidence/SKILL.md) for compliance controls, and [architecture-documentation-and-decisions](../architecture-documentation-and-decisions/SKILL.md) for decision records. Identify where legal or procurement review is needed.
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Review and diagnosis
 
-1. Defina a necessidade, não a solução: o problema, quem o tem, os resultados esperados, as restrições (prazo, orçamento, regulação, integrações) e o que é diferencial do negócio. Capacidades que diferenciam o produto tendem a justificar construir; as genéricas, comprar ou adotar.
-2. Levante as alternativas: construir, comprar produto ou serviço, adotar código aberto (com ou sem suporte comercial) e não fazer nada. Inclua o que a equipe já usa.
-3. Defina requisitos obrigatórios e desejáveis com pesos antes de olhar os fornecedores, e critérios de eliminação (segurança, localização de dados, licença, suporte, estabilidade).
-4. Estime o custo total em um horizonte de três a cinco anos: licenças ou hospedagem, implantação, integração, treinamento, operação, manutenção, atualizações e o custo de sair. Para construir, inclua a equipe permanente que a solução exige.
-5. Avalie risco: maturidade e saúde do fornecedor ou da comunidade, dependência e aprisionamento, desempenho e escala, segurança e privacidade (contrato de tratamento de dados, certificações, histórico de incidentes) e continuidade se o fornecedor sumir.
+1. Describe the need, affected people, expected outcomes, and constraints such as time, budget, regulation, and integrations. Identify business differentiators. Building may make sense for differentiating capabilities, while buying or adopting may fit commodity needs.
+2. List alternatives, including building, buying a product or service, adopting open source with or without commercial support, and maintaining the status quo. Include tools the team already uses.
+3. Set weighted mandatory and desirable requirements before reviewing vendors. Define disqualifying criteria for security, data location, licensing, support, and stability.
+4. Estimate three- to five-year total cost. Include licenses or hosting, implementation, integration, training, operations, maintenance, upgrades, and exit costs. Include ongoing staffing for an internal build.
+5. Assess vendor or community maturity, dependency and lock-in, performance, scale, security and privacy, and continuity if the vendor ceases operating. Review data processing terms, certifications, and incident history.
 
-Em **modo somente leitura**, entregue os achados sobre uma decisão ou fornecedor existente no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem alterar o projeto.
+In **read-only mode**, deliver findings as `Severity | Origin | Evidence | Applicability/Status | Recommended action` without changing the project.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Teste com uma prova de conceito curta e com critérios de sucesso definidos antes, usando dados e cenários reais, e meça integração, desempenho e esforço, não apenas a demonstração do fornecedor.
-2. Pontue as alternativas em uma matriz com os pesos acordados, verifique referências de clientes parecidos e confirme preços por escrito, incluindo reajuste, limites de uso e custos de excesso.
-3. Revise o contrato com a área responsável: níveis de serviço e remédios, propriedade e portabilidade dos dados, subprocessadores, direito de auditoria, prazo e condições de rescisão e plano de saída.
-4. Planeje a saída desde o início: como exportar os dados, que partes do sistema dependem do fornecedor e o que seria preciso para trocá-lo. Isole a integração em uma camada própria.
-5. Registre a decisão (contexto, alternativas, critérios, resultado, riscos aceitos e responsável) e uma data de revisão. Acompanhe depois da adoção custo real, uso e problemas contra o que foi previsto.
+1. Run a short proof of concept with predefined success criteria and representative real-world data and scenarios. Measure integration, performance, and effort independently of the vendor demo.
+2. Score alternatives with the agreed weights, check comparable customer references, and confirm prices in writing, including increases, usage limits, and overage charges.
+3. Review the contract with the responsible team. Cover service levels and remedies, data ownership and portability, subprocessors, audit rights, termination terms, and exit plans.
+4. Plan the exit early. Determine how to export data, which components depend on the vendor, and what replacement would require. Isolate the integration behind a dedicated layer.
+5. Record the context, options, criteria, outcome, accepted risks, owner, and review date. After adoption, compare actual cost, usage, and issues against the forecast.
 
-## Entrega
+## Delivery
 
-Entregue o problema e os requisitos com pesos, a comparação das alternativas, o custo total estimado com hipóteses, o resultado da prova de conceito, a avaliação de riscos, o plano de saída e o registro da decisão com a revisão prevista.
+Deliver the problem statement, weighted requirements, options comparison, total-cost assumptions, proof-of-concept results, risk assessment, exit plan, and decision record with a review date.
 
-### Exemplo
+### Example
 
-Para escolher um serviço de autenticação, defina os requisitos com pesos, compare construir com dois fornecedores e uma opção de código aberto em custo total de cinco anos, valide em uma prova de conceito com os fluxos reais, confira a exportação de usuários e registre a decisão.
+To select an authentication service, compare an in-house build, two vendors, and an open-source option on weighted requirements and five-year total cost. Test real workflows in a proof of concept, verify user export, and record the decision.
 
-## Skills relacionadas
+## Related skills
 
-- [architecture-tradeoff-analysis](../architecture-tradeoff-analysis/SKILL.md) para a comparação técnica das alternativas.
-- [dependency-license-compliance](../dependency-license-compliance/SKILL.md) para a licença de componentes de código aberto.
-- [security-compliance-controls-and-evidence](../security-compliance-controls-and-evidence/SKILL.md) para exigências de segurança e conformidade do fornecedor.
-- [business-case-and-proposal-writing](../business-case-and-proposal-writing/SKILL.md) para transformar a decisão em caso de negócio.
+- [architecture-tradeoff-analysis](../architecture-tradeoff-analysis/SKILL.md) for technical comparisons.
+- [dependency-license-compliance](../dependency-license-compliance/SKILL.md) for open-source licensing.
+- [security-compliance-controls-and-evidence](../security-compliance-controls-and-evidence/SKILL.md) for vendor security and compliance requirements.
+- [business-case-and-proposal-writing](../business-case-and-proposal-writing/SKILL.md) for turning the decision into a business case.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply equivalent minimum checks and record open items.
