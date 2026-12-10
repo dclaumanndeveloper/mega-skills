@@ -3,30 +3,30 @@ name: time-series-data-modeling
 description: "Use when storing timestamped measurements or rolling up time series across resolutions. Use ao modelar séries temporais, medições atrasadas e agregações por janela."
 ---
 
-# Modelagem e agregação de séries temporais
+# Time-series modeling and aggregation
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and assessment
 
-1. Identifique a chave da série, as unidades, a frequência das medições e a cardinalidade das dimensões. Diferencie instante do evento e instante da ingestão. Defina a identidade da medição e como tratar duplicatas, correções, valores ausentes e contadores que reiniciam.
-2. Defina resolução, alinhamento e limites das janelas. Especifique fuso para calendários locais e quais medidas representam amostras, contadores, taxas ou níveis instantâneos. Documente quando a ausência significa desconhecido e quando um zero é observado.
-3. Defina atraso esperado, prazo de correção, cobertura mínima e retenção por resolução. Confirme que os dados necessários para corrigir janelas sobrevivem ao prazo acordado. Em modo somente leitura, entregue o modelo e o plano de validação.
+1. Identify the series key, units, measurement frequency, and dimension cardinality. Distinguish event time from ingestion time. Define measurement identity and how to handle duplicates, corrections, missing values, and counter resets.
+2. Define resolution, window alignment, and boundaries. Specify the time zone for local calendars and identify samples, counters, rates, and instantaneous levels. Document when a missing value means unknown and when zero is an observed value.
+3. Define expected lateness, the correction deadline, minimum coverage, and retention by resolution. Verify that data needed to correct windows remains available through the agreed deadline. In read-only mode, deliver the model and validation plan.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Implemente uma série piloto usando o particionamento e os índices adequados ao motor. Preserve o instante de origem e valide unidades e chaves. Controle cardinalidade sem descartar dimensões necessárias às consultas.
-2. Modele agregados que possam ser combinados corretamente. Para médias de amostras, preserve soma e contagem em vez de calcular a média de médias. Quando o cálculo depender de duração, defina a ponderação pelo tempo e o tratamento de lacunas. Para percentis, combine distribuições ou estruturas compatíveis quando disponíveis. Registre cobertura e resolução junto ao resultado.
-3. Processe atrasos com reexecução idempotente das janelas afetadas. Quando a informação necessária já tiver expirado, sinalize a janela como não recalculável ou restaure uma fonte autorizada. Evite substituir séries ausentes por zero sem uma regra explícita. Valide alterações de retenção com `data-retention-lifecycle`.
-4. Compare a saída com os dados brutos em um recorte equivalente. Teste janelas com contagens desiguais, limites de intervalo, reenvio, atraso, lacunas, zero observado e reinício de contador quando aplicável. Meça custo e desempenho por resolução e confira o resultado depois de expirar dados brutos em teste.
+1. Implement a pilot series with partitioning and indexes suited to the database engine. Preserve source timestamps and validate units and keys. Manage cardinality while retaining dimensions needed for queries.
+2. Define aggregates that can be combined correctly. For sample means, retain sums and counts so higher-level rollups use the correct weights. For duration-based calculations, specify time weighting and how to handle gaps. For percentiles, merge distributions or compatible summaries where available. Record coverage and resolution with each result.
+3. Handle late arrivals by recomputing affected windows idempotently. If required data has expired, mark the window as non-recomputable or restore data from an authorized source. Substitute zero for missing series only under an explicit rule. Validate retention changes with `data-retention-lifecycle`.
+4. Compare results with raw data over the same interval. Test uneven sample counts, interval boundaries, replay, late arrivals, gaps, observed zeros, and counter resets where applicable. Measure cost and performance by resolution and verify results after raw data expires in a test environment.
 
-Entregue o esquema, as regras de agregação e atraso, a retenção por resolução e as evidências de exatidão e desempenho.
+Deliver the schema, aggregation and lateness rules, retention by resolution, and evidence of accuracy and performance.
 
-### Exemplo
+### Example
 
-Para medições de sensores, grave o instante do evento e o da chegada, aceite dados atrasados, agregue por janelas de tempo e mantenha uma resolução menor para o histórico antigo.
+For sensor measurements, store both event and arrival timestamps, accept late data, aggregate by time window, and retain older history at a coarser resolution.
 
-## Skills relacionadas
+## Related skills
 
-- [iot-and-embedded-systems](../iot-and-embedded-systems/SKILL.md) para dados de sensores e dispositivos IoT.
-- [forecasting-and-anomaly-detection](../forecasting-and-anomaly-detection/SKILL.md) para previsão e anomalias sobre as séries.
+- [iot-and-embedded-systems](../iot-and-embedded-systems/SKILL.md) for data from sensors and IoT devices.
+- [forecasting-and-anomaly-detection](../forecasting-and-anomaly-detection/SKILL.md) for forecasting and detecting anomalies in time series.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
