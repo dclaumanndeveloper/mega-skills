@@ -3,34 +3,34 @@ name: scheduled-jobs-and-background-processing
 description: "Use when designing or implementing recurring schedules and asynchronous work with queues and workers. Use ao planejar, implementar ou revisar tarefas agendadas e processamento em segundo plano."
 ---
 
-# Tarefas agendadas e processamento em segundo plano
+# Scheduled jobs and background processing
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Leia os pontos de disparo, agendadores, filas, workers e dependências do projeto. Para cada tarefa, documente o disparo, o escopo, os efeitos esperados, a duração, o volume e o prazo de execução.
-2. Para tarefas periódicas, defina o fuso, o comportamento em mudanças de horário, o tratamento de janelas perdidas e a política de sobreposição. Para tarefas assíncronas, defina limites de concorrência, prazo de validade, tentativas, ordenação quando exigida e condições de cancelamento.
-3. Localize efeitos que podem ocorrer duas vezes ou falhar parcialmente. Defina a identidade lógica da execução, o registro de progresso, o tratamento de resultados incertos e as métricas e alertas com critérios de aceite.
-4. Entregue o inventário, as lacunas e o plano de implantação. Em pedidos de revisão, encerre após o relatório.
+1. Review triggers, schedulers, queues, workers, and dependencies. For each job, document its trigger, scope, expected effects, duration, volume, and deadline.
+2. For recurring jobs, define the time zone, behavior during clock changes, handling of missed windows, and overlap policy. For asynchronous jobs, define concurrency limits, expiration, retries, ordering where required, and cancellation conditions.
+3. Identify effects that can occur twice or fail partway. Define the logical run identity, progress tracking, handling of uncertain outcomes, metrics, alerts, and acceptance criteria.
+4. Deliver the inventory, gaps, and rollout plan. For review requests, stop after the report.
 
-## Parte 2 — Implementação e testes
+## Part 2 — Implementation and testing
 
-1. Reutilize o agendador e a fila da stack quando atenderem aos requisitos. Gere uma identidade estável por ocorrência planejada e processe as ocorrências perdidas conforme a política definida. Em ambientes com réplicas, use registro durável ou restrição de unicidade para evitar disparos duplicados.
-2. Para tarefas assíncronas, persista a solicitação e garanta sua publicação quando ela depender de uma mudança de negócio. Passe identificadores e dados mínimos ao worker. Confirme a mensagem após persistir o resultado ou um checkpoint recuperável.
-3. Aplique idempotência aos efeitos e respeite limites de duração e concorrência. Renove o prazo de posse da tarefa quando necessário e impeça workers que perderam a posse de finalizar indevidamente. Para efeitos externos com resultado incerto, reconcilie o estado antes de repetir.
-4. Separe falhas transitórias de falhas definitivas. Use retentativas limitadas com espera progressiva e variação aleatória, registre a causa final e preserve contexto suficiente para reprocessamento autorizado. No encerramento do worker, preserve o progresso recuperável.
-5. Teste viradas de horário quando aplicável, janelas perdidas, sobreposição, disparos duplicados, aumento de fila, timeout, queda do worker após um efeito e recuperação sem duplicidade. Valide a pausa de agendamentos e o reprocessamento controlado.
-6. Entregue as alterações, as evidências dos testes e instruções operacionais. Acompanhe atraso de disparo, idade das mensagens, duração, falhas definitivas e tarefas que excedem o prazo.
+1. Reuse the stack's scheduler and queue when they meet the requirements. Generate a stable identity for each scheduled occurrence and handle missed runs according to policy. Across replicas, use durable records or a uniqueness constraint to prevent duplicate triggers.
+2. For asynchronous jobs, persist the request and guarantee publication when it depends on a business change. Pass identifiers and only the necessary data to the worker. Acknowledge after persisting the result or a recoverable checkpoint.
+3. Make effects idempotent and enforce duration and concurrency limits. Renew task leases as needed and prevent workers from completing tasks after losing ownership. For external effects with uncertain outcomes, reconcile state before retrying.
+4. Distinguish transient and permanent failures. Use bounded retries with backoff and jitter. Record the final cause and keep enough context for authorized reprocessing. Preserve recoverable progress during worker shutdown.
+5. Test clock changes where applicable, missed windows, overlap, duplicate triggers, growing queues, timeouts, worker failure after an effect, and recovery without duplicate effects. Verify schedule pausing and controlled reprocessing.
+6. Deliver changes, test evidence, and operating instructions. Monitor trigger lag, message age, duration, permanent failures, and overdue jobs.
 
-### Exemplo
+### Example
 
-Para um job que envia um relatório toda manhã, defina o fuso e o tratamento de janelas perdidas, impeça execuções duplicadas entre réplicas e teste a queda do worker no meio do processamento.
+For a job that sends a report every morning, define the time zone and missed-run behavior, prevent duplicate execution across replicas, and test worker failure during processing.
 
-## Skills relacionadas
+## Related skills
 
-- [transactional-outbox](../transactional-outbox/SKILL.md) para publicação vinculada a mudanças de negócio.
-- [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md) para reprocessamento e resultados incertos.
-- [durable-ai-workflows](../durable-ai-workflows/SKILL.md) para executar fluxos de IA duráveis.
-- [workflow-automation-and-integrations](../workflow-automation-and-integrations/SKILL.md) para fluxos entre sistemas com ferramentas low-code.
-- [date-time-and-timezone-handling](../date-time-and-timezone-handling/SKILL.md) para fusos, horário de verão e recorrência.
+- [transactional-outbox](../transactional-outbox/SKILL.md) for publication tied to business changes.
+- [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md) for reprocessing and uncertain outcomes.
+- [durable-ai-workflows](../durable-ai-workflows/SKILL.md) for durable AI workflows.
+- [workflow-automation-and-integrations](../workflow-automation-and-integrations/SKILL.md) for cross-system workflows using low-code tools.
+- [date-time-and-timezone-handling](../date-time-and-timezone-handling/SKILL.md) for time zones, daylight saving time, and recurrence.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
