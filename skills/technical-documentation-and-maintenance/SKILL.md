@@ -3,35 +3,35 @@ name: technical-documentation-and-maintenance
 description: "Use when writing, auditing, or maintaining technical documentation for installation, contribution, and project maintenance, including governance files of open source projects. Use ao criar ou revisar documentação técnica, com guia de estilo e glossário, e validar instruções com o projeto, incluindo arquivos de governança de projetos de código aberto."
 ---
 
-# Documentação técnica e guias de manutenção
+# Technical documentation and maintenance guides
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and assessment
 
-1. Identifique o público, as tarefas que precisa realizar e as versões e plataformas cobertas. Leia os guias, scripts, manifests, arquivos de configuração e verificações do CI relevantes.
-2. Para documentação nova, mapeie o caminho do leitor desde os pré-requisitos até o resultado esperado. Para guias existentes, identifique comandos obsoletos, referências quebradas, passos implícitos e divergências com o código. Registre arquivo, evidência e impacto para cada achado.
-3. Defina a estrutura, a fonte de verdade de instruções repetidas e as verificações que podem ser executadas. Em pedidos de auditoria, encerre com o relatório e as correções propostas.
+1. Identify the audience, their tasks, and the supported versions and platforms. Read the relevant guides, scripts, manifests, configuration, and CI checks.
+2. For new documentation, map the reader's path from prerequisites to the expected outcome. For existing guides, identify outdated commands, broken references, implicit steps, and discrepancies with the code. Record the file, evidence, and impact for each finding.
+3. Define the structure, the source of truth for repeated instructions, and the checks you can run. For audit requests, stop after delivering the report and proposed corrections.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Crie ou atualize guias de instalação, contribuição e manutenção conforme o escopo. Organize por tarefa e explicite pré-requisitos, diretório de execução, configuração, comandos e resultado esperado.
-2. Reutilize scripts e convenções do projeto. Preserve instruções ainda válidas e a voz do autor ao editar guias existentes. Vincule a fonte de verdade para evitar duplicação. Use valores fictícios em exemplos de credenciais e dados.
-3. Valide instalação e primeiros passos em um clone limpo ou ambiente isolado, usando os comandos publicados. Confira exemplos, caminhos, âncoras, links e resultados. Registre as plataformas verificadas e os passos que dependem de acesso ou infraestrutura indisponível.
-4. Em projetos de código aberto, confirme os arquivos de governança: licença do próprio projeto (escolhida com os requisitos de dependências, conforme `../dependency-license-compliance/SKILL.md`), `CONTRIBUTING`, código de conduta, política de segurança (`SECURITY`, conforme `../coordinated-vulnerability-disclosure/SKILL.md`), modelos de issue e de PR, `CODEOWNERS` (conforme `../sensitive-code-ownership/SKILL.md`) e o processo de triagem, de revisão e de lançamento. Não escolha licença nem assuma direitos autorais pelo usuário: apresente as opções e decisões a confirmar.
-5. Para manutenção, valide procedimentos rotineiros em ambiente apropriado e descreva pré-condições, efeitos e verificações de sucesso. Quando a tarefa incluir automação, integre verificações de referências e exemplos ao CI existente.
-6. Padronize a redação: defina um guia de estilo curto e um glossário com os termos fixos do projeto, escreva em voz ativa e frases curtas, um passo por instrução, comece pelo que o leitor quer fazer e evite jargão sem definição. Antes de publicar, revise com uma lista: público e objetivo claros, pré-requisitos, comandos testados, termos consistentes, links válidos, exemplos com dados fictícios e acessibilidade (títulos, texto alternativo, contraste).
-7. Para artigos técnicos ou científicos, estruture o texto em problema, método, resultados e limitações, cite as fontes de forma verificável, forneça dados, código e versões para reprodução, separe o que foi medido do que é opinião e peça revisão a alguém que não participou do trabalho.
-8. Entregue os guias, o resumo das mudanças e as evidências por tarefa. Registre as limitações de verificação e onde atualizar instruções quando scripts ou versões mudarem.
+1. Create or update installation, contribution, and maintenance guides within scope. Organize by task and specify prerequisites, working directory, configuration, commands, and expected results.
+2. Reuse project scripts and conventions. Preserve valid instructions and the author's voice when editing. Link to the source of truth to avoid duplication. Use fictional credentials and data in examples.
+3. Validate installation and first steps in a clean clone or isolated environment using the published commands. Check examples, paths, anchors, links, and results. Record which platforms you tested and which steps require unavailable access or infrastructure.
+4. For open source projects, verify governance files and processes. Check the project license against dependency requirements as described in `../dependency-license-compliance/SKILL.md`, along with `CONTRIBUTING`, the code of conduct, the security policy (`SECURITY`, see `../coordinated-vulnerability-disclosure/SKILL.md`), issue and PR templates, `CODEOWNERS` (see `../sensitive-code-ownership/SKILL.md`), and triage, review, and release processes. Present licensing options and decisions for the user to confirm. Leave license selection and copyright claims to the user.
+5. Validate routine maintenance procedures in a suitable environment and describe prerequisites, effects, and success checks. When the task includes automation, add reference and example checks to existing CI.
+6. Create a short style guide and a glossary of standard project terms. Use active voice, short sentences, and one step per instruction. Start with what the reader wants to accomplish and define unfamiliar terms. Before publishing, check the audience and goal, prerequisites, tested commands, terminology, links, fictional example data, and accessibility, including headings, alt text, and contrast.
+7. For technical or scientific articles, cover the problem, method, results, and limitations. Cite verifiable sources and provide data, code, and versions for reproduction. Distinguish measurements from opinions and ask someone outside the work to review it.
+8. Deliver the guides, a summary of changes, and evidence for each task. Record verification limits and where to update instructions when scripts or versions change.
 
-### Exemplo
+### Example
 
-Ao revisar o guia de instalação, execute cada comando em um clone limpo, corrija os passos obsoletos e as referências quebradas, centralize as instruções repetidas em uma fonte única, adicione os pré-requisitos que faltavam e valide o primeiro exemplo de ponta a ponta.
+When reviewing an installation guide, run every command from a clean clone, fix outdated steps and broken references, consolidate repeated instructions into one source, add missing prerequisites, and verify the first example end to end.
 
-## Referência e skills relacionadas
+## Reference and related skills
 
-- [Anthropic Skills — Doc Coauthoring](https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring) para estruturar o conteúdo em torno das necessidades do leitor.
-- [reproducible-development-environments](../reproducible-development-environments/SKILL.md) para instalação reproduzível.
-- [architecture-documentation-and-decisions](../architecture-documentation-and-decisions/SKILL.md) para diagramas e decisões arquiteturais.
-- [editorial-content-production](../editorial-content-production/SKILL.md) para conteúdo editorial além de documentação técnica.
-- [documentation-site-and-docs-as-code](../documentation-site-and-docs-as-code/SKILL.md) para o site de documentação, a navegação, as versões e a publicação.
+- [Anthropic Skills — Doc Coauthoring](https://github.com/anthropics/skills/tree/main/skills/doc-coauthoring) for structuring content around reader needs.
+- [reproducible-development-environments](../reproducible-development-environments/SKILL.md) for reproducible setup.
+- [architecture-documentation-and-decisions](../architecture-documentation-and-decisions/SKILL.md) for architectural diagrams and decisions.
+- [editorial-content-production](../editorial-content-production/SKILL.md) for editorial content beyond technical documentation.
+- [documentation-site-and-docs-as-code](../documentation-site-and-docs-as-code/SKILL.md) for the documentation site, navigation, versioning, and publishing.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
