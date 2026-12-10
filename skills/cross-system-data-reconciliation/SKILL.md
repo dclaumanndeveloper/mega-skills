@@ -3,29 +3,29 @@ name: cross-system-data-reconciliation
 description: "Use when investigating inconsistent records across systems on demand or implementing recurring reconciliation, alerts, and authorized repairs. Use também para investigar registros inconsistentes entre sistemas sob demanda ou implementar conciliação recorrente, alertas e reparos autorizados."
 ---
 
-# Conciliação de dados entre sistemas
+# Cross-system data reconciliation
 
-Use a primeira parte para diagnóstico em leitura e planejamento. Use a segunda para implementar verificações recorrentes e preparar ou executar reparos autorizados.
+Use the first part for read-only diagnosis and planning. Use the second to implement recurring checks and prepare or perform authorized repairs.
 
-## Parte 1 — Leitura, diagnóstico e planejamento
+## Part 1 — Reading, diagnosis, and planning
 
-- Confirme ambientes, fontes, responsáveis, contas, chaves e campos a conciliar. Defina a fonte de verdade por campo e estado do negócio com base nos contratos existentes. Use [data-lineage-catalog](../data-lineage-catalog/SKILL.md) para rastrear origens e transformações.
-- Compare registros no mesmo ponto lógico usando snapshots, checkpoints ou janelas fechadas conforme os sistemas disponíveis. Registre fuso, tolerância de atraso, cobertura de cada extração e fontes indisponíveis. Normalize formatos, moedas, precisão e estados conforme regras documentadas. Trate chaves ausentes, duplicadas ou de correspondência ambígua como evidência insuficiente para reparar.
-- Classifique os resultados em consistentes, atrasos esperados, registros ausentes em recorte completo, divergências confirmadas ou casos pendentes de evidência. Informe recorte, contagens, impacto, evidências sanitizadas e ações propostas. Para um diagnóstico sob demanda, entregue o relatório sem alterar os sistemas.
+- Confirm environments, sources, owners, accounts, keys, and fields to reconcile. Identify the source of truth for each field and business state based on existing contracts. Use [data-lineage-catalog](../data-lineage-catalog/SKILL.md) to trace sources and transformations.
+- Compare records at the same logical point using snapshots, checkpoints, or closed windows as supported. Record the time zone, allowed lag, extraction coverage, and unavailable sources. Normalize formats, currencies, precision, and states according to documented rules. Treat missing, duplicate, or ambiguous keys as insufficient evidence for repair.
+- Classify results as consistent, expected lag, missing records within a complete slice, confirmed discrepancies, or cases awaiting evidence. Report the slice, counts, impact, sanitized evidence, and proposed actions. For on-demand diagnosis, deliver the report without changing the systems.
 
-## Parte 2 — Implementação, testes e reparo autorizado
+## Part 2 — Implementation, testing, and authorized repair
 
-- Versione regras e configure o executor persistente quando disponível. Registre checkpoints por fonte, conta e janela. Permita reprocessar a mesma janela sem duplicar achados ou alertas. Restrinja alertas a divergências persistentes conforme a política e sinalize falhas de coleta separadamente. Use [incident-monitoring-setup](../incident-monitoring-setup/SKILL.md) para configurar o destino autorizado.
-- Faça um dry run antes de reparar. Registre itens elegíveis, estado esperado e atual, operação proposta, volume máximo, critério de interrupção e recuperação. Exija autorização para aplicar no ambiente e recorte definidos. Se faltar evidência ou houver conflito entre fontes, encaminhe para revisão.
-- Antes de aplicar, releia as versões dos registros. Use escrita condicional para preservar atualizações concorrentes. Prefira a operação de domínio autorizada e preserve a identidade do reparo nas tentativas conforme [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md). Se houver resultado indeterminado, consulte a fonte de verdade antes de repetir.
-- Teste em isolamento consistência, atraso, extração incompleta, chave ambígua, divergência confirmada, alteração concorrente e repetição do reparo. Após uma execução autorizada, compare o recorte novamente, registre os efeitos e mantenha pendentes os casos ainda inconclusivos.
+- Version rules and configure a persistent runner where available. Track checkpoints by source, account, and window. Allow a window to be rerun without duplicating findings or alerts. Alert on persistent discrepancies according to policy and report collection failures separately. Use [incident-monitoring-setup](../incident-monitoring-setup/SKILL.md) to configure the authorized destination.
+- Dry-run repairs. Record eligible items, expected and current state, proposed operation, volume limit, stop criteria, and recovery. Require authorization for the defined environment and slice. Route missing evidence or source conflicts for review.
+- Reread record versions before applying repairs. Use conditional writes to preserve concurrent updates. Prefer an authorized domain operation and preserve repair identity across attempts using [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md). Consult the source of truth before retrying an uncertain result.
+- Test consistent records, lag, incomplete extraction, ambiguous keys, confirmed discrepancies, concurrent changes, and repeated repairs in isolation. After an authorized run, compare the slice again, record effects, and keep inconclusive cases pending.
 
-## Entrega
+## Deliverables
 
-Entregue os critérios de correspondência, o relatório de diferenças por categoria, os reparos autorizados aplicados com evidência de antes e depois e as divergências que ficaram pendentes.
+Deliver matching criteria, the difference report by category, applied authorized repairs with before-and-after evidence, and unresolved discrepancies.
 
-### Exemplo
+### Example
 
-Se o provedor informar um pagamento confirmado e o pedido ainda estiver pendente, compare pela referência da transação, verifique valor e moeda e aguarde a janela de atraso acordada. Se persistir a divergência, simule a atualização local. Após aprovação, aplique a transição de estado com uma chave estável, conferindo que o pedido não mudou desde o diagnóstico. O reparo da projeção local preserva a cobrança já confirmada.
+If a payment provider reports a confirmed payment while the order is pending, match the transaction reference, verify amount and currency, and wait for the agreed lag window. If the discrepancy persists, dry-run the local update. After approval, apply the state transition with a stable key and verify that the order has not changed since diagnosis. Repairing the local projection preserves the confirmed charge.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
