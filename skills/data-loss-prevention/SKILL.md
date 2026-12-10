@@ -3,34 +3,36 @@ name: data-loss-prevention
 description: "Use when preventing sensitive data leakage through exports, downloads, or outbound sharing with content-based policies. Use para prevenir vazamento de dados em exportações, downloads e compartilhamentos conforme o conteúdo e o destino."
 ---
 
-# Prevenção de vazamento de dados em exportações e compartilhamentos
+# Data loss prevention in exports and sharing
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Inventarie classes de dados, responsáveis, destinos autorizados e canais de saída. Inclua downloads, relatórios agendados, anexos, links e integrações. Mapeie onde o conteúdo é gerado, armazenado temporariamente e entregue.
-2. Defina com os responsáveis a matriz `classe | canal | destinatário | finalidade | decisão`. Especifique quando permitir, mascarar, alertar ou bloquear. Registre a precedência de regras, o tratamento de dados não classificados e os limites de exceções autorizadas.
-3. Identifique formatos que podem ser inspecionados, limites de tamanho e pontos em que a classificação pode ficar indisponível. Defina o comportamento quando o resultado for incerto e os critérios aceitáveis de cobertura, latência e falsos positivos.
+1. Inventory data classes, owners, authorized destinations and exit channels. Include downloads, scheduled reports, attachments, links and integrations. Map where the content is generated, temporarily stored and delivered.
+2. Define with the owners the matrix `class | channel | recipient | purpose | decision`. Specify when to allow, mask, alert or block. Record rule precedence, the handling of unclassified data and the limits of authorized exceptions.
+3. Identify formats that can be inspected, size limits and points where classification may be unavailable. Define the behavior when the result is uncertain and the acceptable criteria for coverage, latency and false positives.
 
-Em **modo somente leitura**, entregue a matriz e o plano de teste. Registre achados em `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`.
+In **read-only mode**, deliver the matrix and the test plan. Record findings as `Severity | Origin | Evidence | Applicability/State | Recommended action`.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Aplique a política antes de entregar o artefato ou emitir o link. Para jobs assíncronos, preserve a identidade, o escopo e o destino da solicitação original. Revalide a política e a autorização antes da publicação e no acesso quando o canal suportar esse controle.
-2. Mantenha artefatos temporários e saídas parciais em armazenamento restrito até a decisão. Inspecione a versão exata a ser liberada, valide a saída mascarada e bloqueie dados restritos quando a verificação obrigatória falhar. Defina expiração, revogação e limpeza compatíveis com o canal.
-3. Versione regras e exceções com responsável, escopo, motivo e validade. Registre classe, canal, decisão e versão da política sem gravar valores sensíveis em logs, notificações ou filas de falhas.
-4. Teste com dados inteiramente sintéticos. Cubra conteúdo interno, sensível e benigno semelhante, destinos permitidos e negados, mascaramento, arquivos grandes ou múltiplos e formatos não suportados. Simule falha do classificador, geração parcial, repetição do job e revogação enquanto a exportação está na fila. Confirme que somente a saída aprovada chega ao destino de teste.
-5. Meça cobertura, falsos positivos e negativos e latência em exemplos rotulados. Ensaie em homologação e use observação sem relaxar controles existentes quando precisar ajustar regras. Ative em etapas e valide que a reversão mantém restritos os artefatos pendentes.
+1. Apply the policy before delivering the artifact or issuing the link. For asynchronous jobs, preserve the identity, scope and destination of the original request. Revalidate the policy and authorization before publishing and at access when the channel supports that control.
+2. Keep temporary artifacts and partial outputs in restricted storage until the decision. Inspect the exact version to be released, validate the masked output and block restricted data when a mandatory check fails. Define expiry, revocation and cleanup compatible with the channel.
+3. Version rules and exceptions with owner, scope, reason and validity. Record class, channel, decision and policy version without writing sensitive values into logs, notifications or failure queues.
+4. Test with entirely synthetic data. Cover internal, sensitive and similar benign content, permitted and denied destinations, masking, large or multiple files and unsupported formats. Simulate classifier failure, partial generation, job repetition and revocation while the export is queued. Confirm that only the approved output reaches the test destination.
+5. Measure coverage, false positives and negatives and latency on labeled examples. Rehearse in staging and use observation without relaxing existing controls when rules need tuning. Enable in stages and validate that rollback keeps pending artifacts restricted.
 
-## Entrega
+## Delivery
 
-Entregue políticas versionadas, pontos de aplicação, evidências dos testes e procedimentos para exceções, expiração e reversão. Informe canais ou formatos com cobertura pendente.
+Deliver versioned policies, enforcement points, test evidence and procedures for exceptions, expiry and rollback. Report channels or formats with pending coverage.
 
-Consulte `../analytics-data-access-governance/SKILL.md` para autorização analítica e `../bulk-data-import-and-export/SKILL.md` para processamento de arquivos. ## Skills relacionadas
+See `../analytics-data-access-governance/SKILL.md` for analytical authorization and `../bulk-data-import-and-export/SKILL.md` for file processing.
 
-- [privacy-impact-assessment-and-privacy-by-design](../privacy-impact-assessment-and-privacy-by-design/SKILL.md) para a avaliação de impacto à privacidade de novos usos de dados.
+## Related skills
 
-### Exemplo
+- [privacy-impact-assessment-and-privacy-by-design](../privacy-impact-assessment-and-privacy-by-design/SKILL.md) for the privacy impact assessment of new data uses.
 
-Para exportações de relatórios, classifique colunas com CPF e e-mail como restritas, permita exportar completo só para o perfil financeiro, mascare para os demais, bloqueie envio a destinatários externos e meça falsos positivos por duas semanas em modo de alerta antes de bloquear.
+### Example
 
-Em instalação parcial, use os fluxos equivalentes do projeto.
+For report exports, classify columns with national ID numbers and email as restricted, allow a full export only for the finance profile, mask for the others, block sending to external recipients and measure false positives for two weeks in alert mode before blocking.
+
+In a partial installation, use the project's equivalent flows.

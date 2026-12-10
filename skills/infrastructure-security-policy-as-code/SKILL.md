@@ -3,30 +3,30 @@ name: infrastructure-security-policy-as-code
 description: "Use when defining, testing, or enforcing infrastructure security policies against Terraform or OpenTofu plans. Use para versionar e validar controles de segurança de infraestrutura antes de aplicar mudanças."
 ---
 
-# Políticas de segurança como código para infraestrutura
+# Security policy as code for infrastructure
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Identifique provedores, módulos, versões, ambientes, caminhos de mudança e ferramentas de avaliação já adotadas. Mapeie quem pode alterar a infraestrutura, revisar as regras e aprovar exceções.
-2. Converta cada requisito em condição verificável. Priorize exposição pública, criptografia e permissões administrativas conforme o projeto. Registre onde cabe verificar código, plano, configuração efetiva ou combinação dessas fontes.
-3. Para cada regra, defina recursos e ações cobertos, gravidade, evidência esperada e tratamento de valores ausentes, nulos, desconhecidos ou sensíveis. Identifique mudanças fora do pipeline e controles complementares para elas.
+1. Identify the providers, modules, versions, environments, change paths and the evaluation tools already adopted. Map who can change the infrastructure, review the rules and approve exceptions.
+2. Convert each requirement into a verifiable condition. Prioritize public exposure, encryption and administrative permissions according to the project. Record where it fits to verify code, plan, effective configuration or a combination of these sources.
+3. For each rule, define the resources and actions covered, severity, expected evidence and the handling of missing, null, unknown or sensitive values. Identify changes made outside the pipeline and complementary controls for them.
 
-Em **modo somente leitura**, entregue a matriz `controle | recurso | fonte de evidência | decisão | lacunas` e registre achados em `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`.
+In **read-only mode**, deliver the matrix `control | resource | evidence source | decision | gaps` and record findings as `Severity | Origin | Evidence | Applicability/State | Recommended action`.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Versione as regras no mecanismo existente ou em ferramenta compatível com o plano. Em cada decisão, informe a regra e o recurso afetado sem expor valores sensíveis. Para controles obrigatórios, bloqueie planos cujo atributo decisivo ainda é desconhecido ou exija verificação equivalente antes da alteração protegida.
-2. Teste com planos sintéticos permitidos e negados, campos ausentes, nulos, desconhecidos e sensíveis, além de criação, alteração, substituição e remoção conforme a regra. Verifique que falha de avaliação ou entrada incompleta não libera uma mudança protegida.
-3. Registre exceções com regra, recurso, ambiente, justificativa, aprovador e prazo. Teste que exceções expiradas ou fora do escopo não liberam o plano. Proteja a revisão das regras e das exceções no repositório.
-4. Vincule a avaliação e a aprovação ao plano salvo, seu digest, commit, ambiente, identidade do estado e versão das regras. Aplique apenas o plano correspondente. Se entradas, plano, estado ou regras mudarem, gere e aprove novamente. Proteja os artefatos do plano e seus logs e serialize aplicações que compartilhem o mesmo estado.
-5. Comece em modo de relatório onde apropriado e compare decisões com os responsáveis. Ative bloqueios em etapas e valide em ambiente descartável que um plano permitido avança e um negado ou não revisado é interrompido. Defina como detectar mudanças fora do pipeline pelos controles do provedor e como reverter a versão das regras com revisão.
+1. Version the rules in the existing mechanism or in a tool compatible with the plan. In each decision, report the rule and the affected resource without exposing sensitive values. For mandatory controls, block plans whose deciding attribute is still unknown or require an equivalent check before the protected change.
+2. Test with synthetic allowed and denied plans, missing, null, unknown and sensitive fields, and creation, change, replacement and removal per the rule. Verify that an evaluation failure or incomplete input does not release a protected change.
+3. Record exceptions with rule, resource, environment, justification, approver and deadline. Test that expired or out-of-scope exceptions do not release the plan. Protect the review of rules and exceptions in the repository.
+4. Bind the evaluation and approval to the saved plan, its digest, commit, environment, state identity and rules version. Apply only the matching plan. If inputs, plan, state or rules change, generate and approve again. Protect the plan artifacts and their logs and serialize applies that share the same state.
+5. Start in report mode where appropriate and compare decisions with the owners. Enable blocks in stages and validate in a disposable environment that an allowed plan proceeds and a denied or unreviewed one is stopped. Define how to detect changes outside the pipeline through the provider's controls and how to roll back the rules version with review.
 
-## Entrega
+## Delivery
 
-Entregue regras, casos de teste, integração de CI, registro de exceções e evidências da proteção antes do deploy. Informe recursos, provedores e caminhos de alteração ainda não cobertos.
+Deliver the rules, test cases, CI integration, exception register and evidence of protection before deploy. Report resources, providers and change paths not yet covered.
 
-Consulte `../infrastructure-as-code/SKILL.md` para o fluxo de plano e aplicação e `../ci-cd-workflow-hardening/SKILL.md` para permissões do pipeline. Em instalação parcial, use os mecanismos equivalentes do projeto.
+See `../infrastructure-as-code/SKILL.md` for the plan and apply flow and `../ci-cd-workflow-hardening/SKILL.md` for pipeline permissions. In a partial installation, use the project's equivalent mechanisms.
 
-### Exemplo
+### Example
 
-Para impedir buckets públicos, escreva uma política que avalia o plano do Terraform, teste com um plano que viola a regra e outro que a cumpre e bloqueie a aplicação quando a política falhar.
+To prevent public buckets, write a policy that evaluates the Terraform plan, test it with a plan that violates the rule and one that meets it and block the apply when the policy fails.

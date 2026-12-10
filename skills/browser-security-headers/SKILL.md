@@ -3,30 +3,30 @@ name: browser-security-headers
 description: "Use when auditing or deploying browser security response policies such as CSP, frame restrictions, HSTS, and CORS. Use para revisar e implantar CSP, restrições de incorporação, HSTS e CORS na resposta entregue ao navegador."
 ---
 
-# Cabeçalhos e políticas de segurança do navegador
+# Browser security headers and policies
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Identifique as camadas que definem cabeçalhos, incluindo aplicação, proxy e CDN. Inspecione a resposta final de páginas HTML, APIs, redirecionamentos e erros. Compare valores servidos com cache frio e quente e registre sobrescritas, duplicações e diferenças por rota.
-2. Inventarie scripts, estilos, fontes, workers, iframes e conexões necessários. Documente quais sites podem incorporar a aplicação e quais origens precisam ler as respostas da API, incluindo login federado e pagamentos.
-3. Confirme a cobertura de HTTPS no domínio e nos subdomínios e a responsabilidade sobre cada um. Identifique dependências de HTML em cache antes de escolher CSP com nonce. Defina rotas piloto, fluxos críticos, critérios de avanço e condições de reversão.
+1. Identify the layers that set headers, including application, proxy and CDN. Inspect the final response of HTML pages, APIs, redirects and errors. Compare values served with a cold and a warm cache and record overrides, duplicates and per-route differences.
+2. Inventory the scripts, styles, fonts, workers, iframes and connections that are needed. Document which sites may embed the application and which origins need to read the API responses, including federated login and payments.
+3. Confirm HTTPS coverage on the domain and subdomains and who is responsible for each. Identify dependencies on cached HTML before choosing a nonce-based CSP. Define pilot routes, critical flows, advancement criteria and rollback conditions.
 
-Em **modo somente leitura**, entregue a matriz `rota | política efetiva | dependência legítima | ajuste proposto` e os achados no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`.
+In **read-only mode**, deliver the matrix `route | effective policy | legitimate dependency | proposed adjustment` and the findings in the format `Severity | Origin | Evidence | Applicability/State | Recommended action`.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Introduza CSP com `Content-Security-Policy-Report-Only` quando houver risco de regressão, preservando a política de bloqueio existente. Use origens específicas e hashes para conteúdo estável ou nonces criptograficamente aleatórios e únicos por resposta. Se usar nonce, garanta coerência entre HTML e cabeçalho e impeça a reutilização de respostas com o mesmo nonce por cache compartilhado. Limite volume e retenção dos relatórios e remova dados sensíveis antes de armazená-los.
-2. Configure `frame-ancestors` por resposta HTML conforme os incorporadores autorizados. Avalie `X-Content-Type-Options`, `Referrer-Policy` e `Permissions-Policy` conforme os tipos e recursos da aplicação. Sirva HSTS por HTTPS depois de validar certificados e redirecionamentos. Comece com duração curta. Amplie o prazo e considere subdomínios ou preload somente após checar cobertura e reversão.
-3. Configure CORS por rota com origens, métodos e cabeçalhos necessários. Para respostas com credenciais, use origem explícita validada. Se a resposta variar conforme `Origin`, configure `Vary: Origin` ou isolamento equivalente também na CDN. Verifique o preflight e mantenha autenticação, autorização e proteção contra CSRF conforme o fluxo.
-4. Valide a resposta no navegador com páginas e origens de teste inofensivas. Cubra login, pagamento ou incorporação quando existirem e confirme o comportamento esperado para recursos, origens e frames fora da política. Confira redirecionamentos, erros, revalidação e cache na CDN.
-5. Ative o bloqueio de CSP no piloto após revisar relatórios e fluxos legítimos. Observe regressões antes de ampliar a cobertura. Documente a reversão da CSP e do cache e considere a duração já armazenada nos navegadores ao planejar mudanças de HSTS.
+1. Introduce CSP with `Content-Security-Policy-Report-Only` when there is regression risk, preserving the existing blocking policy. Use specific origins and hashes for stable content, or cryptographically random nonces that are unique per response. If you use a nonce, ensure consistency between the HTML and the header and prevent a shared cache from reusing responses with the same nonce. Limit the volume and retention of reports and strip sensitive data before storing them.
+2. Configure `frame-ancestors` per HTML response according to the authorized embedders. Evaluate `X-Content-Type-Options`, `Referrer-Policy` and `Permissions-Policy` according to the application's types and features. Serve HSTS over HTTPS after validating certificates and redirects. Start with a short duration. Extend the period and consider subdomains or preload only after checking coverage and rollback.
+3. Configure CORS per route with the necessary origins, methods and headers. For responses with credentials, use a validated explicit origin. If the response varies by `Origin`, configure `Vary: Origin` or equivalent isolation on the CDN as well. Verify the preflight and keep authentication, authorization and CSRF protection per the flow.
+4. Validate the response in the browser with harmless test pages and origins. Cover login, payment or embedding when they exist and confirm the expected behavior for resources, origins and frames outside the policy. Check redirects, errors, revalidation and CDN caching.
+5. Turn on CSP blocking in the pilot after reviewing reports and legitimate flows. Watch for regressions before widening coverage. Document the CSP and cache rollback and consider the duration already stored in browsers when planning HSTS changes.
 
-## Entrega
+## Delivery
 
-Entregue as configurações versionadas, a matriz por rota, evidências dos testes no navegador e um plano de implantação e reversão. Registre navegadores e fluxos pendentes.
+Deliver the versioned configurations, the per-route matrix, evidence from the browser tests and a rollout and rollback plan. Record browsers and flows still pending.
 
-Consulte `../authentication-and-session-management/SKILL.md` para sessões e `../secure-redundant-apis/SKILL.md` para controles de API. Em instalação parcial, use as políticas e os testes equivalentes do projeto.
+See `../authentication-and-session-management/SKILL.md` for sessions and `../secure-redundant-apis/SKILL.md` for API controls. In a partial installation, use the project's equivalent policies and tests.
 
-### Exemplo
+### Example
 
-Para um site sem CSP, comece em modo de relatório, observe as violações reais, ajuste a política, ative a imposição por etapas e confirme na resposta final entregue pelo CDN que os cabeçalhos chegam ao navegador.
+For a site without CSP, start in report mode, watch the real violations, adjust the policy, enable enforcement in stages and confirm in the final response delivered by the CDN that the headers reach the browser.

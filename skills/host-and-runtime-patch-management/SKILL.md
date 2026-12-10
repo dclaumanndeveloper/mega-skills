@@ -3,36 +3,36 @@ name: host-and-runtime-patch-management
 description: "Use when planning or executing operating system, runtime, and base image patching, including inventory, end-of-life tracking, maintenance windows, and rollback. Use para planejar e executar a atualização de sistema operacional, runtimes e imagens base: inventário, fim de suporte, janelas de manutenção e reversão."
 ---
 
-# Gestão de atualizações de hosts e runtimes
+# Host and runtime patch management
 
-Esta skill trata da camada de **sistema operacional, runtimes e imagens base**. Dependências de código ficam em `../dependency-update-automation/SKILL.md` e correções de achados de revisão em `../cybersecurity-remediation/SKILL.md`.
+This skill covers the **operating system, runtime and base image** layer. Code dependencies live in `../dependency-update-automation/SKILL.md` and fixes for review findings in `../cybersecurity-remediation/SKILL.md`.
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Monte o inventário: hosts, VMs, nós de contêiner, imagens base, runtimes (Node, Python, Java, .NET, Go), bancos e agentes instalados, com versão atual, responsável, ambiente e criticidade. Identifique ativos sem dono, sem gerenciamento ou fora do inventário.
-2. Classifique cada item pelo estado de suporte: versão mantida, fim de suporte próximo ou já encerrado. Registre a data de fim de suporte do fornecedor e o que impede a atualização, como dependência de versão ou software legado.
-3. Priorize as atualizações pela exposição e pelo risco: serviços na internet, vulnerabilidades com exploração conhecida ou alta probabilidade, ativos com dados sensíveis e componentes sem suporte. Verifique a defasagem em relação ao prazo definido pela política do projeto e registre exceções com motivo, responsável e prazo.
+1. Build the inventory: hosts, VMs, container nodes, base images, runtimes (Node, Python, Java, .NET, Go), databases and installed agents, with current version, owner, environment and criticality. Identify assets with no owner, unmanaged or outside the inventory.
+2. Classify each item by support status: maintained version, end of support approaching or already over. Record the vendor's end-of-support date and what blocks the update, such as a version dependency or legacy software.
+3. Prioritize updates by exposure and risk: internet-facing services, vulnerabilities with known or highly likely exploitation, assets with sensitive data and unsupported components. Check the lag against the deadline set by the project's policy and record exceptions with reason, owner and deadline.
 
-Em **modo somente leitura**, entregue o inventário, a matriz `ativo | versão | suporte | exposição | prioridade | bloqueio` e registre os achados em `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`.
+In **read-only mode**, deliver the inventory, the matrix `asset | version | support | exposure | priority | blocker` and record the findings as `Severity | Origin | Evidence | Applicability/State | Recommended action`.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Defina a política: prazos por prioridade, janelas de manutenção, ambientes de teste prévio e critérios de aprovação. Prefira reconstruir imagens e substituir instâncias a modificar hosts em execução, e versione a configuração conforme `../infrastructure-as-code/SKILL.md`.
-2. Atualize em etapas: homologação, um subconjunto pequeno de produção, depois o restante, com verificação de saúde entre as etapas e pausa automática diante de desvio. Em serviços com réplicas, atualize uma de cada vez e preserve a capacidade. Planeje reinicializações e a ordem de dependências, como banco antes de aplicação quando exigido.
-3. Antes de atualizar, confirme backup ou ponto de recuperação conforme `../backup-and-recovery/SKILL.md` e defina a reversão: imagem anterior mantida, pacote fixado e critério de retorno. Para atualização de versão principal de runtime ou banco, rode os testes de compatibilidade e use `../zero-downtime-schema-migrations/SKILL.md` se houver mudança de esquema.
-4. Automatize a detecção de versões defasadas e de fim de suporte, com alerta ao responsável. Para contêineres, reconstrua imagens base em agenda e quando houver correção relevante, e valide o resultado com `../container-runtime-hardening/SKILL.md`.
-5. Valide em ambiente isolado antes de produção: inicialização, saúde, fluxos críticos, desempenho e logs de erro. Confirme que a versão efetiva mudou em todos os alvos, que não restaram nós antigos e que a reversão funciona em um teste.
+1. Define the policy: deadlines per priority, maintenance windows, pre-test environments and approval criteria. Prefer rebuilding images and replacing instances over modifying running hosts, and version the configuration per `../infrastructure-as-code/SKILL.md`.
+2. Update in stages: staging, a small subset of production, then the rest, with a health check between stages and an automatic pause on deviation. For services with replicas, update one at a time and preserve capacity. Plan restarts and dependency order, such as database before application when required.
+3. Before updating, confirm a backup or recovery point per `../backup-and-recovery/SKILL.md` and define the rollback: previous image kept, pinned package and return criterion. For a major version update of a runtime or database, run the compatibility tests and use `../zero-downtime-schema-migrations/SKILL.md` if there is a schema change.
+4. Automate detection of outdated and end-of-support versions, with an alert to the owner. For containers, rebuild base images on a schedule and when a relevant fix appears, and validate the result with `../container-runtime-hardening/SKILL.md`.
+5. Validate in an isolated environment before production: startup, health, critical flows, performance and error logs. Confirm that the effective version changed on all targets, that no old nodes remain and that rollback works in a test.
 
-## Entrega
+## Delivery
 
-Entregue o inventário, a política, o plano por etapas com janelas, as evidências de validação e o plano de reversão. Marque ativos sem dono, exceções vencidas e itens ainda não atualizados. Aplicar mudanças em produção exige autorização e janela aprovada.
+Deliver the inventory, the policy, the staged plan with windows, the validation evidence and the rollback plan. Flag assets without an owner, expired exceptions and items not yet updated. Applying changes in production requires authorization and an approved window.
 
-### Exemplo
+### Example
 
-Em uma imagem base de runtime com fim de suporte em dois meses, reconstrua a imagem na versão mantida, rode os testes em homologação, implante em uma réplica em produção, confirme a saúde e só então atualize as demais, mantendo a imagem anterior para reversão.
+For a runtime base image whose support ends in two months, rebuild the image on the maintained version, run the tests in staging, deploy to one replica in production, confirm health and only then update the others, keeping the previous image for rollback.
 
-## Skills relacionadas
+## Related skills
 
-- [linux-server-hardening-and-administration](../linux-server-hardening-and-administration/SKILL.md) para a configuração segura do host além das atualizações.
+- [linux-server-hardening-and-administration](../linux-server-hardening-and-administration/SKILL.md) for secure host configuration beyond updates.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.
