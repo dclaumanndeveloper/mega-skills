@@ -3,43 +3,43 @@ name: load-and-capacity-testing
 description: Use when creating load tests, measuring service capacity, diagnosing bottlenecks under load, or adding performance regression checks to CI. Use também para criar testes de carga, medir capacidade, diagnosticar gargalos sob pressão e validar desempenho no CI.
 ---
 
-# Testes de carga e capacidade
+# Load and capacity testing
 
-Implemente testes reproduzíveis para serviços autorizados. Use um teste curto para detectar regressões no CI e cenários representativos para medir capacidade sob demanda.
+Build reproducible tests for authorized services. Use short CI scenarios to catch regressions and representative workloads to measure capacity.
 
-**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
+**Execution mode.** For reviews and audits, work in read-only mode and deliver findings and a prioritized plan. Change files, CI, deployments, or environments only when the request explicitly authorizes implementation.
 
-## 1. Definir ambiente, carga e critérios
+## 1. Define environment, load, and criteria
 
-- Detecte stack, ferramentas existentes e pontos de entrada. Reutilize k6, Locust, JMeter ou a ferramenta adotada no projeto. Confirme destino, dependências, dados de teste e limites autorizados de vazão, concorrência e duração.
-- Use ambiente isolado por padrão. Para um ambiente compartilhado ou de produção, confirme autorização para o alvo, a janela e a carga antes de iniciar. Use operações de teste com efeitos controlados, isole consumidores externos quando possível e preserve segredos e dados.
-- Defina o perfil de tráfego, mistura de operações, autenticação, tamanho de dados, aquecimento e cache. Escolha taxa de chegada para representar tráfego oferecido ou concorrência para representar sessões simultâneas. Registre p95, p99, vazão concluída e erros por operação, além de critérios de sucesso e interrupção. Informe o tamanho da amostra ao interpretar percentis.
+- Identify the stack, existing tools, and entry points. Reuse k6, Locust, JMeter, or the project's tool. Confirm the target, dependencies, test data, and authorized throughput, concurrency, and duration limits.
+- Use an isolated environment by default. Confirm authorization for the target, window, and load before testing shared or production environments. Use test operations with controlled effects, isolate external consumers where possible, and protect secrets and data.
+- Define traffic profile, operation mix, authentication, data volume, warmup, and cache state. Use an arrival rate for offered traffic or concurrency for simultaneous sessions. Record p95, p99, completed throughput, and errors by operation, with success and stop criteria. Include sample size when interpreting percentiles.
 
-## 2. Implementar e executar
+## 2. Implement and run
 
-| Cenário | Finalidade |
+| Scenario | Purpose |
 | --- | --- |
-| Smoke | Validar o script com poucas operações e verificar respostas esperadas. |
-| Carga normal e rampa | Medir o comportamento esperado e encontrar a maior carga sustentada que atende aos critérios. |
-| Pico | Verificar o impacto de uma subida rápida e o retorno à condição normal. |
-| Carga prolongada | Investigar acúmulo de fila, degradação por tempo e consumo de recursos. |
+| Smoke | Check the script and expected responses with a few operations. |
+| Normal load and ramp | Measure expected behavior and find the highest sustained load meeting the criteria. |
+| Spike | Verify the effects of a rapid increase and recovery to normal. |
+| Soak | Investigate queue buildup, degradation over time, and resource consumption. |
 
-- Valide o sucesso funcional das respostas. Diferencie timeouts, falhas da aplicação, limites esperados e operações descartadas pelo gerador. Identifique saturação do gerador antes de atribuir o limite ao serviço. Interrompa ao atingir limites autorizados ou condições de segurança.
-- Correlacione resultados com CPU, memória, pools, banco, filas e dependências pela [observabilidade de microserviços](../microservices-observability/SKILL.md). Quando necessário, use [otimização de bancos de dados](../database-performance-optimization/SKILL.md) para investigar o gargalo.
-- Repita cargas relevantes em condições comparáveis. Informe capacidade observada com o perfil e o ambiente testados. Quando o maior nível testado ainda passar, registre um limite inferior observado e os pontos que ficaram sem medição.
+- Verify functional success. Distinguish timeouts, application errors, expected limits, and operations dropped by the load generator. Identify generator saturation before attributing limits to the service. Stop at authorized limits or safety conditions.
+- Correlate results with CPU, memory, pools, databases, queues, and dependencies via [microservices observability](../microservices-observability/SKILL.md). Use [database optimization](../database-performance-optimization/SKILL.md) to investigate database bottlenecks where needed.
+- Repeat relevant workloads under comparable conditions. Report observed capacity with the tested profile and environment. If the highest tested load passes, report an observed lower bound and what remains unmeasured.
 
-## 3. Configurar regressão de desempenho no CI
+## 3. Configure CI performance regression checks
 
-- Versione um cenário curto com aquecimento, dados controlados e carga limitada. Execute contra um ambiente de teste reproduzível. Compare com limiares do projeto ou uma linha de base compatível com o runner. Valide amostra e variabilidade antes de tornar um percentil obrigatório.
-- Faça o check falhar quando uma regressão confirmada ultrapassar os critérios obrigatórios. Registre falhas de infraestrutura e amostras insuficientes separadamente. Preserve o primeiro resultado de tentativas adicionais e verifique os casos de sucesso e falha antes de vincular o check à [revisão de release](../release-readiness-review/SKILL.md).
-- Mantenha cenários extensos sob demanda ou em uma rotina autorizada. Restrinja o acesso dos jobs a credenciais e destinos de teste. Guarde relatórios sanitizados.
+- Version a short scenario with warmup, controlled data, and bounded load. Run it against a reproducible test environment. Compare against project thresholds or a runner-compatible baseline. Verify sample size and variability before requiring a percentile check.
+- Fail the check when a confirmed regression exceeds required criteria. Report infrastructure failures and insufficient samples separately. Retain the first result when retrying, and test passing and failing cases before linking the check to [release review](../release-readiness-review/SKILL.md).
+- Run extensive scenarios on demand or on an authorized schedule. Restrict jobs to test credentials and destinations and retain sanitized reports.
 
-## 4. Entregar
+## 4. Deliver
 
-Inclua scripts, comandos, configuração de CI e relatório com revisão, dados, ambiente, carga oferecida e concluída, latência, erros e capacidade observada, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Registre quais testes e checks foram executados e quais dependem de acesso ou infraestrutura. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
+Include scripts, commands, CI configuration, and a report covering revision, data, environment, offered and completed load, latency, errors, and observed capacity. Report findings using `Severity | Source | Evidence | Applicability/Status | Recommended action`. Record what ran and what still depends on access or infrastructure. In a partial installation, use equivalent minimum checks for unavailable related skills and record what is pending or out of scope.
 
-### Exemplo
+### Example
 
-Se a API aceitar requisições rapidamente, mas o atraso da fila crescer, meça o tempo até o processamento terminar. Informe a carga em que o serviço inteiro atende aos critérios. No CI, execute um cenário curto e verifique se a regressão no tempo de conclusão produz falha no check.
+If an API accepts requests quickly while queue delay grows, measure time to completion. Report the load at which the full service meets its criteria. In CI, run a short scenario and verify that a completion-time regression fails the check.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
