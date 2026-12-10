@@ -3,41 +3,41 @@ name: stakeholder-communication-and-status-reporting
 description: "Use when communicating software project status, risks, and decisions to stakeholders: mapping audiences, writing status reports, escalating blockers, and preparing decision briefs. Use para comunicar andamento, riscos e decisões de projetos de software às partes interessadas: mapear públicos, escrever relatórios de status, escalar bloqueios e preparar pedidos de decisão."
 ---
 
-# Comunicação com partes interessadas e relatórios de status
+# Stakeholder communication and status reporting
 
-Esta skill trata de **informar e obter decisões**. O planejamento fica em [agile-planning-and-estimation](../agile-planning-and-estimation/SKILL.md), a comparação técnica de alternativas em [architecture-tradeoff-analysis](../architecture-tradeoff-analysis/SKILL.md), a comunicação durante incidentes em [incident-response](../incident-response/SKILL.md) e as apresentações em [presentation-and-slide-deck-design](../presentation-and-slide-deck-design/SKILL.md).
+Keep stakeholders informed and obtain decisions. Use [agile-planning-and-estimation](../agile-planning-and-estimation/SKILL.md) for planning, [architecture-tradeoff-analysis](../architecture-tradeoff-analysis/SKILL.md) for technical options, [incident-response](../incident-response/SKILL.md) for incident communication, and [presentation-and-slide-deck-design](../presentation-and-slide-deck-design/SKILL.md) for presentations.
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Review and diagnosis
 
-1. Mapeie as partes interessadas: quem decide, quem é afetado, quem precisa só saber e quem pode bloquear. Para cada uma, registre o que precisa saber, o nível de detalhe, a frequência e o canal preferido.
-2. Revise a comunicação atual: relatórios que ninguém lê, surpresas de prazo, decisões que voltam, riscos descobertos tarde e informações divergentes entre canais.
-3. Identifique as decisões pendentes e quem precisa tomá-las, com o prazo em que a decisão deixa de ser útil e o custo de esperar.
-4. Colete os fatos antes de escrever: andamento real contra o plano, riscos com probabilidade e impacto, dependências, bloqueios e mudanças de escopo, todos com data e fonte.
+1. Identify decision makers, affected parties, people who need updates, and people who can block work. Record what each needs to know, at what level of detail, how often, and through which channel.
+2. Review existing communication for unread reports, unexpected schedule changes, reopened decisions, risks found late, and conflicting information across channels.
+3. List pending decisions, who owns them, the latest useful decision date, and the cost of waiting.
+4. Collect dated facts and sources on progress against plan, risk likelihood and impact, dependencies, blockers, and scope changes.
 
-Em **modo somente leitura**, entregue os achados sobre a comunicação atual no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem alterar o projeto.
+In **read-only mode**, deliver findings as `Severity | Origin | Evidence | Applicability/Status | Recommended action` without changing the project.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Escreva o status com uma estrutura fixa e curta: situação geral (verde, amarelo, vermelho com critério explícito), o que foi entregue, o que vem a seguir, riscos e bloqueios com dono, decisões necessárias e mudanças desde o último relatório. Comece pela conclusão.
-2. Seja específico e honesto: use números e datas, separe fato de estimativa, diga o que não se sabe e traga más notícias cedo, com um plano ou uma opção, em vez de esperar o problema crescer.
-3. Para pedir uma decisão, apresente em uma página: o contexto, as opções com custo, risco e prazo de cada uma, a recomendação com o motivo e a data-limite. Registre a decisão tomada, quem a tomou e quando.
-4. Escale bloqueios por um caminho combinado: primeiro o responsável, depois quem tem autoridade, com o efeito no prazo e o que se pede. Registre o resultado.
-5. Adapte a mensagem ao público: executivos recebem impacto e decisão, a equipe técnica recebe detalhe e dependências, clientes recebem o que muda para eles e quando. Mantenha uma única fonte de verdade para os fatos.
-6. Peça retorno periodicamente (o relatório responde às perguntas? há algo faltando ou sobrando?) e ajuste o formato e a frequência.
+1. Lead with the overall status and use explicit criteria for green, amber, and red. Keep a short, consistent format for delivered work, next steps, risks and blockers with owners, decisions needed, and changes since the last report.
+2. Use numbers and dates, distinguish facts from estimates, state unknowns, and raise bad news early with a plan or option.
+3. For a decision, prepare one page with context, options and their costs, risks and timelines, a reasoned recommendation, and a deadline. Record what was decided, by whom, and when.
+4. Follow the agreed escalation path. Start with the owner and then involve the person with authority. State the schedule impact and the request, and record the result.
+5. Tailor updates to each audience. Give executives the impact and decision, technical teams details and dependencies, and customers what changes for them and when. Maintain one source of truth.
+6. Ask periodically whether updates answer readers' questions and adjust their format and frequency.
 
-## Entrega
+## Delivery
 
-Entregue o mapa de partes interessadas, o modelo de relatório com um exemplo preenchido, o pedido de decisão em uma página, o registro de decisões e de riscos e o plano de comunicação com frequência e canais.
+Deliver the stakeholder map, a report template with a filled example, a one-page decision brief, decision and risk logs, and a communication plan with cadence and channels.
 
-### Exemplo
+### Example
 
-Em um projeto atrasado, publique um relatório amarelo com o critério explícito, liste o bloqueio de uma dependência com dono e data, apresente duas opções de escopo com custo e prazo e peça a decisão até sexta-feira.
+For a delayed project, report amber using the agreed criteria, name the owner and date of a dependency blocker, present two scope options with cost and timing, and ask for a decision by Friday.
 
-## Skills relacionadas
+## Related skills
 
-- [agile-planning-and-estimation](../agile-planning-and-estimation/SKILL.md) para a previsão e o roadmap que sustentam o relatório.
-- [architecture-tradeoff-analysis](../architecture-tradeoff-analysis/SKILL.md) para comparar opções técnicas em um pedido de decisão.
-- [presentation-and-slide-deck-design](../presentation-and-slide-deck-design/SKILL.md) para apresentar o status e as decisões em reuniões.
-- [business-case-and-proposal-writing](../business-case-and-proposal-writing/SKILL.md) para acompanhar os benefícios prometidos nas propostas.
+- [agile-planning-and-estimation](../agile-planning-and-estimation/SKILL.md) for the forecast and roadmap.
+- [architecture-tradeoff-analysis](../architecture-tradeoff-analysis/SKILL.md) for comparing technical options.
+- [presentation-and-slide-deck-design](../presentation-and-slide-deck-design/SKILL.md) for presenting status and decisions.
+- [business-case-and-proposal-writing](../business-case-and-proposal-writing/SKILL.md) for tracking promised benefits.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply equivalent minimum checks and record open items.
