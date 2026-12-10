@@ -3,29 +3,29 @@ name: hands-on-learning-lab-design
 description: "Use when a course needs a hands-on lab with a reproducible starter project, notebook, or sample database. Use ao criar ou revisar laboratórios práticos com ambiente reproduzível."
 ---
 
-# Criação de laboratórios práticos para cursos
+# Designing hands-on course labs
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Defina o objetivo observável, a tarefa e o que o aluno deve entregar ou demonstrar. Indique pré-requisitos, tempo estimado, ferramentas disponíveis e quais aspectos serão avaliados. Dê ao aluno um cenário e condições de sucesso que permitam abordagens equivalentes.
-2. Escolha o formato adequado à tarefa, como projeto inicial, notebook ou banco local. Documente o estado inicial, os sistemas e versões suportados, as dependências, os requisitos de hardware e a necessidade de conexão. Planeje dados sintéticos que cubram casos comuns e casos de borda relevantes.
-3. Defina o que preparar, verificar, reiniciar e remover. Separe recursos e credenciais do laboratório dos recursos pessoais ou do projeto. Para bancos ou serviços compartilhados, defina nomes e conexões exclusivos da atividade e como validar o destino antes de qualquer reinicialização.
+1. Define an observable objective, task, and expected deliverable or demonstration. Specify prerequisites, time estimates, available tools, and assessed properties. Give learners a scenario and success criteria that accept equivalent solutions.
+2. Choose a starter project, notebook, or local database as appropriate. Document initial state, supported platforms and versions, dependencies, hardware, and connectivity. Use synthetic data for representative and edge cases.
+3. Define what to prepare, verify, reset, and remove. Isolate lab resources and credentials from personal and project resources. For shared services or databases, use activity-specific names and connections and verify the target before any reset.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Prepare os arquivos iniciais com dependências e dados de exemplo versionados. Documente instalação, verificação de prontidão, execução, entrega e solução de falhas previsíveis. Mantenha as instruções para o aluno e o material de correção em locais apropriados aos seus públicos.
-2. Torne a preparação repetível. Forneça um modo de restaurar o estado inicial que confirme a propriedade dos recursos por um marcador ou manifesto antes de modificá-los. Para bancos, use credenciais restritas e confirme a identidade do banco na mesma conexão usada para restaurar os dados. Se o destino for ambíguo, preserve os dados e indique como corrigir a configuração. Documente o que será descartado e como salvar o trabalho antes de reiniciar. Em caso de colisão, escolha um endereço ou nome livre ou interrompa a preparação.
-3. Valide resultados e propriedades da solução com base no objetivo pedagógico. Em SQL, por exemplo, compare valores e multiplicidade das linhas esperadas e inclua a ordem somente quando ela fizer parte do requisito. Use `learning-assessment-design` quando houver pontuação ou rubrica. Teste uma solução correta, uma alternativa equivalente e uma incorreta que pareça plausível.
-4. Execute como aluno em um ambiente limpo, sem depender de arquivos, credenciais ou caches da máquina de autoria. Verifique instalação, dados iniciais, execução, salvamento, reinicialização após mudanças e nova execução. Simule uma falha de preparação e confira a recuperação. Em um teste com recursos descartáveis, aponte a reinicialização para um destino alheio ao laboratório e confirme que seus dados permanecem intactos. Quando houver perfis de ambiente diferentes, registre quais foram verificados e as limitações encontradas.
+1. Version starter files, dependencies, and sample data. Document installation, readiness checks, execution, submission, and common troubleshooting. Separate learner instructions from grading materials by audience.
+2. Make setup repeatable. Before resetting, verify resource ownership with a marker or manifest. For databases use restricted credentials and verify database identity on the same connection used to restore data. If the target is ambiguous, preserve data and explain how to correct configuration. Document discarded state and how to save work. On collision, choose an unused address or name or stop setup.
+3. Verify results and properties against the learning objective. For SQL, compare expected values and row multiplicity and require order only when specified. Use `learning-assessment-design` for scoring or rubrics. Test a correct solution, an equivalent alternative, and a plausible wrong answer.
+4. Run as a learner in a clean environment without the author's files, credentials, or caches. Test installation, seed data, execution, saving, reset after edits, and rerun. Simulate setup failure and recovery. Use disposable resources to check that a reset targeting a non-lab resource leaves its data intact. Record tested profiles and limitations.
 
-Entregue as instruções do aluno, o ambiente ou arquivos iniciais, os dados de exemplo, os critérios de validação e os passos de reinicialização. Registre os testes realizados e os cenários ainda pendentes.
+Deliver learner instructions, starter environment or files, sample data, validation criteria, reset steps, completed tests, and pending scenarios.
 
-### Exemplo
+### Example
 
-Para um laboratório de API REST, entregue um projeto inicial que sobe com um comando, um banco local com dados fictícios, o objetivo observável ("crie e liste um pedido"), o tempo estimado de 40 minutos, as instruções de reinício e um teste que a pessoa roda para verificar o próprio resultado.
+For a REST API lab, provide a one-command starter project, a local database with fictional data, an observable task to create and list an order, a 40-minute estimate, reset instructions, and a self-check test.
 
-## Skills relacionadas
+## Related skills
 
-- [workshop-and-live-training-facilitation](../workshop-and-live-training-facilitation/SKILL.md) para conduzir os laboratórios em uma sessão ao vivo.
+- [workshop-and-live-training-facilitation](../workshop-and-live-training-facilitation/SKILL.md) for facilitating labs live.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
