@@ -3,31 +3,31 @@ name: reproducible-development-environments
 description: "Use when standardizing native or containerized development environments. Use ao configurar ambientes reproduzíveis em Windows, macOS e Linux ou com Dev Containers e Docker Compose."
 ---
 
-# Ambientes de desenvolvimento reproduzíveis
+# Reproducible development environments
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Leia os manifests, lockfiles, scripts, configuração do CI e documentação de instalação. Identifique runtimes, compiladores, ferramentas, serviços locais, portas, migrações e dados de exemplo.
-2. Registre os sistemas operacionais, shells e arquiteturas suportados. Compare os ambientes nativo, em contêiner e de CI. Identifique diferenças de versões, permissões, caminhos, variáveis e dependências instaladas globalmente.
-3. Defina a origem de cada versão e lista de dependências, os pré-requisitos mínimos e os comandos de configuração, execução e teste. Documente quais credenciais são opcionais ou necessárias e como fornecê-las sem versioná-las.
-4. Entregue o inventário, os passos manuais que podem ser automatizados e os critérios de validação a partir de um clone limpo. Em pedidos de revisão, encerre após o diagnóstico.
+1. Read the manifests, lockfiles, scripts, CI configuration, and setup documentation. Identify runtimes, compilers, tools, local services, ports, migrations, and sample data.
+2. Record supported operating systems, shells, and architectures. Compare native, containerized, and CI environments. Identify differences in versions, permissions, paths, variables, and globally installed dependencies.
+3. Specify the source for each version and dependency list, the minimum prerequisites, and the setup, run, and test commands. Document which credentials are required or optional and how to supply them without committing them.
+4. Deliver the inventory, the manual steps that can be automated, and the validation criteria for a clean clone. For review requests, stop after the assessment.
 
-## Parte 2 — Implementação e testes
+## Part 2 — Implementation and testing
 
-1. Reutilize os gerenciadores e comandos do projeto. Declare versões de ferramentas em arquivos versionados e instale dependências com o lockfile. Alinhe as versões usadas localmente, nos contêineres e no CI quando a stack permitir.
-2. Para configuração nativa, verifique as ferramentas, versões e mensagens de falha em Windows, macOS e Linux conforme o suporte definido. Automatize passos repetíveis com os shells existentes e valide caminhos com espaços e diferenças de permissões. Trate WSL como uma opção explícita quando aplicável.
-3. Para contêineres, configure Dev Containers e Docker Compose conforme os serviços necessários. Declare versões de imagens, usuário de desenvolvimento, volumes e portas. Use verificações de saúde e aguarde os serviços necessários antes de executar migrações ou testes.
-4. Forneça um exemplo de configuração com valores de desenvolvimento e indique como injetar segredos. Separe bancos, volumes e credenciais locais dos ambientes compartilhados. Use dados de exemplo e torne a configuração inicial repetível sem duplicá-los.
-5. Valide a partir de um clone limpo. Execute a configuração inicial e repita-a, inicie a aplicação, verifique a conexão com os serviços e execute os testes básicos. Confira portas ocupadas e dependências ausentes. Registre quais plataformas foram testadas e quais ficaram pendentes.
-6. Documente o caminho do clone à primeira execução, como atualizar dependências e como parar os serviços. Explique quais comandos de limpeza removem dados locais antes de indicar seu uso.
+1. Reuse the project's package managers and commands. Declare tool versions in tracked files and install dependencies from the lockfile. Align versions across local environments, containers, and CI where the stack permits.
+2. For native setup, check tools, versions, and error messages on supported Windows, macOS, and Linux platforms. Automate repeatable steps using existing shells and validate paths with spaces and differences in permissions. Offer WSL explicitly where applicable.
+3. For containerized setup, configure Dev Containers and Docker Compose around the services the project needs. Specify image versions, the development user, volumes, and ports. Add health checks and wait for required services before running migrations or tests.
+4. Provide a configuration example with development values and explain how to inject secrets. Keep local databases, volumes, and credentials separate from shared environments. Use sample data and make initial setup repeatable without duplicating records.
+5. Validate from a clean clone. Run setup twice, start the application, check service connections, and run basic tests. Check how setup behaves with occupied ports and missing dependencies. Record tested platforms and any still pending.
+6. Document the steps from cloning to the first run, how to update dependencies, and how to stop services. Explain which cleanup commands remove local data before suggesting them.
 
-### Exemplo
+### Example
 
-Para um projeto que "só roda na minha máquina", fixe as versões no lockfile e no `.tool-versions`, descreva um contêiner de desenvolvimento com o banco e as migrações, documente um único comando para configurar, rodar e testar e valide em um sistema limpo e na CI.
+For a project that only runs on one machine, pin versions in the lockfile and in `.tool-versions`. Define a development container with the database and migrations, document one command to set up, run, and test the project, and validate it on a clean system and in CI.
 
-## Skills relacionadas
+## Related skills
 
-- [monorepo-build-and-ci](../monorepo-build-and-ci/SKILL.md) para configuração de workspaces e alinhamento com CI.
-- [developer-onboarding-and-knowledge-transfer](../developer-onboarding-and-knowledge-transfer/SKILL.md) para o onboarding que depende desse ambiente.
+- [monorepo-build-and-ci](../monorepo-build-and-ci/SKILL.md) for workspace setup and CI alignment.
+- [developer-onboarding-and-knowledge-transfer](../developer-onboarding-and-knowledge-transfer/SKILL.md) for onboarding that relies on this environment.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
