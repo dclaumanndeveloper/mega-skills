@@ -3,40 +3,40 @@ name: database-maintenance-and-version-upgrades
 description: "Use when planning routine database maintenance (statistics, vacuum, index and table bloat, storage) or an in-place major version upgrade or patch of a database engine, with rehearsal, rollback, and verification. Use para planejar a manutenção rotineira de bancos de dados (estatísticas, vacuum, inchaço de índices e tabelas, armazenamento) ou o upgrade de versão ou patch do motor, com ensaio, reversão e verificação."
 ---
 
-# Manutenção de bancos de dados e upgrade de versão
+# Database maintenance and version upgrades
 
-Esta skill trata de **manter e atualizar o mesmo banco ao longo do tempo**. Consultas lentas ficam em [database-performance-optimization](../database-performance-optimization/SKILL.md), a mudança de esquema em [zero-downtime-schema-migrations](../zero-downtime-schema-migrations/SKILL.md), a mudança de motor ou de instância em [database-migration](../database-migration/SKILL.md), cópias e restauração em [backup-and-recovery](../backup-and-recovery/SKILL.md) e réplicas em [database-replication-and-failover](../database-replication-and-failover/SKILL.md). Aja somente em bancos autorizados e prefira primeiro um ambiente de teste.
+This skill covers **maintaining and upgrading the same database over time**. Use [database-performance-optimization](../database-performance-optimization/SKILL.md) for slow queries, [zero-downtime-schema-migrations](../zero-downtime-schema-migrations/SKILL.md) for schema changes, [database-migration](../database-migration/SKILL.md) for engine or instance changes, [backup-and-recovery](../backup-and-recovery/SKILL.md) for backups and restores, and [database-replication-and-failover](../database-replication-and-failover/SKILL.md) for replicas. Work only on authorized databases and start in a test environment when possible.
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and assessment
 
-1. Identifique o motor, a versão, a edição, a data de fim de suporte, a topologia (primário, réplicas), o tamanho dos dados, as janelas de baixo uso e as dependências (aplicações, extensões, drivers, ferramentas de backup).
-2. Meça o estado de manutenção: idade das estatísticas do otimizador, linhas mortas e inchaço de tabelas e índices, uso e crescimento de disco, transações longas que impedem a limpeza, fragmentação, índices sem uso ou duplicados e filas de replicação.
-3. Verifique o que está automatizado e o que está falhando: rotinas de limpeza automática, reindexação, rotação de logs, verificação de integridade e alertas de espaço. Cada rotina precisa de dono, frequência e alerta de falha.
-4. Para upgrade, leia as notas de versão e liste mudanças incompatíveis, recursos removidos, mudanças de comportamento do otimizador, de colação e de parâmetros padrão, e a compatibilidade de extensões, drivers e ORMs. Defina se o caminho é no local, com réplica (troca de papéis) ou por cópia lógica.
-5. Defina o plano de reversão e o ponto sem volta de cada caminho, o tempo de indisponibilidade aceitável e quem decide.
+1. Identify the engine, version, edition, end-of-support date, topology, data size, low-traffic windows, and dependencies, including applications, extensions, drivers, and backup tools.
+2. Measure optimizer statistics age, dead rows, table and index bloat, disk usage and growth, long transactions that prevent cleanup, fragmentation, unused or duplicate indexes, and replication backlogs.
+3. Check which routines are automated and which are failing. Review automatic cleanup, reindexing, log rotation, integrity checks, and disk alerts. Assign each routine an owner, schedule, and failure alert.
+4. For upgrades, read the release notes and document breaking changes, removed features, changes to optimizer behavior, collation and default settings, and extension, driver, and ORM compatibility. Choose an in-place upgrade, replica switchover, or logical copy.
+5. Define the rollback plan and point of no return for each approach, acceptable downtime, and who makes the decision.
 
-Em **modo somente leitura**, entregue o estado, os riscos do upgrade e os achados no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem alterar o banco.
+In **read-only mode**, report maintenance status, upgrade risks, and findings using `Severity | Source | Evidence | Applicability/Status | Recommended action` and leave the database untouched.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Automatize a manutenção rotineira conforme o motor: limpeza e análise de estatísticas, reindexação sem bloqueio quando possível, remoção de dados expirados em lotes e monitoramento de espaço com alerta antes do limite. Evite operações que bloqueiem tabelas em horário de uso.
-2. Teste o upgrade em uma cópia recente da produção: restaure o backup, execute o procedimento, rode as verificações de integridade e os testes da aplicação, compare os planos das consultas mais importantes e a performance antes e depois.
-3. Atualize antes os drivers e as ferramentas dependentes, e ajuste os parâmetros que mudaram de padrão em vez de aceitá-los sem revisão.
-4. Execute em produção com backup verificado imediatamente antes, janela comunicada, critério de interrupção e acompanhamento das métricas. Após a conclusão, atualize as estatísticas, reconstrua o que a versão exigir e mantenha o ambiente antigo disponível pelo prazo da reversão.
-5. Registre o procedimento, os tempos medidos e as lições, e revise a política de manutenção.
+1. Automate routine maintenance appropriate to the engine. Include cleanup and statistics collection, nonblocking reindexing when supported, batched removal of expired data, and disk monitoring with alerts before the limit. Avoid operations that lock tables during active use.
+2. Rehearse the upgrade on a recent production copy. Restore the backup, run the procedure, perform integrity and application tests, and compare critical query plans and performance before and after.
+3. Update drivers and dependent tools first. Review changed defaults and adjust settings as needed.
+4. For production, verify the backup immediately beforehand, communicate the maintenance window, define stop criteria, and monitor metrics. Afterward, refresh statistics, rebuild objects required by the new version, and keep the old environment available throughout the rollback window.
+5. Record the procedure, measured timings, and lessons learned. Review the maintenance policy.
 
-## Entrega
+## Deliverables
 
-Entregue o diagnóstico de manutenção, as rotinas automatizadas com alertas, o plano de upgrade com resultado do ensaio, os critérios de reversão, as métricas antes e depois e as pendências.
+Deliver the maintenance assessment, automated routines and alerts, upgrade plan and rehearsal results, rollback criteria, before-and-after metrics, and outstanding work.
 
-### Exemplo
+### Example
 
-Para um PostgreSQL próximo do fim de suporte, ensaie o upgrade de versão em uma cópia restaurada do backup, atualize drivers e extensões, compare os planos das dez consultas mais pesadas, execute em janela com réplica pronta para reversão e atualize as estatísticas ao final.
+For a PostgreSQL version approaching end of support, rehearse the upgrade on a restored backup, update drivers and extensions, compare the plans for the ten heaviest queries, upgrade during a maintenance window with a replica ready for rollback, and refresh statistics afterward.
 
-## Skills relacionadas
+## Related skills
 
-- [database-migration](../database-migration/SKILL.md) para mover dados entre instâncias ou motores diferentes.
-- [database-performance-optimization](../database-performance-optimization/SKILL.md) para consultas e índices lentos.
-- [host-and-runtime-patch-management](../host-and-runtime-patch-management/SKILL.md) para o sistema operacional do servidor.
+- [database-migration](../database-migration/SKILL.md) for moving data between instances or engines.
+- [database-performance-optimization](../database-performance-optimization/SKILL.md) for slow queries and index tuning.
+- [host-and-runtime-patch-management](../host-and-runtime-patch-management/SKILL.md) for the server operating system.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
