@@ -3,43 +3,43 @@ name: machine-learning-development
 description: Use when creating and training machine learning models, evaluating or improving existing models, or preparing model deployment and production monitoring. Use também para desenvolver, treinar, avaliar, implantar e monitorar modelos de machine learning.
 ---
 
-# Desenvolvimento de modelos de machine learning
+# Machine learning model development
 
-Entregue um pipeline reproduzível de dados, treinamento, avaliação e inferência. Para produção, inclua implantação gradual, critérios de reversão e monitoramento.
+Deliver a reproducible pipeline for data preparation, training, evaluation, and inference. For production, include staged deployment, rollback criteria, and monitoring.
 
-## 1. Definir a tarefa e detectar a stack
+## 1. Define the task and identify the stack
 
-- Identifique a decisão ou previsão, unidade de análise, população alvo, instante de inferência e custo dos erros. Defina métricas e critérios de aceitação antes de selecionar modelos. Inclua limites de custo, latência e capacidade quando aplicáveis.
-- Detecte linguagem, bibliotecas, pipelines, versões, armazenamento de artefatos e infraestrutura de inferência. Em projeto novo, use a biblioteca mais simples que atenda à tarefa e aos recursos disponíveis.
-- Para um modelo existente, recupere a versão, os dados e métricas de referência e reproduza o comportamento em um ambiente comparável. Registre resultados que ficaram sem reprodução.
+- Identify the decision or prediction, unit of analysis, target population, inference time, and cost of errors. Set metrics and acceptance criteria before selecting models. Include cost, latency, and capacity limits where applicable.
+- Identify the language, libraries, pipelines, versions, artifact storage, and serving infrastructure. For new projects, choose the simplest library that meets the task and resource constraints.
+- For an existing model, recover its version, data, and baseline metrics. Reproduce its behavior in a comparable environment and report results that could not be reproduced.
 
-## 2. Preparar os dados
+## 2. Prepare the data
 
-- Verifique procedência, permissões de uso, schema, qualidade, duplicatas, representatividade e cobertura dos rótulos. Proteja dados pessoais e preserve a rastreabilidade das versões sem incluir informações sensíveis nos artefatos.
-- Separe treino, validação e teste conforme o uso real. Para previsão temporal, respeite a ordem cronológica e a janela necessária para os rótulos amadurecerem. Quando generalizar para entidades inéditas for parte do objetivo, mantenha essas entidades separadas. Em previsões recorrentes, represente o uso real e verifique dependência entre exemplos.
-- Monte atributos com informações disponíveis no instante da previsão, incluindo atrasos de ingestão. Ajuste imputação, escala, vocabulário, seleção de atributos e reamostragem apenas no treino de cada divisão. Reserve o teste final até concluir seleção e ajustes.
+- Verify provenance, usage permissions, schema, quality, duplicates, representativeness, and label coverage. Protect personal data and maintain version traceability while excluding sensitive information from artifacts.
+- Split training, validation, and test data to reflect actual use. For temporal prediction, preserve chronological order and allow labels to mature. When generalizing to unseen entities is a goal, keep those entities separate. For recurring predictions, reflect real usage and check dependencies between examples.
+- Build features from information available at prediction time, accounting for ingestion delays. Fit imputation, scaling, vocabulary, feature selection, and resampling only on each training split. Hold out the final test set until selection and tuning are complete.
 
-## 3. Treinar e avaliar
+## 3. Train and evaluate
 
-- Comece com uma referência simples, como uma regra atual, previsão ingênua ou modelo linear. Ao melhorar um modelo existente, compare também com a versão em produção sob as mesmas condições.
-- Registre versões dos dados, código, dependências, parâmetros, sementes e artefatos. Use a validação para escolher modelo, versões de atributos e limiares. Avalie o candidato final no conjunto reservado.
-- Relate métricas adequadas à tarefa, custo dos erros e qualidade por coorte relevante. Inclua incerteza ou tamanho da amostra quando relevante. Faça análise de erros e verifique latência, consumo de recursos e consistência entre pré-processamento de treino e inferência.
-- Entregue código, artefato versionado quando o treinamento for executado, avaliação e exemplo de inferência. Registre resultados efetivamente medidos e os passos ou dados que faltaram.
+- Start with a simple baseline such as an existing rule, naïve prediction, or linear model. When improving a model, also compare with the production version under identical conditions.
+- Record dataset, code, and dependency versions, parameters, seeds, and artifacts. Use validation to select the model, feature versions, and thresholds. Evaluate the final candidate on the held-out set.
+- Report task metrics, error costs, and quality by relevant cohort. Include uncertainty or sample size where relevant. Analyze errors and verify latency, resource use, and consistency between training and inference preprocessing.
+- Deliver the code, versioned artifact when training was run, evaluation, and inference example. Report measured results and missing steps or data.
 
-## 4. Implantar e monitorar
+## 4. Deploy and monitor
 
-- Prepare o serviço ou execução em lote conforme o contrato do projeto. Valide schema, tipos, tratamento de dados ausentes, compatibilidade do artefato e paridade das previsões. Carregue apenas artefatos de procedência confiável.
-- Teste em homologação. Em produção autorizada, use modo sombra, canário ou implantação gradual conforme a infraestrutura. Defina critérios de promoção e de reversão, preserve a versão anterior e verifique que pode restaurá-la.
-- Monitore falhas, latência, volumes, qualidade das entradas e mudanças na distribuição dos atributos ou das previsões. Trate drift como sinal para investigação. Quando os rótulos amadurecerem, associe-os às previsões versionadas e meça a qualidade real no período e por coorte.
-- Defina rotas de alerta e critérios de reavaliação ou retreinamento. Passe cada candidato pelo mesmo processo de avaliação antes da promoção.
+- Prepare the service or batch job according to the project contract. Verify schema, types, missing-data handling, artifact compatibility, and prediction parity. Load artifacts only from trusted sources.
+- Test in staging. For authorized production deployments, use shadow mode, canaries, or a gradual rollout as supported. Define promotion and rollback criteria, retain the previous version, and verify it can be restored.
+- Monitor failures, latency, volume, input quality, and changes in feature or prediction distributions. Investigate drift. As labels mature, join them to versioned predictions and measure actual quality by period and cohort.
+- Define alert routing and reevaluation or retraining criteria. Put each candidate through the same evaluation before promotion.
 
-### Exemplo
+### Example
 
-Para prever churn em 30 dias, gere atributos disponíveis até a data da previsão e use coortes cuja janela de 30 dias já terminou. Compare com a regra atual e o modelo implantado nas mesmas coortes. Enquanto os rótulos recentes estão pendentes, acompanhe falhas, latência e distribuição das previsões. Calcule o desempenho real assim que os resultados estiverem maduros.
+To predict churn within 30 days, build features available as of prediction time and use cohorts whose 30-day window has closed. Compare the current rule and deployed model on the same cohorts. While recent labels are pending, track failures, latency, and prediction distributions. Measure actual performance once outcomes mature.
 
-## Skills relacionadas
+## Related skills
 
-- [text-classification-and-nlp-pipelines](../text-classification-and-nlp-pipelines/SKILL.md) para modelos e pipelines sobre texto.
-- [ml-model-lifecycle-and-registry](../ml-model-lifecycle-and-registry/SKILL.md) para operar vários modelos ao longo do tempo.
+- [text-classification-and-nlp-pipelines](../text-classification-and-nlp-pipelines/SKILL.md) for text models and pipelines.
+- [ml-model-lifecycle-and-registry](../ml-model-lifecycle-and-registry/SKILL.md) for operating multiple models over time.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
