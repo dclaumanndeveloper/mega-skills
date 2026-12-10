@@ -3,30 +3,30 @@ name: mutation-testing-and-assertion-quality
 description: "Use when diagnosing weak assertions, running mutation tests, or integrating mutation testing into CI. Use ao medir a qualidade das asserções, melhorar testes ou configurar análise de mutação no CI."
 ---
 
-# Testes de mutação e qualidade das asserções
+# Mutation testing and assertion quality
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Review and planning
 
-1. Leia a suíte, a configuração do runner e o CI. Identifique regras de negócio críticas e selecione um escopo inicial com fontes e testes relacionados. Escolha uma ferramenta compatível com a stack, como Stryker, PIT ou mutmut.
-2. Confirme que a suíte original passa antes de medir mutações. Rode a ferramenta em um ambiente descartável quando ela alterar arquivos, preservando mudanças em andamento. Registre commit, ferramenta, versão, escopo, duração e configuração.
-3. Separe mutantes detectados, sobreviventes, não cobertos, inválidos e execuções com timeout. Inspecione sobreviventes para distinguir lacunas de teste e possíveis mutações equivalentes. Registre o comportamento afetado e a evidência de cada achado relevante.
-4. Entregue um relatório com a referência inicial, a definição da métrica da ferramenta, as limitações e as melhorias priorizadas. Em pedidos de diagnóstico, encerre após o relatório.
+1. Review the suite, runner configuration, and CI. Identify critical business rules and choose an initial scope with the relevant source files and tests. Choose a tool compatible with the stack, such as Stryker, PIT, or mutmut.
+2. Confirm the original suite passes before measuring mutations. Run tools that modify files in a disposable environment and protect work in progress. Record the commit, tool version, scope, duration, and configuration.
+3. Distinguish killed, surviving, uncovered, and invalid mutants, and record timeouts. Inspect survivors for gaps in testing or potentially equivalent mutations. Document the affected behavior and evidence for each relevant finding.
+4. Deliver a report with the baseline, the tool's metric definition, limitations, and prioritized improvements. Stop at the report for diagnostic requests.
 
-## Parte 2 — Implementação e testes
+## Part 2 — Implementation and testing
 
-1. Reforce testes a partir dos comportamentos esperados. Cubra valores de fronteira, caminhos de erro e efeitos observáveis. Reutilize a infraestrutura de testes e evite acoplar as asserções a detalhes internos sem relevância para o contrato.
-2. Execute a suíte original e repita a análise com o mesmo escopo, parâmetros e versão da ferramenta. Compare a detecção das mutações e a duração. Documente exclusões justificadas e investigue timeouts e resultados intermitentes separadamente.
-3. Configure o CI conforme o orçamento disponível. Use análise incremental em pull requests quando a ferramenta identificar os testes e módulos afetados. Quando essa seleção for insuficiente, amplie o escopo e use uma execução periódica mais abrangente quando couber.
-4. Publique o relatório como artefato do CI. Se houver um limite obrigatório aprovado para a métrica, baseie-o na referência inicial e defina como tratar falhas de infraestrutura, relatórios incompletos e mudanças no escopo.
-5. Entregue os testes ajustados, a configuração do CI, a comparação antes e depois e os comandos de reprodução. Identifique módulos e condições que ficaram fora da validação.
+1. Strengthen tests around expected behavior. Cover boundary values, error paths, and observable effects. Reuse the testing infrastructure and keep assertions focused on details relevant to the contract.
+2. Run the original suite and repeat mutation testing with the same scope, parameters, and tool version. Compare detection and runtime. Document justified exclusions and investigate timeouts and flaky results separately.
+3. Configure CI within the available budget. Use incremental analysis on pull requests when the tool can identify affected tests and modules. Broaden the scope when that selection is insufficient and schedule a more comprehensive run when practical.
+4. Publish the report as a CI artifact. If an approved threshold is required, base it on the initial results and specify how to handle infrastructure failures, incomplete reports, and scope changes.
+5. Deliver the updated tests, CI configuration, before-and-after comparison, and reproduction commands. Identify modules and conditions outside the validation scope.
 
-### Exemplo
+### Example
 
-Se uma função tem cobertura alta mas poucos testes falham ao alterá-la, rode a análise de mutação, identifique os mutantes sobreviventes, reforce as asserções e integre a verificação ao CI.
+If a function has high coverage but few tests fail when its behavior changes, run mutation testing, inspect the surviving mutants, strengthen the assertions, and add the check to CI.
 
-## Skills relacionadas
+## Related skills
 
-- [automated-regression-testing](../automated-regression-testing/SKILL.md) para estruturar a suíte de regressão.
-- [flaky-test-diagnosis-and-remediation](../flaky-test-diagnosis-and-remediation/SKILL.md) para investigar resultados intermitentes.
+- [automated-regression-testing](../automated-regression-testing/SKILL.md) for structuring the regression suite.
+- [flaky-test-diagnosis-and-remediation](../flaky-test-diagnosis-and-remediation/SKILL.md) for investigating intermittent results.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply equivalent minimum checks and record open items.
