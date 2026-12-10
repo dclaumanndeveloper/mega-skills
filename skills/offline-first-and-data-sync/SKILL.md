@@ -3,32 +3,32 @@ name: offline-first-and-data-sync
 description: "Use when adding offline reads, offline edits, or data synchronization to web applications. Use ao planejar, implementar ou testar consulta e edição offline com sincronização."
 ---
 
-# Aplicações web offline e sincronização de dados
+# Offline web applications and data synchronization
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Leia as rotas, as fontes de dados, os contratos da API, o modelo de sessão e o cache atual. Identifique os navegadores suportados, o que exige uma primeira visita online e quais jornadas devem abrir, consultar ou editar dados sem conexão.
-2. Defina, por recurso, quais dados podem ficar no dispositivo, por quanto tempo e como indicar sua última atualização. Documente o comportamento quando o armazenamento estiver indisponível ou cheio, a sessão expirar, o usuário sair ou a conta mudar.
-3. Mapeie as operações de escrita, as dependências entre registros e as regras de validação do servidor. Defina como tratar duas edições do mesmo registro, exclusões concorrentes e permissões revogadas durante o período offline. Use resolução explícita quando mesclar automaticamente puder perder dados.
-4. Entregue a matriz de jornadas offline, a estratégia de sincronização e os critérios de aceite. Para pedidos de diagnóstico, encerre com o relatório.
+1. Review routes, data sources, API contracts, session handling, and existing caches. Identify supported browsers, requirements for an initial online visit, and journeys that must open, read, or edit data offline.
+2. Define what data may stay on the device for each resource, for how long, and how to show its last refresh. Document what happens when storage is full or unavailable, the session expires, the user signs out, or the account changes.
+3. Map writes, record dependencies, and server validation rules. Define how to handle concurrent edits, simultaneous deletes, and permissions revoked while offline. Require explicit conflict resolution where automatic merging could lose data.
+4. Deliver the offline journey matrix, synchronization strategy, and acceptance criteria. For assessment requests, stop after the report.
 
-## Parte 2 — Implementação e testes
+## Part 2 — Implementation and testing
 
-1. Reutilize a infraestrutura da aplicação. Use service worker e cache versionado quando couber para disponibilizar a interface e os recursos estáticos. Use armazenamento local estruturado, como IndexedDB, para dados de consulta. Isole registros por conta, aplique a política de retenção e trate a limpeza de dados na saída ou na troca de conta.
-2. Grave a edição local e a operação pendente na mesma transação quando o armazenamento permitir. Use identificadores estáveis de operação, preserve a ordem das alterações dependentes e exiba estados de pendência, confirmação, conflito ou falha. Se a gravação local falhar, informe que a edição continua sem salvar.
-3. Retome o envio quando o aplicativo recuperar comunicação, com opção de tentativa manual. Evite depender exclusivamente de sincronização em segundo plano. No servidor, revalide identidade, autorização e dados, aplique idempotência e compare a versão esperada do registro antes de escrever.
-4. Preserve alterações pendentes até receber confirmação durável ou resolver uma rejeição. Aplique espera progressiva em falhas transitórias e ofereça resolução explícita para conflitos. Na atualização da aplicação, preserve operações pendentes e teste a migração do armazenamento local.
-5. Teste primeira visita sem internet, consulta após visita online, edição offline, fechamento e reabertura, perda de conexão durante envio, repetição sem duplicidade, edição concorrente, exclusão remota, troca de conta e atualização da aplicação com fila pendente.
-6. Entregue as alterações, os resultados dos testes e os limites observados por navegador. Documente como identificar operações pendentes e recuperar a sincronização.
+1. Reuse application infrastructure. Where appropriate, use a service worker and versioned cache for the UI and static assets. Store readable records in structured local storage such as IndexedDB. Isolate accounts, enforce retention, and clear data as required on sign-out or account switching.
+2. Save the local edit and queue the operation in one transaction where supported. Use stable operation IDs, preserve order for dependent changes, and show pending, confirmed, conflicted, and failed states. If the local write fails, tell the user the edit is still unsaved.
+3. Resume sending when connectivity returns and offer a manual retry. Support recovery even when background sync is unavailable. On the server, revalidate identity, permissions, and data, enforce idempotency, and check the expected record version before writing.
+4. Keep pending edits until durable confirmation or resolution of a rejection. Use backoff for transient failures and offer explicit conflict resolution. Preserve pending operations during app updates and test local storage migrations.
+5. Test the first visit offline, reads after an online visit, offline edits, closing and reopening, connection loss during submission, replay without duplicate effects, concurrent edits, remote deletion, account switching, and app updates with pending operations.
+6. Deliver changes, test results, and observed browser limitations. Document how to identify pending operations and restore synchronization.
 
-### Exemplo
+### Example
 
-Para um app de anotações que funciona sem conexão, grave as alterações localmente, sincronize quando a rede voltar, defina a regra de conflito e teste a edição simultânea do mesmo item em dois dispositivos.
+For an offline notes app, save edits locally and synchronize them when connectivity returns. Define the conflict rule and test simultaneous edits to the same note on two devices.
 
-## Skills relacionadas
+## Related skills
 
-- [cache-strategy-and-invalidation](../cache-strategy-and-invalidation/SKILL.md) para políticas de cache e invalidação.
-- [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md) para reenvios e confirmação de operações incertas.
-- [real-time-collaborative-editing](../real-time-collaborative-editing/SKILL.md) para edição simultânea por vários usuários.
+- [cache-strategy-and-invalidation](../cache-strategy-and-invalidation/SKILL.md) for cache and invalidation policies.
+- [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md) for retries and confirmation of uncertain outcomes.
+- [real-time-collaborative-editing](../real-time-collaborative-editing/SKILL.md) for simultaneous editing by multiple users.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
