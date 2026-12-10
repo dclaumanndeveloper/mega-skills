@@ -3,46 +3,46 @@ name: windows-wsl-setup
 description: Use when installing WSL on Windows, diagnosing an existing WSL distribution, migrating from WSL 1 to WSL 2, or configuring Git, Docker, and VS Code for WSL development. Use também para diagnosticar WSL no Windows, instalar distribuições e configurar Git, Docker e VS Code.
 ---
 
-# Ambiente de desenvolvimento com WSL no Windows
+# WSL development environment on Windows
 
-Use o fluxo de instalação ou diagnóstico conforme o estado do computador. Identifique em cada etapa onde executar os comandos: PowerShell no Windows ou terminal da distribuição Linux.
+Choose installation or diagnosis based on the computer's current state. For each command, specify whether it runs in Windows PowerShell or the Linux distribution's terminal.
 
-**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
+**Execution mode.** For reviews and audits, work in read-only mode and deliver an assessment and prioritized plan. Change files, CI, deployments, or the environment only when the request explicitly authorizes implementation.
 
-## 1. Verificar o ambiente
+## 1. Verify the environment
 
-- Confirme a versão do Windows, disponibilidade de virtualização, permissões e políticas aplicáveis. No PowerShell, consulte `wsl --status`, `wsl --version` e `wsl --list --verbose` quando disponíveis. Se um comando faltar, use a ajuda da versão instalada e verifique os pré-requisitos oficiais.
-- Identifique a distribuição desejada, versões das instalações existentes, dados relevantes e ferramentas que o projeto pede. Preserve configurações individuais e nunca exponha credenciais.
+- Confirm the Windows version, virtualization support, permissions, and applicable policies. In PowerShell, check `wsl --status`, `wsl --version`, and `wsl --list --verbose` when available. If a command is unavailable, consult the installed version's help and official prerequisites.
+- Identify the intended distribution, current installation versions, relevant data, and tools the project requires. Preserve individual settings and keep credentials private.
 
-## 2. Instalar ou corrigir
+## 2. Install or repair
 
-| Situação | Ação |
+| Situation | Action |
 | --- | --- |
-| Instalação nova | Consulte `wsl --list --online` e execute `wsl --install -d <Distribuição>` no PowerShell com elevação quando exigida. Use a distribuição indicada pelo projeto ou Ubuntu LTS como escolha padrão. Se houver reinício pendente, preserve o trabalho em andamento, registre o ponto de retomada e reinicie somente quando autorizado. Depois abra a distro, conclua a criação do usuário Linux e confira a versão com `wsl --list --verbose`. |
-| Distro existente em WSL 1 | Verifique se o WSL 2 é necessário e suportado. Confirme espaço livre e prepare um backup exportado com `wsl --export`, em local protegido fora da distro. Verifique o resultado do backup antes de converter com `wsl --set-version <Distribuição> 2`. `wsl --set-default-version 2` afeta instalações futuras. |
-| Instalação com erro | Colete o erro e localize a camada afetada: Windows, virtualização, WSL, distro, rede, disco ou ferramenta. Compare com a documentação para a versão. Prefira uma correção reversível. Antes de encerrar o WSL ou reiniciar o Windows, confirme que a interrupção é autorizada e preserve trabalho em execução. |
+| New installation | Check `wsl --list --online` and run `wsl --install -d <Distribution>` in PowerShell with elevation when required. Use the project distribution or Ubuntu LTS by default. If a reboot is pending, save in-progress work, record where to resume, and restart only when authorized. Open the distribution, create the Linux user, and verify its version with `wsl --list --verbose`. |
+| Existing WSL 1 distro | Check whether WSL 2 is required and supported. Verify free space and use `wsl --export` to prepare a protected backup outside the distribution. Verify the backup before converting with `wsl --set-version <Distribution> 2`. The command `wsl --set-default-version 2` affects future installations. |
+| Installation error | Capture the error and locate the affected layer, such as Windows, virtualization, WSL, the distribution, networking, storage, or tooling. Consult version-specific docs and prefer reversible fixes. Before shutting down WSL or restarting Windows, verify authorization and preserve running work. |
 
-Se a conversão falhar, conserve a distribuição e o backup. Investigue a causa e, se precisar testar recuperação, use uma distro importada com nome distinto e verifique os arquivos antes de trocar o ambiente. A remoção de uma distribuição apaga seus dados e exige autorização explícita.
+If conversion fails, retain the distribution and backup. Diagnose the cause. When testing recovery, import a distribution under a distinct name and verify its files before switching environments. Removing a distribution deletes its data and requires explicit authorization.
 
-## 3. Configurar as ferramentas
+## 3. Configure tools
 
-- **Git:** verifique `git --version` dentro da distro e use o gerenciador apropriado se precisar instalá-lo. Configure identidade e autenticação conforme o projeto. Prefira o sistema de arquivos Linux para repositórios usados principalmente por processos Linux. Siga `.gitattributes` e as convenções existentes.
-- **Docker:** identifique o backend usado pelo projeto. Para Docker Desktop, habilite o backend WSL 2 e a integração para a distro específica nas configurações do Windows. Dentro da distro, confirme o contexto com `docker context show` e a conexão com `docker version`. Se já existir um daemon Linux, identifique qual deve atender o projeto e preserve seus dados. Evite exposição do socket ou da API Docker a redes desnecessárias.
-- **VS Code:** instale ou habilite a extensão WSL no VS Code do Windows. A partir do diretório do projeto na distro, use `code .`. Confirme o indicador remoto com o nome da distro e verifique que o terminal integrado executa comandos no Linux.
-- **Dependências do projeto:** instale runtimes e ferramentas pelas versões e instruções do repositório. Para ajustes em `.wslconfig` ou `/etc/wsl.conf`, preserve as configurações existentes e documente o alcance da mudança.
+- **Git:** Check `git --version` inside the distribution and use its package manager if installation is needed. Configure identity and authentication according to the project. Prefer the Linux filesystem for repositories used mostly by Linux processes. Follow `.gitattributes` and existing conventions.
+- **Docker:** Identify the backend. For Docker Desktop, enable the WSL 2 backend and integration for the intended distribution in Windows settings. Inside Linux, check `docker context show` and `docker version`. If a Linux daemon already exists, identify which daemon should serve the project and preserve its data. Limit exposure of the Docker socket and API.
+- **VS Code:** Enable the WSL extension in Windows VS Code. Run `code .` from the Linux project directory. Check that the remote indicator shows the distribution and that the integrated terminal runs Linux commands.
+- **Project dependencies:** Install runtimes and tools using repository instructions and versions. Preserve existing settings in `.wslconfig` or `/etc/wsl.conf` and document the scope of changes.
 
-## 4. Verificar e entregar
+## 4. Verify and deliver
 
-Confirme que a distro inicia com a versão e o usuário esperados. Verifique Git, Docker e VS Code quando incluídos no escopo. Rode um comando de desenvolvimento do projeto quando disponível. Registre distribuição, versão, ferramentas verificadas e pendências de reinício, permissão ou política, reportando problemas no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`.
+Verify the distribution starts with the expected version and user. Check in-scope Git, Docker, and VS Code functionality and run a project development command when available. Report the distribution, version, verified tools, and pending restart, permissions, or policy issues. Use `Severity | Source | Evidence | Applicability/Status | Recommended action` for findings.
 
-### Exemplo
+### Example
 
-Para configurar um ambiente de desenvolvimento no Windows, instale o WSL 2 com uma distribuição, mantenha os projetos no sistema de arquivos do Linux, configure Git, Docker e VS Code e confirme que o projeto compila lá.
+For a Windows development environment, install WSL 2 with a distribution, keep projects in the Linux filesystem, configure Git, Docker, and VS Code, and verify that the project builds there.
 
-### Referências oficiais
+### Official references
 
-- [Instalação do WSL](https://learn.microsoft.com/windows/wsl/install)
-- [Comandos do WSL](https://learn.microsoft.com/windows/wsl/basic-commands)
-- [Diagnóstico do WSL](https://learn.microsoft.com/windows/wsl/troubleshooting)
-- [Docker Desktop com WSL](https://docs.docker.com/desktop/features/wsl/)
-- [VS Code com WSL](https://code.visualstudio.com/docs/remote/wsl)
+- [Install WSL](https://learn.microsoft.com/windows/wsl/install)
+- [WSL commands](https://learn.microsoft.com/windows/wsl/basic-commands)
+- [WSL troubleshooting](https://learn.microsoft.com/windows/wsl/troubleshooting)
+- [Docker Desktop with WSL](https://docs.docker.com/desktop/features/wsl/)
+- [VS Code with WSL](https://code.visualstudio.com/docs/remote/wsl)
