@@ -3,30 +3,30 @@ name: test-driven-development
 description: "Use when developing a new feature or changing legacy code with a red-green-refactor cycle. Use ao desenvolver funcionalidades novas ou alterar código legado de forma guiada por testes."
 ---
 
-# Desenvolvimento guiado por testes (TDD)
+# Test-driven development (TDD)
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Leia os critérios de aceite, os pontos de entrada, os testes existentes e os comandos do runner. Traduza cada requisito em um resultado observável e escolha o menor nível de teste que exercite o contrato relevante.
-2. Para funcionalidades novas, divida a entrega em comportamentos pequenos e verificáveis. Para código legado, identifique consumidores, dados anteriores e comportamentos a preservar. Quando faltar cobertura, planeje testes de caracterização para registrar o comportamento atual e confirme quais comportamentos devem mudar.
-3. Execute a suíte relevante para estabelecer a referência. Registre falhas preexistentes ou dependências indisponíveis. Em pedidos de planejamento, entregue os casos prioritários e encerre nesta etapa.
+1. Read the acceptance criteria, entry points, existing tests, and test runner commands. Turn each requirement into an observable outcome and pick the narrowest test level that exercises the relevant contract.
+2. Break new features into small, verifiable behaviors. For legacy code, identify callers, existing data, and behaviors to preserve. Where coverage is missing, plan characterization tests to capture current behavior and confirm which behaviors should change.
+3. Run the relevant suite to establish a baseline. Record existing failures and unavailable dependencies. For planning requests, deliver the priority test cases and stop here.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. **Vermelho.** Escreva um teste para o próximo comportamento pela interface normal. Execute-o e confirme que falha pelo motivo esperado. Corrija erros de configuração, descoberta ou dados de teste antes de interpretar a falha. Em código legado, confirme primeiro que os testes de caracterização passam para os comportamentos a preservar.
-2. **Verde.** Faça a menor alteração que satisfaça o requisito e preserve os contratos existentes. Execute o novo teste e os relacionados. Repita o ciclo para valores de fronteira e caminhos de erro pertinentes.
-3. **Refatoração.** Com os testes verdes, simplifique código e testes preservando as asserções de comportamento. Reexecute as verificações afetadas. Em código legado difícil de isolar, introduza um ponto de substituição pequeno e confirme que o fluxo original continua funcionando.
-4. Valide o fluxo final e a suíte relevante. Entregue os testes, a implementação e os comandos e resultados que demonstram a falha inicial e a aprovação após a mudança. Declare as verificações que ficaram pendentes.
+1. **Red.** Write a test for the next behavior through the normal interface. Run it and confirm that it fails for the expected reason. Fix setup, test discovery, or fixture problems before interpreting the failure. For legacy code, first confirm that characterization tests pass for the behaviors you need to preserve.
+2. **Green.** Make the smallest change that satisfies the requirement and preserves existing contracts. Run the new test and related tests. Repeat the cycle for relevant boundary values and error paths.
+3. **Refactor.** With the tests passing, simplify the code and tests while preserving behavioral assertions. Rerun the affected checks. If legacy code is hard to isolate, introduce a small point where a dependency can be substituted and confirm that the original flow still works.
+4. Validate the final flow and the relevant suite. Deliver the tests, implementation, and commands and results that show the initial failure and the passing test after the change. Report any checks still pending.
 
-### Exemplo
+### Example
 
-Para uma regra de desconto, escreva um teste que falha, implemente o mínimo para passar, refatore com os testes verdes e repita para o próximo caso, começando pelos de borda.
+For a discount rule, write a failing test, implement the minimum needed to pass, refactor while the tests are green, and repeat for the next case, starting with boundary cases.
 
-## Referência e skills relacionadas
+## Reference and related skills
 
-- [Superpowers — Test-Driven Development](https://github.com/obra/superpowers/tree/main/skills/test-driven-development) para o ciclo vermelho, verde e refatoração.
-- [automated-regression-testing](../automated-regression-testing/SKILL.md) para estruturar a suíte de regressão.
-- [incremental-legacy-modernization](../incremental-legacy-modernization/SKILL.md) para mudanças estruturais em etapas.
-- [code-refactoring-and-safe-restructuring](../code-refactoring-and-safe-restructuring/SKILL.md) para reestruturar código existente em passos pequenos.
+- [Superpowers — Test-Driven Development](https://github.com/obra/superpowers/tree/main/skills/test-driven-development) for the red, green, and refactor cycle.
+- [automated-regression-testing](../automated-regression-testing/SKILL.md) to structure the regression suite.
+- [incremental-legacy-modernization](../incremental-legacy-modernization/SKILL.md) for staged structural changes.
+- [code-refactoring-and-safe-restructuring](../code-refactoring-and-safe-restructuring/SKILL.md) to restructure existing code in small steps.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
