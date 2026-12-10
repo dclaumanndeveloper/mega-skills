@@ -3,39 +3,39 @@ name: kafka-stream-processing
 description: "Use when reviewing, planning, implementing, or testing conventional Kafka consumers or Kafka Streams topologies with windows and aggregations. Use também para revisar, planejar, implementar e testar consumidores Kafka convencionais ou topologias Kafka Streams com janelas e agregações."
 ---
 
-# Kafka e processamento de eventos em tempo real
+# Kafka and real-time stream processing
 
-Use a primeira parte para revisar e planejar. Use a segunda quando o pedido incluir mudanças no projeto.
+Use the first part to review and plan. Use the second when the request includes project changes.
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-- Inspecione em leitura a configuração e o código. Identifique a versão do Kafka e dos clientes, tópicos, partições, chaves, grupos, retenção, compactação e contratos de eventos. Mapeie quais efeitos são gravados em Kafka e quais dependem de bancos ou APIs.
-- Registre requisitos de ordem por chave, atraso aceitável, recuperação e reprocessamento. Meça lag por partição, idade dos eventos, distribuição de chaves e duração do processamento quando a telemetria estiver disponível. Avalie impacto de aumentar partições sobre a ordem por chave.
-- Escolha consumidor convencional para efeitos simples ou Kafka Streams para transformações, joins e agregações com estado, conforme o projeto. Para janelas, defina tempo do evento, duração, atraso permitido e comportamento para registros tardios. Entregue plano, garantias, riscos, critérios de aceitação e lacunas.
+- Inspect configuration and code in read-only mode. Identify Kafka and client versions, topics, partitions, keys, groups, retention, compaction, and event contracts. Map effects written to Kafka and effects that depend on databases or APIs.
+- Record per-key ordering, acceptable lag, recovery, and replay requirements. Measure lag per partition, event age, key distribution, and processing duration when telemetry is available. Assess how adding partitions affects per-key ordering.
+- Choose a conventional consumer for simple effects or Kafka Streams for transformations, joins, and stateful aggregations. Define event time, window length, grace period, and late-event behavior. Deliver the plan, guarantees, risks, acceptance criteria, and gaps.
 
-Em **modo somente leitura**, entregue tópicos, produtores, consumidores e riscos de entrega no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem alterar o projeto.
+In **read-only mode**, report topics, producers, consumers, and delivery risks using `Severity | Source | Evidence | Applicability/Status | Recommended action`. Leave the project untouched.
 
-## Parte 2 — Implementação e testes
+## Part 2 — Implementation and testing
 
-### Consumidores convencionais
+### Conventional consumers
 
-- Configure produtores para as garantias de entrega do projeto. Use chave estável para manter eventos relacionados na mesma partição. Preserve identificadores em novas tentativas e verifique compatibilidade com [event-schema-evolution](../event-schema-evolution/SKILL.md).
-- Confirme o próximo offset somente após persistir os efeitos até a última posição concluída sem lacunas na partição. Ao perder a atribuição durante um rebalanceamento, pare o trabalho daquela partição e trate efeitos já iniciados. Preserve deduplicação ou idempotência nos destinos externos. Use [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md) para resultados indeterminados.
-- Controle concorrência, pausas de consumo e tentativas para respeitar a capacidade do destino. Verifique o impacto sobre a ordem antes de desviar mensagens para filas de retry ou de falhas. Configure recuperação com [event-replay-and-dlq-recovery](../event-replay-and-dlq-recovery/SKILL.md) quando aplicável.
+- Configure producers for the project's delivery guarantees. Use stable keys to keep related events in one partition. Preserve IDs across retries and verify compatibility with [event-schema-evolution](../event-schema-evolution/SKILL.md).
+- Commit the next offset only after all effects through the last contiguous completed position in the partition are persisted. When a rebalance revokes a partition, stop work for it and account for effects already started. Keep deduplication or idempotency at external destinations. Use [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md) for uncertain outcomes.
+- Bound concurrency, pause consumption as needed, and limit retries to match downstream capacity. Verify ordering before routing records to retry or failure queues. Configure recovery with [event-replay-and-dlq-recovery](../event-replay-and-dlq-recovery/SKILL.md) where applicable.
 
 ### Kafka Streams
 
-- Versione a topologia e preserve o identificador da aplicação em atualizações compatíveis. Defina serdes, particionamento, reparticionamento, stores e changelogs. Antes de mudar o estado, planeje a compatibilidade e, quando necessário, uma reconstrução em paralelo.
-- Use timestamps dos eventos conforme o contrato, configure janela, período de tolerância e retenção do estado. Documente se o destino recebe resultados intermediários ou finais e como são tratados eventos após o fechamento da janela.
-- Quando houver suporte e necessidade, use `exactly_once_v2` para o processamento entre tópicos Kafka e o estado mantido pelo Streams. Para efeitos em bancos ou APIs, implemente garantias próprias no destino.
+- Version the topology and preserve the application ID for compatible upgrades. Define serdes, partitioning, repartitioning, state stores, and changelogs. Plan state compatibility and a parallel rebuild if needed before changing state.
+- Use event timestamps according to the contract and configure windows, grace periods, and state retention. Document whether the destination receives intermediate or final results and how records arriving after a window closes are handled.
+- Use `exactly_once_v2` when supported and required for processing across Kafka topics and Streams-managed state. Implement separate guarantees for effects in databases or APIs.
 
-### Verificar e entregar
+### Verify and deliver
 
-- Em ambiente autorizado, teste publicação, consumo, reinício, rebalanceamento, duplicatas e falha entre o efeito e o commit do offset. Para Streams, teste limites da janela, eventos fora de ordem, atraso além da tolerância e restauração de estado. Use testes determinísticos da topologia e um broker de teste para verificar integração e recuperação.
-- Entregue configuração, código, evidências de atraso e consistência, procedimento de retomada e verificações pendentes. Execute mudanças em tópicos, offsets ou aplicações compartilhadas conforme a autorização para aquele ambiente.
+- In an authorized environment, test publishing, consumption, restart, rebalance, duplicates, and failure between an effect and the offset commit. For Streams, test window boundaries, out-of-order and late records, and state restoration. Use deterministic topology tests and a test broker for integration and recovery.
+- Deliver configuration, code, evidence of lag and consistency, the recovery procedure, and outstanding checks. Follow environment authorization when changing shared topics, offsets, or applications.
 
-### Exemplo
+### Example
 
-Para atualizar um índice de pedidos, use a chave do pedido e rejeite atualizações mais antigas que a versão indexada. Para contar pedidos por minuto, use uma janela baseada no horário do evento, teste chegadas tardias e confirme que o estado é restaurado após reiniciar a aplicação.
+To update an order index, key events by order and reject updates older than the indexed version. To count orders per minute, use event-time windows, test late arrivals, and verify state restoration after restarting the application.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
