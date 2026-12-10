@@ -3,24 +3,24 @@ name: ai-provider-migration
 description: "Use when switching AI providers or moving provider-dependent sessions, tool calls, embeddings, or retrieval indexes. Use ao planejar ou executar uma migração entre provedores de IA."
 ---
 
-# Portabilidade e migração entre provedores de IA
+# AI provider portability and migration
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Inventarie modelos, endpoints, regiões, credenciais, versões de SDK, prompts, limites de contexto, streaming, formatos estruturados, chamadas de ferramentas e dependências de identificadores do provedor. Inclua sessões, arquivos, trabalhos assíncronos, embeddings, índices, caches e telemetria.
-2. Compare origem e destino em uma matriz de capacidades, qualidade, latência, limites e custo por operação representativa. Confirme os requisitos de região, retenção, registro e uso de dados para inferência, embeddings e recursos auxiliares. Só envie ao destino dados autorizados para a finalidade e região, inclusive em espelhamento, fallback, novas tentativas, reindexação, telemetria, suporte e testes.
-3. Defina como tratar sessões abertas, ferramentas em execução, tarefas na fila e dados persistidos. Identifique quais fluxos podem ser reconstruídos a partir do estado da aplicação e quais precisam terminar no provedor original ou oferecer uma sessão nova ao usuário. Defina métricas de aceitação, plano de corte, janela de reversão e critérios para desativar a origem.
+1. Inventory models, endpoints, regions, credentials, SDK versions, prompts, context limits, streaming, structured outputs, tool calls, and dependencies on provider IDs. Include sessions, files, asynchronous jobs, embeddings, indexes, caches, and telemetry.
+2. Compare capabilities, quality, latency, limits, and cost for representative operations. Verify regional, retention, logging, and data-use requirements for inference, embeddings, and supporting services. Send only data authorized for the destination purpose and region, including mirrored traffic, fallbacks, retries, reindexing, telemetry, support, and testing.
+3. Plan for open sessions, running tools, queued tasks, and persisted data. Identify workflows that can be rebuilt from application state, those that must finish with the source provider, and cases that need a new session. Define acceptance metrics, cutover, rollback window, and source retirement criteria.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Reutilize a interface atual da aplicação quando possível. Adapte mensagens, streaming, saídas estruturadas, erros, limites e chamadas de ferramentas conforme a capacidade de cada provedor. Faça testes de contrato para sucesso, cancelamento, stream interrompido, erro de formato, limite de taxa e fallback. Registre o provedor, a região e a versão efetivamente usados sem expor dados sensíveis.
-2. Mantenha sessões e trabalhos em andamento vinculados à origem enquanto ela for autorizada e compatível. Quando transferir uma sessão, reconstrua apenas o estado autorizado no formato da aplicação e crie novos identificadores no destino. Mantenha uma única rota de execução para cada operação com efeito externo, inclusive durante testes espelhados. Concilie ferramentas com efeitos externos pelo identificador da operação e pelo estado no serviço de destino antes de repetir. Mantenha resultados incertos em revisão.
-3. Para RAG, se o modelo de embeddings ou a representação mudar, construa um índice paralelo a partir das fontes autorizadas. Isole o espaço vetorial por configuração e valide dimensões, permissões, atualizações e exclusões durante a carga. Compare cobertura, qualidade da recuperação, latência e citações em consultas representativas. Altere em conjunto o modelo de embeddings das consultas e o índice consultado, preservando um par compatível para reversão até o fim da janela acordada. Mantenha as exclusões e permissões vigentes também no índice usado para reverter.
-4. Execute avaliações reproduzíveis com dados sintéticos ou autorizados nos dois provedores. Compare os fluxos críticos por coorte e caso de uso. Use `ai-progressive-delivery` para direcionar tráfego em etapas e `llm-routing-and-fallback` quando houver múltiplos destinos. Antes de ampliar, ensaie voltar ao conjunto compatível de modelo, sessão, ferramentas e recuperação. Se a origem estiver indisponível ou fora da política, teste um modo de recuperação autorizado.
-5. Ao concluir a janela acordada, confirme sessões, filas e índices remanescentes e execute a desativação autorizada. Revogue credenciais antigas que não tenham uso, revise pendências de retenção e registre dependências ainda ativas.
+1. Reuse the application's interface where possible. Adapt messages, streams, structured outputs, errors, limits, and tool calls to provider capabilities. Contract-test success, cancellation, interrupted streams, malformed outputs, rate limits, and fallback. Record the actual provider, region, and version without exposing sensitive data.
+2. Keep active sessions and jobs pinned to the source while authorized and compatible. Transfer only authorized application state and create new IDs on the destination. Keep one execution route for externally state-changing operations, including mirrored tests. Before retrying, reconcile external effects by operation ID and destination state. Keep uncertain outcomes under review.
+3. For RAG, build a parallel index from authorized sources when embeddings or their representation change. Isolate vector spaces by configuration and validate dimensions, permissions, updates, and deletions during ingestion. Compare coverage, retrieval quality, latency, and citations on representative queries. Switch the query embedding model and index together. Retain a compatible rollback pair through the agreed window and keep its deletions and access controls current.
+4. Run reproducible evaluations with synthetic or authorized data on both providers. Compare critical workflows by cohort and use case. Use `ai-progressive-delivery` for staged traffic and `llm-routing-and-fallback` for multiple destinations. Rehearse restoring a compatible combination of model, session, tools, and retrieval before expanding. If the original provider is unavailable or outside policy, test an authorized recovery mode.
+5. After the agreed window, inspect remaining sessions, queues, and indexes before authorized deactivation. Revoke unused credentials, review retention obligations, and record remaining dependencies.
 
-Entregue a matriz de compatibilidade, o plano de migração e reversão, as mudanças de integração, os resultados dos testes e as pendências por ambiente ou fluxo.
+Deliver the compatibility matrix, migration and rollback plans, integration changes, test results, and outstanding work by environment or workflow.
 
-### Exemplo
+### Example
 
-Para migrar de um provedor de modelos a outro, compare as respostas em um conjunto de avaliação, adapte chamadas de ferramentas e embeddings, reindexe se os vetores mudarem e mantenha o provedor antigo para reversão.
+When switching AI providers, compare responses on an evaluation set, adapt tool calls and embeddings, rebuild the index if vectors change, and retain the old provider for rollback.

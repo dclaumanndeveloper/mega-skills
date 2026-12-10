@@ -3,23 +3,23 @@ name: ai-progressive-delivery
 description: "Use when rolling out changes to AI models, prompts, retrieval, or agent tools across production cohorts. Use em entregas progressivas de funcionalidades de IA com comparação entre versões e reversão."
 ---
 
-# Entrega progressiva de funcionalidades de IA
+# Progressive delivery for AI features
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Inventarie a versão estável e a candidata. Registre as versões efetivas de modelo, prompt, ferramentas, permissões, índice, políticas e dependências. Mapeie compatibilidade com sessões, filas, caches, esquemas e dados persistidos. Para ações externas, identifique efeitos que podem ser interrompidos, revertidos ou compensados e quem decide cada intervenção.
-2. Defina uma referência simultânea e um piloto representativo. Escolha a unidade de alocação e mantenha a atribuição estável por sessão ou conta quando houver estado compartilhado. Defina segmentos relevantes, volume e janela mínimos e os limites de qualidade, segurança, latência e custo. Inclua regras explícitas para ampliar, manter, pausar ou reverter e um responsável por cada decisão. Uma violação de autorização ou exposição de dados pode exigir pausa imediata independentemente das médias.
-3. Planeje a reversão da configuração completa para uma versão estável compatível. Se o estado novo não puder ser lido pela versão anterior, defina modo degradado ou uma versão de recuperação. Defina um bloqueio de execução que alcance sessões existentes e tarefas já reservadas por executores. Planeje o tratamento de tarefas na fila e em andamento e como confirmar o estado de ações externas antes de repetir ou compensar uma operação.
+1. Inventory the stable and candidate releases. Record effective versions of models, prompts, tools, permissions, indexes, policies, and dependencies. Check compatibility with sessions, queues, caches, schemas, and persisted data. For external actions, identify effects that can be stopped, reversed, or compensated, and the decision owner.
+2. Define a concurrent baseline and representative pilot. Choose an allocation unit and keep assignment stable by session or account when state is shared. Set relevant segments, minimum volume and observation window, and quality, safety, latency, and cost limits. Specify rules and owners for expanding, holding, pausing, and rolling back. Authorization violations and data exposure can require an immediate pause regardless of averages.
+3. Plan how to restore a complete compatible stable configuration. If the previous release cannot read new state, define a degraded mode or recovery release. Ensure the execution stop covers existing sessions and tasks already reserved by workers. Plan how to handle queued and active tasks and confirm external action outcomes before retrying or compensating.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Versione a configuração efetiva e use a infraestrutura de flags ou roteamento do projeto. Avalie a candidata offline com cenários reproduzíveis. Quando usar tráfego espelhado, desative efeitos externos e restrinja o uso de dados conforme as permissões do projeto. Instrumente volume, erros, qualidade, segurança, latência e custo separadamente por versão e segmento. Registre fallback, incluindo a versão que respondeu.
-2. Ensaie pausa e reversão em teste com sessões antigas e novas, caches, filas e dependências. Confirme que a versão estável recebe novas solicitações e que o roteamento e a autorização funcionam durante a transição. Para ações com efeito externo, use chaves de idempotência quando aplicável, conserve referências para conciliação e mantenha pendentes as operações cujo resultado ainda seja incerto.
-3. Quando a implantação estiver autorizada, inicie a exposição limitada. Compare a candidata e a referência sob condições equivalentes, considerando composição do tráfego, eventos raros e atraso das métricas. Confirme volume efetivo em cada segmento e sinais de observabilidade antes de ampliar. Com dados insuficientes ou telemetria degradada, mantenha a exposição ou pause conforme o plano.
-4. Se um limite de reversão for atingido, interrompa novas admissões da candidata e aplique o plano para sessões, filas e operações em andamento. Revalide a autorização vigente no momento de iniciar a ação, inclusive por executores com tarefas reservadas antes da pausa. Mantenha suspensas sessões e tarefas incompatíveis. Verifique a versão efetiva após a reversão, teste o grupo afetado, confirme que novas ações da candidata cessaram e concilie efeitos já iniciados. Registre a decisão, evidências e pendências antes de retomar ou ampliar.
+1. Version the effective configuration and reuse project flags or routing. Evaluate the candidate offline with reproducible scenarios. Disable external effects for mirrored traffic and use only permitted data. Track volume, errors, quality, safety, latency, and cost by version and segment. Record fallbacks and the version that responded.
+2. Rehearse pause and rollback in testing with old and new sessions, caches, queues, and dependencies. Verify that stable receives new requests and that routing and authorization hold through the transition. Use idempotency keys where applicable, retain reconciliation references, and keep uncertain operations pending.
+3. Once rollout is authorized, start with limited exposure. Compare the candidate and baseline under equivalent conditions, accounting for traffic mix, rare events, and delayed measurements. Confirm actual volume per segment and observability before expanding. Hold or pause according to plan if data is insufficient or telemetry degrades.
+4. When a rollback threshold is reached, stop admitting new candidate requests and follow the plan for sessions, queues, and in-flight operations. Revalidate authorization at action start, including work reserved before the pause. Suspend incompatible sessions and tasks. Verify the effective version, retest the affected group, confirm candidate actions have stopped, and reconcile effects already initiated. Record decisions, evidence, and outstanding work before resuming or expanding.
 
-Reutilize `prompt-versioning-and-release`, `agent-evaluation-and-regression`, `llm-observability-and-cost-control` e `release-readiness-review` conforme o escopo. Entregue o plano de exposição, as comparações, o resultado do ensaio de reversão e o estado atual da implantação.
+Reuse `prompt-versioning-and-release`, `agent-evaluation-and-regression`, `llm-observability-and-cost-control`, and `release-readiness-review` as appropriate. Deliver the exposure plan, comparisons, rollback rehearsal results, and current deployment status.
 
-### Exemplo
+### Example
 
-Ao trocar o modelo de um assistente, libere para uma pequena parcela dos usuários, compare qualidade, custo e erros com a versão atual e defina o critério de reversão antes de ampliar.
+When replacing an assistant's model, release it to a small cohort, compare quality, cost, and errors with the stable version, and define rollback criteria before expanding.
