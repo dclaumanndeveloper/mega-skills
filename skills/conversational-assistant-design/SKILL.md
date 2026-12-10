@@ -3,38 +3,38 @@ name: conversational-assistant-design
 description: "Use when designing or improving a conversational assistant (chat or messaging channels) with dialogue flows, context handling, escalation to a human, and channel constraints. Use para projetar ou melhorar um assistente conversacional (chat ou canais de mensagem): fluxos de diálogo, contexto, repasse a um atendente humano e limites de cada canal."
 ---
 
-# Desenho de assistentes conversacionais
+# Conversational assistant design
 
-Esta skill desenha a **experiência e o fluxo da conversa**. A busca com respostas citadas fica em [rag-and-grounded-answers](../rag-and-grounded-answers/SKILL.md), os contratos de ferramentas em [llm-structured-outputs-and-tool-contracts](../llm-structured-outputs-and-tool-contracts/SKILL.md), as proteções em [llm-output-safety-guardrails](../llm-output-safety-guardrails/SKILL.md) e o tutor de cursos em [ai-course-tutor-design](../ai-course-tutor-design/SKILL.md).
+This skill covers **the conversation experience and flow**. See [rag-and-grounded-answers](../rag-and-grounded-answers/SKILL.md) for retrieval and cited answers, [llm-structured-outputs-and-tool-contracts](../llm-structured-outputs-and-tool-contracts/SKILL.md) for tool contracts, [llm-output-safety-guardrails](../llm-output-safety-guardrails/SKILL.md) for safeguards, and [ai-course-tutor-design](../ai-course-tutor-design/SKILL.md) for course tutoring.
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Defina o objetivo do assistente, as tarefas que ele resolve de ponta a ponta e o que está fora do escopo. Levante as perguntas reais já recebidas pelos atendentes e priorize pelas mais frequentes e pelas de maior custo.
-2. Escolha os canais (site, aplicativo, mensageria, voz ou ferramentas de equipe como Slack e Teams) e as modalidades (texto, voz, imagem). Em voz, use frases curtas, confirme valores importantes em voz alta, trate erros de reconhecimento e ofereça um caminho alternativo; em entrada multimodal, diga o que foi entendido da imagem ou do áudio antes de agir; em ferramentas de equipe, restrinja comandos por permissão e registre quem pediu cada ação. Registre os limites de cada um: tamanho de mensagem, botões, mídia, janelas de resposta, identificação do usuário e requisitos de consentimento e de aviso de que se trata de um assistente automatizado.
-3. Desenhe os fluxos principais com os estados da conversa: o que o assistente pergunta, o que confirma antes de agir e o que faz quando não entende. Cada fluxo precisa de saída clara: resolvido, repassado ou encerrado.
-4. Defina o repasse a um humano: gatilhos (pedido do usuário, repetição de falha, assunto sensível, ação de risco), o contexto que acompanha a transferência, o comportamento fora do horário e a expectativa de espera informada ao usuário.
-5. Defina a memória: o que persiste dentro da conversa e entre conversas, por quanto tempo, como o usuário vê e apaga, e como evitar misturar dados de pessoas ou de organizações.
+1. Define the assistant's objective, the tasks it resolves end to end, and its scope limits. Review questions human agents have received and prioritize frequent and high-cost cases.
+2. Choose channels and modalities, including text, voice, and images. For voice, keep sentences short, confirm important values aloud, handle recognition errors, and offer another route. For multimodal input, explain what was understood from the image or audio before acting. For team tools, restrict commands by permission and record who requested actions. Document channel limits for messages, controls, media, response windows, identity, consent, and automated-assistant disclosure.
+3. Design main flows with explicit conversation states. Specify questions, confirmations before acting, and recovery when an input is unclear. Give each flow a clear outcome such as resolution, handoff, or closure.
+4. Define human handoff triggers such as a user request, repeated failure, sensitive topics, or risky actions. Decide what context to transfer, how to handle out-of-hours requests, and what wait to communicate.
+5. Specify what persists within and across conversations, retention periods, how users can review and delete memory, and how data is isolated between people and organizations.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Implemente os fluxos com ações confirmadas antes de efeitos irreversíveis e com o mínimo de perguntas. Responda de forma breve, no tom definido, e ofereça opções quando houver poucas alternativas.
-2. Trate o inesperado: mensagem fora de escopo, ambígua, em outro idioma, com dados pessoais enviados sem necessidade, tentativas de contornar regras e silêncio do usuário. Nunca invente política, preço ou prazo; use a fonte oficial ou admita não saber.
-3. Monte um conjunto de conversas de teste a partir de casos reais, com a resposta ou o desfecho esperado, e rode a cada mudança de prompt, ferramenta ou modelo, usando [agent-evaluation-and-regression](../agent-evaluation-and-regression/SKILL.md).
-4. Acompanhe taxa de resolução sem humano, de repasse, de abandono, satisfação e as perguntas sem resposta. Revise conversas por amostragem respeitando a privacidade.
+1. Implement flows with confirmation before irreversible effects and ask only necessary questions. Respond briefly in the defined tone and offer options when there are few alternatives.
+2. Handle out-of-scope messages, ambiguity, other languages, unnecessary personal data, attempts to bypass rules, and silence. Use authoritative sources for policies, prices, and deadlines and acknowledge uncertainty when information is unavailable.
+3. Build a conversation test set using real cases with expected responses or outcomes. Run it whenever prompts, tools, or models change, using [agent-evaluation-and-regression](../agent-evaluation-and-regression/SKILL.md).
+4. Monitor automated resolution, handoff, abandonment, satisfaction, and unanswered questions. Review sampled conversations with privacy protections.
 
-## Entrega
+## Deliverables
 
-Entregue o escopo e os canais, os fluxos com os gatilhos de repasse, a política de memória, o conjunto de conversas de teste com resultados, as métricas acompanhadas e os limites conhecidos.
+Deliver the scope and channels, conversation flows and handoff triggers, memory policy, test conversations and results, monitored metrics, and known limitations.
 
-### Exemplo
+### Example
 
-Para um assistente de pedidos no WhatsApp, resolva consulta de status e segunda via, confirme antes de cancelar, repasse a um atendente após duas falhas ou em disputa de cobrança com o histórico resumido e teste 30 conversas reais antes de ampliar o público.
+For a WhatsApp order assistant, handle status requests and duplicate copies of order documents. Confirm before canceling and transfer to a human after two failures or for a billing dispute, with a concise history. Test 30 real conversations before expanding access.
 
-## Skills relacionadas
+## Related skills
 
-- [rag-and-grounded-answers](../rag-and-grounded-answers/SKILL.md) para respostas baseadas em documentos com citação.
-- [llm-structured-outputs-and-tool-contracts](../llm-structured-outputs-and-tool-contracts/SKILL.md) para as ações que o assistente executa.
-- [llm-output-safety-guardrails](../llm-output-safety-guardrails/SKILL.md) para dados pessoais, recusas e conteúdo proibido.
-- [chat-bot-and-messaging-app-development](../chat-bot-and-messaging-app-development/SKILL.md) para publicar o assistente em Slack, Teams, Discord, Telegram ou WhatsApp.
+- [rag-and-grounded-answers](../rag-and-grounded-answers/SKILL.md) for cited answers based on documents.
+- [llm-structured-outputs-and-tool-contracts](../llm-structured-outputs-and-tool-contracts/SKILL.md) for assistant actions.
+- [llm-output-safety-guardrails](../llm-output-safety-guardrails/SKILL.md) for personal data, refusals, and prohibited content.
+- [chat-bot-and-messaging-app-development](../chat-bot-and-messaging-app-development/SKILL.md) for publishing on Slack, Teams, Discord, Telegram, or WhatsApp.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
