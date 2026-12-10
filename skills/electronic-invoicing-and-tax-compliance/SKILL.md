@@ -3,41 +3,41 @@ name: electronic-invoicing-and-tax-compliance
 description: "Use when designing, implementing, or reviewing electronic invoice issuance and tax calculation for sales and services, including tax rules, document signing, authority submission, cancellation and correction, and record retention. Use para projetar, implementar ou revisar a emissão de documentos fiscais eletrônicos e o cálculo de impostos: regras tributárias, assinatura, envio à autoridade, cancelamento e correção e guarda."
 ---
 
-# Documentos fiscais eletrônicos e cálculo de impostos
+# Electronic invoicing and tax calculation
 
-Esta skill trata da **emissão e da conformidade fiscal** de vendas e serviços, como notas fiscais eletrônicas (por exemplo NF-e e NFS-e no Brasil) e equivalentes em outros países. O lançamento contábil fica em [financial-ledger-and-audit-trail](../financial-ledger-and-audit-trail/SKILL.md), o checkout em [payment-checkout-integration](../payment-checkout-integration/SKILL.md), a cobrança recorrente em [subscription-billing](../subscription-billing/SKILL.md) e valores e arredondamento em [monetary-data-and-currency-conversion](../monetary-data-and-currency-conversion/SKILL.md). Regras tributárias mudam por local e por data e não substituem o parecer de um contador ou advogado tributarista: aponte onde a validação profissional é necessária.
+This skill covers tax document issuance and compliance for goods and services, including Brazil's NF-e and NFS-e and equivalents elsewhere. See [financial-ledger-and-audit-trail](../financial-ledger-and-audit-trail/SKILL.md) for posting, [payment-checkout-integration](../payment-checkout-integration/SKILL.md) for checkout, [subscription-billing](../subscription-billing/SKILL.md) for recurring billing, and [monetary-data-and-currency-conversion](../monetary-data-and-currency-conversion/SKILL.md) for amounts and rounding. Tax rules vary by jurisdiction and date. Identify decisions that require review by an accountant or tax lawyer.
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Review and planning
 
-1. Identifique o que é emitido (mercadoria, serviço, ambos), por quem, para quem (empresa ou consumidor), em que municípios, estados ou países e com qual regime tributário do emissor. Mapeie o evento de negócio que dispara cada documento e quando a obrigação nasce.
-2. Mapeie as regras: tributos incidentes, alíquotas, bases de cálculo, isenções, retenções e códigos de classificação de itens e de operação. Registre a origem e a data de vigência de cada regra para reproduzir um cálculo antigo.
-3. Mapeie a integração: emissão direta junto à autoridade ou por um provedor, formato do documento, certificado digital do emissor, ambientes de homologação e produção, limites de uso, prazos e comportamento em contingência quando o serviço da autoridade está indisponível.
-4. Defina os eventos posteriores: cancelamento, carta de correção, devolução, nota complementar e inutilização de numeração, com os prazos e as condições de cada um.
-5. Defina a guarda: por quanto tempo e em que formato guardar o documento original e a prova de autorização, com acesso controlado e recuperação.
+1. Identify what is being invoiced, the issuer, the buyer type, the jurisdictions, and the issuer's tax regime. Map the business event and the moment the obligation arises for each document.
+2. Map applicable taxes, rates, tax bases, exemptions, withholding, and item and transaction classification codes. Record each rule's source and effective date so historical calculations can be reproduced.
+3. Map direct authority submission or provider integration, document formats, issuer certificates, test and production environments, limits, deadlines, and contingency when the authority is unavailable.
+4. Define deadlines and conditions for cancellation, correction notices, returns, supplementary invoices, and voiding unused numbers.
+5. Define how long and in what format to retain originals and authorization evidence, with controlled access and recovery.
 
-Em **modo somente leitura**, entregue o mapa de regras e os achados no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem alterar o projeto.
+In **read-only mode**, deliver the rule map and findings as `Severity | Origin | Evidence | Applicability/Status | Recommended action`.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Isole as regras tributárias em dados versionados com vigência, e não em condicionais espalhadas no código, para atualizá-las sem reimplantar a aplicação e reproduzir cálculos históricos.
-2. Calcule em unidades inteiras da menor fração monetária, com regra de arredondamento documentada por tributo, e compare com casos de referência do contador antes de emitir em produção.
-3. Torne a emissão idempotente: um pedido gera no máximo um documento, mesmo com repetição de requisições, usando [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md). Guarde o estado (pendente, autorizado, rejeitado, cancelado) e trate a resposta incerta por consulta, sem emitir de novo.
-4. Proteja o certificado digital e as credenciais como segredos conforme [secrets-and-credential-management](../secrets-and-credential-management/SKILL.md), com rotação e alerta de vencimento. Valide os dados cadastrais antes do envio e exiba mensagens de rejeição compreensíveis.
-5. Reconcilie periodicamente os documentos autorizados com os pedidos e os pagamentos, e alerte divergências.
-6. Teste no ambiente de homologação: emissão, rejeição por dado inválido, contingência, cancelamento dentro e fora do prazo, correção, arredondamento, vários itens e tributos, e reemissão após falha de rede.
+1. Keep tax rules in versioned, effective-dated data so they can be updated independently of deployment and used to reproduce historical calculations.
+2. Calculate in integer minor units, document rounding per tax, and compare results against accountant-validated reference cases before production issuance.
+3. Make issuance idempotent, with at most one document per order for the issuance flow, using [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md). Persist pending, authorized, rejected, and cancelled states. Query the authority or provider to resolve uncertain responses before attempting issuance again.
+4. Protect certificates and credentials as described in [secrets-and-credential-management](../secrets-and-credential-management/SKILL.md). Configure rotation and expiry alerts. Validate registration data before submission and show clear rejection explanations.
+5. Reconcile authorized documents with orders and payments periodically and alert on discrepancies.
+6. In the test environment, cover issuance, invalid-data rejection, contingency, cancellation within and outside the deadline, corrections, rounding, multiple items and taxes, and issuance recovery after a network error.
 
-## Entrega
+## Delivery
 
-Entregue o mapa de regras com vigência e fonte, o fluxo de emissão e de eventos, os testes com casos de referência validados por profissional, a política de guarda, o monitoramento de rejeições e de vencimento do certificado e as questões que dependem de validação tributária.
+Deliver the rule map with sources and effective dates, issuance and event workflows, tests using professionally validated reference cases, retention policy, rejection and expiry monitoring, and open tax questions.
 
-### Exemplo
+### Example
 
-Para uma loja que vende produtos físicos, emita a nota ao confirmar o pagamento com chave idempotente por pedido, calcule os tributos a partir de tabelas versionadas, cubra a rejeição por cadastro inválido e guarde o documento autorizado pelo prazo legal.
+For a physical goods store, issue the invoice after confirming payment using a per-order idempotency key. Calculate taxes from versioned tables, cover invalid registration data in tests, and retain the authorized document for the legal period.
 
-## Skills relacionadas
+## Related skills
 
-- [financial-ledger-and-audit-trail](../financial-ledger-and-audit-trail/SKILL.md) para o registro contábil das operações.
-- [payment-checkout-integration](../payment-checkout-integration/SKILL.md) para o evento de pagamento que dispara a emissão.
-- [data-retention-lifecycle](../data-retention-lifecycle/SKILL.md) para guarda e descarte pelo prazo legal.
+- [financial-ledger-and-audit-trail](../financial-ledger-and-audit-trail/SKILL.md) for accounting entries.
+- [payment-checkout-integration](../payment-checkout-integration/SKILL.md) for the payment event that triggers issuance.
+- [data-retention-lifecycle](../data-retention-lifecycle/SKILL.md) for retention and disposal.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply equivalent minimum checks and record open items.
