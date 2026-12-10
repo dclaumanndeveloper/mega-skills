@@ -3,32 +3,32 @@ name: course-and-learning-path-design
 description: "Use when designing a new course or reorganizing existing lessons into a learning path. Use ao criar cursos e trilhas de aprendizagem ou reorganizar materiais existentes."
 ---
 
-# Criação de cursos e trilhas de aprendizagem
+# Designing courses and learning paths
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Antes de desenhar, confirme que treinamento é a resposta: levante a lacuna de desempenho ou de competência (entrevistas, observação, dados de erros e de suporte), distinga falta de conhecimento de falta de ferramenta, processo ou incentivo, e defina como a melhora será medida. Identifique público, pré-requisitos, tempo disponível e formato. Defina o que o aluno deve demonstrar ao final em termos observáveis.
-2. Para um curso novo, organize as habilidades na ordem em que serão usadas. Para materiais existentes, inventarie aulas, vídeos, exercícios e referências. Mapeie duplicatas, conteúdo desatualizado e lacunas de pré-requisitos ou prática.
-3. Relacione cada objetivo aos módulos, às atividades e às evidências de aprendizagem. Escolha uma atividade final proporcional ao escopo. Em pedidos de planejamento, entregue o mapa da trilha e os critérios de avaliação.
+1. Verify that training addresses the need. Identify performance or skill gaps through interviews, observation, error data, and support records. Distinguish knowledge gaps from missing tools, processes, or incentives, and decide how to measure improvement. Identify learners, prerequisites, available time, and format. Define observable outcomes.
+2. For new courses, sequence skills in the order learners will use them. For existing materials, inventory lessons, videos, exercises, and references. Identify duplicates, outdated content, and gaps in prerequisites or practice.
+3. Map each objective to modules, activities, and evidence of learning. Select a final activity proportional to the scope. For planning requests, deliver the path map and assessment criteria.
 
-## Parte 2 — Produção e validação
+## Part 2 — Production and validation
 
-1. Prepare planos de aula com objetivo, exemplo, prática, materiais e duração estimada. Em cursos novos, produza os materiais prioritários. Em reorganizações, preserve os materiais aproveitáveis, ajuste a sequência e documente substituições e dependências.
-2. Crie exercícios com enunciados, entradas, resultados esperados e critérios de correção. Planeje feedback e um projeto ou tarefa final que reúna as habilidades ensinadas.
-3. Verifique se os pré-requisitos são apresentados antes de serem exigidos e se as aulas dão base para as atividades. Execute os passos de exemplos e exercícios em ambiente limpo quando houver dependência técnica. Confira acessibilidade, links e navegação dos materiais.
-4. Entregue a trilha, os planos de aula, as atividades, os critérios de avaliação e as evidências disponíveis. Registre quais módulos foram testados e quais dependem de revisão ou piloto com alunos.
+1. Prepare lesson plans with objectives, examples, practice, materials, and estimated duration. Produce priority materials for new courses. When reorganizing, retain usable materials, improve sequencing, and document replacements and dependencies.
+2. Create exercises with instructions, inputs, expected outputs, and scoring criteria. Plan feedback and a final task or project that combines the skills taught.
+3. Check that prerequisites come before their use and that lessons prepare learners for the activities. Run technical examples and exercises in a clean environment. Verify accessibility, links, and navigation.
+4. Deliver the path, lesson plans, activities, assessment criteria, and available evidence. Report tested modules and those still awaiting review or a learner pilot.
 
-### Exemplo
+### Example
 
-Para treinar a equipe de suporte em um novo produto, confirme primeiro, com dados de tickets, que a lacuna é de conhecimento e não de ferramenta, organize as habilidades na ordem de uso, relacione cada objetivo a uma atividade e a uma evidência e feche com um caso real avaliado por rubrica.
+Before training a support team on a new product, use ticket data to confirm that training can address the gap. Sequence skills by use, map each objective to an activity and evidence, and finish with a real case scored against a rubric.
 
-## Skills relacionadas
+## Related skills
 
-- [software-tutorial-video-production](../software-tutorial-video-production/SKILL.md) para produzir videoaulas reproduzíveis.
-- [video-chapters-and-navigation](../video-chapters-and-navigation/SKILL.md) para organizar navegação nos vídeos.
-- [accessible-media-production](../accessible-media-production/SKILL.md) para acessibilidade de vídeo e áudio.
-- [hands-on-learning-lab-design](../hands-on-learning-lab-design/SKILL.md) para projetar laboratórios práticos.
-- [course-gamification-design](../course-gamification-design/SKILL.md) para adicionar gamificação a serviço da aprendizagem.
-- [workshop-and-live-training-facilitation](../workshop-and-live-training-facilitation/SKILL.md) para sessões ao vivo com instrutor e turma.
+- [software-tutorial-video-production](../software-tutorial-video-production/SKILL.md) for reproducible video tutorials.
+- [video-chapters-and-navigation](../video-chapters-and-navigation/SKILL.md) for video navigation.
+- [accessible-media-production](../accessible-media-production/SKILL.md) for accessible video and audio.
+- [hands-on-learning-lab-design](../hands-on-learning-lab-design/SKILL.md) for practical labs.
+- [course-gamification-design](../course-gamification-design/SKILL.md) for gamification that supports learning.
+- [workshop-and-live-training-facilitation](../workshop-and-live-training-facilitation/SKILL.md) for live instructor-led sessions.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
