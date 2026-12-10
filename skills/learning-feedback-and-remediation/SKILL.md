@@ -3,29 +3,29 @@ name: learning-feedback-and-remediation
 description: "Use when assessment results call for actionable learner feedback, targeted practice, or a follow-up assessment of the same competency. Use ao elaborar feedback educacional e planos de recuperação."
 ---
 
-# Feedback educacional e planos de recuperação
+# Learner feedback and remediation plans
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and assessment
 
-1. Reúna os objetivos, a versão da avaliação, a rubrica, as respostas disponíveis e a política de recuperação. Confirme quem recebe o feedback, os prazos, as acomodações e como uma nova tentativa pode afetar a nota.
-2. Relacione cada achado a uma evidência da resposta e a um critério da rubrica. Distinga erro de conceito, erro de execução e evidência insuficiente. Verifique se houve falha de acesso ou envio, questão ambígua, gabarito incorreto ou solução divulgada. Uma entrega ausente fica sem evidência de aprendizagem até que a situação seja verificada. Encaminhe problemas da avaliação ao responsável antes de atribuir a dificuldade ao aluno.
-3. Priorize lacunas que impedem os próximos objetivos. Use padrões agregados para planejar revisões com a turma, conforme as regras de privacidade. Restrinja respostas e feedback individuais aos destinatários autorizados e use exemplos sintéticos em materiais compartilhados.
+1. Gather objectives, assessment version, rubric, available responses, and remediation policy. Confirm who receives feedback, deadlines, accommodations, and how a new attempt can affect grades.
+2. Tie each finding to response evidence and a rubric criterion. Distinguish conceptual mistakes, execution mistakes, and insufficient evidence. Check for access or submission failures, ambiguous items, incorrect keys, and disclosed solutions. Treat missing submissions as unassessed until verified. Route assessment defects to the owner before attributing difficulty to the learner.
+3. Prioritize gaps that prevent progress. Use aggregate patterns for class review under privacy rules. Restrict individual responses and feedback to authorized recipients, and use synthetic examples in shared materials.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Escreva feedback vinculado ao critério avaliado. Indique o que o aluno demonstrou, onde a resposta precisa mudar e qual ação concreta deve tentar em seguida. Quando a resposta não sustentar um diagnóstico, proponha uma atividade curta para coletar evidência.
-2. Distribua a prática ao longo do tempo, com repetição espaçada (intervalos crescentes) e recuperação ativa (responder sem consultar), em vez de uma única revisão, para fixar o conteúdo. Prepare um plano por objetivo com prática orientada, exercício independente, prazo e evidência de progresso. Crie uma nova atividade com contexto ou dados diferentes para medir a mesma competência com demanda, critérios e condições comparáveis. Use `learning-assessment-design` para revisar a rubrica e testar respostas de exemplo. Preserve as acomodações e verifique se o feedback ou os exemplos de prática revelam a solução da nova atividade.
-3. Teste o fluxo no LMS com contas sintéticas quando houver acesso a uma instância de teste. Confira destinatários, liberação do feedback, permissões, prazo, envio e registro da nova tentativa. Preserve as tentativas e notas anteriores. Antes de alterações autorizadas, simule o cálculo conforme a política vigente e revise exceções, como nota inferior na nova tentativa ou reprocessamento do mesmo evento. Após aplicar, confira os resultados e guarde o registro das mudanças. Em caso de falha de envio ou item comprometido, suspenda a atualização automática de notas, registre a ocorrência, identifique as tentativas afetadas e aplique de forma consistente a medida definida pelo responsável.
-4. Compare a evidência inicial e a nova resposta por critério. Registre o que foi demonstrado, o que exige outra prática e o que segue sem evidência. Se a nova atividade ainda não foi realizada, deixe a recuperação como pendente.
+1. Write feedback for the assessed criterion. State what the learner demonstrated, what to change, and a concrete next action. If the response cannot support a diagnosis, propose a short activity that gathers evidence.
+2. Distribute practice using spaced repetition and active recall. For each objective, plan guided practice, independent work, a deadline, and evidence of progress. Create a new task using different context or data to assess the same competency with comparable demand, criteria, and conditions. Use `learning-assessment-design` to review the rubric and test sample responses. Preserve accommodations and check that practice and feedback do not reveal the new task's solution.
+3. Test the LMS workflow with synthetic accounts when a test instance is available. Verify recipients, feedback release, permissions, deadlines, submission, and recording the new attempt. Preserve prior attempts and grades. Before authorized changes, simulate grading under current policy and check exceptions such as a lower retake grade or duplicate events. Verify applied changes and retain an audit record. For submission failure or a compromised item, suspend automatic grade updates, record the incident, identify affected attempts, and consistently apply the owner's decision.
+4. Compare initial and new evidence by criterion. Record demonstrated skills, further practice needed, and remaining gaps in evidence. Keep remediation pending until the follow-up activity occurs.
 
-Entregue o diagnóstico com evidências, o feedback, o plano de prática, a atividade de reavaliação e seus critérios. Registre as verificações realizadas e as decisões pendentes sobre tentativas ou notas.
+Deliver the evidence-based assessment, feedback, practice plan, reassessment and criteria. Record completed checks and pending decisions about attempts or grades.
 
-### Exemplo
+### Example
 
-Depois de uma avaliação em que 60% da turma errou joins, classifique os erros em conceito ou execução, dê a cada pessoa um feedback ligado ao critério da rubrica, proponha três exercícios graduados sobre a lacuna e aplique uma avaliação equivalente da mesma competência uma semana depois.
+If 60% of a class misses SQL joins, distinguish conceptual and execution errors, give each learner feedback tied to the rubric, assign three progressively harder exercises for the gap, and assess the same competency with an equivalent task one week later.
 
-## Skills relacionadas
+## Related skills
 
-- [ai-course-tutor-design](../ai-course-tutor-design/SKILL.md) para projetar tutores com IA que apoiam o aluno.
+- [ai-course-tutor-design](../ai-course-tutor-design/SKILL.md) for designing AI tutors that support learners.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.

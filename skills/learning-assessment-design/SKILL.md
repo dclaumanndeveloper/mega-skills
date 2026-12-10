@@ -3,31 +3,31 @@ name: learning-assessment-design
 description: "Use when creating or reviewing quizzes, practical assessments, question banks, answer keys, or scoring rubrics for a course. Use ao criar ou revisar avaliações educacionais e critérios de correção."
 ---
 
-# Criação e validação de avaliações educacionais
+# Designing and validating learning assessments
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Identifique o público, os objetivos observáveis e a finalidade da avaliação. Diferencie diagnóstico de conhecimentos prévios, prática com feedback e decisão de aprovação. Registre restrições de duração, recursos permitidos, tentativas, acomodações e entrega no LMS.
-2. Monte uma matriz com objetivo, evidência esperada, tipo de questão ou atividade, peso e critério de correção. Use tarefas de aplicação para objetivos que exigem executar, diagnosticar ou justificar. Ao revisar uma avaliação existente, marque objetivos descobertos, itens ambíguos, redundâncias e exigências alheias à competência avaliada.
-3. Defina a regra de aprovação com o responsável pedagógico ou a política aplicável antes da aplicação. Registre nota mínima, critérios essenciais quando houver, arredondamento, crédito parcial e tratamento de respostas em branco. Quando faltar uma decisão, identifique os valores como proposta. Defina quando o aluno recebe nota, feedback e gabarito.
+1. Identify learners, observable objectives, and the assessment's purpose. Distinguish prior-knowledge diagnosis, practice with feedback, and pass decisions. Record duration, permitted resources, attempts, accommodations, and LMS delivery requirements.
+2. Map objectives to expected evidence, item or activity types, weights, and scoring criteria. Use application tasks for objectives that require doing, diagnosing, or justifying. In reviews, flag uncovered objectives, ambiguous or redundant items, and demands unrelated to the assessed competency.
+3. Define pass rules with the instructional owner or applicable policy before delivery. Record minimum score, essential criteria, rounding, partial credit, and blank-response handling. Mark unresolved values as proposals. Define when learners receive grades, feedback, and answer keys.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Escreva instruções, questões e atividades com condições, entregáveis e pontuação claros. Para itens objetivos, confira as alternativas e prepare um gabarito comentado. Para respostas abertas, descreva níveis de desempenho com evidências observáveis e exemplos de crédito parcial. Aceite abordagens equivalentes que demonstrem a competência prevista. Mantenha a versão do aluno separada do material de correção.
-2. Resolva a avaliação na visão do aluno e teste com respostas sintéticas corretas, alternativas, parciais, em branco e próximas da nota de corte. Confira soma de pesos, total de pontos, arredondamento, resultado de aprovação e clareza do feedback. Teste tempo, acessibilidade e recursos permitidos em condições representativas da aplicação.
-3. Quando houver mais de um avaliador, peça que corrijam independentemente as mesmas respostas de referência. Compare pontuações por critério e decisões de aprovação. Discuta divergências, refine os descritores, registre quando recorrer a um terceiro avaliador e repita a calibração com novas respostas. Se a consistência real ainda não tiver sido verificada, registre a calibração como pendente.
-4. Para aplicação em LMS, use `lms-course-publishing` para testar pontuação, tentativas, envio e liberação de feedback, e `accessible-course-audit-and-remediation` para confirmar a jornada acessível. Na configuração de um item objetivo, verifique se a ordem aleatória das opções preserva a resposta correta. Em uma avaliação em andamento, preserve registros e aplique a política de revisão de notas a todas as tentativas afetadas por um item inválido.
+1. Write clear instructions, items, conditions, deliverables, and point values. For objective items, verify choices and prepare an annotated key. For open responses, describe observable performance levels and partial-credit examples. Accept equivalent approaches that demonstrate the competency. Keep learner and grading materials separate.
+2. Take the assessment from the learner view and test synthetic correct, alternative, partial, blank, and cutoff-adjacent responses. Check weights, total points, rounding, pass results, and feedback clarity. Verify timing, accessibility, and allowed resources under representative conditions.
+3. Have multiple graders independently score the same reference responses when applicable. Compare per-criterion scores and pass decisions, refine descriptors, document when to involve a third grader, and recalibrate with new responses. Record calibration as pending if actual consistency remains unverified.
+4. For LMS delivery, use `lms-course-publishing` to test scoring, attempts, submission, and feedback release, and `accessible-course-audit-and-remediation` to verify accessibility. Confirm that shuffling options preserves the answer key. In an active assessment, preserve records and apply the grade review policy to every attempt affected by an invalid item.
 
-Entregue a matriz de avaliação, a versão do aluno, o gabarito ou rubrica versionada, a regra de aprovação e os resultados dos testes. Se a avaliação decidir aprovação, mantenha a aplicação pendente enquanto houver divergências de aprovação sem resolução ou verificações de pontuação e acessibilidade incompletas. Entregue a versão preliminar com essas pendências registradas.
+Deliver the assessment matrix, learner version, versioned key or rubric, pass rules, and test results. For pass decisions, hold release while grading discrepancies remain unresolved or scoring and accessibility checks are incomplete. Deliver the draft with outstanding checks documented.
 
-### Exemplo
+### Example
 
-Para uma prova de um módulo de segurança, monte uma matriz que liga cada objetivo à evidência e ao peso, use um cenário prático para o objetivo "diagnosticar" em vez de uma questão de memorização, defina antes a nota mínima e os critérios essenciais e teste a prova com duas pessoas antes de aplicá-la.
+For a security module assessment, map each objective to evidence and weight. Use a practical scenario for a diagnostic objective, define the minimum score and essential criteria in advance, and have two people test the assessment before delivery.
 
-## Skills relacionadas
+## Related skills
 
-- [assessment-integrity-and-academic-honesty](../assessment-integrity-and-academic-honesty/SKILL.md) para proteger a integridade das avaliações.
-- [hands-on-lab-autograding](../hands-on-lab-autograding/SKILL.md) para corrigir laboratórios práticos automaticamente.
-- [learning-feedback-and-remediation](../learning-feedback-and-remediation/SKILL.md) para dar devolutiva e recuperação após a avaliação.
+- [assessment-integrity-and-academic-honesty](../assessment-integrity-and-academic-honesty/SKILL.md) for assessment integrity.
+- [hands-on-lab-autograding](../hands-on-lab-autograding/SKILL.md) for automated grading of practical labs.
+- [learning-feedback-and-remediation](../learning-feedback-and-remediation/SKILL.md) for feedback and remediation after assessment.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
