@@ -3,41 +3,41 @@ name: conversion-optimization-and-landing-pages
 description: "Use when designing, reviewing, or improving landing pages and conversion funnels: value proposition, page structure, forms, social proof, performance, measurement, and iteration. Use para projetar, revisar ou melhorar páginas de captação e funis de conversão: proposta de valor, estrutura da página, formulários, prova social, desempenho, medição e iteração."
 ---
 
-# Otimização de conversão e páginas de captação
+# Conversion optimization and landing pages
 
-Esta skill trata de **levar visitantes a uma ação específica** (cadastro, compra, contato, download). A medição de eventos fica em [product-analytics-instrumentation](../product-analytics-instrumentation/SKILL.md), os testes controlados em [ab-testing-experimentation](../ab-testing-experimentation/SKILL.md), a descoberta em buscadores em [technical-seo-and-indexing](../technical-seo-and-indexing/SKILL.md), o desempenho da página em [frontend-performance-optimization](../frontend-performance-optimization/SKILL.md), os e-mails de nutrição em [email-marketing-campaigns](../email-marketing-campaigns/SKILL.md) e o texto em [editorial-content-production](../editorial-content-production/SKILL.md).
+Guide visitors toward a specific action such as signing up, buying, making contact, or downloading. Use [product-analytics-instrumentation](../product-analytics-instrumentation/SKILL.md) for event tracking, [ab-testing-experimentation](../ab-testing-experimentation/SKILL.md) for controlled experiments, [technical-seo-and-indexing](../technical-seo-and-indexing/SKILL.md) for search discovery, [frontend-performance-optimization](../frontend-performance-optimization/SKILL.md) for performance, [email-marketing-campaigns](../email-marketing-campaigns/SKILL.md) for nurturing leads, and [editorial-content-production](../editorial-content-production/SKILL.md) for copy.
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Review and planning
 
-1. Defina uma única ação principal por página, quem é o público e de onde ele vem (anúncio, busca, e-mail, indicação), e o que ele espera encontrar. A mensagem da página deve continuar a promessa do canal de origem.
-2. Meça o funil atual: visitas, rolagem, cliques, início e conclusão do formulário, taxa de conversão por origem e dispositivo, e onde as pessoas desistem. Veja a página no celular, com conexão lenta e com leitor de tela.
-3. Liste as hipóteses a partir de dados e de conversas com clientes (o que não foi compreendido, qual objeção impede a ação), e não a partir de preferências de quem desenha a página.
-4. Revise as restrições: consentimento para cookies e rastreamento, termos exigidos, marca e requisitos de acessibilidade.
+1. Choose one primary action per page. Identify the audience, traffic source, and what the audience expects from the ad, search result, email, or referral. Carry that promise through to the page.
+2. Measure visits, scroll depth, clicks, form starts and completions, conversion by source and device, and drop-off points. Review the page on a phone, on a slow connection, and with a screen reader.
+3. Use data and customer conversations to identify what visitors misunderstand and what objections keep them from acting.
+4. Review consent for cookies and tracking, required terms, brand constraints, and accessibility requirements.
 
-Em **modo somente leitura**, entregue os achados sobre a página e o funil atuais no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem alterar o projeto.
+In **read-only mode**, deliver findings about the current page and funnel as `Severity | Origin | Evidence | Applicability/Status | Recommended action` without changing the project.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Escreva a proposta de valor logo no início: o que é, para quem, qual o benefício principal e a prova de que funciona, em linguagem do cliente. Um título claro vale mais que um slogan criativo.
-2. Estruture a página para o caminho da decisão: benefício, como funciona, prova social verificável (depoimentos reais, números, logotipos autorizados), respostas às objeções mais comuns e uma chamada para ação visível e repetida, com verbo claro.
-3. Reduza o atrito do formulário: peça só o que é necessário para o próximo passo, use rótulos visíveis, validação clara, preenchimento automático e mensagens de erro específicas. Explique para que servem os dados e como cancelar.
-4. Garanta carregamento rápido e boa experiência no celular, imagens otimizadas e conteúdo estável, conforme [frontend-performance-optimization](../frontend-performance-optimization/SKILL.md). Evite pop-ups intrusivos e padrões enganosos (contagens falsas, urgência artificial, cancelamento escondido).
-5. Instrumente os eventos do funil e a origem de cada visita, respeitando o consentimento, e teste uma mudança por vez com tamanho de amostra e duração definidos antes, conforme [ab-testing-experimentation](../ab-testing-experimentation/SKILL.md).
-6. Acompanhe a qualidade, não só o volume: conversão até o resultado final (cliente ativo, venda), custo por conversão e retenção. Documente o que foi testado, o resultado e o aprendizado, e revise o funil periodicamente.
+1. State the offer, audience, main benefit, and evidence near the top. Use a clear headline in the customer's language.
+2. Structure the page around the decision. Explain the benefit and how the offer works, show verifiable testimonials, figures, or authorized logos, address common objections, and repeat a visible call to action with a clear verb.
+3. Ask only for fields needed for the next step. Use visible labels, clear validation, autofill, and specific error messages. Explain how the data will be used and how to cancel.
+4. Ensure fast loading, mobile usability, optimized images, and stable layout using [frontend-performance-optimization](../frontend-performance-optimization/SKILL.md). Avoid intrusive pop-ups, fake counters, artificial urgency, and hidden cancellation.
+5. Track funnel events and acquisition source in line with consent. Test one change at a time with sample size and duration defined in advance, as described in [ab-testing-experimentation](../ab-testing-experimentation/SKILL.md).
+6. Measure conversion through to the final outcome, such as activation or a sale, plus cost per conversion and retention. Record experiments, results, and lessons, and review the funnel periodically.
 
-## Entrega
+## Delivery
 
-Entregue o diagnóstico do funil com os pontos de desistência, a página ou as mudanças propostas com hipóteses, a especificação de eventos e metas, o plano de testes e o registro dos resultados e aprendizados.
+Deliver the funnel diagnosis and drop-off points, the page or proposed changes with hypotheses, the event and goal specification, the test plan, and a record of results and lessons.
 
-### Exemplo
+### Example
 
-Se 70% dos visitantes de uma página de inscrição desistem no formulário de oito campos, reduza para três, explique o uso dos dados, teste a nova versão contra a antiga por duas semanas e avalie também quantos inscritos ativam a conta.
+If 70% of visitors abandon an eight-field signup form, cut it to three fields, explain how the data is used, test both versions for two weeks, and track how many signups activate their accounts.
 
-## Skills relacionadas
+## Related skills
 
-- [ab-testing-experimentation](../ab-testing-experimentation/SKILL.md) para testar as mudanças com rigor.
-- [product-analytics-instrumentation](../product-analytics-instrumentation/SKILL.md) para medir o funil.
-- [email-marketing-campaigns](../email-marketing-campaigns/SKILL.md) para nutrir quem se cadastrou.
-- [user-onboarding-and-activation](../user-onboarding-and-activation/SKILL.md) para a experiência logo após o cadastro.
+- [ab-testing-experimentation](../ab-testing-experimentation/SKILL.md) for controlled testing.
+- [product-analytics-instrumentation](../product-analytics-instrumentation/SKILL.md) for measuring the funnel.
+- [email-marketing-campaigns](../email-marketing-campaigns/SKILL.md) for nurturing signups.
+- [user-onboarding-and-activation](../user-onboarding-and-activation/SKILL.md) for the experience after signup.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply equivalent minimum checks and record open items.
