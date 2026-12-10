@@ -3,37 +3,37 @@ name: api-documentation-and-sdks
 description: "Use when documenting HTTP APIs, validating OpenAPI examples, or generating and maintaining client SDKs. Use ao documentar APIs HTTP e gerar, testar ou manter SDKs de integração."
 ---
 
-# Documentação de APIs e geração de SDKs
+# API documentation and SDK generation
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Leia as rotas, os esquemas, os testes e a documentação existente. Identifique a fonte de verdade da especificação OpenAPI e as operações destinadas ao público da documentação.
-2. Mapeie autenticação, escopos, parâmetros, respostas, erros, paginação, limites e idempotência conforme o comportamento observado. Priorize jornadas de integração e defina quais exemplos precisam rodar em ambiente de teste.
-3. Identifique os SDKs existentes, linguagens e runtimes suportados, estratégia de geração, política de versões e canais de distribuição. Defina quais mudanças exigem migração de clientes.
-4. Entregue o inventário de divergências, o plano priorizado e os critérios de aceite para documentação, exemplos e SDKs. Encerre aqui para pedidos de auditoria.
+1. Read the routes, the schemas, the tests and the existing documentation. Identify the source of truth of the OpenAPI specification and the operations meant for the documentation's audience.
+2. Map authentication, scopes, parameters, responses, errors, pagination, limits and idempotency according to observed behavior. Prioritize integration journeys and define which examples must run in a test environment.
+3. Identify the existing SDKs, supported languages and runtimes, the generation strategy, the version policy and the distribution channels. Define which changes require client migration.
+4. Deliver the inventory of divergences, the prioritized plan and the acceptance criteria for documentation, examples and SDKs. Stop here for audit requests.
 
-## Parte 2 — Implementação e testes
+## Part 2 — Implementation and testing
 
-1. Atualize a especificação na fonte de verdade. Preserve identificadores de operação estáveis e documente tipos, respostas de erro e exemplos coerentes com a API. Valide a especificação e verifique a compatibilidade com versões em uso.
-2. Crie uma referência navegável e um guia de integração com exemplos executáveis. Use dados fictícios e credenciais fornecidas pelo ambiente de teste. Mostre como configurar autenticação, ler erros e percorrer páginas quando aplicável.
-3. Gere SDKs a partir de uma versão identificada do contrato com ferramentas e configurações versionadas. Preserve pontos de extensão para código manual e proteja APIs públicas contra alterações involuntárias de nomes e tipos.
-4. Configure o CI para validar contrato e exemplos, detectar artefatos gerados desatualizados e compilar ou empacotar cada SDK suportado. Execute testes de integração com um ambiente controlado. Cubra sucesso, autenticação, erros, paginação e comportamento de timeout e retentativas quando implementados.
-5. Documente versões compatíveis da API e dos SDKs, mudanças incompatíveis e passos de migração. Verifique a instalação do pacote gerado em um projeto limpo e publique somente quando a publicação estiver autorizada.
-6. Entregue a especificação, a referência, os exemplos e os SDKs dentro do escopo, com evidências de validação e instruções para regenerar os clientes.
+1. Update the specification at the source of truth. Preserve stable operation identifiers and document types, error responses and examples consistent with the API. Validate the specification and verify compatibility with versions in use.
+2. Create a browsable reference and an integration guide with runnable examples. Use fictitious data and credentials provided by the test environment. Show how to configure authentication, read errors and page through results where applicable.
+3. Generate SDKs from an identified version of the contract with versioned tools and configurations. Preserve extension points for hand-written code and protect public APIs from unintended changes to names and types.
+4. Configure CI to validate the contract and the examples, detect stale generated artifacts and build or package each supported SDK. Run integration tests against a controlled environment. Cover success, authentication, errors, pagination and timeout and retry behavior when implemented.
+5. Document compatible API and SDK versions, breaking changes and migration steps. Verify installing the generated package in a clean project and publish only when publication is authorized.
+6. Deliver the specification, the reference, the examples and the SDKs within scope, with validation evidence and instructions to regenerate the clients.
 
-### Exemplo
+### Example
 
-Ao documentar a API de pedidos, gere a referência a partir do contrato OpenAPI, execute cada exemplo contra o ambiente de teste na CI, publique um SDK em TypeScript gerado do mesmo contrato e acompanhe uma mudança incompatível com uma nota de migração e uma nova versão principal.
+When documenting the orders API, generate the reference from the OpenAPI contract, run every example against the test environment in CI, publish a TypeScript SDK generated from the same contract and accompany a breaking change with a migration note and a new major version.
 
-## Skill relacionada
+## Related skill
 
-- [api-contract-compatibility](../api-contract-compatibility/SKILL.md) para identificar alterações incompatíveis antes do release.
-- [rest-api-design](../rest-api-design/SKILL.md) para o desenho do contrato que será documentado.
-- [api-product-and-developer-portal](../api-product-and-developer-portal/SKILL.md) para o portal e a jornada do desenvolvedor.
+- [api-contract-compatibility](../api-contract-compatibility/SKILL.md) to identify breaking changes before release.
+- [rest-api-design](../rest-api-design/SKILL.md) for the design of the contract to be documented.
+- [api-product-and-developer-portal](../api-product-and-developer-portal/SKILL.md) for the portal and the developer journey.
 
-## Skills relacionadas
+## Related skills
 
-- [cli-design-and-development](../cli-design-and-development/SKILL.md) para projetar e publicar CLIs.
-- [documentation-site-and-docs-as-code](../documentation-site-and-docs-as-code/SKILL.md) para o site de documentação, a navegação, as versões e a publicação.
+- [cli-design-and-development](../cli-design-and-development/SKILL.md) to design and publish CLIs.
+- [documentation-site-and-docs-as-code](../documentation-site-and-docs-as-code/SKILL.md) for the documentation site, navigation, versions and publishing.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

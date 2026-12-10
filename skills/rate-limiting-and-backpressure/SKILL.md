@@ -3,40 +3,40 @@ name: rate-limiting-and-backpressure
 description: Use when designing, implementing, or testing HTTP rate limits, overload protection, and backpressure for queues and workers. Use também para auditar ou implementar rate limiting, proteção contra sobrecarga e backpressure em APIs e filas.
 ---
 
-# Limites de tráfego e proteção contra sobrecarga
+# Traffic limits and overload protection
 
-Controle a admissão de trabalho para manter os fluxos críticos dentro da capacidade medida. Preserve contratos, isolamento por cliente e integridade do processamento.
+Control the admission of work to keep critical flows within measured capacity. Preserve contracts, per-client isolation and processing integrity.
 
-**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
+**Execution mode:** for review or audit requests, stay in read-only mode (no editing files, changing CI, deploying or making environment changes) and deliver only a diagnosis and a prioritized plan. Move to implementation mode only when the request explicitly authorizes changes.
 
-## 1. Medir e definir políticas
+## 1. Measure and define policies
 
-- Identifique pontos de entrada, identidade autenticada, custo por operação, capacidade sustentada e limites das dependências. Use [load-and-capacity-testing](../load-and-capacity-testing/SKILL.md) e considere o tempo de reação do [escalonamento automático](../autoscaling-and-capacity-management/SKILL.md).
-- Defina limites por cliente, operação e serviço quando pertinentes. Registre taxa, rajada, concorrência e comportamento quando atingir o limite. Reserve capacidade para fluxos críticos se o projeto exigir. Defina um teto de espera ou de fila para evitar crescimento sem limite.
+- Identify entry points, authenticated identity, cost per operation, sustained capacity and dependency limits. Use [load-and-capacity-testing](../load-and-capacity-testing/SKILL.md) and consider the reaction time of [autoscaling](../autoscaling-and-capacity-management/SKILL.md).
+- Define limits per client, operation and service where relevant. Record rate, burst, concurrency and the behavior on reaching the limit. Reserve capacity for critical flows if the project requires it. Define a ceiling on waiting or queueing to prevent unbounded growth.
 
-## 2. Proteger APIs HTTP
+## 2. Protect HTTP APIs
 
-- Reutilize o gateway ou middleware do projeto. Use uma identidade confiável e normalize chaves de contagem. Confirme quais limites são locais e quais precisam valer entre réplicas. Para limites compartilhados, verifique atomicidade, expiração e comportamento quando o armazenamento estiver indisponível.
-- Emita 429 quando o solicitante exceder sua cota e 503 quando o serviço estiver temporariamente indisponível por sobrecarga geral, conforme o contrato. Use Retry-After quando houver uma estimativa apropriada. Limite retries com espera progressiva e jitter nos clientes controlados. Preserve idempotência para operações de escrita.
+- Reuse the project's gateway or middleware. Use a trusted identity and normalize counting keys. Confirm which limits are local and which must hold across replicas. For shared limits, verify atomicity, expiry and behavior when the store is unavailable.
+- Emit 429 when the requester exceeds its quota and 503 when the service is temporarily unavailable from general overload, per the contract. Use Retry-After when there is a suitable estimate. Limit retries with progressive backoff and jitter in controlled clients. Preserve idempotency for write operations.
 
-## 3. Controlar filas e workers
+## 3. Control queues and workers
 
-- Limite publicações em voo, buffers, prefetch e concorrência de consumo pela capacidade das dependências. Considere pools, réplicas em transição e tarefas que precisam de ordenação. Reutilize [rabbitmq-implementation](../rabbitmq-implementation/SKILL.md) quando aplicável.
-- Defina o comportamento quando a fila ou dependência se aproximar do limite. Reduza a admissão, desacelere o produtor ou recuse trabalho conforme o contrato. Preserve garantias acordadas para tarefas já aceitas. Use retries limitados e evite reencaminhamento imediato em ciclo.
-- Na redução ou interrupção de workers, drene tarefas e confirme a mensagem depois de persistir o resultado. Verifique reentrega e deduplicação quando o processamento for interrompido.
+- Limit in-flight publishes, buffers, prefetch and consumption concurrency by the capacity of the dependencies. Consider pools, replicas in transition and tasks that need ordering. Reuse [rabbitmq-implementation](../rabbitmq-implementation/SKILL.md) when applicable.
+- Define the behavior when the queue or dependency nears the limit. Reduce admission, slow the producer or refuse work per the contract. Preserve the agreed guarantees for tasks already accepted. Use bounded retries and avoid immediate re-routing in a loop.
+- When scaling down or stopping workers, drain tasks and acknowledge the message after persisting the result. Verify redelivery and deduplication when processing is interrupted.
 
-## 4. Testar e entregar
+## 4. Test and deliver
 
-- Em ambiente autorizado, teste carga representativa, rajada de um cliente, múltiplas réplicas, recuperação do limitador, consumidor lento e saturação de dependências. Confirme que outros clientes mantêm os objetivos definidos e que o backlog volta a níveis normais.
-- Meça latência por fluxo, rejeições por motivo, idade da fila, vazão concluída e carga na origem. Entregue política, configuração, testes, comparação antes e depois, condições de reversão e pendências, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Ative controles de produção dentro do escopo autorizado. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
+- In an authorized environment, test representative load, a burst from one client, multiple replicas, limiter recovery, a slow consumer and dependency saturation. Confirm that other clients keep the defined objectives and that the backlog returns to normal levels.
+- Measure latency per flow, rejections by reason, queue age, completed throughput and load on the origin. Deliver the policy, configuration, tests, before-and-after comparison, rollback conditions and open items, reporting findings in the minimal schema `Severity | Origin | Evidence | Applicability/State | Recommended action`. Enable production controls within the authorized scope. In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimal check and record what was left out of scope or pending instead of failing.
 
-### Exemplo
+### Example
 
-Aplique um limite por conta em uma API que cria pedidos e limite separadamente o trabalho simultâneo dos workers. Durante uma rajada de uma conta de teste, verifique 429 para essa conta, sucesso para as demais e estabilidade das conexões do banco.
+Apply a per-account limit on an API that creates orders and separately limit the workers' concurrent work. During a burst from a test account, verify 429 for that account, success for the others and stable database connections.
 
-## Skills relacionadas
+## Related skills
 
-- [business-flow-abuse-prevention](../business-flow-abuse-prevention/SKILL.md) para prevenir abuso de fluxos de negócio.
-- [ddos-waf-and-bot-protection](../ddos-waf-and-bot-protection/SKILL.md) para a defesa na borda contra ataques e bots.
+- [business-flow-abuse-prevention](../business-flow-abuse-prevention/SKILL.md) to prevent abuse of business flows.
+- [ddos-waf-and-bot-protection](../ddos-waf-and-bot-protection/SKILL.md) for edge defense against attacks and bots.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

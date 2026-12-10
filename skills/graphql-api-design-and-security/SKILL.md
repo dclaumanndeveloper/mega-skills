@@ -3,38 +3,38 @@ name: graphql-api-design-and-security
 description: "Use when designing, reviewing, or hardening GraphQL APIs, including schema design, resolver performance, query cost limits, field-level authorization, and persisted queries. Use para projetar, revisar e proteger APIs GraphQL: esquema, desempenho de resolvers, limites de custo, autorização por campo e persisted queries."
 ---
 
-# Design e segurança de APIs GraphQL
+# GraphQL API design and security
 
-Esta skill trata das particularidades do GraphQL. Compatibilidade de contratos fica em `../api-contract-compatibility/SKILL.md`, documentação e SDKs em `../api-documentation-and-sdks/SKILL.md` e limites de tráfego em `../rate-limiting-and-backpressure/SKILL.md`.
+This skill covers the particulars of GraphQL. Contract compatibility lives in `../api-contract-compatibility/SKILL.md`, documentation and SDKs in `../api-documentation-and-sdks/SKILL.md` and traffic limits in `../rate-limiting-and-backpressure/SKILL.md`.
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Identifique o servidor e as bibliotecas GraphQL, a federação ou o gateway, os clientes (web, móvel, terceiros) e se o esquema é público ou interno. Levante o esquema, as consultas reais mais frequentes e as mutações com efeito financeiro, de segurança ou administrativo.
-2. Avalie o desenho do esquema: nomes e tipos de domínio, nulabilidade, paginação por cursor, erros tipados, campos que expõem detalhes internos e política de depreciação em vez de remoção. Verifique que mutações recebem entradas específicas e retornam o estado resultante.
-3. Avalie o desempenho dos resolvers: consultas N+1, ausência de agrupamento de leituras por requisição, chamadas repetidas a serviços e campos caros disponíveis sem limite. Compare latência e número de consultas ao banco por operação.
-4. Avalie a superfície de abuso: profundidade e complexidade de consulta, aliases e lotes de operações que contornam limites, introspecção em produção, mensagens de erro detalhadas, sugestões de campos e subscrições sem controle de conexões.
-5. Avalie a autorização: se a verificação ocorre por campo e por objeto no resolver ou na camada de domínio, e não apenas na rota. Verifique acesso a objetos de outros tenants por identificadores e campos aninhados.
+1. Identify the GraphQL server and libraries, the federation or gateway, the clients (web, mobile, third parties) and whether the schema is public or internal. Survey the schema, the most frequent real queries and the mutations with financial, security or administrative effect.
+2. Assess the schema design: domain names and types, nullability, cursor pagination, typed errors, fields that expose internal details and a deprecation policy instead of removal. Verify that mutations take specific inputs and return the resulting state.
+3. Assess resolver performance: N+1 queries, absence of per-request batching of reads, repeated calls to services and expensive fields available without limit. Compare latency and the number of database queries per operation.
+4. Assess the abuse surface: query depth and complexity, aliases and operation batches that bypass limits, introspection in production, detailed error messages, field suggestions and subscriptions without connection control.
+5. Assess authorization: whether the check happens per field and per object in the resolver or the domain layer, and not just at the route. Verify access to other tenants' objects through identifiers and nested fields.
 
-Em **modo somente leitura**, entregue a matriz `operação ou campo | risco | controle existente | lacuna` e registre os achados em `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`.
+In **read-only mode**, deliver the matrix `operation or field | risk | existing control | gap` and record the findings as `Severity | Origin | Evidence | Applicability/State | Recommended action`.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Agrupe leituras por requisição com um carregador por entidade e preserve a ordem e o escopo de autorização de cada chamada. Limite a paginação e exija argumentos de limite nos campos de lista.
-2. Imponha limites de profundidade, complexidade estimada por campo e quantidade de operações por requisição, com o custo medido e não apenas contado. Para clientes próprios, use persisted queries ou lista de operações permitidas. Para API pública, combine o custo da consulta com a cota por identidade.
-3. Aplique autorização no resolver ou na camada de domínio, por objeto e por campo, usando a identidade e o tenant do contexto, e não dados da consulta. Desative a introspecção e as sugestões de campos quando o esquema não for público e normalize os erros sem detalhes internos.
-4. Para subscrições, autentique a conexão, autorize cada assinatura, limite o número por cliente e valide a revogação durante a conexão aberta.
-5. Valide com dados sintéticos e contas de teste de tenants distintos. Cubra consultas profundas, aliases repetidos, lotes grandes, acesso a objetos de outro tenant por campo aninhado, mutação com entrada inválida e N+1 medido antes e depois. Confirme que as operações legítimas continuam dentro do orçamento de latência e transforme cada caso em teste de regressão.
+1. Batch reads per request with one loader per entity and preserve the order and authorization scope of each call. Limit pagination and require limit arguments on list fields.
+2. Enforce limits on depth, estimated complexity per field and number of operations per request, with the cost measured and not merely counted. For first-party clients, use persisted queries or an allowlist of operations. For a public API, combine query cost with the per-identity quota.
+3. Apply authorization in the resolver or the domain layer, per object and per field, using the identity and tenant from the context, and not data from the query. Disable introspection and field suggestions when the schema is not public and normalize errors without internal details.
+4. For subscriptions, authenticate the connection, authorize each subscription, limit the number per client and validate revocation while the connection is open.
+5. Validate with synthetic data and test accounts from distinct tenants. Cover deep queries, repeated aliases, large batches, access to another tenant's object through a nested field, a mutation with invalid input and N+1 measured before and after. Confirm that legitimate operations stay within the latency budget and turn each case into a regression test.
 
-## Entrega
+## Delivery
 
-Entregue o esquema revisado, a política de limites, as regras de autorização, as medições de desempenho e os testes. Registre operações, clientes e subscrições ainda não verificados, e a estratégia de depreciação para os clientes existentes.
+Deliver the revised schema, the limits policy, the authorization rules, the performance measurements and the tests. Record operations, clients and subscriptions not yet verified, and the deprecation strategy for existing clients.
 
-### Exemplo
+### Example
 
-Em uma consulta de pedidos com itens e produtos, meça as consultas ao banco, aplique um carregador por entidade e confirme que a mesma consulta, feita por um usuário de outro tenant, retorna erro de autorização nos campos aninhados. Teste uma consulta com aninhamento além do limite e confirme a recusa.
+In an orders query with items and products, measure the database queries, apply a loader per entity and confirm that the same query, made by a user from another tenant, returns an authorization error on the nested fields. Test a query nested beyond the limit and confirm it is refused.
 
-## Skills relacionadas
+## Related skills
 
-- [rest-api-design](../rest-api-design/SKILL.md) para APIs HTTP/REST.
+- [rest-api-design](../rest-api-design/SKILL.md) for HTTP/REST APIs.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.
