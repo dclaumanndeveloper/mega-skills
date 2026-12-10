@@ -3,36 +3,36 @@ name: web-end-to-end-testing
 description: "Use when designing, stabilizing, or running browser-based end-to-end tests for web applications locally or in CI, with tools such as Playwright or Cypress (e.g. Playwright or Cypress tests, test the whole site like a user, browser tests failing in CI). Use para projetar, estabilizar e executar testes de ponta a ponta de aplicações web no navegador, localmente ou no CI (p. ex.: testes com Playwright ou Cypress, testar o site como um usuário, testes de navegador no pipeline)."
 ---
 
-# Testes de ponta a ponta para web
+# Web end-to-end testing
 
-Esta skill trata dos testes que dirigem a **aplicação web em um navegador**. Testes móveis ficam em `../mobile-end-to-end-testing/SKILL.md`, a estratégia de regressão em `../automated-regression-testing/SKILL.md` e checagens sintéticas em produção em `../browser-monitoring/SKILL.md`.
+This skill covers tests that drive a **web application in a browser**. See `../mobile-end-to-end-testing/SKILL.md` for mobile tests, `../automated-regression-testing/SKILL.md` for regression strategy, and `../browser-monitoring/SKILL.md` for synthetic production checks.
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and assessment
 
-1. Identifique a aplicação, os navegadores e dispositivos alvo, a ferramenta já adotada e as jornadas de maior valor: login, cadastro, compra, fluxos administrativos e integrações críticas. Registre quais já têm teste e a confiabilidade atual, com as falhas intermitentes e o tempo de execução no CI.
-2. Defina o escopo: o teste de ponta a ponta cobre poucos fluxos críticos, e o restante fica em testes unitários, de integração e de componente. Registre o que cada teste prova e o que seria melhor verificado em camadas mais baratas.
-3. Levante dependências do ambiente: dados, contas de teste, serviços externos, e-mail, pagamentos, relógio e aleatoriedade. Verifique se há ambiente isolado e dados sintéticos, e se os testes tocam serviços de terceiros ou produção.
+1. Identify the application, target browsers and devices, existing test tool, and highest-value journeys such as sign-in, registration, purchases, administration, and critical integrations. Record current coverage, flaky failures, and CI runtime.
+2. Reserve end-to-end tests for a few critical flows. Cover other behavior with unit, integration, and component tests. Record what each test proves and what a lower-cost test layer can verify.
+3. Inventory test data, accounts, external services, email, payments, clocks, and randomness. Check for an isolated environment and synthetic data, and identify any tests that call third-party or production services.
 
-Em **modo somente leitura**, entregue a matriz `jornada | cobertura atual | camada ideal | risco de instabilidade` e registre os achados em `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`.
+In **read-only mode**, deliver a matrix using `Journey | Current coverage | Preferred test layer | Flakiness risk` and record findings using `Severity | Source | Evidence | Applicability/Status | Recommended action`.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Escreva testes por comportamento do usuário. Use seletores estáveis, como papéis acessíveis e atributos de teste dedicados, e não dependa de classes de estilo nem da estrutura do HTML. Use esperas automáticas da ferramenta em vez de pausas fixas e verifique o resultado observável, não detalhes de implementação.
-2. Isole o estado: crie os dados de cada teste por API ou fixture, com contas e identificadores únicos, e limpe ao final. Autentique uma vez e reutilize o estado de sessão quando o login não for o objeto do teste. Torne os testes independentes e executáveis em paralelo.
-3. Simule o que for externo ou instável, como pagamentos, e-mails e relógio, usando `../integration-test-dependencies/SKILL.md`, e mantenha poucos testes contra integrações reais em ambiente de homologação. Nunca execute fluxos destrutivos nem use credenciais reais em produção.
-4. Execute no CI com navegadores fixados, paralelismo controlado, nova tentativa limitada e artefatos de diagnóstico (vídeo, traço e capturas) retidos só em falhas e sem dados sensíveis. Quando um teste falhar de forma intermitente, investigue a causa com `../flaky-test-diagnosis-and-remediation/SKILL.md` em vez de apenas repetir.
-5. Valide a utilidade da suíte: introduza uma regressão conhecida e confirme que o teste falha pelo motivo certo, execute-a várias vezes e meça a taxa de instabilidade e o tempo total. Acompanhe a cobertura dos fluxos críticos e incorpore verificações de acessibilidade com `../accessibility-audit-and-remediation/SKILL.md` quando fizer sentido.
+1. Test user behavior with stable selectors such as accessible roles and dedicated test attributes. Avoid style classes and HTML structure. Use the tool's automatic waits and assert observable outcomes.
+2. Create isolated data through an API or fixture, with unique accounts and identifiers, and clean up afterward. Reuse authentication state for journeys outside sign-in. Keep tests independent and safe to run in parallel.
+3. Simulate external or unstable dependencies such as payments, email, and clocks with `../integration-test-dependencies/SKILL.md`. Keep a small set of checks against real integrations in staging. Keep destructive flows and real credentials out of production tests.
+4. Run CI with pinned browsers, controlled parallelism, limited retries, and diagnostic videos, traces, or screenshots retained only for failures and free of sensitive data. Investigate intermittent failures with `../flaky-test-diagnosis-and-remediation/SKILL.md`.
+5. Introduce a known regression in a test environment and confirm the test fails for the expected reason. Run the suite repeatedly and measure flakiness and total runtime. Track critical journey coverage and add accessibility checks with `../accessibility-audit-and-remediation/SKILL.md` where applicable.
 
-## Entrega
+## Deliverables
 
-Entregue a suíte, a configuração do CI, a política de dados e de isolamento, a taxa de instabilidade medida e o tempo de execução. Registre navegadores, jornadas e integrações ainda sem cobertura.
+Deliver the suite, CI configuration, data and isolation policy, measured flakiness rate, and runtime. Record uncovered browsers, journeys, and integrations.
 
-### Exemplo
+### Example
 
-Para o fluxo de compra, crie o produto e a conta por API, simule o provedor de pagamento, faça o teste pela interface com seletores por papel e confirme o pedido concluído. Rode a suíte dez vezes no CI antes de torná-la obrigatória.
+For checkout, create a product and account through an API, simulate the payment provider, drive the interface using role-based selectors, and confirm the order completes. Run the suite ten times in CI before making it a required check.
 
-## Skills relacionadas
+## Related skills
 
-- [cross-browser-and-device-compatibility](../cross-browser-and-device-compatibility/SKILL.md) para a política e a matriz de navegadores e dispositivos.
+- [cross-browser-and-device-compatibility](../cross-browser-and-device-compatibility/SKILL.md) for browser and device support policy and test matrices.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
