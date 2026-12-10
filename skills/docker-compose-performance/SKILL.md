@@ -3,36 +3,36 @@ name: docker-compose-performance
 description: "Use when measuring, monitoring, or improving Docker containers, Dockerfiles, or Docker Compose workloads in development or production (e.g. slow or memory-hungry containers, huge Docker images, Dockerfile optimization, Compose on WSL). Use também para auditar, medir e otimizar desempenho de Docker, Dockerfiles e Docker Compose (p. ex.: contêineres lentos ou que estouram a memória, imagem Docker enorme, otimizar Dockerfile, Compose no WSL)."
 ---
 
-# Desempenho de Docker e Docker Compose
+# Docker and Docker Compose performance
 
-Diagnostique o gargalo sob carga representativa, aplique a menor mudança sustentada pela evidência e verifique o efeito. Cubra observação sob demanda e monitoramento contínuo conforme o ambiente.
+Diagnose bottlenecks under representative load, make the smallest change supported by evidence, and measure its effect. Cover on-demand inspection and continuous monitoring as appropriate.
 
-**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
+**Execution mode.** For reviews and audits, stay in read-only mode and deliver an assessment and prioritized plan. Change files, CI, deployments, or the environment only when implementation is explicitly authorized.
 
-## 1. Confirmar o ambiente e medir
+## 1. Confirm the environment and measure
 
-- Confirme o contexto Docker, projeto, serviços, perfis, overrides, versões do Engine e Compose e limites do host ou da VM. Verifique a configuração efetiva com os mesmos arquivos e perfis usados na implantação. Use `docker compose config --quiet` para validar a configuração e consultas direcionadas para conferir valores. Proteja variáveis, credenciais e logs sensíveis.
-- Observe `docker compose ps --all`, `docker compose stats`, logs e eventos disponíveis. Confirme a configuração efetiva de limites, reinícios e estado OOM com inspeção direcionada e, quando disponível, métricas de cgroups e do host. Um código 137 isolado é evidência insuficiente para classificar OOM.
-- Registre a carga, duração, concorrência, volume de dados e estado do cache. Compare percentis de latência, vazão e erros com CPU, throttling, memória, OOM, I/O, rede e uso das dependências. Em produção, use telemetria existente ou testes de carga autorizados. Identifique diferenças entre desenvolvimento, WSL e produção.
+- Confirm the Docker context, project, services, profiles, overrides, Engine and Compose versions, and host or VM limits. Verify effective configuration with the deployment's actual files and profiles. Use `docker compose config --quiet` for validation and targeted queries to inspect values. Protect sensitive variables, credentials, and logs.
+- Inspect `docker compose ps --all`, `docker compose stats`, logs, and available events. Use targeted inspection and available cgroup and host metrics to verify effective limits, restarts, and OOM state. Exit code 137 alone is insufficient to establish an OOM.
+- Record workload, duration, concurrency, data volume, and cache state. Compare latency percentiles, throughput, and errors against CPU, throttling, memory, OOM, I/O, networking, and dependency usage. In production use existing telemetry or authorized load tests. Document differences between development, WSL, and production.
 
-## 2. Aplicar e validar melhorias
+## 2. Apply and validate improvements
 
-| Evidência | Ação |
+| Evidence | Action |
 | --- | --- |
-| Throttling ou saturação de CPU | Ajuste concorrência, gargalo do aplicativo ou limite conforme a capacidade do host. |
-| Pressão de memória ou OOM | Investigue consumo do processo, cache, limite efetivo e pressão no host antes de dimensionar a memória. |
-| I/O ou bind mount lento | Confirme filesystem, latência e volume de I/O. No WSL, teste mover código usado por ferramentas Linux para o filesystem Linux. Preserve dados persistentes ao alterar mounts. |
-| Build lento ou imagem grande | Meça builds frios e quentes. Revise contexto e `.dockerignore`, ordene etapas para reaproveitar cache e use estágios de build conforme o projeto. Confira tamanho e funcionamento da imagem gerada. |
+| CPU throttling or saturation | Adjust concurrency, the application bottleneck, or limits based on host capacity. |
+| Memory pressure or OOM | Investigate process memory, cache, effective limits, and host pressure before resizing. |
+| Slow I/O or bind mount | Verify filesystem, latency, and I/O volume. On WSL, test moving code used by Linux tools to the Linux filesystem. Preserve persistent data when changing mounts. |
+| Slow build or large image | Measure cold and warm builds. Review context and `.dockerignore`, order steps to reuse cache, and use build stages as appropriate. Verify final image size and behavior. |
 
-- Edite `Dockerfile`, arquivos Compose ou configuração de aplicação conforme o diagnóstico. Use limites suportados pelo modo e versão em uso e confira o resultado no contêiner iniciado. Preserve volumes, permissões, healthchecks e contratos dos serviços. Prepare rollout gradual e reversão para configurações que recriem contêineres em produção.
-- Repita a carga com condições comparáveis. Confira latência, vazão, erros e efeitos sobre serviços dependentes. Registre o resultado e reverta se a mudança degradar a carga e puder ser revertida com segurança.
+- Change the Dockerfile, Compose files, or application configuration based on the findings. Use settings supported by the deployment mode and version and verify them in the running container. Preserve volumes, permissions, health checks, and service contracts. Plan staged rollout and rollback for changes that recreate production containers.
+- Repeat under comparable conditions. Check latency, throughput, errors, and effects on dependencies. Record the result and roll back a regression when safe.
 
-## 3. Monitorar continuamente
+## 3. Monitor continuously
 
-- Reutilize a stack de observabilidade do projeto. Colete métricas por serviço, incluindo disponibilidade, latência, erros e vazão, e por infraestrutura, incluindo saturação, throttling, OOM, reinícios e espaço em disco. Correlacione com métricas de banco ou fila quando fizer parte da carga.
-- Configure painéis e alertas com janela, gravidade e destino conforme a política existente. Baseie limiares nos objetivos do serviço ou na linha de base observada. Valide a entrega de alertas pelo fluxo de teste autorizado. Restrinja acesso a métricas e ao daemon Docker.
-- Entregue as mudanças, a comparação antes e depois, os critérios de alerta, os passos de reversão e as verificações pendentes por ambiente, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`.
+- Reuse project observability. Collect service availability, latency, errors, and throughput, plus infrastructure saturation, throttling, OOM events, restarts, and disk space. Correlate database or queue metrics when relevant.
+- Define dashboard and alert windows, severity, and routing under existing policy. Base thresholds on service objectives or the measured baseline. Verify alert delivery through authorized test routes. Restrict access to metrics and the Docker daemon.
+- Deliver changes, before-and-after comparison, alert criteria, rollback procedure, and pending checks by environment. Report findings using `Severity | Source | Evidence | Applicability/Status | Recommended action`.
 
-### Exemplo
+### Example
 
-Para uma API lenta sob carga com histórico de OOM, compare erros e latência com eventos de memória, throttling e capacidade do host antes de ajustar limites. Se um bind mount do Windows agravar a latência no WSL, meça a mudança no ambiente local e verifique separadamente o armazenamento usado em produção.
+For a slow API with past OOM events, correlate errors and latency with memory events, throttling, and host capacity before changing limits. If a Windows bind mount raises WSL latency, measure the local change and verify production storage separately.
