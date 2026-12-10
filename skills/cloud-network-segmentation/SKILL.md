@@ -3,34 +3,36 @@ name: cloud-network-segmentation
 description: "Use when auditing or enforcing network boundaries across cloud subnets, environments, accounts, or projects. Use para revisar e aplicar segmentação de rede entre sub-redes, ambientes, contas ou projetos na nuvem."
 ---
 
-# Segmentação de redes em nuvem
+# Cloud network segmentation
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Inventarie redes, sub-redes, rotas efetivas, regras de firewall, balanceadores e endpoints públicos e privados. Inclua IPv4 e IPv6 quando aplicáveis, DNS privado, NAT, peering, VPN e redes de trânsito. Registre responsáveis e associe os controles a cada caminho.
-2. Monte com os responsáveis a matriz `origem | destino | porta e protocolo | finalidade | decisão esperada`. Inclua entrada, saída e tráfego entre camadas e ambientes. Cubra administração, DNS, monitoramento, serviços gerenciados e recuperação. Registre identidade do serviço quando a política depender dela.
-3. Compare a matriz com alcance efetivo observado em configurações, analisadores nativos e registros de fluxo autorizados. Considere prioridades, regras herdadas, caminhos de retorno e controles com ou sem estado. Identifique alternativas públicas e diferenças entre o caminho normal e o de failover. Registre as limitações das ferramentas e evidências.
+1. Inventory networks, subnets, effective routes, firewall rules, load balancers and public and private endpoints. Include IPv4 and IPv6 where applicable, private DNS, NAT, peering, VPN and transit networks. Record owners and associate the controls with each path.
+2. Build with the owners the matrix `source | destination | port and protocol | purpose | expected decision`. Include ingress, egress and traffic between tiers and environments. Cover administration, DNS, monitoring, managed services and recovery. Record the service identity when the policy depends on it.
+3. Compare the matrix with the effective reach observed in configurations, native analyzers and authorized flow logs. Consider priorities, inherited rules, return paths and stateful and stateless controls. Identify public alternatives and differences between the normal path and the failover path. Record the limitations of the tools and evidence.
 
-Em **modo somente leitura**, entregue topologia, matriz e mudanças propostas. Registre achados em `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`.
+In **read-only mode**, deliver the topology, the matrix and the proposed changes. Record findings as `Severity | Origin | Evidence | Applicability/State | Recommended action`.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Modele as mudanças na infraestrutura como código do projeto. Separe ambientes e camadas conforme a matriz. Limite regras a origens, destinos e portas necessários, prefira endpoints privados quando compatíveis e preserve controles de autenticação e autorização nos serviços.
-2. Prepare as novas regras e rotas aprovadas antes de remover permissões antigas. Revise o plano para detectar exposição temporária, perda do caminho administrativo ou alteração no retorno. Valide o acesso autorizado de recuperação fora do caminho que será modificado.
-3. Em homologação, execute conexões inofensivas e pontuais entre origens e destinos de teste definidos na matriz. Comprove fluxos permitidos com respostas da aplicação e fluxos negados com evidência de política ou registros quando disponíveis. Diferencie bloqueio de rede de falha de DNS, serviço indisponível ou recusa de autenticação.
-4. Verifique DNS privado, rotas de retorno, IPv6 quando habilitado e dependências indiretas. Repita os casos críticos com recursos substituídos, após escalonamento e no destino de failover. Compare os resultados esperados com a configuração efetiva.
-5. Aplique em etapas autorizadas e monitore erros de conexão e recusas inesperadas após cada mudança. Defina o limite para interromper e restaure apenas as rotas e regras necessárias para recuperar o serviço. Repita a validação da matriz após a reversão.
+1. Model the changes in the project's infrastructure as code. Separate environments and tiers per the matrix. Limit rules to the sources, destinations and ports needed, prefer private endpoints when compatible and preserve authentication and authorization controls in the services.
+2. Prepare the new approved rules and routes before removing old permissions. Review the plan to detect temporary exposure, loss of the administrative path or a change in the return path. Validate authorized recovery access outside the path that will be modified.
+3. In staging, run harmless, targeted connections between the test sources and destinations defined in the matrix. Prove permitted flows with application responses and denied flows with policy evidence or logs when available. Distinguish a network block from a DNS failure, an unavailable service or an authentication refusal.
+4. Verify private DNS, return routes, IPv6 when enabled and indirect dependencies. Repeat the critical cases with replaced resources, after scaling and at the failover destination. Compare the expected results with the effective configuration.
+5. Apply in authorized stages and monitor connection errors and unexpected denials after each change. Define the threshold to stop and restore only the routes and rules needed to recover the service. Repeat the matrix validation after the rollback.
 
-## Entrega e limites
+## Delivery and limits
 
-Entregue diagrama, matriz revisada, mudanças versionadas, evidências dos fluxos e procedimento de reversão. Registre exceções com responsável e prazo de revisão, além dos caminhos ainda não verificados.
+Deliver the diagram, the revised matrix, the versioned changes, the flow evidence and the rollback procedure. Record exceptions with an owner and a review deadline, plus the paths not yet verified.
 
-Consulte `../infrastructure-as-code/SKILL.md` para versionamento e implantação e `../container-runtime-hardening/SKILL.md` para controles no runtime de contêineres. ## Skills relacionadas
+See `../infrastructure-as-code/SKILL.md` for versioning and deployment and `../container-runtime-hardening/SKILL.md` for controls in the container runtime.
 
-- [secure-remote-access-and-zero-trust](../secure-remote-access-and-zero-trust/SKILL.md) para o acesso remoto de pessoas e dispositivos.
+## Related skills
 
-Em instalação parcial, use os controles e analisadores equivalentes da plataforma.
+- [secure-remote-access-and-zero-trust](../secure-remote-access-and-zero-trust/SKILL.md) for remote access by people and devices.
 
-### Exemplo
+In a partial installation, use the platform's equivalent controls and analyzers.
 
-Se um ambiente de homologação alcança o banco de produção, restrinja as rotas e os grupos de segurança entre as redes, teste que a conexão é negada e que os fluxos legítimos continuam funcionando.
+### Example
+
+If a staging environment reaches the production database, restrict the routes and security groups between the networks, test that the connection is denied and that legitimate flows keep working.

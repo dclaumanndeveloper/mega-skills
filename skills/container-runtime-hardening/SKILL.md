@@ -3,35 +3,35 @@ name: container-runtime-hardening
 description: "Use when auditing or hardening Docker, Compose, or Kubernetes container runtime permissions, mounts, identities, and network access. Use para revisar e reforçar privilégios, montagens, identidades e acesso de rede de contêineres em execução."
 ---
 
-# Hardening de contêineres Docker e Kubernetes
+# Docker and Kubernetes container hardening
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Identifique runtime, versões, sistema operacional e modo de implantação. Revise Dockerfiles, Compose renderizado e manifestos Kubernetes efetivos, incluindo alterações de admissão. Cubra processos principais, jobs, init containers e sidecars.
-2. Registre UID/GID, capacidades, escalada de privilégios, perfis de segurança e acesso a recursos do host. Inventarie montagens, sockets de administração, dispositivos, namespaces compartilhados e caminhos que exigem escrita. Confirme permissões de volumes existentes.
-3. Mapeie identidades de serviço e permissões efetivas, distribuição de segredos e conexões de entrada e saída necessárias. Identifique dependências de DNS, observabilidade e serviços externos. Verifique quais controles o runtime e o plugin de rede do cluster realmente aplicam.
+1. Identify the runtime, versions, operating system and deployment mode. Review Dockerfiles, rendered Compose and effective Kubernetes manifests, including admission mutations. Cover main processes, jobs, init containers and sidecars.
+2. Record UID/GID, capabilities, privilege escalation, security profiles and access to host resources. Inventory mounts, administrative sockets, devices, shared namespaces and paths that require writing. Confirm permissions of existing volumes.
+3. Map service identities and effective permissions, secret distribution and the inbound and outbound connections needed. Identify DNS, observability and external service dependencies. Verify which controls the cluster's runtime and network plugin actually enforce.
 
-Em **modo somente leitura**, entregue a matriz `carga | acesso existente | acesso necessário | evidência` e as mudanças propostas. Registre achados em `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`.
+In **read-only mode**, deliver the matrix `workload | existing access | needed access | evidence` and the proposed changes. Record findings as `Severity | Origin | Evidence | Applicability/State | Recommended action`.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Execute cargas com usuário sem privilégios quando compatível. Remova modo privilegiado, capacidades excedentes e acesso ao host. Em contêineres Linux, aplique perfis seccomp suportados e bloqueie a aquisição de novos privilégios com o controle correspondente da plataforma. Documente exceções por carga com responsável e prazo de revisão.
-2. Use raiz somente leitura onde a aplicação permitir. Declare volumes graváveis apenas para os caminhos necessários e valide propriedade, permissões e persistência. Restrinja segredos aos contêineres que precisam deles. No Kubernetes, use conta de serviço com RBAC mínimo e desative a montagem automática do token quando dispensável.
-3. Em Docker e Compose, separe redes e publique apenas portas necessárias. No Kubernetes, aplique políticas de admissão e de rede compatíveis com o cluster. Quando houver suporte efetivo a políticas de rede, restrinja entrada e saída e libere explicitamente fluxos necessários, como DNS. Verifique os controles em execução.
-4. Valide em homologação com recursos inofensivos. Confira usuário, capacidades, escalada, montagens e identidade efetivos. Use um arquivo de teste para confirmar que a escrita funciona no volume autorizado e falha na raiz configurada como somente leitura. Teste conectividade a destinos de teste permitidos e negados, sem usar credenciais reais.
-5. Exercite inicialização, probes, operações essenciais, reinício e desligamento. Cubra volumes existentes, jobs e sidecars. No Kubernetes, valide a admissão e as políticas com workloads descartáveis. Ensaie a implantação gradual e a reversão antes de aplicar a configuração aos ambientes autorizados.
+1. Run workloads as an unprivileged user when compatible. Remove privileged mode, excess capabilities and host access. In Linux containers, apply supported seccomp profiles and block acquiring new privileges with the platform's corresponding control. Document exceptions per workload with an owner and a review deadline.
+2. Use a read-only root where the application allows. Declare writable volumes only for the paths needed and validate ownership, permissions and persistence. Restrict secrets to the containers that need them. In Kubernetes, use a service account with minimal RBAC and disable automatic token mounting when dispensable.
+3. In Docker and Compose, separate networks and publish only the ports needed. In Kubernetes, apply admission and network policies compatible with the cluster. When network policies are effectively supported, restrict ingress and egress and explicitly allow necessary flows, such as DNS. Verify the controls in execution.
+4. Validate in staging with harmless resources. Check the effective user, capabilities, escalation, mounts and identity. Use a test file to confirm that writing works on the authorized volume and fails on the root configured as read-only. Test connectivity to permitted and denied test destinations, without using real credentials.
+5. Exercise startup, probes, essential operations, restart and shutdown. Cover existing volumes, jobs and sidecars. In Kubernetes, validate admission and policies with disposable workloads. Rehearse the gradual rollout and the rollback before applying the configuration to authorized environments.
 
-## Entrega
+## Delivery
 
-Entregue as configurações versionadas, a matriz revisada, as evidências dos testes e o plano de reversão. Liste diferenças de suporte entre ambientes e exceções com prazo.
+Deliver the versioned configurations, the revised matrix, the test evidence and the rollback plan. List support differences between environments and exceptions with a deadline.
 
-Consulte `../docker-compose-performance/SKILL.md` para desempenho e `../sbom-and-artifact-provenance/SKILL.md` para origem e assinatura da imagem. Em instalação parcial, use a documentação do runtime e os controles equivalentes do projeto.
+See `../docker-compose-performance/SKILL.md` for performance and `../sbom-and-artifact-provenance/SKILL.md` for image origin and signing. In a partial installation, use the runtime's documentation and the project's equivalent controls.
 
-### Exemplo
+### Example
 
-Para um contêiner que roda como root com o socket do Docker montado, rode como usuário sem privilégios, remova a montagem e as capacidades extras e confirme que a aplicação inicia e passa nos testes.
+For a container that runs as root with the Docker socket mounted, run as an unprivileged user, remove the mount and the extra capabilities and confirm that the application starts and passes the tests.
 
-## Skills relacionadas
+## Related skills
 
-- [untrusted-code-execution-sandboxing](../untrusted-code-execution-sandboxing/SKILL.md) para executar código não confiável em sandbox.
-- [linux-server-hardening-and-administration](../linux-server-hardening-and-administration/SKILL.md) para o host Linux que executa os contêineres.
+- [untrusted-code-execution-sandboxing](../untrusted-code-execution-sandboxing/SKILL.md) to run untrusted code in a sandbox.
+- [linux-server-hardening-and-administration](../linux-server-hardening-and-administration/SKILL.md) for the Linux host that runs the containers.
