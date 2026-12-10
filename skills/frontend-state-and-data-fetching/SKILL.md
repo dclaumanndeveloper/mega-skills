@@ -3,40 +3,40 @@ name: frontend-state-and-data-fetching
 description: "Use when designing or reviewing how a web frontend manages state and fetches data: server cache versus client state, loading and error states, mutations, forms, and consistency. Use para projetar ou revisar como o frontend web gerencia estado e busca dados: cache do servidor e estado do cliente, carregamento e erro, mutações, formulários e consistência."
 ---
 
-# Estado e busca de dados no frontend
+# Frontend state and data fetching
 
-Esta skill trata do **estado da aplicação e do fluxo de dados com o servidor**. A API dos componentes fica em [react-component-composition](../react-component-composition/SKILL.md), o desempenho de carregamento em [react-nextjs-performance](../react-nextjs-performance/SKILL.md) e [frontend-performance-optimization](../frontend-performance-optimization/SKILL.md), o uso sem conexão em [offline-first-and-data-sync](../offline-first-and-data-sync/SKILL.md) e as atualizações do servidor em [realtime-updates-and-streaming](../realtime-updates-and-streaming/SKILL.md).
+This skill covers **application state and data flow to and from the server**. See [react-component-composition](../react-component-composition/SKILL.md) for component APIs, [react-nextjs-performance](../react-nextjs-performance/SKILL.md) and [frontend-performance-optimization](../frontend-performance-optimization/SKILL.md) for loading performance, [offline-first-and-data-sync](../offline-first-and-data-sync/SKILL.md) for offline use, and [realtime-updates-and-streaming](../realtime-updates-and-streaming/SKILL.md) for server updates.
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and assessment
 
-1. Classifique o estado existente em quatro tipos: dados do servidor (cache), estado de interface (modal aberto, aba), estado de formulário e estado de navegação (URL). Cada tipo tem dono e ferramenta próprios; misturá-los é a principal fonte de bugs.
-2. Identifique duplicações da mesma informação em vários lugares, cópias de dados do servidor em estado global, `useEffect` que sincroniza estados entre si e requisições repetidas para o mesmo dado.
-3. Revise os estados de cada busca: carregando, vazio, erro, dados antigos exibidos durante a atualização e falha parcial. Revise cancelamento de requisições obsoletas, corridas entre respostas fora de ordem e novas tentativas.
-4. Revise mutações: atualização otimista com reversão em caso de erro, invalidação ou atualização dos dados relacionados, proteção contra envio duplo e mensagens de erro por campo.
-5. Revise o que deve viver na URL (filtros, página, ordenação) para compartilhar e recarregar, e o que não pode ficar em armazenamento do navegador, como tokens e dados sensíveis.
+1. Classify existing state into four types. Identify cached server data, UI state such as open dialogs and active tabs, form state, and navigation state in the URL. Assign an owner and appropriate tool to each type to avoid bugs caused by mixing them.
+2. Find duplicate state, copies of server data in global state, `useEffect` calls used to synchronize state, and repeated requests for the same data.
+3. Review the states for each query, including loading, empty, error, stale data shown during refresh, and partial failure. Check cancellation of obsolete requests, races caused by out-of-order responses, and retries.
+4. Review optimistic mutation updates and rollback on error, invalidation or refresh of related data, duplicate submission prevention, and field-level errors.
+5. Decide which filters, page numbers, and sort settings belong in the URL so they survive sharing and reload. Identify tokens and other sensitive data to keep out of browser storage.
 
-Em **modo somente leitura**, entregue os achados no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem alterar o projeto.
+In **read-only mode**, deliver findings using `Severity | Source | Evidence | Applicability/Status | Recommended action`. Leave the project untouched.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Use uma biblioteca de cache de dados do servidor da stack (por exemplo, TanStack Query, SWR ou o cache do framework) em vez de copiar respostas para um estado global. Mantenha estado global só para o que é realmente compartilhado no cliente.
-2. Defina chaves de consulta estáveis, tempos de validade por tipo de dado, regras de invalidação após mutações e limites de nova tentativa só para falhas transitórias.
-3. Padronize os estados de carregamento, vazio e erro com componentes reutilizáveis, e mostre dados antigos com indicação de atualização em vez de telas em branco.
-4. Em formulários, valide no cliente para ajudar e no servidor para garantir, preserve o que o usuário digitou após erro, desabilite o envio durante a requisição e trate conflito de versão.
-5. Teste carregamento, erro, vazio, resposta lenta e fora de ordem, mutação com falha e reversão otimista, navegação com filtros na URL e troca de conta com limpeza do cache.
+1. Use the stack's server data cache, such as TanStack Query, SWR, or the framework cache, for responses. Reserve global state for data genuinely shared by client components.
+2. Define stable query keys, freshness windows by data type, invalidation after mutations, and retry limits for transient failures.
+3. Standardize loading, empty, and error states with reusable components. Show stale data with a refresh indicator while retrieving updated data.
+4. Validate forms on the client for feedback and on the server for enforcement. Preserve user input after errors, disable submission while a request is in flight, and handle version conflicts.
+5. Test loading, errors, empty results, slow and out-of-order responses, failed mutations and optimistic rollback, navigation with URL filters, and cache clearing on account switches.
 
-## Entrega
+## Deliverables
 
-Entregue o mapa de estado por tipo e dono, as alterações, os testes dos estados de borda e as decisões sobre cache, invalidação e armazenamento.
+Deliver the state map by type and owner, changes, edge-case tests, and decisions on caching, invalidation, and storage.
 
-### Exemplo
+### Example
 
-Em uma lista de tarefas com dados copiados para um estado global que ficam desatualizados, mova a lista para o cache de consultas, atualize otimistamente ao concluir uma tarefa com reversão em caso de erro, mantenha o filtro na URL e limpe o cache ao trocar de conta.
+If a task list copied into global state goes stale, move it into the query cache. Optimistically update a task on completion and roll back on failure. Keep the filter in the URL and clear the cache when switching accounts.
 
-## Skills relacionadas
+## Related skills
 
-- [react-component-composition](../react-component-composition/SKILL.md) para a API dos componentes que consomem esse estado.
-- [react-nextjs-performance](../react-nextjs-performance/SKILL.md) para busca de dados no servidor e carregamento.
-- [offline-first-and-data-sync](../offline-first-and-data-sync/SKILL.md) para dados e edições sem conexão.
+- [react-component-composition](../react-component-composition/SKILL.md) for APIs of components consuming this state.
+- [react-nextjs-performance](../react-nextjs-performance/SKILL.md) for server-side data fetching and loading performance.
+- [offline-first-and-data-sync](../offline-first-and-data-sync/SKILL.md) for offline data and edits.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.

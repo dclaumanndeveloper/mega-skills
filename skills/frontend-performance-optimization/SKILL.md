@@ -3,48 +3,48 @@ name: frontend-performance-optimization
 description: "Use when auditing frontend performance and Core Web Vitals, fixing web performance bottlenecks, or configuring performance budgets in CI (e.g. slow website, Lighthouse and Core Web Vitals, LCP and layout shift, bundle size, performance budget). Use também para auditar Core Web Vitals e desempenho de frontend, corrigir gargalos e configurar orçamentos no CI (p. ex.: site lento, Lighthouse e Core Web Vitals, LCP e deslocamento de layout, tamanho do bundle, orçamento de desempenho)."
 ---
 
-# Desempenho de frontend e Core Web Vitals
+# Frontend performance and Core Web Vitals
 
-Meça jornadas representativas, corrija gargalos comprovados e configure verificações de regressão. Use os recursos de diagnóstico e monitoramento do projeto.
+Measure representative user journeys, fix confirmed bottlenecks, and configure regression checks. Use the project's diagnostic and monitoring tools.
 
-**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
+**Execution mode.** For reviews and audits, work in read-only mode and deliver an assessment and prioritized plan. Change files, CI, deployments, or the environment only when the request explicitly authorizes implementation.
 
-## 1. Auditar
+## 1. Audit
 
-- Confirme revisão, ambiente, rotas, estados autenticados pertinentes, dispositivos e jornadas críticas. Registre condições de rede e CPU, cache frio ou quente e número de repetições. Compare builds equivalentes em modo de produção.
-- Para usuários reais, use RUM ou CrUX quando disponível. Registre período, cobertura, granularidade por página ou origem e percentil 75 por dispositivo quando possível. Informe amostra insuficiente ou falta de medição. Preserve a privacidade dos dados coletados.
-- Para laboratório, use Lighthouse ou traces do navegador e repita cenários controlados. Use interações roteirizadas para investigar a latência da interação. Trate TBT como sinal diagnóstico de bloqueio da thread principal, mantendo-o distinto de INP medido em campo.
+- Confirm the revision, environment, routes, relevant authenticated states, devices, and critical journeys. Record network and CPU conditions, cold or warm cache, and repetition count. Compare equivalent production builds.
+- Use real user monitoring (RUM) or CrUX where available. Record the time window, coverage, page or origin granularity, and 75th percentile by device where possible. Report insufficient samples or missing measurements. Protect collected data.
+- In the lab, use Lighthouse or browser traces and repeat controlled scenarios. Script interactions to investigate interaction latency. Use TBT to diagnose main-thread blocking and track field INP separately.
 
-| Métrica | Investigue |
+| Metric | Investigate |
 | --- | --- |
-| LCP | Resposta do servidor, descoberta e prioridade do recurso principal, tempo de transferência e atraso na renderização. |
-| INP | Atraso antes do handler, processamento e apresentação do próximo quadro durante as interações. |
-| CLS | Deslocamentos durante carregamento e interações, incluindo mídia sem dimensões, fontes e conteúdo inserido. |
+| LCP | Server response, main resource discovery and priority, transfer time, and rendering delay. |
+| INP | Input delay, handler processing, and delay before presenting the next frame. |
+| CLS | Layout shifts during loading and interaction, including media without dimensions, fonts, and inserted content. |
 
-## 2. Corrigir e verificar
+## 2. Fix and verify
 
-- Use traces, cascata de rede e análise do bundle para vincular cada sugestão ao gargalo. Priorize por impacto na jornada. Aplique alterações no ponto de entrada normal e preserve acessibilidade, funcionalidade e comportamento do cache.
-- Conforme a evidência, reduza JavaScript e tarefas longas, antecipe a descoberta de recursos críticos, otimize mídia ou reserve espaço para conteúdo dinâmico. Para imagens, sirva formatos modernos com alternativa, tamanhos responsivos (`srcset` e `sizes`) e dimensões declaradas, carregue sob demanda as que ficam fora da primeira dobra, priorize a imagem do LCP e comprima conforme o uso, sem degradar o que o usuário precisa ver. Verifique efeitos sobre outras rotas e dispositivos.
-- Repita a linha de base sob condições comparáveis. Registre métricas antes e depois, amostra e variabilidade. Após um deploy autorizado, acompanhe as métricas de campo em uma janela suficiente antes de declarar melhora para usuários reais.
+- Use traces, network waterfalls, and bundle analysis to tie each proposal to a bottleneck. Prioritize by impact on the journey. Apply changes through the normal entry point and preserve accessibility, functionality, and cache behavior.
+- Follow the evidence to reduce JavaScript and long tasks, discover critical resources earlier, optimize media, or reserve space for dynamic content. For images, serve modern formats with a fallback. Set responsive sizes through `srcset` and `sizes`, declare dimensions, lazy-load below-the-fold images, prioritize the LCP image, and compress for its intended use while preserving necessary detail. Check effects on other routes and devices.
+- Repeat the baseline measurements under comparable conditions. Report before-and-after metrics, sample size, and variability. After authorized deployment, monitor field metrics over a sufficient window before claiming a real-user improvement.
 
-## 3. Configurar limites no CI
+## 3. Configure CI budgets
 
-- Reutilize a infraestrutura de [testes automatizados](../automated-regression-testing/SKILL.md). Versione rotas, condições, ferramentas, repetições e limites. Use orçamentos de tamanho de bundles e recursos e métricas de laboratório estáveis. Escolha os limites pela linha de base e pelos objetivos do projeto.
-- Separe falha da aplicação, indisponibilidade do runner e amostra insuficiente no relatório. Verifique um cenário que passa e um que deve falhar antes de tornar o check obrigatório. Vincule à [revisão de release](../release-readiness-review/SKILL.md) quando previsto no projeto.
-- Entregue relatório priorizado, alterações, comparação antes e depois e configuração do CI, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Informe testes executados e verificações de campo ou de CI ainda pendentes. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
+- Reuse the [automated testing](../automated-regression-testing/SKILL.md) infrastructure. Version routes, conditions, tools, repetition counts, and thresholds. Use size budgets for bundles and resources and stable lab metrics. Choose limits based on the baseline and project goals.
+- Report application failures, unavailable runners, and insufficient samples separately. Verify a passing scenario and a scenario expected to fail before requiring the check. Connect it to [release review](../release-readiness-review/SKILL.md) where the project calls for it.
+- Deliver prioritized findings, changes, before-and-after results, and CI configuration. Use `Severity | Source | Evidence | Applicability/Status | Recommended action` for findings. Report tests run and pending field or CI checks. In a partial installation, apply the equivalent minimum check for unavailable related skills and record any pending or out-of-scope work.
 
-### Exemplo
+### Example
 
-Se a imagem principal for o elemento LCP e aparecer tarde na cascata, confirme quando o navegador a descobre. Ajuste a entrega da imagem e repita as medições. Verifique também CLS, peso transferido e a renderização em tela estreita antes de aplicar o limite no CI.
+If the main image is the LCP element and appears late in the network waterfall, check when the browser discovers it. Adjust image delivery and repeat measurements. Check CLS, transfer size, and narrow-screen rendering before enforcing a CI limit.
 
-## Skills relacionadas
+## Related skills
 
-- [react-nextjs-performance](../react-nextjs-performance/SKILL.md) para otimizar aplicações React e Next.js.
-- [react-native-expo-performance](../react-native-expo-performance/SKILL.md) para otimizar aplicações React Native e Expo.
-- [technical-seo-and-indexing](../technical-seo-and-indexing/SKILL.md) para garantir rastreamento e indexação.
-- [webassembly-development-and-integration](../webassembly-development-and-integration/SKILL.md) para cálculo intenso com WebAssembly.
-- [cross-browser-and-device-compatibility](../cross-browser-and-device-compatibility/SKILL.md) para o custo de polyfills e a compatibilidade por ambiente.
-- [image-production-and-editing](../image-production-and-editing/SKILL.md) para preparar as imagens que a página carrega.
-- [sustainable-software-and-carbon-aware-computing](../sustainable-software-and-carbon-aware-computing/SKILL.md) para reduzir o peso e a energia no cliente.
+- [react-nextjs-performance](../react-nextjs-performance/SKILL.md) for optimizing React and Next.js applications.
+- [react-native-expo-performance](../react-native-expo-performance/SKILL.md) for optimizing React Native and Expo applications.
+- [technical-seo-and-indexing](../technical-seo-and-indexing/SKILL.md) for crawling and indexing.
+- [webassembly-development-and-integration](../webassembly-development-and-integration/SKILL.md) for compute-intensive work with WebAssembly.
+- [cross-browser-and-device-compatibility](../cross-browser-and-device-compatibility/SKILL.md) for polyfill cost and compatibility by environment.
+- [image-production-and-editing](../image-production-and-editing/SKILL.md) for preparing images loaded by the page.
+- [sustainable-software-and-carbon-aware-computing](../sustainable-software-and-carbon-aware-computing/SKILL.md) for reducing client resource size and energy use.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
