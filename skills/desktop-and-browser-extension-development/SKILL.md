@@ -3,34 +3,34 @@ name: desktop-and-browser-extension-development
 description: "Use when building or reviewing desktop apps (Electron, Tauri) or browser extensions (Manifest V3): process isolation, permissions, IPC, packaging, code signing, auto-update, and store submission. Use para desenvolver ou revisar apps desktop (Electron, Tauri) e extensões de navegador (Manifest V3): isolamento de processos, permissões, IPC, empacotamento, assinatura, atualização automática e publicação em lojas."
 ---
 
-# Apps desktop e extensões de navegador
+# Desktop apps and browser extensions
 
-Esta skill trata de **aplicações instaladas no dispositivo do usuário** (desktop e extensões). Apps Android e iOS ficam em `../mobile-app-security/SKILL.md` e `../mobile-release-and-distribution/SKILL.md`, a arquitetura de plugins de uma aplicação hospedeira em `../plugin-extension-architecture/SKILL.md`, cabeçalhos de resposta web em `../browser-security-headers/SKILL.md` e a publicação de bibliotecas em `../release-versioning-and-publishing/SKILL.md`.
+This skill covers **software installed on users' devices**, including desktop apps and browser extensions. See `../mobile-app-security/SKILL.md` and `../mobile-release-and-distribution/SKILL.md` for Android and iOS apps, `../plugin-extension-architecture/SKILL.md` for host application plugins, `../browser-security-headers/SKILL.md` for web response headers, and `../release-versioning-and-publishing/SKILL.md` for library publishing.
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and assessment
 
-1. Identifique o tipo e o alvo: framework (Electron, Tauri ou outro), navegadores e sistemas suportados, versão do manifesto da extensão, canal de distribuição (loja, instalador próprio) e quem atualiza o app.
-2. Mapeie a superfície de ataque: processo principal e processos de interface, ponte entre eles (IPC, `contextBridge`, comandos Tauri), conteúdo remoto carregado, protocolos e links profundos, acesso a arquivos e a processos do sistema, e, em extensões, scripts de conteúdo, service worker e páginas da extensão.
-3. Revise o princípio do menor privilégio: isolamento de contexto, desativação de integração com Node em conteúdo não confiável, lista fechada de comandos expostos, CSP, validação dos dados que cruzam o IPC e permissões da extensão pedidas só quando necessárias (prefira permissões opcionais e hosts específicos a `<all_urls>`).
-4. Revise armazenamento e segredos: tokens no cofre do sistema em vez de arquivos ou `localStorage`, dados locais protegidos e nenhum segredo embutido no pacote, que sempre pode ser inspecionado. Cheque dependências conforme `../sbom-and-artifact-provenance/SKILL.md`.
-5. Revise a distribuição: assinatura de código e notarização por sistema, canal e verificação de integridade da atualização automática, política de reversão e requisitos da loja, incluindo política de privacidade e justificativa de cada permissão.
+1. Identify the framework, such as Electron or Tauri, supported operating systems and browsers, extension manifest version, distribution channel, and who manages updates.
+2. Map the attack surface. Include main and UI processes, their bridge (IPC, `contextBridge`, or Tauri commands), remote content, custom protocols and deep links, access to files and system processes, and extension content scripts, service workers, and pages.
+3. Review least privilege. Check context isolation, disabled Node integration for untrusted content, an allowlist for exposed commands, CSP, validation of data crossing IPC, and browser permissions requested only when needed. Prefer optional permissions and specific hosts over `<all_urls>`.
+4. Review storage and secrets. Use the OS credential store for tokens, protect local data, and keep secrets out of inspectable packages. Check dependencies using `../sbom-and-artifact-provenance/SKILL.md`.
+5. Review platform signing and notarization, update channels and integrity verification, rollback policy, and store requirements including privacy notices and justification for each permission.
 
-Em **modo somente leitura**, entregue os achados no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem alterar código nem publicar.
+In **read-only mode**, deliver findings using `Severity | Source | Evidence | Applicability/Status | Recommended action`. Leave code and publication state untouched.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Aplique as correções de menor privilégio: isolamento de contexto, ponte mínima e validada, CSP restritiva, remoção de permissões e hosts desnecessários e bloqueio de navegação e de abertura de janelas para origens não confiáveis.
-2. Configure o empacotamento reproduzível por sistema, a assinatura e a notarização com chaves fora do repositório, conforme `../secrets-and-credential-management/SKILL.md`, e atualizações assinadas com verificação no cliente e plano de reversão.
-3. Teste o app empacotado, não só o modo de desenvolvimento: primeira execução, atualização de uma versão anterior, falta de rede, múltiplos perfis e, em extensões, o ciclo de vida do service worker (que pode ser encerrado a qualquer momento) e a migração de dados entre versões.
-4. Teste o abuso: conteúdo remoto malicioso tentando usar o IPC, caminhos com `..`, URLs inesperadas e mensagens de páginas não autorizadas.
-5. Prepare a publicação: descrição fiel das permissões, política de privacidade, notas de versão e canal de testes antes do lançamento geral.
+1. Apply context isolation, a minimal validated bridge, and restrictive CSP. Remove unnecessary permissions and hosts and block navigation or new windows for untrusted origins.
+2. Configure reproducible packaging by OS, sign and notarize using keys stored outside the repository as described in `../secrets-and-credential-management/SKILL.md`, and verify signed updates on the client with a rollback plan.
+3. Test the packaged app, including first launch, upgrades from a previous version, offline use, and multiple profiles. For extensions, verify service worker termination and restart and data migration across versions.
+4. Verify that IPC rejects unauthorized callers, file handling enforces allowed paths, and URL and message validation reject unexpected inputs.
+5. Prepare accurate permission descriptions, a privacy policy, release notes, and a testing channel before general release.
 
-## Entrega
+## Deliverables
 
-Entregue os achados, as correções aplicadas, o resultado dos testes no pacote final, a configuração de assinatura e atualização (sem segredos) e as pendências por sistema ou loja.
+Deliver findings, fixes, packaged test results, signing and update configuration with secrets omitted, and outstanding checks by OS or store.
 
-### Exemplo
+### Example
 
-Em um app Electron que carrega páginas remotas e expõe `ipcRenderer` inteiro à interface: ative o isolamento de contexto, exponha apenas dois canais validados pela ponte, restrinja a navegação a uma lista de origens e teste, no instalador assinado, que uma página não autorizada não consegue chamar o IPC.
+If an Electron app loads remote pages and exposes the entire `ipcRenderer` to the UI, enable context isolation, expose only two validated channels through the bridge, restrict navigation to approved origins, and verify in the signed package that IPC denies unauthorized pages.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
