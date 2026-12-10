@@ -3,43 +3,43 @@ name: accessibility-audit-and-remediation
 description: Use when auditing web accessibility against WCAG 2.2 AA, fixing accessibility barriers, or adding accessibility regression tests. Use também para auditoria e correção de acessibilidade WCAG, navegação por teclado e testes de regressão.
 ---
 
-# Auditoria e correção de acessibilidade digital
+# Digital accessibility auditing and remediation
 
-Use WCAG 2.2 níveis A e AA como referência, salvo quando o projeto definir outro padrão. Audite jornadas reais, priorize barreiras e corrija os problemas no escopo solicitado.
+Use WCAG 2.2 levels A and AA unless the project specifies another standard. Audit real user journeys, prioritize barriers, and fix issues within scope.
 
-**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
+**Execution mode.** For review or audit requests, work in read-only mode. Deliver findings and a prioritized plan. Change files, CI, deployments, or the environment only when the request explicitly authorizes implementation.
 
-## 1. Definir o escopo
+## 1. Define the scope
 
-- Confirme revisão, rotas, componentes compartilhados, tarefas críticas e estados como carregamento, erro e confirmação. Identifique navegadores, tamanhos de tela e tecnologias assistivas disponíveis. Use dados de teste em jornadas autenticadas.
-- Registre as combinações testadas e as limitações. Teste as etapas de ponta a ponta quando uma barreira puder impedir a conclusão da tarefa.
+- Confirm the revision, routes, shared components, critical tasks, and states such as loading, error, and confirmation. Identify the available browsers, viewport sizes, and assistive technologies. Use test data for authenticated journeys.
+- Record tested combinations and limitations. Test steps end to end when a barrier could prevent task completion.
 
-## 2. Auditar e relatar
+## 2. Audit and report
 
-- Reutilize a suíte do projeto ou uma ferramenta como axe-core para detectar problemas verificáveis automaticamente. Complemente com testes manuais. Registre verificações indisponíveis, como teste em leitor de tela sem acesso à ferramenta. Um scan limpo cobre apenas as regras executadas.
-- Percorra a interface por teclado. Confira ordem e visibilidade do foco, foco encoberto, diálogos, retorno do foco e formas de sair dos componentes. Verifique nomes, papéis, estados, rótulos, mensagens de erro e anúncios dinâmicos com leitor de tela quando disponível.
-- Confira contraste, informação transmitida por cor, ampliação e reflow, alternativas textuais, alvos de interação e alternativas a arrastar quando aplicáveis. Em formulários, verifique instruções, erros e correção de entradas ao longo da jornada.
-- Para cada achado, registre rota e estado, critério WCAG, passos, resultado esperado e observado, impacto, evidência e correção proposta. Priorize pela tarefa afetada, gravidade e frequência.
+- Reuse the project's test suite or a tool such as axe-core to find issues that can be checked automatically. Supplement automation with manual testing. Record unavailable checks, such as screen reader testing when the tool is unavailable. A clean scan covers only the rules run.
+- Navigate the interface by keyboard. Check focus order, visibility, obscured focus, dialogs, focus restoration, and ways to leave components. Verify names, roles, states, labels, errors, and dynamic announcements with a screen reader when available.
+- Check contrast, information conveyed by color, zoom and reflow, text alternatives, interaction targets, and alternatives to dragging where applicable. For forms, verify instructions, errors, and input correction throughout the journey.
+- For each finding, record the route and state, WCAG criterion, steps, expected and observed results, impact, evidence, and proposed fix. Prioritize by affected task, severity, and frequency.
 
-## 3. Corrigir e evitar regressões
+## 3. Fix barriers and prevent regressions
 
-- Corrija na origem, priorizando componentes compartilhados e controles HTML nativos. Use ARIA quando necessário para comunicar semântica ou estado. Preserve os fluxos, os dados e os contratos existentes.
-- Reexecute a jornada e os testes manuais pertinentes após a correção. Adicione testes direcionados para comportamentos observáveis, como navegação por teclado, retorno do foco, nomes acessíveis e mensagens de erro. Reutilize [automated-regression-testing](../automated-regression-testing/SKILL.md) para integrar os checks quando solicitado.
-- Quando for exigido, publique uma declaração de acessibilidade com o padrão e a versão adotados, o escopo avaliado, o método, o nível de conformidade por critério, as limitações conhecidas, a data da avaliação e um canal para relatar barreiras, e atualize-a a cada nova avaliação. Registre critérios aprovados, reprovados, inaplicáveis e não verificados no escopo. Restrinja qualquer conclusão de conformidade às páginas, processos e critérios efetivamente avaliados.
+- Fix issues at their source, prioritizing shared components and native HTML controls. Use ARIA when needed to communicate semantics or state. Preserve existing flows, data, and contracts.
+- Rerun the journey and applicable manual checks after the fix. Add targeted tests for observable behavior such as keyboard navigation, focus restoration, accessible names, and error messages. Reuse [automated-regression-testing](../automated-regression-testing/SKILL.md) to integrate checks when requested.
+- When required, publish an accessibility statement with the standard and version, scope, assessment method, conformance by criterion, known limitations, assessment date, and a channel for reporting barriers. Update it after each assessment. Record the criteria that passed, failed, were inapplicable, or were unverified. Limit conformance conclusions to the pages, processes, and criteria evaluated.
 
-## Entregar
+## Deliverables
 
-Inclua relatório priorizado, alterações implementadas, testes executados, evidências e pendências. Reporte os achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada` e, para cada correção, indique a verificação usada. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
+Deliver the prioritized report, implemented changes, test results, evidence, and pending work. Use `Severity | Source | Evidence | Applicability/Status | Recommended action` for findings and state how each fix was verified. In a partial installation, apply an equivalent minimum check for any unavailable related skill and record what is pending or out of scope.
 
-### Exemplo
+### Example
 
-Em um checkout, envie o formulário com um erro usando apenas teclado. Verifique se o usuário consegue localizar e corrigir o campo, se a mensagem está associada a ele e se o leitor de tela anuncia a informação quando aplicável. Corrija o componente e teste também a confirmação do pedido.
+In a checkout, submit a form containing an error using only the keyboard. Verify that the user can find and correct the field, that its error is associated with it, and that the screen reader announces the information where applicable. Fix the component and also test order confirmation.
 
 [WCAG 2.2](https://www.w3.org/TR/WCAG22/)
 
-## Skills relacionadas
+## Related skills
 
-- [mobile-accessibility](../mobile-accessibility/SKILL.md) para auditar acessibilidade em apps móveis.
-- [usability-testing-and-ux-research](../usability-testing-and-ux-research/SKILL.md) para incluir usuários de tecnologia assistiva em testes de usabilidade.
+- [mobile-accessibility](../mobile-accessibility/SKILL.md) for auditing mobile app accessibility.
+- [usability-testing-and-ux-research](../usability-testing-and-ux-research/SKILL.md) to include assistive technology users in usability tests.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
