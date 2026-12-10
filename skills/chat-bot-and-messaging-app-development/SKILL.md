@@ -3,35 +3,35 @@ name: chat-bot-and-messaging-app-development
 description: "Use when building or reviewing a bot or app for a chat or messaging platform such as Slack, Microsoft Teams, Discord, Telegram or WhatsApp: events and commands, request signature verification, permissions and installation, rate limits, interactive messages and reliable delivery (e.g. build a Slack bot, slash command, bot stopped receiving events, WhatsApp business integration). Use para criar ou revisar um bot ou aplicativo para uma plataforma de chat ou mensagens, como Slack, Microsoft Teams, Discord, Telegram ou WhatsApp: eventos e comandos, verificação de assinatura das requisições, permissões e instalação, limites de taxa, mensagens interativas e entrega confiável (p. ex.: criar um bot do Slack, comando com barra, bot parou de receber eventos, integração com WhatsApp Business)."
 ---
 
-# Bots e aplicativos para plataformas de mensagens
+# Bots and apps for messaging platforms
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Identifique a plataforma, o público (equipe interna, clientes, comunidade), os casos de uso e se o bot só responde ou também age em sistemas. Leia a documentação oficial da versão da API em uso, as políticas da plataforma e os requisitos de revisão ou aprovação do aplicativo, que podem limitar categorias de mensagens e o uso de dados.
-2. Mapeie como o aplicativo recebe eventos (webhooks HTTP, conexão persistente como Socket Mode ou gateway, polling), o que precisa responder dentro de um prazo curto e o que pode ser processado depois. Liste os comandos, as mensagens interativas (botões, menus, formulários) e os eventos assinados.
-3. Defina as permissões mínimas (escopos) por recurso, o modelo de instalação (um espaço de trabalho ou vários, instalação pelo administrador) e onde guardar tokens por instalação. Identifique que dados de usuários e conversas o bot lê, retém ou envia a terceiros e a base legal ou o consentimento exigido.
-4. Entregue o desenho do aplicativo, as permissões, o fluxo de eventos e os critérios de aceite. Em pedidos de revisão, encerre com o relatório.
+1. Identify the platform, audience, use cases, and whether the bot acts on other systems. Review the API version, platform policies, and approval requirements for message categories and data use.
+2. Map incoming events through HTTP webhooks, persistent connections such as Socket Mode or gateways, or polling. Distinguish short-deadline acknowledgments from deferred processing. List commands, buttons, menus, forms, and subscriptions.
+3. Define minimum scopes, single or multiple workspace installation, administrator requirements, and token storage per installation. Document user and conversation data read, retained, or sent to third parties, and the required legal basis or consent.
+4. Deliver the design, permissions, event flow, and acceptance criteria. For reviews, stop after the report.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Use o SDK oficial da plataforma. Verifique a assinatura e o carimbo de tempo de toda requisição recebida antes de processá-la, rejeite replays e responda ao desafio de verificação inicial. Nunca confie no conteúdo de um evento sem essa verificação.
-2. Responda ao evento dentro do prazo da plataforma e processe o trabalho demorado de forma assíncrona, com fila e [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md): a plataforma reenvia eventos, então a mesma mensagem não pode gerar duas ações. Registre o identificador do evento e ignore duplicatas.
-3. Armazene tokens por instalação em um cofre, conforme [secrets-and-credential-management](../secrets-and-credential-management/SKILL.md), com rotação e revogação quando o aplicativo for desinstalado. Peça só os escopos necessários e documente por quê. Trate a desinstalação e a remoção de dados conforme a política da plataforma e a de privacidade.
-4. Respeite os limites de taxa: use fila de envio com espera exponencial e a informação de limite nas respostas, agrupe mensagens quando a plataforma permitir e degrade com elegância. Em canais com janela de conversa, como o WhatsApp, use apenas os modelos de mensagem aprovados fora da janela e respeite o consentimento e o cancelamento de inscrição.
-5. Projete a experiência de conversa: comandos curtos e descobríveis, ajuda, confirmação antes de ações destrutivas, mensagens de erro claras, respostas em fio quando fizer sentido e acessibilidade (texto alternativo, sem depender só de cor ou emoji). Para assistentes com IA, use [conversational-assistant-design](../conversational-assistant-design/SKILL.md) e [agent-prompt-injection-defense](../agent-prompt-injection-defense/SKILL.md), pois o texto dos usuários é entrada não confiável.
-6. Teste com um espaço de trabalho ou número de teste: instalação, comandos, mensagens interativas, assinatura inválida, evento duplicado, limite de taxa, token revogado e desinstalação. Confirme os registros sem conteúdo sensível e o monitoramento de falhas e de atraso da entrega.
-7. Entregue o código, a configuração do aplicativo (manifesto, escopos, URLs), as evidências dos testes, os passos de instalação e revisão da plataforma e as limitações conhecidas.
+1. Use the platform SDK. Verify signatures and timestamps on signed requests, reject replays, and handle the initial verification challenge according to the platform. Authenticate events before processing them.
+2. Acknowledge before the platform deadline and queue slow work. Use [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md) to record event IDs and prevent duplicate actions when deliveries repeat.
+3. Keep installation tokens in a vault as described in [secrets-and-credential-management](../secrets-and-credential-management/SKILL.md). Rotate tokens and revoke them on uninstall. Justify each scope and handle uninstall and data removal under platform and privacy policies.
+4. Respect rate limits with an outbound queue, exponential backoff, and rate information in responses. Batch messages where permitted and degrade gracefully. For WhatsApp and other platforms with conversation windows, use approved templates outside the window and honor consent and opt-outs.
+5. Provide discoverable commands, help, confirmation for destructive actions, clear errors, and threaded replies where useful. Include alt text and cues beyond color or emoji. For AI assistants, use [conversational-assistant-design](../conversational-assistant-design/SKILL.md) and [agent-prompt-injection-defense](../agent-prompt-injection-defense/SKILL.md) to handle untrusted user text.
+6. Use a test workspace or number to verify installation, commands, interactive messages, invalid signatures, duplicate deliveries, rate limits, token revocation, and uninstall. Verify that logs exclude sensitive content and that delivery failures and lag are monitored.
+7. Deliver code, manifest, scopes, URLs, test evidence, platform installation and review steps, and known limitations.
 
-### Exemplo
+### Example
 
-Para um comando `/escala` no Slack, valide a assinatura da requisição, responda em menos de três segundos com uma confirmação, processe a consulta em segundo plano, publique o resultado com o `response_url`, ignore o reenvio do mesmo evento e peça apenas os escopos de comando e de leitura do canal.
+For Slack's `/escala` command, verify the request signature, acknowledge within three seconds, and process the lookup in the background. Post the result with `response_url`, deduplicate retries, and request only the command and channel-reading scopes needed.
 
-## Skills relacionadas
+## Related skills
 
-- [workflow-automation-and-integrations](../workflow-automation-and-integrations/SKILL.md) para fluxos entre sistemas com ferramentas low-code.
-- [conversational-assistant-design](../conversational-assistant-design/SKILL.md) para o desenho da conversa e de assistentes com IA.
-- [outbound-webhook-architecture](../outbound-webhook-architecture/SKILL.md) para o lado emissor de webhooks.
-- [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md) para tratar eventos repetidos.
-- [rate-limiting-and-backpressure](../rate-limiting-and-backpressure/SKILL.md) para limites de taxa e filas.
+- [workflow-automation-and-integrations](../workflow-automation-and-integrations/SKILL.md) for low-code cross-system workflows.
+- [conversational-assistant-design](../conversational-assistant-design/SKILL.md) for conversation and AI assistant design.
+- [outbound-webhook-architecture](../outbound-webhook-architecture/SKILL.md) for webhook publishers.
+- [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md) for duplicate events.
+- [rate-limiting-and-backpressure](../rate-limiting-and-backpressure/SKILL.md) for rate limits and queues.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
