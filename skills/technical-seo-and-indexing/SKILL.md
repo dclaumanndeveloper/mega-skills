@@ -3,32 +3,32 @@ name: technical-seo-and-indexing
 description: "Use when auditing technical SEO, implementing indexation controls, or validating site migrations. Use ao auditar rastreamento e indexação ou implementar SEO técnico em sites novos e existentes."
 ---
 
-# SEO técnico e indexação de sites
+# Technical SEO and site indexing
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Leia a configuração de rotas, renderização, metadados e deploy. Em sites existentes, inventarie templates e amostre URLs públicas, privadas, multilingues, paginadas e com filtros. Em projetos novos, faça o inventário a partir das rotas previstas.
-2. Para cada grupo, defina a URL canônica, a intenção de indexação e a origem dos metadados. Confira respostas HTTP, redirecionamentos, links internos, robots.txt, sitemaps, meta robots, X-Robots-Tag e HTML inicial e renderizado.
-3. Se houver acesso a dados do Search Console, confronte a intenção de indexação com o estado observado pelo buscador. Registre a URL, a evidência, o impacto e a correção proposta. Em migrações, prepare o mapa de URLs antigas e destinos equivalentes.
-4. Entregue o relatório priorizado e os critérios de aceite por template. Em pedidos de auditoria, encerre após o relatório.
+1. Review routes, rendering, metadata, and deployment. For existing sites, inventory templates and sample public, private, multilingual, paginated, and filtered URLs. For new sites, inventory planned routes.
+2. Define canonical URLs, indexing intent, and metadata sources by group. Check HTTP responses, redirects, internal links, robots.txt, sitemaps, meta robots, X-Robots-Tag, and initial and rendered HTML.
+3. When Search Console data is available, compare indexing intent with the search engine's observed state. Record the URL, evidence, impact, and proposed fix. For migrations, map old URLs to equivalent destinations.
+4. Deliver a prioritized report and acceptance criteria by template. For audits, stop after the report.
 
-## Parte 2 — Implementação e testes
+## Part 2 — Implementation and testing
 
-1. Reutilize os recursos da stack para aplicar metadados, URLs canônicas absolutas e dados estruturados coerentes com o conteúdo visível. Quando houver páginas localizadas equivalentes, valide os destinos e vínculos recíprocos de hreflang.
-2. Gere sitemaps com URLs públicas, canônicas e indexáveis que respondam com sucesso. Configure robots.txt para orientar rastreamento e use noindex nas páginas públicas que devem ficar fora do índice, mantendo a diretiva acessível ao rastreador. Proteja páginas privadas e ambientes restritos com autenticação.
-3. Aplique redirecionamentos permanentes para destinos equivalentes em migrações definitivas. Atualize links internos e sitemaps. Retorne 404 ou 410 conforme a política do site quando o conteúdo removido não tiver substituto.
-4. Valide em ambiente de teste URLs representativas de cada template, incluindo status HTTP, canônicas, diretivas, HTML renderizado, dados estruturados e ausência de ciclos ou cadeias de redirecionamento. Inclua verificações de regressão para as páginas críticas.
-5. Entregue as alterações, as evidências e as pendências. Após um deploy autorizado, valide os sinais publicados e registre quais estados de indexação ainda dependem de novo rastreamento pelo buscador.
+1. Reuse the stack's tools for metadata, absolute canonical URLs, and structured data consistent with visible content. Verify hreflang destinations and reciprocal links for equivalent localized pages.
+2. Generate sitemaps from public, canonical, indexable URLs with successful responses. Use robots.txt to guide crawlers. Keep noindex directives accessible to crawlers for public pages that should stay out of the index. Require authentication for private pages and restricted environments.
+3. Apply permanent redirects to equivalent destinations in permanent migrations and update internal links and sitemaps. Return 404 or 410 according to site policy for removed content without a replacement.
+4. Test representative URLs by template in a test environment. Verify status codes, canonicals, directives, rendered HTML, and structured data. Check for redirect loops and chains and cover critical pages with regression tests.
+5. Deliver changes, evidence, and outstanding checks. After authorized deployment, verify published signals and report indexing states that still require recrawling.
 
-### Exemplo
+### Example
 
-Antes de migrar um site, mapeie as URLs antigas e novas, configure redirecionamentos permanentes, confira robots, sitemap e canônicas e acompanhe a indexação depois da virada.
+Before migrating a site, map old URLs to new ones, configure permanent redirects, verify robots directives, sitemaps, and canonicals, and monitor indexing after cutover.
 
-## Skills relacionadas
+## Related skills
 
-- [frontend-performance-optimization](../frontend-performance-optimization/SKILL.md) para desempenho e Core Web Vitals.
-- [internationalization-and-localization](../internationalization-and-localization/SKILL.md) para estratégia de idiomas e localidades.
-- [editorial-content-production](../editorial-content-production/SKILL.md) para a produção do conteúdo que será indexado.
-- [conversion-optimization-and-landing-pages](../conversion-optimization-and-landing-pages/SKILL.md) para converter o tráfego que chega pelos buscadores.
+- [frontend-performance-optimization](../frontend-performance-optimization/SKILL.md) for performance and Core Web Vitals.
+- [internationalization-and-localization](../internationalization-and-localization/SKILL.md) for language and locale strategy.
+- [editorial-content-production](../editorial-content-production/SKILL.md) for producing indexable content.
+- [conversion-optimization-and-landing-pages](../conversion-optimization-and-landing-pages/SKILL.md) for converting organic search traffic.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
