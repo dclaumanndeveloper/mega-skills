@@ -3,34 +3,34 @@ name: iot-and-embedded-systems
 description: "Use when designing, building, or reviewing IoT devices and embedded software: firmware structure, connectivity (MQTT), power and memory limits, secure boot and updates, device identity, and fleet operations. Use para projetar, construir ou revisar dispositivos IoT e software embarcado: estrutura do firmware, conectividade (MQTT), limites de energia e memória, boot seguro e atualizações, identidade do dispositivo e operação de frotas."
 ---
 
-# IoT e sistemas embarcados
+# IoT and embedded systems
 
-Esta skill trata de **dispositivos e firmware** e da sua conexão com a nuvem. Chaves e certificados ficam em `../cryptographic-key-lifecycle/SKILL.md` e `../tls-certificate-and-pki-management/SKILL.md`, ingestão de dados em `../time-series-data-modeling/SKILL.md`, mensageria em `../rabbitmq-implementation/SKILL.md` e `../kafka-stream-processing/SKILL.md`, observabilidade em `../microservices-observability/SKILL.md`, revisão de segurança em `../cybersecurity-review/SKILL.md` e rede local em `../home-and-office-network-optimization/SKILL.md`.
+This skill covers **devices, firmware, and their cloud connection**. See `../cryptographic-key-lifecycle/SKILL.md` and `../tls-certificate-and-pki-management/SKILL.md` for keys and certificates, `../time-series-data-modeling/SKILL.md` for data ingestion, `../rabbitmq-implementation/SKILL.md` and `../kafka-stream-processing/SKILL.md` for messaging, `../microservices-observability/SKILL.md` for observability, `../cybersecurity-review/SKILL.md` for security review, and `../home-and-office-network-optimization/SKILL.md` for local networking.
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and assessment
 
-1. Defina o produto e as restrições: microcontrolador ou placa (por exemplo, ESP32, STM32, Raspberry Pi), sistema operacional ou RTOS, memória, energia (bateria ou rede elétrica), conectividade (Wi-Fi, BLE, LoRa, celular), ambiente e vida útil esperada.
-2. Revise a estrutura do firmware: separação entre hardware e lógica (camada de abstração), tratamento de interrupções, uso de memória (sem alocação dinâmica imprevisível), tarefas e prioridades, watchdog e recuperação de falhas, e testabilidade fora do hardware.
-3. Revise a conectividade: protocolo (MQTT, CoAP, HTTP), qualidade de serviço, reconexão com espera progressiva, buffer de dados sem rede, sincronização de relógio e consumo de energia e de dados.
-4. Revise a segurança: identidade única por dispositivo (certificado ou chave em elemento seguro, nunca credencial comum a toda a frota), boot seguro, atualização assinada com reversão, interfaces de depuração desativadas em produção, comunicação criptografada e minimização dos dados coletados.
-5. Revise a operação da frota: provisionamento, atualização remota gradual (OTA), telemetria de saúde, revogação de dispositivos comprometidos, fim de vida e privacidade de dados do usuário.
+1. Define the product and its constraints, including microcontroller or board (for example, ESP32, STM32, or Raspberry Pi), OS or RTOS, memory, battery or mains power, connectivity (Wi-Fi, BLE, LoRa, or cellular), operating environment, and expected service life.
+2. Review firmware structure, including hardware abstraction, interrupt handling, predictable memory allocation, tasks and priorities, the watchdog and failure recovery, and testability away from the hardware.
+3. Review connectivity protocols such as MQTT, CoAP, or HTTP, quality of service, reconnection with backoff, offline buffering, clock synchronization, and power and data usage.
+4. Review per-device identity using a certificate or a key in a secure element, secure boot, signed updates with rollback, disabled production debug interfaces, encrypted communications, and data minimization. Keep credentials unique to each device.
+5. Review fleet provisioning, staged over-the-air (OTA) updates, health telemetry, revocation of compromised devices, end-of-life procedures, and user data privacy.
 
-Em **modo somente leitura**, entregue os achados, no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem gravar firmware nem acessar dispositivos.
+In **read-only mode**, deliver findings using `Severity | Source | Evidence | Applicability/Status | Recommended action` without flashing firmware or accessing devices.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Estruture o firmware em camadas, com a lógica testável no computador (testes unitários com simuladores ou stubs de hardware) e o hardware isolado em drivers finos. Habilite o watchdog e trate todas as falhas de comunicação.
-2. Configure identidade e segurança desde o início: credenciais por dispositivo provisionadas na fabricação, boot seguro, atualizações assinadas e verificação de integridade antes de aplicar, com partição de reversão.
-3. Meça o consumo de energia e o uso de memória e de CPU no hardware real, e valide o comportamento em condições adversas: queda de energia no meio de uma atualização, rede instável, temperatura e reinícios repetidos.
-4. Implemente a atualização remota de forma gradual (percentual da frota, janela, parada automática em falha) e a telemetria de saúde, e teste a revogação de um dispositivo.
-5. Documente o hardware, o processo de gravação, a segurança e o plano de fim de vida e registre o que não foi testado em dispositivos reais.
+1. Layer the firmware so logic can be unit-tested on a computer with simulation or hardware stubs. Isolate hardware access in thin drivers. Enable the watchdog and handle communications failures.
+2. Provision unique credentials at manufacturing time. Enable secure boot, verify signed updates before applying them, and provide a rollback partition.
+3. Measure power, memory, and CPU use on physical hardware. Verify behavior after power loss during an update, unstable connectivity, temperature extremes, and repeated restarts.
+4. Roll out remote updates gradually. Define the fleet percentage, deployment window, and automatic stop conditions. Add health telemetry and test device revocation.
+5. Document hardware, flashing, security, and end-of-life procedures. Record checks that remain unverified on physical devices.
 
-## Entrega
+## Deliverables
 
-Entregue a arquitetura, o firmware ou os achados, os testes (em simulação e no hardware), as medições de energia e memória, o plano de atualização e segurança da frota e o que não foi verificado.
+Deliver the architecture, firmware or findings, simulation and hardware test results, power and memory measurements, fleet update and security plans, and outstanding checks.
 
-### Exemplo
+### Example
 
-Em um sensor a bateria que reinicia ao perder a conexão MQTT, adicione reconexão com espera progressiva, buffer local dos últimos valores, watchdog e teste, no hardware, uma queda de energia durante uma atualização OTA com reversão automática.
+If a battery-powered sensor reboots when MQTT disconnects, add reconnection with backoff, buffer recent readings locally, and enable a watchdog. On the hardware, verify automatic rollback after power loss during an OTA update.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
