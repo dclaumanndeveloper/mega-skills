@@ -3,41 +3,41 @@ name: product-pricing-and-packaging
 description: "Use when defining or changing product pricing and packaging: value metrics, plan tiers, price points, discounts, price tests, and migration of existing customers. Use para definir ou mudar a precificação e a embalagem de um produto: métrica de valor, planos, preços, descontos, testes de preço e migração de clientes existentes."
 ---
 
-# Precificação e planos de produto
+# Product pricing and packaging
 
-Esta skill trata de **decidir o que cobrar e como empacotar**. A implementação da cobrança fica em [subscription-billing](../subscription-billing/SKILL.md), o acesso e as cotas por plano em [subscription-entitlements-and-quotas](../subscription-entitlements-and-quotas/SKILL.md), a validação por experimento em [ab-testing-experimentation](../ab-testing-experimentation/SKILL.md), a análise do que clientes dizem em [customer-feedback-and-voice-of-customer](../customer-feedback-and-voice-of-customer/SKILL.md) e a decisão de fornecedores em [build-vs-buy-and-vendor-evaluation](../build-vs-buy-and-vendor-evaluation/SKILL.md).
+Use this skill to decide **what to charge for and how to package it**. See [subscription-billing](../subscription-billing/SKILL.md) for billing implementation, [subscription-entitlements-and-quotas](../subscription-entitlements-and-quotas/SKILL.md) for plan access and quotas, [ab-testing-experimentation](../ab-testing-experimentation/SKILL.md) for experiments, [customer-feedback-and-voice-of-customer](../customer-feedback-and-voice-of-customer/SKILL.md) for customer feedback, and [build-vs-buy-and-vendor-evaluation](../build-vs-buy-and-vendor-evaluation/SKILL.md) for vendor decisions.
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Review and planning
 
-1. Descreva o objetivo da mudança (crescer a base, aumentar a receita por cliente, reduzir o cancelamento, abrir um novo segmento) e as restrições: contratos vigentes, custo de atender, concorrentes e limites legais ou de plataforma.
-2. Entenda o valor entregue e quem o percebe: segmentos de clientes, tarefa resolvida, alternativas que eles usam, quanto economizam ou ganham. Use entrevistas, dados de uso e de vendas, em vez de basear o preço só no custo ou na concorrência.
-3. Conheça o custo para servir por cliente e por unidade de uso (infraestrutura, suporte, custo de modelos de IA ou de terceiros), para que nenhum plano tenha margem negativa em uso intenso.
-4. Levante a situação atual: planos, preços, descontos praticados, conversão, receita por cliente, retenção por plano e o motivo de cancelamento e de rebaixamento.
+1. Define the goal, such as growing the customer base, increasing revenue per customer, reducing churn, or entering a new segment. List constraints, including existing contracts, cost to serve, competitors, and legal or platform rules.
+2. Identify who receives value, what task the product solves, which alternatives customers use, and what they save or gain. Use interviews, usage, and sales data alongside cost and competitor data.
+3. Calculate the cost to serve per customer and unit of usage, including infrastructure, support, AI models, and third-party services. Check margins under heavy usage.
+4. Establish the baseline for plans, prices, discounts, conversion, revenue per customer, retention by plan, and reasons for cancellation and downgrade.
 
-Em **modo somente leitura**, entregue os achados sobre a estrutura de preços e planos no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem alterar o projeto.
+In **read-only mode**, deliver findings as `Severity | Origin | Evidence | Applicability/Status | Recommended action` without changing the project.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Escolha a métrica de valor: a unidade que cresce com o valor que o cliente recebe (assentos, volume, projetos, resultados) e é simples de entender e de medir. Prefira uma métrica que o cliente consiga prever, para não gerar surpresa na fatura.
-2. Desenhe os planos para segmentos distintos, com diferenças claras entre eles (cada degrau resolve um problema maior), poucos níveis, um plano de entrada e um de maior valor, e limites que empurram para o plano superior no momento em que o valor aumenta.
-3. Defina os preços com faixas de disposição a pagar (pesquisa de sensibilidade, comparação com alternativas e testes), observando margem, ancoragem e arredondamento, e trate descontos por política (volume, ciclo anual, ONGs) em vez de exceções caso a caso.
-4. Valide antes de lançar para todos: teste em novos clientes ou em um segmento, compare conversão, receita por cliente e retenção, conforme [ab-testing-experimentation](../ab-testing-experimentation/SKILL.md), e preste atenção aos limites legais e de transparência sobre preços diferentes para públicos diferentes.
-5. Planeje a migração de clientes existentes: respeite contratos e preços anteriores por um período, avise com antecedência, explique o benefício e ofereça um caminho de saída. Alinhe vendas, suporte e financeiro antes do anúncio.
-6. Implemente em [subscription-billing](../subscription-billing/SKILL.md) e [subscription-entitlements-and-quotas](../subscription-entitlements-and-quotas/SKILL.md) versionando os planos, e acompanhe conversão, receita por cliente, cancelamentos, rebaixamentos e margem. Revise a estrutura periodicamente.
+1. Choose a value metric that grows with the benefit customers receive, such as seats, volume, projects, or outcomes. Prefer a unit customers can understand, measure, and forecast.
+2. Design a small set of tiers for distinct segments, including an entry tier and a higher-value tier. Give each tier a clear purpose and set upgrade thresholds where customer value increases.
+3. Set prices using willingness-to-pay ranges from sensitivity research, alternatives, and tests. Consider margins, price anchoring, and rounding. Define consistent discount policies for volume, annual billing, or nonprofits.
+4. Test with new customers or a limited segment before broad release. Compare conversion, revenue per customer, and retention using [ab-testing-experimentation](../ab-testing-experimentation/SKILL.md). Check legal and transparency requirements for offering different prices to different audiences.
+5. Plan migration for existing customers. Honor current agreements and retain prior prices for the agreed period. Give advance notice, explain the benefit, and offer a way to opt out. Align sales, support, and finance before announcing the change.
+6. Implement versioned plans using [subscription-billing](../subscription-billing/SKILL.md) and [subscription-entitlements-and-quotas](../subscription-entitlements-and-quotas/SKILL.md). Monitor conversion, revenue per customer, cancellations, downgrades, and margin. Review the structure periodically.
 
-## Entrega
+## Delivery
 
-Entregue o objetivo e as restrições, a análise de valor e de custo, a métrica de valor, a estrutura de planos e preços com justificativa, a política de descontos, o plano de testes, o plano de migração e comunicação e as métricas de acompanhamento.
+Deliver the goal and constraints, value and cost analysis, value metric, tier and price rationale, discount policy, experiment plan, migration and communications plan, and tracking metrics.
 
-### Exemplo
+### Example
 
-Para um produto cobrado por assento que gera custo alto de IA para poucos clientes, adote uma franquia mensal de uso no plano intermediário, teste com novos clientes por 60 dias, mantenha clientes atuais no preço anterior por 6 meses e acompanhe margem por plano.
+For a per-seat product where a few customers generate high AI costs, add a monthly usage allowance to the middle tier. Test with new customers for 60 days, honor existing prices for six months, and monitor margin by plan.
 
-## Skills relacionadas
+## Related skills
 
-- [subscription-billing](../subscription-billing/SKILL.md) para implementar a cobrança dos planos.
-- [subscription-entitlements-and-quotas](../subscription-entitlements-and-quotas/SKILL.md) para limites e acesso por plano.
-- [ab-testing-experimentation](../ab-testing-experimentation/SKILL.md) para validar preços com experimento.
-- [customer-feedback-and-voice-of-customer](../customer-feedback-and-voice-of-customer/SKILL.md) para ouvir o que os clientes valorizam.
+- [subscription-billing](../subscription-billing/SKILL.md) for implementing billing.
+- [subscription-entitlements-and-quotas](../subscription-entitlements-and-quotas/SKILL.md) for plan limits and access.
+- [ab-testing-experimentation](../ab-testing-experimentation/SKILL.md) for validating prices with experiments.
+- [customer-feedback-and-voice-of-customer](../customer-feedback-and-voice-of-customer/SKILL.md) for understanding what customers value.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply equivalent minimum checks and record open items.
