@@ -3,38 +3,38 @@ name: ai-system-improvement
 description: Use when diagnosing, evaluating, or improving existing AI systems, including LLM assistants, agents, RAG pipelines, and traditional machine learning models. Use também para diagnosticar, avaliar ou melhorar sistemas de IA, LLMs, RAG, agentes e modelos de ML.
 ---
 
-# Aprimoramento de sistemas de IA
+# AI system improvement
 
-Diagnostique o comportamento atual, implemente mudanças sustentadas por evidência e entregue uma comparação reproduzível. A melhoria deve atender ao objetivo da tarefa e aos limites de qualidade, custo, latência e segurança.
+Diagnose current behavior, make evidence-based changes, and deliver a reproducible comparison. Improvements must meet the task objective and quality, cost, latency, and security limits.
 
-**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
+**Execution mode.** For reviews and audits, work in read-only mode and deliver a diagnosis and prioritized plan. Change files, CI, deployments, or the environment only when the request explicitly authorizes implementation.
 
-## 1. Estabelecer a referência
+## 1. Establish the baseline
 
-- Identifique as tarefas dos usuários, erros recorrentes, contratos de entrada e saída e limites operacionais. Defina antes dos experimentos a métrica principal, os recortes críticos e os limites aceitáveis para promoção e reversão.
-- Registre a revisão do código, modelos, prompts, parâmetros, ferramentas, corpus ou datasets e configuração da infraestrutura. Crie casos representativos com exemplos de sucesso, falha e borda. Reserve casos independentes para a avaliação final e proteja dados sensíveis.
-- Execute a versão atual sob condições registradas. Guarde evidências, custo, latência e resultados por tarefa ou coorte. Documente amostra, variabilidade e casos que dependem de julgamento humano.
+- Identify user tasks, recurring errors, input and output contracts, and operational limits. Before experimenting, define the primary metric, critical segments, and promotion and rollback thresholds.
+- Record the code revision, models, prompts, parameters, tools, corpus or datasets, and infrastructure configuration. Build representative success, failure, and edge cases. Hold out independent cases for final evaluation and protect sensitive data.
+- Run the current version under recorded conditions. Save evidence, costs, latency, and results by task or cohort. Document sample sizes, variability, and cases requiring human judgment.
 
-## 2. Diagnosticar e implementar
+## 2. Diagnose and implement
 
-| Sistema | Onde investigar e o que ajustar |
+| System | What to investigate and adjust |
 | --- | --- |
-| LLM | Examine prompt, contexto, modelo, parâmetros, formato, tokens e chamadas repetidas. Teste alterações isoladas quando possível. Verifique qualidade das respostas, uso de ferramentas, falhas de formato e comportamento quando faltarem dados. |
-| RAG | Meça se o recuperador encontra os trechos corretos e se as permissões são aplicadas. Depois verifique se cada afirmação relevante é sustentada pela fonte citada. Teste segmentação, metadados, busca, reranking e montagem do contexto conforme a causa. Use avaliações distintas para ausência de evidência e para evidência presente com resposta incorreta. |
-| Agentes | Inspecione passos, decisões de ferramenta, estados, falhas, reprises e efeitos externos. Teste permissões, limites de execução, entradas não confiáveis e recuperação segura. Preserve ações que exigem autorização humana. |
-| ML tradicional | Use [machine-learning-development](../machine-learning-development/SKILL.md). Investigue qualidade dos dados, vazamento, drift, atributos, calibração e limiares. Compare por coorte e reporte tamanho e incerteza, especialmente em grupos pequenos. |
+| LLM | Inspect prompts, context, model, parameters, output format, token usage, and repeated calls. Isolate changes where possible. Check answer quality, tool use, format failures, and behavior when data is missing. |
+| RAG | Check whether retrieval finds the right passages and enforces permissions. Verify that cited sources support each material claim. Test chunking, metadata, search, reranking, and context assembly according to the cause. Evaluate missing evidence separately from incorrect answers given adequate evidence. |
+| Agents | Inspect steps, tool decisions, state, failures, replay, and external effects. Test permissions, execution limits, untrusted inputs, and safe recovery. Preserve required human authorization. |
+| Traditional ML | Use [machine-learning-development](../machine-learning-development/SKILL.md). Investigate data quality, leakage, drift, features, calibration, and thresholds. Compare cohorts and report sample sizes and uncertainty, especially for small groups. |
 
-- Priorize a menor mudança que resolve a causa observada. Compare candidatos com orçamento e condições equivalentes. Antes de recorrer a ajuste fino, esgote prompt, contexto e RAG: ele serve melhor a estilo, formato e comportamento estáveis que a conhecimento que muda. Use-o quando houver exemplos adequados, revisados e separados do conjunto de avaliação, e evidência de que o ganho compensa o custo de treino, de versionamento e de reavaliação a cada troca do modelo-base.
-- Preserve contratos e integre a mudança pelo ponto de entrada normal. Registre diffs, versões de artefatos e configurações, incluindo como reverter.
+- Start with the smallest change that addresses the observed cause. Compare candidates under equivalent budgets and conditions. Investigate prompts, context, and retrieval before fine-tuning. Fine-tuning is suited to stable style, format, and behavior. Use it when suitable reviewed examples are separate from the evaluation set and measured gains justify training, versioning, and reevaluation after base-model changes.
+- Preserve contracts and integrate changes through the normal entry point. Record diffs, artifact versions, configuration, and rollback procedures.
 
-## 3. Avaliar e entregar
+## 3. Evaluate and deliver
 
-- Execute avaliações de regressão e o conjunto reservado nas configurações comparáveis. Repita avaliações quando a saída for estocástica. Use critérios verificáveis e revisão humana amostral para qualidade subjetiva ou casos críticos. Se usar um LLM avaliador, compare seu julgamento com exemplos revisados.
-- Compare sucesso por tarefa, qualidade das fontes, erros, custos por tarefa concluída e latência, incluindo percentis quando disponíveis. Registre tamanhos de amostra, dispersão e regressões mesmo se a média subir.
-- Entregue as alterações e um relatório com causas, hipóteses testadas, comparação antes e depois, limitações e decisão por candidato, reportando os achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Promova apenas se atender aos critérios definidos. Para implantação autorizada, use amostragem de tráfego ou implantação gradual e monitore os limites de reversão. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
+- Run regression checks and the held-out set under comparable configurations. Repeat evaluations for stochastic outputs. Use verifiable criteria and sample-based human review for subjective quality or critical cases. Calibrate LLM judges against human-reviewed examples.
+- Compare task success, source quality, errors, cost per completed task, and latency percentiles where available. Report sample sizes, dispersion, and regressions even when the mean improves.
+- Deliver the changes and a report covering causes, tested hypotheses, before-and-after results, limits, and decisions by candidate. Record findings using `Severity | Source | Evidence | Applicability/Status | Recommended action`. Promote only when defined criteria are met. For authorized deployment, sample traffic or roll out gradually and monitor rollback thresholds. In a partial installation, use equivalent minimum checks for unavailable related skills and record outstanding or out-of-scope work.
 
-### Exemplo
+### Example
 
-Se as citações do RAG piorarem e o custo subir, fixe o corpus e os casos de avaliação. Verifique se a fonte correta já estava entre os trechos recuperados. Quando estava presente, teste seleção de contexto e geração com os mesmos documentos. Quando estava ausente, teste recuperação. Compare a sustentação das citações, o custo e a latência antes de promover uma alteração.
+If RAG citations worsen and cost rises, fix the corpus and evaluation cases. Check whether retrieval already found the correct source. If it did, test context selection and generation using the same documents. Otherwise, test retrieval. Compare citation support, cost, and latency before promotion.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
