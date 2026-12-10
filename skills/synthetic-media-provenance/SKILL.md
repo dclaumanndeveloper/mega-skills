@@ -3,31 +3,31 @@ name: synthetic-media-provenance
 description: "Use when recording or verifying provenance for AI-generated or edited media and preparing public disclosures. Use ao verificar a proveniência e rotular mídia gerada ou modificada por IA."
 ---
 
-# Proveniência e transparência de mídia gerada por IA
+# Provenance and transparency of AI-generated media
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Identifique o arquivo mestre, as versões de entrega e as imagens, vozes e cenas geradas ou modificadas por IA. Reúna as evidências disponíveis de origem e edição e registre o que ainda é desconhecido.
-2. Consulte os requisitos atuais de divulgação de cada destino e identifique onde a declaração aparece ao público. Defina o texto, o idioma e a posição conforme o formato e a finalidade da publicação.
-3. Determine quais formatos e ferramentas permitem anexar e verificar credenciais C2PA. Registre quem pode assinar e quais metadados podem ser públicos. Para pedidos de auditoria, entregue as lacunas e os critérios de aceite.
+1. Identify the master file, the delivery versions and the images, voices and scenes generated or modified by AI. Gather the available evidence of origin and editing and record what is still unknown.
+2. Consult each destination's current disclosure requirements and identify where the statement appears to the public. Define the text, language and position according to the format and purpose of the publication.
+3. Determine which formats and tools allow attaching and verifying C2PA credentials. Record who can sign and which metadata may be public. For audit requests, deliver the gaps and the acceptance criteria.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Mantenha um manifesto versionado com a referência do arquivo, o digest, a origem dos componentes e as transformações pertinentes. Para credenciais C2PA, use as alegações suportadas pela ferramenta e assine o arquivo de entrega após as edições.
-2. Verifique a associação da credencial ao arquivo, o estado da assinatura e a identidade do assinante conforme a política de confiança. Registre separadamente alegações declaradas, evidências verificadas e lacunas. Uma assinatura válida demonstra a integridade das alegações associadas ao arquivo.
-3. Prepare a divulgação pública conforme o canal, incluindo texto visível, descrição ou o campo oficial quando aplicável. Descreva de forma específica o que foi gerado ou alterado e evite expor dados privados da produção.
-4. Após converter ou exportar, verifique novamente a credencial. Em publicações autorizadas, confira a declaração e a disponibilidade dos metadados na versão entregue pela plataforma. Se a plataforma remover as credenciais, registre a limitação e confirme a divulgação no canal de destino.
-5. Entregue o manifesto, o resultado da verificação e o texto de divulgação por canal. Identifique as versões e verificações pendentes.
+1. Keep a versioned manifest with the file reference, the digest, the origin of the components and the relevant transformations. For C2PA credentials, use the claims the tool supports and sign the delivery file after the edits.
+2. Verify the credential's binding to the file, the state of the signature and the signer's identity per the trust policy. Record declared claims, verified evidence and gaps separately. A valid signature demonstrates the integrity of the claims associated with the file.
+3. Prepare the public disclosure according to the channel, including visible text, description or the official field where applicable. Describe specifically what was generated or altered and avoid exposing private production data.
+4. After converting or exporting, verify the credential again. For authorized publications, check the statement and the availability of the metadata in the version the platform delivers. If the platform strips the credentials, record the limitation and confirm the disclosure on the destination channel.
+5. Deliver the manifest, the verification result and the disclosure text per channel. Identify the versions and checks still pending.
 
-### Exemplo
+### Example
 
-Ao publicar uma imagem gerada por IA, registre a ferramenta, o prompt e as edições, inclua os metadados de proveniência e a divulgação pública e verifique que a informação sobrevive à exportação.
+When publishing an AI-generated image, record the tool, the prompt and the edits, include the provenance metadata and the public disclosure and verify that the information survives export.
 
-## Referência e skills relacionadas
+## Reference and related skills
 
-- [C2PA — Coalition for Content Provenance and Authenticity](https://c2pa.org/) para manifestos, assinaturas e verificação.
-- [media-asset-and-rights-management](../media-asset-and-rights-management/SKILL.md) para direitos de uso e registro de versões.
-- [video-quality-control-and-export](../video-quality-control-and-export/SKILL.md) para conferir o arquivo final.
-- [image-production-and-editing](../image-production-and-editing/SKILL.md) para imagens geradas por IA e sua divulgação.
+- [C2PA — Coalition for Content Provenance and Authenticity](https://c2pa.org/) for manifests, signatures and verification.
+- [media-asset-and-rights-management](../media-asset-and-rights-management/SKILL.md) for usage rights and version records.
+- [video-quality-control-and-export](../video-quality-control-and-export/SKILL.md) to check the final file.
+- [image-production-and-editing](../image-production-and-editing/SKILL.md) for AI-generated images and their disclosure.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

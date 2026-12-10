@@ -3,30 +3,30 @@ name: media-asset-and-rights-management
 description: "Use when organizing or versioning media assets or checking usage rights before publication. Use ao versionar ativos de mídia e verificar direitos de uso por destino."
 ---
 
-# Gestão de ativos e direitos de uso de mídia
+# Media asset and usage rights management
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Inventarie imagens, vídeos, músicas, fontes, vozes e outros ativos incorporados. Registre origem, titular ou fornecedor, versão e local de uso. Inclua elementos de templates e ativos gerados quando aplicável.
-2. Confira licenças e autorizações da versão usada. Registre usos permitidos, canais, territórios, vigência, atribuição e restrições de adaptação ou redistribuição. Encaminhe termos ausentes ou conflitantes ao responsável pela decisão.
-3. Defina como identificar versões, guardar comprovantes com acesso restrito e relacionar cada publicação aos ativos usados. Em pedidos de auditoria, entregue o inventário com evidências, pendências e ações propostas.
+1. Inventory images, videos, music, fonts, voices and other embedded assets. Record origin, rights holder or supplier, version and place of use. Include template elements and generated assets where applicable.
+2. Check the licenses and authorizations of the version used. Record permitted uses, channels, territories, term, attribution and restrictions on adaptation or redistribution. Escalate missing or conflicting terms to the person responsible for the decision.
+3. Define how to identify versions, keep proofs with restricted access and relate each publication to the assets used. For audit requests, deliver the inventory with evidence, open items and proposed actions.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Reutilize o armazenamento e o fluxo de versões do projeto. Atribua um identificador estável ao ativo e vincule cada versão à sua origem, ao arquivo ou digest e à evidência de direitos. Preserve a referência da versão usada quando houver substituição.
-2. Gere um manifesto por vídeo ou peça com as versões efetivamente incorporadas, inclusive em exportações em lote. Registre canal, formato e finalidade, como publicação orgânica ou anúncio, e compare com a autorização aplicável.
-3. Antes de publicar, confira vigência, escopo e atribuição. Sinalize ativos sem evidência suficiente para substituição ou revisão. Registre as decisões e, após uma substituição, verifique novamente a exportação e o manifesto.
-4. Teste casos de ativo sem registro, licença vencida, mudança de canal, atribuição obrigatória e substituição. Confira o conteúdo exportado e onde a atribuição será exibida. Entregue o inventário versionado, os manifestos e as pendências de direitos por destino.
+1. Reuse the project's storage and versioning flow. Assign a stable identifier to the asset and link each version to its origin, to the file or digest and to the rights evidence. Preserve the reference to the version used when there is a replacement.
+2. Generate a manifest per video or piece with the versions actually embedded, including in batch exports. Record channel, format and purpose, such as organic post or ad, and compare with the applicable authorization.
+3. Before publishing, check term, scope and attribution. Flag assets without enough evidence for replacement or review. Record the decisions and, after a replacement, verify the export and the manifest again.
+4. Test cases of an unregistered asset, an expired license, a channel change, required attribution and replacement. Check the exported content and where the attribution will be shown. Deliver the versioned inventory, the manifests and the open rights items per destination.
 
-### Exemplo
+### Example
 
-Antes de publicar um vídeo com música de terceiros, confira a licença do ativo para o destino e a data de vigência, registre a versão usada e substitua o que não tiver direito de uso.
+Before publishing a video with third-party music, check the asset's license for the destination and the term date, record the version used and replace whatever lacks usage rights.
 
-## Skills relacionadas
+## Related skills
 
-- [template-based-video-rendering](../template-based-video-rendering/SKILL.md) para vincular ativos a renders em lote.
-- [social-content-publishing](../social-content-publishing/SKILL.md) para publicar peças autorizadas.
-- [synthetic-media-provenance](../synthetic-media-provenance/SKILL.md) para registrar a proveniência de mídia sintética.
-- [image-production-and-editing](../image-production-and-editing/SKILL.md) para editar e exportar imagens estáticas.
+- [template-based-video-rendering](../template-based-video-rendering/SKILL.md) to link assets to batch renders.
+- [social-content-publishing](../social-content-publishing/SKILL.md) to publish authorized pieces.
+- [synthetic-media-provenance](../synthetic-media-provenance/SKILL.md) to record the provenance of synthetic media.
+- [image-production-and-editing](../image-production-and-editing/SKILL.md) to edit and export still images.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

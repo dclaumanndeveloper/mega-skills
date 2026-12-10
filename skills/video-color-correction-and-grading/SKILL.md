@@ -3,30 +3,30 @@ name: video-color-correction-and-grading
 description: "Use when correcting exposure and color continuity across video shots or applying a creative grade. Use ao corrigir cor entre planos e criar ou validar um estilo visual para vídeo."
 ---
 
-# Correção de cor e continuidade visual em vídeos
+# Color correction and visual continuity in videos
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Identifique o material de origem, perfis de câmera, espaço de cor, curva de transferência e formato de entrega. Confira metadados e configurações da linha do tempo. Registre ambiguidades antes de atribuir um perfil à imagem.
-2. Revise os planos em sequência com waveform, parade RGB e vectorscope quando disponíveis. Localize diferenças de exposição, balanço de branco, contraste, saturação e tons de pele. Escolha planos de referência por cena e identifique mudanças de iluminação intencionais.
-3. Defina a referência criativa e os critérios de aceite para continuidade, legibilidade em sombras e altas luzes e preservação de cores relevantes. Em pedidos de auditoria, entregue os achados com marcações de tempo.
+1. Identify the source material, camera profiles, color space, transfer curve and delivery format. Check metadata and timeline settings. Record ambiguities before assigning a profile to the image.
+2. Review the shots in sequence with waveform, RGB parade and vectorscope when available. Locate differences in exposure, white balance, contrast, saturation and skin tones. Choose reference shots per scene and identify intentional lighting changes.
+3. Define the creative reference and the acceptance criteria for continuity, legibility in shadows and highlights and preservation of relevant colors. For audit requests, deliver the findings with timestamps.
 
-## Parte 2 — Produção e validação
+## Part 2 — Production and validation
 
-1. Preserve o material original e configure o gerenciamento de cor conforme os perfis confirmados. Confira as transformações de entrada e saída para evitar conversões duplicadas. Em fontes mistas, valide uma amostra de cada câmera ou perfil.
-2. Corrija exposição e balanço de branco por plano e iguale planos adjacentes conforme a iluminação da cena. Use os instrumentos de medição e a reprodução dos cortes. Preserve diferenças motivadas pela narrativa e registre perdas já presentes na fonte.
-3. Aplique o estilo visual em correções ajustáveis. Revise contraste, saturação, pele e cores de referência antes de replicar o tratamento. Confira planos extremos e ajuste exceções sem perder a coerência da sequência.
-4. Exporte com os parâmetros de cor e metadados exigidos pelo destino. Reabra o arquivo exportado e confira cortes, sombras, altas luzes, tons de pele e consistência com a linha do tempo. Se houver versões SDR e HDR no escopo, valide cada uma no ambiente de reprodução apropriado.
-5. Entregue a versão final, os parâmetros de cor do projeto e da exportação e as evidências de revisão. Registre limitações de fonte, monitor ou reprodução.
+1. Preserve the original material and configure color management according to the confirmed profiles. Check the input and output transforms to avoid double conversions. With mixed sources, validate a sample from each camera or profile.
+2. Correct exposure and white balance per shot and match adjacent shots according to the scene's lighting. Use the measurement instruments and play the cuts. Preserve differences motivated by the narrative and record losses already present in the source.
+3. Apply the visual style in adjustable corrections. Review contrast, saturation, skin and reference colors before replicating the treatment. Check extreme shots and adjust exceptions without losing the coherence of the sequence.
+4. Export with the color parameters and metadata the destination requires. Reopen the exported file and check cuts, shadows, highlights, skin tones and consistency with the timeline. If SDR and HDR versions are in scope, validate each in the appropriate playback environment.
+5. Deliver the final version, the color parameters of the project and of the export and the review evidence. Record source, monitor or playback limitations.
 
-### Exemplo
+### Example
 
-Para uma entrevista gravada em duas câmeras, corrija exposição e balanço de branco para igualar os planos, aplique o estilo visual escolhido e confira o resultado nos monitores de forma de onda.
+For an interview recorded on two cameras, correct exposure and white balance to match the shots, apply the chosen visual style and check the result on the waveform monitors.
 
-## Referência e skills relacionadas
+## Reference and related skills
 
-- [Magnific](https://www.magnific.com/) para a referência de finalização de vídeo.
-- [professional-video-editing](../professional-video-editing/SKILL.md) para montagem e revisão dos planos.
-- [video-quality-control-and-export](../video-quality-control-and-export/SKILL.md) para conferir a exportação no destino.
+- [Magnific](https://www.magnific.com/) as the video finishing reference.
+- [professional-video-editing](../professional-video-editing/SKILL.md) for assembling and reviewing the shots.
+- [video-quality-control-and-export](../video-quality-control-and-export/SKILL.md) to check the export at the destination.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.

@@ -3,41 +3,41 @@ name: narrated-animated-video
 description: Use when turning a user-provided theme into an original animated cartoon video with photorealistic rendering and authorized cloned-voice narration. Use também para produzir vídeo animado narrado com personagens originais e voz autorizada.
 ---
 
-# Vídeo animado ultrarrealista com narração
+# Ultra-realistic narrated animated video
 
-Transforme o tema fornecido pelo usuário em um vídeo narrado com animação de cena. O resultado final deve mostrar movimento perceptível de personagens, objetos ou elementos do ambiente dentro de cada plano narrativo que exige ação. Use personagens originais de desenho animado com expressões e silhuetas estilizadas, materiais realistas, iluminação coerente e movimento com peso e contato convincentes.
+Turn the user's topic into a narrated video with scene animation. The final result must show perceptible movement of characters, objects or environment elements within each narrative shot that calls for action. Use original cartoon characters with stylized expressions and silhouettes, realistic materials, coherent lighting and movement with convincing weight and contact.
 
-## 1. Definir história, estilo e voz
+## 1. Define story, style and voice
 
-- Identifique tema, público, idioma, duração, proporção e destino. Se faltarem detalhes que não alterem o objetivo, use padrões reversíveis e registre as escolhas. Use os arquivos e referências autorizados pelo usuário.
-- Quando o usuário indicar um vídeo como referência de qualidade, examine o movimento, a atuação, os materiais, a iluminação, os enquadramentos e o ritmo dos cortes. Converta esses aspectos em critérios de aceitação para uma produção original. Se o vídeo estiver inacessível, registre essa limitação e use somente os critérios já confirmados.
-- Escreva o roteiro com abertura, desenvolvimento e desfecho. Em conteúdo factual, verifique afirmações relevantes e guarde as referências. Divida a narração em trechos que possam ser ajustados separadamente.
-- Use [authorized-voice-cloning](../authorized-voice-cloning/SKILL.md) para cadastrar uma voz ou selecionar um clone existente. Confirme o escopo autorizado para idioma, finalidade e canal. Preserve as amostras e identifique a narração como sintética na entrega. Se faltar autorização, solicite-a ou ofereça uma voz sintética licenciada como alternativa com aprovação do usuário.
+- Identify topic, audience, language, duration, aspect ratio and destination. If details are missing that do not change the goal, use reversible defaults and record the choices. Use the files and references the user authorized.
+- When the user points to a video as a quality reference, examine the movement, the acting, the materials, the lighting, the framing and the pace of the cuts. Convert these aspects into acceptance criteria for an original production. If the video is inaccessible, record that limitation and use only the criteria already confirmed.
+- Write the script with opening, development and resolution. For factual content, verify relevant claims and keep the references. Split the narration into passages that can be adjusted separately.
+- Use [authorized-voice-cloning](../authorized-voice-cloning/SKILL.md) to register a voice or select an existing clone. Confirm the authorized scope for language, purpose and channel. Preserve the samples and identify the narration as synthetic in the delivery. If authorization is missing, request it or offer a licensed synthetic voice as an alternative with the user's approval.
 
-## 2. Cronometrar o roteiro e planejar os planos
+## 2. Time the script and plan the shots
 
-- Gere um teste curto da voz autorizada para conferir pronúncia e ritmo. Finalize e cronometre os trechos de narração antes de produzir os planos finais. Use um animatic para validar o tempo e deixar margem para pausas, mudanças de cena e leitura de textos. Quando a voz final estiver pendente, use uma faixa provisória identificada.
-- Crie referências consistentes para personagens, figurino, objetos e cenários. Fixe paleta, materiais, escala e iluminação. Em cada plano, registre trecho narrado, duração, enquadramento, ação, referência visual e estado de continuidade na entrada e na saída.
-- Escolha ferramentas disponíveis que atendam à proporção, resolução e duração. Use as mesmas referências autorizadas em cada geração. Renderize e revise um plano representativo na qualidade pretendida antes de produzir o restante. Confira atuação legível, contato dos personagens com os objetos, qualidade de texturas e luz e continuidade do movimento. Se o teste ficar abaixo da referência, ajuste o método ou mantenha a cena como teste de movimento até atingir os critérios. Se houver texto na cena, adicione-o na edição quando isso preservar legibilidade e grafia.
+- Generate a short test of the authorized voice to check pronunciation and rhythm. Finalize and time the narration passages before producing the final shots. Use an animatic to validate timing and leave margin for pauses, scene changes and reading text. When the final voice is pending, use an identified temporary track.
+- Create consistent references for characters, costume, objects and settings. Fix palette, materials, scale and lighting. For each shot, record the narrated passage, duration, framing, action, visual reference and continuity state on entry and exit.
+- Choose available tools that meet the aspect ratio, resolution and duration. Use the same authorized references in each generation. Render and review one representative shot at the target quality before producing the rest. Check legible acting, contact between characters and objects, texture and light quality and continuity of movement. If the test falls below the reference, adjust the method or keep the scene as a motion test until it meets the criteria. If there is text in the scene, add it in the edit when that preserves legibility and spelling.
 
-## 3. Animar e finalizar
+## 3. Animate and finalize
 
-- Produza movimento plano a plano com geração de vídeo, animação 2D ou 3D, rig em camadas ou sequência de quadros desenhada. Inclua ações coerentes com o roteiro, como gestos, expressões, deslocamentos ou interação com objetos. Use zoom e panorâmica como movimentos de câmera adicionais.
-- Ilustrações fixas com zoom, panorâmica, parallax de câmera, cortes, efeitos de transição ou legendas animadas formam um animatic. Se não houver ferramenta capaz de gerar o movimento de cena necessário, informe a etapa bloqueada e identifique o material parcial como animatic ou storyboard.
-- Confira rosto, figurino, proporções, cenário, direção do movimento, continuidade de objetos e artefatos temporais. Refazer um plano deve preservar a duração e os pontos de encaixe, ou atualizar a timeline correspondente.
-- Monte a sequência com [professional-video-editing](../professional-video-editing/SKILL.md). Combine narração, ambientes e efeitos licenciados, e mantenha a fala inteligível. Adicione legendas revisadas e sincronizadas quando solicitadas.
-- Se uma revisão alongar a narração, cronometre novamente e redistribua os planos, use imagens de apoio ou regenere trechos. Encurte o roteiro quando isso preservar o sentido. Gere novamente apenas as frases afetadas, mantendo a configuração da voz. Preserve a naturalidade em vez de acelerar artificialmente a fala para encaixá-la.
+- Produce movement shot by shot with video generation, 2D or 3D animation, a layered rig or a hand-drawn frame sequence. Include actions consistent with the script, such as gestures, expressions, displacement or interaction with objects. Use zoom and pan as additional camera moves.
+- Still illustrations with zoom, pan, camera parallax, cuts, transition effects or animated captions make up an animatic. If no tool can generate the scene movement needed, report the blocked step and label the partial material as an animatic or storyboard.
+- Check face, costume, proportions, setting, direction of movement, object continuity and temporal artifacts. Redoing a shot must preserve the duration and the join points, or update the corresponding timeline.
+- Assemble the sequence with [professional-video-editing](../professional-video-editing/SKILL.md). Combine narration, licensed ambience and effects, and keep speech intelligible. Add reviewed, synchronized captions when requested.
+- If a revision lengthens the narration, time it again and redistribute the shots, use supporting images or regenerate passages. Shorten the script when that preserves the meaning. Regenerate only the affected sentences, keeping the voice configuration. Preserve naturalness instead of artificially speeding up speech to fit it.
 
-## 4. Verificar e entregar
+## 4. Verify and deliver
 
-Reproduza cada plano narrativo com ação e inspecione quadros no começo, meio e fim. Confirme que a ação muda ao longo do tempo em relação ao cenário, como um braço que se articula ou uma fruta que percorre a esteira. Quando houver movimento de câmera, compense mentalmente ou tecnicamente o deslocamento global ao comparar. Um plano que depende de movimento e só muda por transformação global de uma imagem fica pendente. Quando houver referência, compare os planos escolhidos com os critérios visuais e de movimento extraídos dela e registre qualquer diferença material. Reproduza o vídeo final para verificar história, continuidade visual, sincronismo, voz, inteligibilidade, legendas e enquadramento. Confira formato, duração e proporção. Entregue o vídeo e os arquivos solicitados, como roteiro, legendas ou narração separada. Informe as verificações feitas e os artefatos pendentes se a geração ou renderização estiver bloqueada. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
+Play each narrative shot with action and inspect frames at the start, middle and end. Confirm that the action changes over time relative to the setting, such as an arm that articulates or a fruit that travels along the conveyor. When there is camera movement, compensate mentally or technically for the global displacement when comparing. A shot that depends on movement and changes only through a global transformation of an image remains pending. When there is a reference, compare the chosen shots with the visual and movement criteria extracted from it and record any material difference. Play the final video to verify story, visual continuity, sync, voice, intelligibility, captions and framing. Check format, duration and aspect ratio. Deliver the video and the requested files, such as script, captions or separate narration. Report the checks made and the pending artifacts if generation or rendering is blocked. In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimal check and record what was left out of scope or pending instead of failing.
 
-### Exemplo
+### Example
 
-Para seis planos sobre o ciclo da água com um personagem recorrente, fixe o visual do personagem e grave a narração autorizada em português. Use as durações medidas para montar o animatic. Se a explicação da condensação aumentar após revisão, estenda esse plano ou adicione uma tomada de apoio e confira as transições sem alterar o ritmo da voz.
+For six shots about the water cycle with a recurring character, fix the character's look and record the authorized narration in Portuguese. Use the measured durations to build the animatic. If the explanation of condensation grows after review, extend that shot or add a supporting take and check the transitions without changing the pace of the voice.
 
-## Skills relacionadas
+## Related skills
 
-- [animated-character-consistency](../animated-character-consistency/SKILL.md) para manter personagens consistentes entre cenas.
+- [animated-character-consistency](../animated-character-consistency/SKILL.md) to keep characters consistent across scenes.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimal checks and record what remained pending.
