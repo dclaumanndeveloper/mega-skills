@@ -3,33 +3,33 @@ name: subscription-billing
 description: "Use when reviewing, designing, implementing, or testing fixed-price subscriptions and usage-based billing (e.g. recurring subscription plans, proration on upgrade or downgrade, free trial, renewal, per-usage charges). Use também para revisar, projetar, implementar e testar assinaturas de preço fixo e cobrança por uso (p. ex.: assinatura recorrente, cobrança proporcional em upgrade ou downgrade, teste grátis, renovação e cancelamento)."
 ---
 
-# Cobrança recorrente e assinaturas
+# Recurring billing and subscriptions
 
-Use a Parte 1 para leitura e planejamento. Use a Parte 2 quando o pedido incluir implementação e testes. Valide regras comerciais e estados de cobrança com o responsável pelo produto.
+Use Part 1 for review and planning. Use Part 2 when the request includes implementation and testing. Confirm business rules and billing states with the product owner.
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Review and planning
 
-- Inventarie planos, versões de preços, moedas, ciclos, fusos, testes gratuitos, cancelamentos, descontos, créditos e regras de acesso. Identifique fontes de verdade para assinatura, consumo, fatura e pagamento. Defina quando o acesso muda em cada transição.
-- Para preço fixo, defina renovação, upgrades, downgrades e cálculo proporcional. Para consumo, defina unidade, origem, agregação, faixas, franquias e início e fim da janela de medição. Especifique o tratamento de eventos atrasados, duplicados e correções após o fechamento da fatura.
-- Documente regras de precisão e arredondamento, limites, tratamento de pagamentos recusados, tentativas de cobrança e estados pendentes. Compare a capacidade do provedor com o contrato do produto e entregue o plano, exemplos de faturas e critérios de aceitação.
+- Inventory plans, price versions, currencies, billing cycles, time zones, trials, cancellations, discounts, credits, and access rules. Identify the sources of truth for subscriptions, usage, invoices, and payments. Define when access changes at each transition.
+- For fixed prices, define renewal, upgrades, downgrades, and proration. For usage billing, define units, sources, aggregation, tiers, allowances, and measurement windows. Specify how to handle late and duplicate events and adjustments after invoice close.
+- Document precision, rounding, limits, declined payments, charge attempts, and pending states. Compare provider capabilities with product requirements and deliver the plan, sample invoices, and acceptance criteria.
 
-Em **modo somente leitura**, entregue estados de cobrança, regras comerciais e riscos de cobrança indevida no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem alterar o projeto.
+In **read-only mode**, deliver billing states, business rules, and incorrect billing risks using `Severity | Origin | Evidence | Applicability/Status | Recommended action`. Leave the project unchanged.
 
-## Parte 2 — Implementação e testes
+## Part 2 — Implementation and testing
 
-- Reutilize o provedor e o SDK do projeto. Versione planos e preços, preservando as condições aplicáveis a assinaturas existentes. Modele transições explícitas e diferencie acesso ao produto, estado da assinatura, fatura e pagamento.
-- Para consumo, registre evento, conta, instante, unidade e quantidade. Atribua uma identidade estável no ponto de origem, deduplique e agregue por janela. Fixe a versão da tarifa usada e preserve evidências do fechamento. Trate ajustes tardios conforme a política aprovada, com rastreabilidade.
-- Valide e processe webhooks com [transactional-inbox](../transactional-inbox/SKILL.md). Trate eventos fora de ordem e consulte o estado do provedor quando houver conflito ou resposta indeterminada. Use identidade estável na criação de assinaturas, faturas e ajustes conforme [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md).
-- Reconcilie itens, totais, créditos e pagamentos com a fonte de verdade. Quando houver ledger, vincule movimentações confirmadas conforme [financial-ledger-and-audit-trail](../financial-ledger-and-audit-trail/SKILL.md). Preserve credenciais e dados de pagamento.
-- Em sandbox, teste renovação, upgrade proporcional, cancelamento, pagamento recusado, duplicatas, ordem de eventos, limites de faixas e consumo recebido antes e depois do fechamento. Confira valores, saldo e acesso em cada transição. Entregue código, configuração, exemplos verificados e pendências. Cobranças reais e mudanças de produção exigem autorização para a operação.
+- Reuse the project's provider and SDK. Version plans and prices while preserving terms for existing subscriptions. Model explicit transitions and distinguish product access, subscription state, invoices, and payments.
+- For usage billing, record the event, account, timestamp, unit, and quantity. Set a stable identity at the source, deduplicate events, and aggregate by measurement window. Pin the rate version and preserve close evidence. Track late adjustments under the approved policy.
+- Validate and process webhooks with [transactional-inbox](../transactional-inbox/SKILL.md). Handle out-of-order events and query provider state when results conflict or are unclear. Use stable identities when creating subscriptions, invoices, and adjustments as described in [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md).
+- Reconcile line items, totals, credits, and payments against the source of truth. If a ledger exists, link confirmed movements as described in [financial-ledger-and-audit-trail](../financial-ledger-and-audit-trail/SKILL.md). Protect credentials and payment data.
+- In a sandbox, test renewal, prorated upgrades, cancellation, declined payments, duplicates, event ordering, tier boundaries, and usage arriving before and after close. Check amounts, balances, and access at every transition. Deliver code, configuration, verified examples, and open items. Real charges and production changes require authorization for the operation.
 
-### Exemplo
+### Example
 
-Para um plano com mensalidade e consumo adicional, simule um upgrade no meio do ciclo e um evento de uso entregue duas vezes. Confira o valor proporcional, a faixa de consumo, a fatura resultante e o momento em que o acesso muda. Reenvie um webhook e confirme que o resultado permanece consistente.
+For a monthly plan with additional usage charges, simulate a mid-cycle upgrade and a usage event delivered twice. Verify the prorated charge, usage tier, resulting invoice, and when access changes. Redeliver a webhook and confirm the result remains consistent.
 
-## Skills relacionadas
+## Related skills
 
-- [payment-checkout-integration](../payment-checkout-integration/SKILL.md) para integrar o checkout de pagamento.
-- [product-pricing-and-packaging](../product-pricing-and-packaging/SKILL.md) para definir o que cobrar antes de implementar.
+- [payment-checkout-integration](../payment-checkout-integration/SKILL.md) for checkout integration.
+- [product-pricing-and-packaging](../product-pricing-and-packaging/SKILL.md) for defining what to charge before implementation.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply equivalent minimum checks and record open items.
