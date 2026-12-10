@@ -3,32 +3,32 @@ name: date-time-and-timezone-handling
 description: "Use when code stores, converts, displays or schedules dates and times: time zones, daylight saving transitions, recurring events, calendar arithmetic, durations and date-only values (e.g. wrong time for users abroad, off by one hour after DST, recurring meeting drifts, midnight cutoff). Use para código que armazena, converte, exibe ou agenda datas e horários: fusos, horário de verão, eventos recorrentes, aritmética de calendário, durações e datas sem hora (p. ex.: horário errado para usuários no exterior, diferença de uma hora após mudança de horário, reunião recorrente que desliza, corte à meia-noite)."
 ---
 
-# Datas, horas e fusos horários
+# Dates, times, and time zones
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and assessment
 
-1. Leia onde o sistema recebe, grava, calcula e exibe datas e horas: APIs, banco, jobs, relatórios, e-mails, front-end e integrações. Classifique cada valor: instante exato (um momento no tempo), horário de parede em um local (uma reunião às 9h em São Paulo), data sem hora (aniversário, vencimento) ou duração.
-2. Identifique o fuso de cada origem e destino: servidor, banco, navegador, usuário e organização. Procure conversões implícitas, uso do relógio local do servidor, datas gravadas como texto sem fuso e comparações entre tipos diferentes.
-3. Mapeie os casos de risco: transições de horário de verão (hora inexistente e hora repetida), virada de mês e de ano, anos bissextos, fusos com deslocamento fracionário, mudanças de regra de um país e eventos recorrentes que cruzam essas transições.
-4. Entregue a classificação dos valores, os pontos de conversão, os defeitos reproduzidos com data e fuso e os critérios de aceite. Em pedidos de auditoria, encerre com o relatório.
+1. Review where APIs, databases, jobs, reports, emails, frontends, and integrations accept, store, calculate, or display dates and times. Classify each value as an exact instant, local wall-clock time (such as a 9 a.m. meeting in São Paulo), a date without a time (such as a birthday or due date), or a duration.
+2. Identify the time zone at each source and destination, including the server, database, browser, user, and organization. Look for implicit conversions, reliance on the server's local clock, timestamps stored as text without time zones, and comparisons between different types.
+3. Map edge cases such as nonexistent and repeated times during daylight saving transitions, month and year boundaries, leap years, fractional UTC offsets, changes to national time zone rules, and recurring events that cross those transitions.
+4. Deliver the value classifications, conversion points, defects reproduced with a specific date and zone, and acceptance criteria. For audits, stop after the report.
 
-## Parte 2 — Implementação e testes
+## Part 2 — Implementation and testing
 
-1. Grave instantes em UTC com tipo próprio de data e hora com fuso. Para horário de parede futuro, como uma reunião recorrente, grave o horário local e o identificador do fuso (por exemplo, `America/Sao_Paulo`), não um deslocamento fixo. Para datas sem hora, use um tipo de data puro, sem converter por fuso.
-2. Converta nas bordas: receba e devolva formatos padronizados (ISO 8601 com deslocamento), converta para o fuso do usuário ou da organização só na exibição e deixe explícito de qual fuso vem cada regra de negócio, como corte diário ou fatura mensal.
-3. Faça aritmética de calendário com a biblioteca de datas da stack e não com segundos fixos. Defina como tratar a hora inexistente e a repetida, e como um evento recorrente se comporta ao cruzar a transição. Escreva durações e intervalos de forma que a regra seja inequívoca (início inclusivo, fim exclusivo).
-4. Mantenha a base de dados de fusos atualizada e injete um relógio nos testes em vez de depender do relógio do sistema. Cubra fusos diferentes, as duas transições de horário de verão, virada de mês e de ano, ano bissexto, deslocamento fracionário e dados antigos gravados sem fuso.
-5. Entregue as alterações, os testes com os casos de borda, a regra adotada para cada tipo de valor e o plano de correção dos dados já gravados.
+1. Store instants in UTC using a time-zone-aware timestamp type. For future wall-clock events such as recurring meetings, store the local time and an IANA time zone identifier such as `America/Sao_Paulo`. For date-only values, use a date type without time zone conversion.
+2. Convert at system boundaries. Accept and return standardized formats such as ISO 8601 with an offset, convert for display in the user's or organization's time zone, and specify which time zone governs each business rule, including daily cutoffs and monthly billing.
+3. Use the stack's date library for calendar arithmetic. Define how to handle nonexistent and repeated times and how recurring events behave across transitions. Define durations and interval boundaries unambiguously, such as an inclusive start and exclusive end.
+4. Keep the time zone database current and inject a clock in tests. Cover different zones, both daylight saving transitions, month and year boundaries, leap years, fractional offsets, and legacy data stored without a time zone.
+5. Deliver the changes, edge-case tests, rules for each value type, and a plan to correct existing records.
 
-### Exemplo
+### Example
 
-Para uma reunião semanal às 9h em São Paulo vista por um usuário em Lisboa, grave 09:00 com `America/Sao_Paulo`, gere cada ocorrência no fuso de origem e converta para Lisboa só na exibição, confirmando nos testes que a hora mostrada acompanha as mudanças de horário de verão dos dois lugares.
+For a weekly 9 a.m. meeting in São Paulo viewed by someone in Lisbon, store 09:00 with `America/Sao_Paulo`. Generate each occurrence in the source time zone and convert to Lisbon time for display. Test that the display follows the applicable daylight saving rules in both locations.
 
-## Skills relacionadas
+## Related skills
 
-- [temporal-data-modeling](../temporal-data-modeling/SKILL.md) para vigência e histórico bitemporal.
-- [scheduled-jobs-and-background-processing](../scheduled-jobs-and-background-processing/SKILL.md) para agendamento de tarefas.
-- [data-quality-validation](../data-quality-validation/SKILL.md) para validar datas em cargas de dados.
-- [internationalization-and-localization](../internationalization-and-localization/SKILL.md) para formatos de data e hora por idioma e região.
+- [temporal-data-modeling](../temporal-data-modeling/SKILL.md) for validity periods and bitemporal history.
+- [scheduled-jobs-and-background-processing](../scheduled-jobs-and-background-processing/SKILL.md) for scheduling jobs.
+- [data-quality-validation](../data-quality-validation/SKILL.md) for validating dates during data loads.
+- [internationalization-and-localization](../internationalization-and-localization/SKILL.md) for locale-specific date and time formats.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
