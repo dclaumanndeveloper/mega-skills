@@ -3,38 +3,38 @@ name: text-classification-and-nlp-pipelines
 description: "Use when building or reviewing text classification, entity extraction, topic or sentiment analysis, and other NLP pipelines, choosing between classic models, embeddings, and LLMs, and evaluating them. Use para construir ou revisar classificação de texto, extração de entidades, análise de tópicos ou sentimento e outros pipelines de PLN, escolhendo entre modelos clássicos, embeddings e LLMs, e avaliando-os."
 ---
 
-# Classificação de texto e pipelines de PLN
+# Text classification and NLP pipelines
 
-Esta skill trata de **extrair estrutura ou rótulos de texto livre em escala**. O ciclo geral de modelos fica em [machine-learning-development](../machine-learning-development/SKILL.md), a qualidade de rótulos em [annotation-and-label-quality](../annotation-and-label-quality/SKILL.md), a extração de campos de documentos em [document-extraction-and-validation](../document-extraction-and-validation/SKILL.md), a busca semântica em [vector-search-and-embedding-indexes](../vector-search-and-embedding-indexes/SKILL.md) e saídas estruturadas de LLM em [llm-structured-outputs-and-tool-contracts](../llm-structured-outputs-and-tool-contracts/SKILL.md).
+This skill covers **extracting structure or labels from free text at scale**. See [machine-learning-development](../machine-learning-development/SKILL.md) for the model lifecycle, [annotation-and-label-quality](../annotation-and-label-quality/SKILL.md) for label quality, [document-extraction-and-validation](../document-extraction-and-validation/SKILL.md) for document fields, [vector-search-and-embedding-indexes](../vector-search-and-embedding-indexes/SKILL.md) for semantic search, and [llm-structured-outputs-and-tool-contracts](../llm-structured-outputs-and-tool-contracts/SKILL.md) for structured LLM outputs.
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Defina a decisão que o texto apoia (rotear tickets, detectar spam, extrair nomes e valores), as classes ou campos, o volume, a latência e o custo aceitáveis, e o custo de cada tipo de erro. Defina o idioma e as variações (gírias, erros de digitação, mistura de idiomas).
-2. Reúna uma amostra representativa e rotulada, separada em treino, validação e teste sem vazamento entre eles (inclusive textos quase duplicados e mesma pessoa ou conversa). Meça a concordância dos rótulos antes de treinar.
-3. Escolha a abordagem pelo custo e pela dificuldade: regras e dicionários para padrões fixos, modelos clássicos sobre TF-IDF como linha de base, embeddings com classificador leve, ajuste de um modelo de linguagem pequeno, ou um LLM com instruções e exemplos. Compare sempre com a linha de base simples.
-4. Planeje a avaliação: precisão, revocação e F1 por classe (não só a acurácia média), matriz de confusão, desempenho por idioma e por subgrupo, calibração da confiança e um conjunto de casos difíceis.
-5. Mapeie privacidade: dados pessoais no texto, retenção, envio a provedores externos e anonimização prévia conforme [data-loss-prevention](../data-loss-prevention/SKILL.md).
+1. Define the decision the text supports, such as routing tickets, detecting spam, or extracting names and amounts. Specify classes or fields, volume, acceptable latency and cost, and the cost of each error. Describe languages and variations such as slang, typos, and mixed-language text.
+2. Collect a representative labeled sample and split it into training, validation, and test sets. Prevent leakage through near-duplicates, the same person, or the same conversation. Measure annotator agreement before training.
+3. Choose approaches based on cost and task difficulty. Consider rules and dictionaries for fixed patterns, classic TF-IDF models as a baseline, embeddings with a lightweight classifier, fine-tuning a small language model, or prompting an LLM with instructions and examples. Compare against the simple baseline.
+4. Plan evaluation with per-class precision, recall, and F1, a confusion matrix, results by language and subgroup, confidence calibration, and a set of difficult cases.
+5. Document personal data in text, retention, submission to external providers, and prior anonymization with [data-loss-prevention](../data-loss-prevention/SKILL.md).
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Construa o pré-processamento mínimo necessário (normalização de espaços e de Unicode, tratamento de idioma, remoção de ruído) e versione-o junto com o modelo. Evite remover o que carrega significado, como negações.
-2. Treine e compare as abordagens com os mesmos dados e métricas, registre o custo por mil textos e a latência, e escolha a mais simples que cumpre o requisito.
-3. Para LLM, fixe o formato de saída com validação, use exemplos revisados, trate respostas inválidas e meça a variação entre execuções. Use um limiar de confiança e encaminhe os casos incertos para revisão humana.
-4. Analise os erros por categoria, corrija as causas (rótulos ruins, classe ambígua, dados faltantes) e reavalie no conjunto de teste uma única vez ao final.
-5. Monitore em produção: distribuição das classes, queda de confiança, mudança de vocabulário e amostras revisadas por pessoas, com plano de retreino e de reversão.
+1. Use minimal preprocessing for whitespace, Unicode, language handling, and noise. Version it with the model. Preserve meaning-bearing text such as negation.
+2. Train and compare approaches on the same data and metrics, measure cost per thousand texts and latency, and choose the simplest option that meets requirements.
+3. For LLMs, enforce and validate an output format, use reviewed examples, handle invalid responses, and measure run-to-run variation. Apply a confidence threshold and route uncertain cases to human review.
+4. Analyze errors by category, fix causes such as poor labels, ambiguous classes, or missing data, and evaluate on the held-out test set once at the end.
+5. Monitor class distributions, declining confidence, vocabulary drift, and human-reviewed samples in production. Maintain retraining and rollback plans.
 
-## Entrega
+## Deliverables
 
-Entregue o problema e as métricas, a comparação das abordagens com custo e latência, o modelo ou prompt versionado, os limiares, o fluxo de revisão humana, o monitoramento e as limitações conhecidas por idioma e por classe.
+Deliver the problem statement and metrics, comparisons with cost and latency, versioned model or prompt, thresholds, human review flow, monitoring, and known limits by language and class.
 
-### Exemplo
+### Example
 
-Para rotear tickets de suporte em seis categorias, compare TF-IDF com regressão logística, embeddings com classificador e um LLM, escolha a opção mais barata que atinge o F1 exigido nas classes raras e envie à revisão os textos com confiança abaixo do limiar.
+To route support tickets into six categories, compare TF-IDF with logistic regression, embeddings with a classifier, and an LLM. Choose the lowest-cost option that meets the F1 requirement on rare classes and send low-confidence tickets for review.
 
-## Skills relacionadas
+## Related skills
 
-- [machine-learning-development](../machine-learning-development/SKILL.md) para treino, implantação e monitoramento de modelos.
-- [annotation-and-label-quality](../annotation-and-label-quality/SKILL.md) para guias de anotação e concordância.
-- [vector-search-and-embedding-indexes](../vector-search-and-embedding-indexes/SKILL.md) para embeddings e busca por similaridade.
+- [machine-learning-development](../machine-learning-development/SKILL.md) for training, deployment, and monitoring.
+- [annotation-and-label-quality](../annotation-and-label-quality/SKILL.md) for annotation guides and agreement.
+- [vector-search-and-embedding-indexes](../vector-search-and-embedding-indexes/SKILL.md) for embeddings and similarity search.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
