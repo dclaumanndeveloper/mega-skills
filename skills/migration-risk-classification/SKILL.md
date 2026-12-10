@@ -3,23 +3,23 @@ name: migration-risk-classification
 description: "Use when a database, application, infrastructure, or mixed migration needs classification before implementation or cutover. Use ao classificar migrações por tipo, impacto, risco e capacidade de reversão."
 ---
 
-# Classificação de risco de migrações
+# Migration risk classification
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Review and diagnosis
 
-1. Inventarie as mudanças e a ordem das dependências. Para banco, classifique cada passo como alteração de esquema, transformação ou preenchimento de dados, ou transferência entre instâncias. Para aplicações, identifique mudanças de contrato, execução ou estado persistido. Para infraestrutura, identifique provisionamento, alteração no local, substituição ou retirada de recursos. Uma migração pode combinar os três escopos.
-2. Inspecione os artefatos disponíveis, como DDL, plano de infraestrutura, contratos e versões em execução. Registre por mudança o alcance, as dependências vivas, a compatibilidade durante a coexistência, o efeito observável e as evidências disponíveis. Verifique bloqueios e volume no banco, workers antigos e clientes na aplicação e substituições de recursos, conectividade e estado na infraestrutura.
-3. Avalie a perda aceitável de dados e o tempo de recuperação, quando aplicáveis. Diferencie reconduzir o tráfego, restaurar dados, reconciliar escritas já aceitas e corrigir na versão nova. Identifique passos irreversíveis e fatos ainda desconhecidos. Em modo somente leitura, produza o parecer a partir das evidências disponíveis.
+1. Inventory changes and dependency order. Classify database steps as schema changes, transformations or backfills, or transfers between instances. For applications, identify contract, runtime, or persisted-state changes. For infrastructure, identify provisioning, in-place changes, replacement, or retirement. A migration can span all three areas.
+2. Inspect available artifacts, including DDL, infrastructure plans, contracts, and running versions. Record scope, live dependencies, compatibility during coexistence, observable effects, and evidence for each change. Check database locks and volume, older workers and application clients, and infrastructure replacements, connectivity, and state.
+3. Assess acceptable data loss and recovery time when applicable. Distinguish rerouting traffic, restoring data, reconciling accepted writes, and fixing forward. Identify irreversible steps and unknowns. In read-only mode, base the assessment on available evidence.
 
-## Parte 2 — Implementação e validação do parecer
+## Part 2 — Prepare and validate the assessment
 
-1. Monte uma linha por passo com tipo, risco, impacto, evidência, dependências, reversibilidade, responsável e condição de avanço. Classifique como **baixo** quando o impacto for limitado e a reversão estiver demonstrada, **moderado** quando houver dependências ou impacto controlável que exijam mitigação, **alto** quando puder haver perda de dados, incompatibilidade, interrupção relevante ou recuperação difícil, e **indeterminado** quando faltarem evidências para classificar. Registre impedimentos confirmados mesmo quando houver outras lacunas.
-2. Classifique a migração como um todo pelo risco mais grave conhecido e pela interação entre os passos. Não reduza o risco por média. Registre prontidão separadamente. Um passo incompatível com um consumidor ativo fica bloqueado. Evidência obrigatória ausente deixa o parecer pendente enquanto não houver bloqueio confirmado.
-3. Indique a estratégia conforme o parecer, como deploy normal, expansão e contração em etapas, migração gradual ou janela de manutenção. Valide as hipóteses com planos e ensaios autorizados, incluindo coexistência, falha parcial e recuperação após novas escritas. Registre o risco residual, os critérios de interrupção e as condições para reclassificar. Encaminhe esquema para `zero-downtime-schema-migrations`, transferência de dados para `database-migration`, modernização de aplicações para `incremental-legacy-modernization` e provisionamento para `infrastructure-as-code`. A classificação orienta o plano e não autoriza a execução.
-4. Exemplo de migração mista. Se a remoção de uma coluna ainda usada por um worker coincidir com a substituição de um recurso de infraestrutura, classifique a remoção como alto risco e bloqueie esse passo até retirar o consumidor. Mantenha como pendente a evidência de recuperação do recurso até o ensaio. Reavalie após dividir a migração em passos e verificar a compatibilidade.
+1. Record one row per step with type, risk, impact, evidence, dependencies, reversibility, owner, and conditions for proceeding. Use **low** for limited impact and proven rollback, **moderate** for dependencies or manageable impact requiring mitigation, **high** for possible data loss, incompatibility, material downtime, or difficult recovery, and **undetermined** when evidence is insufficient. Record confirmed blockers even when other evidence is missing.
+2. Classify the entire migration by its highest known risk and interactions between steps. Keep readiness separate from risk and avoid averaging risks. Block steps incompatible with an active consumer. Mark readiness pending when required evidence is missing and no blocker is confirmed.
+3. Recommend a normal deploy, staged expand and contract, gradual migration, or maintenance window as appropriate. Validate assumptions in authorized plans and rehearsals covering coexistence, partial failure, and recovery after new writes. Record residual risk, stop criteria, and conditions for reclassification. Use `zero-downtime-schema-migrations` for schema changes, `database-migration` for data transfers, `incremental-legacy-modernization` for application modernization, and `infrastructure-as-code` for provisioning. Use the classification to inform planning and obtain execution authorization separately.
+4. In a mixed migration that removes a column still used by a worker and replaces infrastructure, classify column removal as high risk and block it until the consumer is retired. Keep infrastructure recovery evidence pending until rehearsed. Reassess after splitting the migration and checking compatibility.
 
-Entregue a matriz, o parecer de prontidão, a ordem das etapas, as evidências e os próximos testes. Use `release-readiness-review` para aplicar o parecer à decisão de release.
+Deliver the matrix, readiness assessment, step order, evidence, and next tests. Use `release-readiness-review` to apply the assessment to a release decision.
 
-### Exemplo
+### Example
 
-Em uma migração que remove uma coluna e preenche outra, classifique a remoção como irreversível enquanto houver leitores da versão antiga, o preenchimento como reversível, e a troca de tráfego como reversível por roteamento. Recomende expandir, migrar e só depois contrair, com ponto de decisão antes de cada fase.
+For a migration that removes one column and backfills another, classify removal as irreversible while old readers are active, backfill as reversible, and traffic cutover as reversible through routing. Recommend expanding, migrating, and then contracting, with a decision before each phase.
