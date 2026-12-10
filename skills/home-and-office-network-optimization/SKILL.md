@@ -3,33 +3,33 @@ name: home-and-office-network-optimization
 description: "Use when diagnosing or improving a home or small-office internet connection through the router: slow speeds, latency, jitter, packet loss, Wi-Fi coverage, channel congestion, DNS, or QoS. Use para diagnosticar e melhorar a internet de casa ou escritório pelo roteador: lentidão, latência, jitter, perda de pacotes, cobertura Wi-Fi, canais congestionados, DNS e QoS."
 ---
 
-# Otimização de rede doméstica e de pequeno escritório
+# Home and small-office network optimization
 
-Esta skill trata da **rede local e do acesso à internet** (roteador, Wi-Fi, cabos, DNS do cliente). Desempenho da máquina fica em `../cross-platform-performance/SKILL.md` e `../windows-resource-management/SKILL.md`, segmentação de nuvem em `../cloud-network-segmentation/SKILL.md`, domínios e zonas DNS em `../dns-and-domain-security/SKILL.md`. Não é possível medir nem alterar o roteador do usuário a partir de um ambiente remoto: oriente os testes e interprete os resultados que o usuário trouxer.
+This skill covers **local networks and internet access**, including routers, Wi-Fi, cabling, and client DNS. See `../cross-platform-performance/SKILL.md` and `../windows-resource-management/SKILL.md` for machine performance, `../cloud-network-segmentation/SKILL.md` for cloud segmentation, and `../dns-and-domain-security/SKILL.md` for domains and DNS zones. From a remote environment, guide local tests and interpret the user's measurements.
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Defina o sintoma e a meta: lentidão geral, queda em chamadas de vídeo, jogos com lag, sinal fraco em um cômodo ou queda intermitente. Registre o plano contratado, o equipamento (modem, roteador, repetidores), os dispositivos afetados e os horários.
-2. Isole a camada, do mais simples ao mais complexo: teste por cabo direto no roteador, depois por Wi-Fi perto e longe dele, e compare com o plano contratado. Meça velocidade, latência, jitter e perda de pacotes (por exemplo, `ping` e `traceroute` ao roteador e a um destino externo) em mais de um horário. Se o problema já aparece por cabo, a causa é o provedor, o modem ou o roteador, não o Wi-Fi.
-3. Para Wi-Fi, verifique banda (2,4 e 5 GHz), canal e largura, redes vizinhas concorrentes, potência de sinal por cômodo, posição do roteador, obstáculos e dispositivos antigos que reduzem a taxa de todos. Para DNS, compare o tempo de resposta do resolvedor atual com alternativas.
-4. Avalie a segurança básica antes de mexer: firmware desatualizado, senha administrativa padrão, WPS ligado, gestão remota exposta e criptografia fraca (prefira WPA2/WPA3).
+1. Define the symptom and goal, such as low speeds, dropped video calls, gaming lag, weak signal in a room, or intermittent outages. Record the internet plan, modem, router and extenders, affected devices, and times.
+2. Isolate the source by testing Ethernet directly at the router, then Wi-Fi near and far from it. Compare with the plan. At multiple times, measure throughput, latency, jitter, and packet loss, using tools such as `ping` and `traceroute` to the router and an external endpoint. If Ethernet reproduces the symptom, investigate the ISP, modem, and router before tuning Wi-Fi.
+3. For Wi-Fi, check the 2.4 and 5 GHz bands, channels and widths, neighboring networks, signal by room, router placement, obstacles, and older clients that limit throughput. Compare response times for the current DNS resolver and alternatives.
+4. Check baseline security before making changes. Review outdated firmware, default administrator passwords, WPS, exposed remote management, and weak encryption. Prefer WPA2 or WPA3.
 
-Em **modo somente leitura**, entregue o diagnóstico e o plano de ajustes, no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem pedir alterações.
+In **read-only mode**, deliver findings and a tuning plan using `Severity | Source | Evidence | Applicability/Status | Recommended action` without requesting configuration changes.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Registre a configuração atual (prints ou backup do roteador) antes de qualquer mudança, para poder reverter.
-2. Altere uma variável por vez, com ganho esperado claro: reposicionar o roteador (alto, central, longe de metal e micro-ondas), escolher canal menos congestionado, separar ou combinar bandas, atualizar firmware, trocar cabos ruins, ligar dispositivos fixos por cabo e, se a cobertura exigir, usar mesh ou pontos de acesso com backhaul por cabo em vez de repetidores simples.
-3. Ajuste DNS e QoS só quando a medição indicar benefício: troque o resolvedor com atenção à privacidade e priorize chamadas e trabalho sobre downloads em picos de uso. Evite "otimizadores" e firmware não oficial sem necessidade.
-4. Meça de novo nas mesmas condições e compare antes e depois, com variação entre execuções. Descarte ajustes dentro do ruído e reverta os que não ajudaram.
-5. Se a medição por cabo ficar abaixo do plano contratado, reúna as evidências (horários, testes, resultados) e acione o provedor, em vez de continuar ajustando a rede local.
+1. Save current settings with screenshots or a router backup before changes so they can be restored.
+2. Change one variable at a time with a clear expected benefit. Consider central, elevated placement away from metal and microwaves, less congested channels, separate or combined bands, firmware updates, replacing faulty cables, and wiring stationary devices. For coverage gaps, consider mesh or access points with wired backhaul.
+3. Tune DNS and QoS only when measurements support a benefit. Consider privacy when choosing a resolver and prioritize calls and work traffic over downloads during peaks. Avoid unnecessary optimizer utilities or unofficial firmware.
+4. Retest under the same conditions and report variability. Discard changes within measurement noise and revert changes that do not help.
+5. If wired throughput remains below the contracted plan, collect times, test conditions, and results for the ISP.
 
-## Entrega
+## Deliverables
 
-Entregue a linha de base, a camada do problema, as mudanças aplicadas ou recomendadas, as medições antes e depois, como reverter e o que ficou sem medir.
+Deliver the baseline, affected network layer, changes made or recommended, before-and-after measurements, rollback steps, and outstanding measurements.
 
-### Exemplo
+### Example
 
-Para um Wi-Fi lento na sala de estar: o teste por cabo atinge o plano, o 5 GHz fica fraco por causa de uma parede e o canal 2,4 GHz está saturado pelos vizinhos. Mova o roteador para um ponto central, mude o canal, confirme o ganho de velocidade e de latência na sala e registre a configuração anterior para reversão.
+If wired speed meets the plan but a wall weakens 5 GHz in the living room and nearby networks congest 2.4 GHz, try a more central router placement and a less congested channel. Verify throughput and latency in the living room and record the original settings for rollback.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
