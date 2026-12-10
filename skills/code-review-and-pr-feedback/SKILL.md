@@ -3,29 +3,29 @@ name: code-review-and-pr-feedback
 description: "Use when reviewing a pull request or implementing and validating review feedback. Use ao revisar PRs ou aplicar e validar comentários de revisão."
 ---
 
-# Revisão de código e resolução de comentários em PRs
+# Code review and PR feedback resolution
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Review and diagnosis
 
-1. Identifique a base, o commit atual, o objetivo do PR e os critérios de aceite. Leia o diff, arquivos relacionados, testes e verificações do CI. Examine os pontos de entrada e os contratos afetados.
-2. Priorize regressões de comportamento, dados, compatibilidade e testes. Para cada achado, registre arquivo e linha, condição em que ocorre, consequência e critério de correção. Distinga evidência de hipótese e indique verificações pendentes.
-3. Quando houver feedback, leia as conversas completas e confira se cada ponto ainda se aplica ao commit atual. Classifique em aplicável, já tratado, fora do escopo ou dependente de esclarecimento. Preserve o contexto de comentários feitos sobre versões anteriores.
-4. Em pedidos de revisão, entregue os achados ordenados por impacto e o estado dos testes. Encerre após o relatório.
+1. Identify the base, current commit, PR goal, and acceptance criteria. Read the diff, related files, tests, and CI checks. Examine affected entry points and contracts.
+2. Prioritize behavioral, data, and compatibility regressions and testing gaps. For each finding, record the file and line, triggering condition, consequence, and correction criterion. Distinguish evidence from hypotheses and list pending checks.
+3. When feedback exists, read full threads and check each point against the current commit. Classify each as applicable, already addressed, out of scope, or awaiting clarification. Preserve context for comments on earlier revisions.
+4. For review requests, deliver findings ranked by impact and report test status. Stop after the report.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Implemente os pontos aplicáveis no menor escopo que resolva a causa e preserve os contratos existentes. Para feedback conflitante ou mudança de escopo, registre a decisão necessária e prossiga com os pontos independentes.
-2. Execute as verificações relacionadas. Revise o diff final e confirme, para cada ajuste, qual trecho mudou e qual evidência demonstra o resultado. Registre limitações quando o CI ou o ambiente necessário estiver indisponível.
-3. Prepare respostas curtas por comentário com a mudança, evidência ou justificativa. Publique respostas, resolva conversas ou envie commits ao PR somente conforme a autorização. Antes de resolver uma conversa, verifique se o comentário está tratado no commit relevante.
-4. Entregue um resumo por ponto, com estado, arquivos, testes e pendências. Quando houver uma revisão posterior, confirme seu estado antes de declarar o PR aprovado ou pronto para merge.
+1. Apply relevant feedback with the smallest change that fixes the cause and preserves existing contracts. For conflicting feedback or scope changes, record the decision needed and continue with independent items.
+2. Run relevant checks. Review the final diff and connect each adjustment to changed code and evidence. Record limitations when CI or the required environment is unavailable.
+3. Draft a short response for each comment with the change, evidence, or rationale. Publish replies, resolve threads, or push commits only within the authorization given. Before resolving a thread, verify that the relevant commit addresses the comment.
+4. Deliver an itemized summary with status, files, tests, and open items. If a subsequent review exists, confirm its status before declaring the PR approved or ready to merge.
 
-### Exemplo
+### Example
 
-Ao revisar um PR, leia a descrição e o diff, classifique cada comentário por severidade, aponte a evidência no código e, ao receber feedback, aplique cada pedido, rode os testes e responda com o resultado.
+Read the PR description and diff, rank findings by severity, and cite code evidence. When acting on feedback, apply the relevant requests, run the tests, and report the results for each comment.
 
-## Referência e skills relacionadas
+## Reference and related skills
 
-- [OpenAI Skills — GH Address Comments](https://github.com/openai/skills/tree/main/skills/.curated/gh-address-comments) para identificar e responder ao feedback. Esta skill acrescenta revisão inicial e validação por comentário.
-- [ci-failure-diagnosis-and-remediation](../ci-failure-diagnosis-and-remediation/SKILL.md) para falhas nas verificações do PR.
+- [OpenAI Skills — GH Address Comments](https://github.com/openai/skills/tree/main/skills/.curated/gh-address-comments) for identifying and responding to feedback. This skill adds initial review and per-comment validation.
+- [ci-failure-diagnosis-and-remediation](../ci-failure-diagnosis-and-remediation/SKILL.md) for failing PR checks.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply equivalent minimum checks and record open items.
