@@ -3,46 +3,46 @@ name: cross-platform-performance
 description: "Use when diagnosing or improving machine performance across operating systems, measuring resource bottlenecks, or evaluating hardware upgrades (e.g. slow computer, find the bottleneck in CPU, RAM or disk, is a hardware upgrade worth it, slow VM builds). Use também para diagnosticar desempenho de máquina em diferentes sistemas, medir gargalos e avaliar upgrades (p. ex.: computador lento, achar o gargalo de CPU, memória ou disco, vale trocar o hardware, builds lentos em VM)."
 ---
 
-# Aprimoramento de desempenho da máquina
+# Cross-platform machine performance
 
-Identifique o sistema operacional automaticamente, meça a carga real, aplique ajustes reversíveis e recomende upgrades compatíveis quando houver evidência.
+Automatically identify the OS, measure a real workload, apply reversible adjustments, and recommend compatible upgrades when supported by evidence.
 
-**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
+**Execution mode.** In reviews and audits, work in read-only mode and deliver a diagnosis and prioritized plan. Modify files, CI, deployments, or environments only when authorized.
 
-## 1. Identificar o ambiente
+## 1. Identify the environment
 
-- Detecte sistema, versão, arquitetura, CPU, memória, armazenamento e GPU quando relevante. Identifique se a sessão roda no host, em VM, contêiner ou WSL. Registre os limites visíveis e quais recursos físicos ficaram fora do alcance.
-- Reutilize ferramentas disponíveis e escolha as que correspondem ao sistema detectado. Se o sistema ou a métrica ainda não estiver coberto, consulte a documentação da plataforma e colete somente o que puder verificar.
+- Detect OS, version, architecture, CPU, memory, storage, and GPU where relevant. Determine whether the session is on the host, in a VM, container, or WSL. Record visible limits and unavailable physical resources.
+- Reuse available OS-appropriate tools. If a system or metric is unfamiliar, consult platform documentation and collect only verifiable measurements.
 
-| Plataforma | Exemplos de ferramentas |
+| Platform | Example tools |
 | --- | --- |
-| Windows | Gerenciador de Tarefas, Monitor de Recursos, Monitor de Desempenho e PowerShell. Consulte [windows-resource-management](../windows-resource-management/SKILL.md). |
-| macOS | Monitor de Atividade, `system_profiler`, `vm_stat` e `iostat`. Consulte ferramentas e sensores suportados pelo modelo. |
-| Linux | `lscpu`, `free`, `vmstat`, `iostat`, `ip` e sensores disponíveis. |
-| Outros sistemas | Use ferramentas do sistema ou do fornecedor para inventário e telemetria. |
+| Windows | Task Manager, Resource Monitor, Performance Monitor, and PowerShell. See [windows-resource-management](../windows-resource-management/SKILL.md). |
+| macOS | Activity Monitor, `system_profiler`, `vm_stat`, and `iostat`. Verify tools and sensors supported on the model. |
+| Linux | `lscpu`, `free`, `vmstat`, `iostat`, `ip`, and available sensors. |
+| Other systems | OS or vendor inventory and telemetry tools. |
 
-## 2. Medir e explicar o gargalo
+## 2. Measure and explain the bottleneck
 
-- Identifique a tarefa lenta e a métrica que importa, como tempo total, latência ou vazão. Registre carga, dados, concorrência, estado do cache e condição de alimentação. Separe medições com cache frio e quente quando relevante. Repita quando possível e informe a variação.
-- Correlacione a métrica alvo com CPU por núcleo, frequência e contenção, pressão de memória e paginação, latência e fila de disco, rede e temperatura quando houver sensores confiáveis. Considere GPU quando ela participa da carga. Em ambientes virtualizados, verifique quotas e tempo de CPU retido pelo hipervisor quando expostos. Registre métricas indisponíveis.
-- Confirme uma hipótese com uma comparação controlada quando possível. CPU ocupada, memória preenchida por cache e altos picos transitórios são sinais que precisam de contexto.
+- Identify the slow task and relevant metric, such as elapsed time, latency, or throughput. Record load, data, concurrency, cache state, and power conditions. Separate cold and warm runs as appropriate. Repeat where possible and report variation.
+- Correlate the target metric with per-core CPU, frequency, contention, memory pressure and paging, disk latency and queues, networking, and temperatures from reliable sensors. Include GPU when relevant. In virtual environments check quotas and hypervisor CPU steal time where available. Record missing metrics.
+- Use controlled comparisons to confirm hypotheses. Interpret high CPU usage, cached memory, and brief spikes in the context of the workload.
 
-## 3. Ajustar e avaliar upgrades
+## 3. Tune and assess upgrades
 
-- Priorize ajustes no aplicativo e na carga, como concorrência, cache, disco de trabalho ou tarefas de segundo plano. Aplique mudanças autorizadas e reversíveis em etapas. Preserve valores atuais, dados, políticas do sistema e controles de segurança. Confirme autorização antes de interromper serviços ou reiniciar.
-- Recomende RAM quando a carga demonstrar pressão de memória com impacto. Avalie SSD para gargalos de armazenamento e refrigeração quando houver evidência de limitação térmica. Considere capacidade de CPU ou GPU quando o perfil da tarefa indicar ganho.
-- Antes de recomendar peças específicas, confirme modelo e documentação do fabricante, compatibilidade, capacidade máxima e possibilidade de substituir ou expandir o componente. Quando só houver acesso à VM, avalie recursos virtuais e indique o que precisa ser medido no host para justificar um upgrade físico.
+- Prioritize application and workload changes such as concurrency, cache, scratch storage, or background jobs. Apply authorized reversible changes in stages. Preserve existing values, data, system policies, and security controls. Confirm authorization before service interruption or restart.
+- Recommend RAM when measurable memory pressure affects the workload. Consider an SSD for storage bottlenecks, cooling for measured thermal constraints, and CPU or GPU capacity when profiling supports a benefit.
+- Verify the model, manufacturer documentation, compatibility, maximum capacity, and replaceability before recommending specific parts. With VM-only access, assess virtual resources and identify host measurements needed to justify a physical upgrade.
 
-## 4. Verificar e entregar
+## 4. Verify and deliver
 
-Repita a carga em condições comparáveis. Compare métricas de desempenho e efeitos colaterais. Registre alterações e como reverter cada uma. Entregue um relatório com ambiente, causa confirmada ou hipótese, números antes e depois, upgrades priorizados e pendências no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
+Repeat under comparable conditions and compare performance and side effects. Record changes and rollback for each. Deliver environment details, confirmed causes or hypotheses, before-and-after measurements, prioritized upgrades, and pending work using `Severity | Source | Evidence | Applicability/Status | Recommended action`. In a partial installation, use equivalent minimum checks for unavailable related skills and record pending or out-of-scope work.
 
-### Exemplo
+### Example
 
-Se um build em VM ocupa a CPU e o sensor de temperatura está indisponível, compare builds frios e quentes com a mesma concorrência. Verifique quotas de CPU, pressão de memória e paginação. Se a RAM adicional não tiver evidência de benefício, priorize o ajuste que reduziu o tempo medido e registre a ausência de dados térmicos.
+If a VM build saturates CPU and temperatures are unavailable, compare cold and warm builds at the same concurrency. Check CPU quotas, memory pressure, and paging. If additional RAM has no proven benefit, prioritize the adjustment that reduced elapsed time and record that thermal data was unavailable.
 
-## Skills relacionadas
+## Related skills
 
-- [home-and-office-network-optimization](../home-and-office-network-optimization/SKILL.md) para diagnosticar a rede local e o Wi-Fi.
+- [home-and-office-network-optimization](../home-and-office-network-optimization/SKILL.md) for LAN and Wi-Fi diagnosis.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
