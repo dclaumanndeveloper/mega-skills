@@ -3,39 +3,39 @@ name: game-development
 description: "Use when designing, building, or reviewing games with engines such as Unity, Unreal, or Godot: game loop, architecture, assets, performance, input, save data, multiplayer, and playtesting. Use para projetar, construir ou revisar jogos com motores como Unity, Unreal ou Godot: game loop, arquitetura, assets, desempenho, entrada, dados salvos, multiplayer e playtests."
 ---
 
-# Desenvolvimento de jogos
+# Game development
 
-Esta skill trata de **jogos em motores como Unity, Unreal e Godot**. Profiling de servidores fica em `../application-profiling/SKILL.md`, tempo real na web em `../realtime-updates-and-streaming/SKILL.md`, prevenção de abuso de regras em `../business-flow-abuse-prevention/SKILL.md`, pagamentos em `../payment-checkout-integration/SKILL.md` e build e distribuição móvel em `../mobile-release-and-distribution/SKILL.md`.
+This skill covers **games built with engines such as Unity, Unreal, and Godot**. See `../application-profiling/SKILL.md` for server profiling, `../realtime-updates-and-streaming/SKILL.md` for web real-time updates, `../business-flow-abuse-prevention/SKILL.md` for preventing abuse of rules, `../payment-checkout-integration/SKILL.md` for payments, and `../mobile-release-and-distribution/SKILL.md` for mobile builds and distribution.
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and assessment
 
-1. Defina o escopo: gênero, plataformas (PC, console, mobile, web), motor e versão, tamanho da equipe, orçamento de desempenho (taxa de quadros alvo) e o que a primeira versão jogável precisa mostrar.
-2. Revise a arquitetura: separação entre lógica do jogo, apresentação e dados; uso de componentes e eventos em vez de dependências diretas; dados configuráveis (balanceamento fora do código); e organização de cenas e assets.
-3. Revise o loop e o tempo: atualização com passo de tempo fixo para a física e variável para a renderização, independência de taxa de quadros, determinismo quando necessário e tratamento de pausa e de perda de foco.
-4. Revise o desempenho: alocações por quadro e coletor de lixo, instanciação e pooling de objetos, draw calls, tamanho de texturas e de áudio, carregamento assíncrono e gargalos medidos em dispositivos alvo, não só no editor.
-5. Revise entrada, salvamento e conteúdo: múltiplos dispositivos de entrada e remapeamento, versionamento e migração de dados salvos, recuperação de arquivos corrompidos e acessibilidade (legendas, contraste, daltonismo, controles alternativos).
-6. Se houver multiplayer ou economia: modelo autoritativo no servidor, tolerância a latência, prevenção de trapaça e proteção de compras e moedas virtuais.
+1. Define the genre, platforms (PC, console, mobile, or web), engine and version, team size, target frame rate, and what the first playable version must demonstrate.
+2. Review separation of game logic, presentation, and data. Check whether components and events reduce direct dependencies, balancing values are configurable outside code, and scenes and assets are organized.
+3. Review the game loop and timing. Use a fixed timestep for physics and variable timing for rendering. Check frame-rate independence, determinism where needed, and behavior when paused or unfocused.
+4. Review per-frame allocations and garbage collection, object instantiation and pooling, draw calls, texture and audio sizes, and asynchronous loading. Measure bottlenecks on target devices as well as in the editor.
+5. Review device input and remapping, save format versioning and migration, corrupt save recovery, and accessibility features such as captions, contrast, color-vision support, and alternative controls.
+6. For multiplayer or in-game economies, review server authority, latency tolerance, cheat prevention, and protection for purchases and virtual currency.
 
-Em **modo somente leitura**, entregue os achados, no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem alterar o projeto.
+In **read-only mode**, deliver findings using `Severity | Source | Evidence | Applicability/Status | Recommended action`. Leave the project untouched.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Construa uma fatia vertical pequena e jogável primeiro, com o loop principal divertido, antes de ampliar conteúdo. Mantenha o projeto no controle de versão com suporte a arquivos grandes e o fluxo de merge de cenas e assets definido.
-2. Implemente os sistemas com dados configuráveis, injeção do tempo e do gerador de números aleatórios (para testar) e testes automatizados da lógica pura, além de testes de modo de jogo quando o motor permitir.
-3. Perfile nos dispositivos alvo e trate os gargalos medidos: pooling, redução de alocações, atlas de texturas, níveis de detalhe e carregamento em segundo plano. Defina orçamentos por quadro.
-4. Em multiplayer, mantenha o estado autoritativo no servidor, valide toda entrada do cliente e teste com latência, perda de pacotes e desconexões.
-5. Faça playtests regulares com pessoas fora da equipe, registre dificuldades e abandono, valide dados salvos entre versões e teste nas combinações de hardware e de resolução declaradas.
+1. Build a small playable vertical slice and prove the core loop is enjoyable before expanding content. Use version control with large-file support and a defined merge workflow for scenes and assets.
+2. Use configurable data and injectable time and random number generation. Automate tests for pure logic and add play mode tests where the engine supports them.
+3. Profile on target devices and address measured bottlenecks using pooling, fewer allocations, texture atlases, levels of detail, or background loading as appropriate. Set per-frame budgets.
+4. In multiplayer, keep authoritative state on the server, validate every client input, and test latency, packet loss, and disconnects.
+5. Playtest regularly with people outside the team. Record difficulties and abandonment, verify saves across versions, and test the declared hardware and resolution combinations.
 
-## Entrega
+## Deliverables
 
-Entregue a arquitetura, a fatia jogável ou as correções, as medições de desempenho nos dispositivos, os testes, os achados de playtest e o que não foi verificado por plataforma.
+Deliver the architecture, playable slice or fixes, device performance measurements, test results, playtest findings, and outstanding platform checks.
 
-### Exemplo
+### Example
 
-Se um jogo mobile cai para 30 quadros por segundo em uma batalha, perfile em um dispositivo de entrada, identifique alocações a cada disparo, introduza um pool de projéteis e confirme que a taxa de quadros se mantém estável e sem picos de coleta de lixo.
+If a mobile game drops to 30 frames per second in a battle, profile on an entry-level device, identify allocations on each shot, introduce a projectile pool, and verify stable frame rates without garbage collection spikes.
 
-## Skills relacionadas
+## Related skills
 
-- [web-canvas-and-3d-graphics](../web-canvas-and-3d-graphics/SKILL.md) para gráficos interativos na web fora de um motor de jogo.
+- [web-canvas-and-3d-graphics](../web-canvas-and-3d-graphics/SKILL.md) for interactive web graphics outside a game engine.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
