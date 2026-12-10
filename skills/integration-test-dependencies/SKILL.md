@@ -3,32 +3,32 @@ name: integration-test-dependencies
 description: "Use when isolating integration test dependencies with disposable services, API simulations or consumer-driven contract tests with test doubles. Use ao configurar bancos e filas descartáveis, simular APIs externas ou verificar contratos entre consumidor e provedor com dublês de teste em testes de integração."
 ---
 
-# Dependências isoladas para testes de integração
+# Isolated dependencies for integration tests
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Review and planning
 
-1. Leia o runner, o pipeline de CI e as integrações exercitadas pela suíte. Para cada dependência, registre a versão, o contrato, os cenários cobertos e o estado que precisa ser isolado.
-2. Use serviços reais descartáveis quando o teste depender de comportamento do banco, da fila ou de outro serviço disponível em imagem. Defina quais APIs externas serão simuladas e como verificar a aderência da simulação ao contrato do provedor.
-3. Planeje o ciclo de vida dos recursos, a prontidão, os dados de teste, o paralelismo, o tempo máximo e a coleta de diagnóstico. Identifique diferenças de suporte entre o ambiente local e o CI.
-4. Entregue a matriz de dependências, as lacunas de cobertura e o plano de validação. Para pedidos de auditoria, encerre nesta etapa.
+1. Review the runner, CI pipeline, and integrations exercised by the suite. For each dependency, record its version, contract, covered scenarios, and state that must be isolated.
+2. Use real disposable services when tests depend on the behavior of a database, queue, or another service available as an image. Identify external APIs to simulate and how to verify the simulation against the provider contract.
+3. Plan resource lifecycles, readiness, test data, parallelism, time limits, and diagnostic collection. Identify differences between local and CI support.
+4. Deliver the dependency matrix, coverage gaps, and validation plan. Stop here for audit requests.
 
-## Parte 2 — Implementação e testes
+## Part 2 — Implementation and testing
 
-1. Use Testcontainers, Docker Compose ou o mecanismo já adotado no projeto para provisionar serviços descartáveis. Fixe versões de imagens, atribua portas sem colisão e passe os endereços atribuídos à aplicação antes de iniciar os testes.
-2. Aguarde prontidão com verificações compatíveis com o serviço e limite o tempo de espera. Aplique as migrações relevantes, carregue dados mínimos determinísticos e isole banco, esquema, fila ou namespace conforme a unidade de paralelismo.
-3. Simule APIs externas na fronteira HTTP com respostas versionadas e dados fictícios. Verifique método, rota, parâmetros e formato do corpo quando relevantes. Cubra sucesso, erros de negócio, timeout, indisponibilidade e retentativas previstas no contrato.
-4. Faça requisições inesperadas falharem de forma visível no teste e mantenha os destinos de produção fora da configuração. Compare a simulação com a especificação ou com verificações autorizadas no sandbox do provedor quando disponíveis.
-5. Garanta a limpeza dos recursos inclusive em falhas parciais de inicialização. Preserve diagnósticos úteis antes da limpeza. Valide a suíte a partir de um ambiente limpo, em série, em paralelo e no CI quando disponível.
-6. Para serviços que se integram entre si, adote testes de contrato orientados ao consumidor (por exemplo, Pact): o consumidor publica as interações de que depende, o provedor as verifica na própria suíte e o pipeline impede a publicação quando o contrato quebra. Use dublês de teste (stubs, mocks, fakes) na fronteira do componente, evite simular o que o próprio teste deveria exercitar e confira que o dublê continua aderente ao contrato real.
-7. Entregue as alterações, os comandos de execução, os cenários verificados e as diferenças observadas entre a simulação e o serviço real.
+1. Provision disposable services with Testcontainers, Docker Compose, or the existing project tooling. Pin image versions, allocate collision-free ports, and pass assigned addresses to the application before tests start.
+2. Wait for service-specific readiness checks with a time limit. Apply relevant migrations, load minimal deterministic data, and isolate the database, schema, queue, or namespace for each parallel execution unit.
+3. Simulate external APIs at the HTTP boundary with versioned responses and fictional data. Verify method, route, parameters, and body format where relevant. Cover success, business errors, timeouts, unavailability, and retries defined by the contract.
+4. Make unexpected requests fail visibly in tests and keep production destinations out of the test configuration. Compare the simulation with the specification or authorized checks in the provider sandbox where available.
+5. Clean up resources after partial startup failures as well as normal runs. Capture useful diagnostics before cleanup. Validate the suite from a clean environment, in serial, in parallel, and in CI when available.
+6. For services that integrate with each other, adopt consumer-driven contract testing, for example with Pact. Have consumers publish the interactions they depend on and providers verify them in their own suites. Block releases when the contract breaks. Use stubs, mocks, and fakes at component boundaries, exercise the behavior under test, and verify test doubles against the real contract.
+7. Deliver the changes, execution commands, verified scenarios, and observed differences between simulated and real services.
 
-### Exemplo
+### Example
 
-Para testar um serviço que usa banco e fila, suba instâncias descartáveis por teste, simule a API externa com respostas gravadas e confirme que os testes não dependem de serviços compartilhados.
+To test a service that uses a database and a queue, start disposable instances per test, simulate the external API with recorded responses, and verify that tests do not depend on shared services.
 
-## Skills relacionadas
+## Related skills
 
-- [automated-regression-testing](../automated-regression-testing/SKILL.md) para organizar a suíte e as verificações de CI.
-- [flaky-test-diagnosis-and-remediation](../flaky-test-diagnosis-and-remediation/SKILL.md) para diagnosticar falhas intermitentes.
+- [automated-regression-testing](../automated-regression-testing/SKILL.md) for organizing the suite and CI checks.
+- [flaky-test-diagnosis-and-remediation](../flaky-test-diagnosis-and-remediation/SKILL.md) for diagnosing intermittent failures.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply equivalent minimum checks and record open items.
