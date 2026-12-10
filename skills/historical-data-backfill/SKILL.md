@@ -3,30 +3,30 @@ name: historical-data-backfill
 description: "Use when a data pipeline needs to fill historical gaps or recompute past periods while regular ingestion continues. Use ao planejar ou executar backfill de dados históricos."
 ---
 
-# Backfill controlado de dados históricos
+# Controlled historical data backfill
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and assessment
 
-1. Defina motivo, intervalos, partições, fontes e consumidores. Diferencie o tempo do fato do tempo de ingestão. Confira retenção, lacunas, correções e exclusões da fonte, além da versão das regras que deve valer no recálculo.
-2. Registre o ponto lógico de leitura, como snapshot ou watermark suportado. Identifique quais partições ainda recebem alterações e como distinguir dados novos de resultados calculados a partir de uma leitura anterior. Defina orçamento de capacidade, limites de atraso da carga corrente, critérios de aceite e de interrupção.
-3. Escolha um recorte piloto. Defina como validar a saída isolada, identificar execução e partição, retomar depois de falha e publicar sem perder mudanças feitas durante o processamento. Se o material histórico estiver incompleto, registre a cobertura e mantenha explícito o que não pode ser reconstruído. Em modo somente leitura, entregue o plano e as evidências disponíveis.
+1. Define the reason, time ranges, partitions, sources, and consumers. Distinguish event time from ingestion time. Check source retention, gaps, corrections, and deletions, and identify which version of the rules applies to recomputation.
+2. Record the logical read point, such as a supported snapshot or watermark. Identify partitions still receiving changes and how to distinguish new data from results computed from the earlier read. Set the capacity budget, allowable delay for ongoing ingestion, acceptance criteria, and stop conditions.
+3. Choose a pilot slice. Plan how to validate isolated output, identify each run and partition, resume after failure, and publish without losing changes made during processing. If historical data is incomplete, report coverage and identify what cannot be reconstructed. In read-only mode, deliver the plan and available evidence.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Execute o recorte em uma saída isolada com o mesmo contrato do destino. Registre fontes, versões, ponto de leitura, tentativas e checkpoints. Marque uma partição como concluída apenas depois de gravar e verificar sua saída. Ao retomar, confirme o estado efetivo antes de repetir. Use identidade estável por registro e partição para evitar duplicatas.
-2. Compare a saída com a fonte no mesmo recorte e ponto lógico. Confira chaves, contagens, medidas e invariantes, inclusive exclusões. Use `data-quality-validation` para os testes e `cross-system-data-reconciliation` quando a validação cruzar sistemas. Pause ou reduza o backfill se ele ultrapassar os limites da carga corrente.
-3. Publique apenas o recorte autorizado e validado. Use o mecanismo transacional ou versionado do destino. Para partições alteradas desde o ponto de leitura, aplique atualizações e exclusões posteriores antes do corte ou use escrita condicional que preserve os registros mais recentes. Se a publicação disputar com outro escritor e não houver forma de assegurar precedência, mantenha a saída isolada até resolver o conflito.
-4. Teste falha no meio do lote, retomada, reexecução da mesma partição e escrita tardia durante o backfill. Confirme que a carga corrente e os consumidores mantêm resultados coerentes. Para reverter uma publicação, considere as escritas aceitas depois dela antes de restaurar a versão anterior. Registre os recortes publicados, divergências e relatórios que podem exigir atualização.
+1. Run the selected slice in isolated storage with the same contract as the destination. Record sources, versions, read point, attempts, and checkpoints. Mark a partition complete only after persisting and verifying its output. On resumption, confirm actual state before repeating work. Use stable record and partition identities to prevent duplicates.
+2. Compare output against the source at the same logical point and within the same slice. Verify keys, counts, measures, and invariants, including deletions. Use `data-quality-validation` for tests and `cross-system-data-reconciliation` when validation spans systems. Pause or throttle the backfill if it exceeds limits for ongoing ingestion.
+3. Publish only the authorized and validated slice through the destination's transactional or versioned mechanism. For partitions changed since the read point, apply subsequent updates and deletions before cutover or use conditional writes that preserve newer records. If writer precedence cannot be enforced, keep output isolated until the conflict is resolved.
+4. Test failure mid-batch, resumption, repeating the same partition, and late writes during the backfill. Verify consistency for ongoing ingestion and consumers. Before rolling back a publication, account for writes accepted since it was published. Record published slices, discrepancies, and reports that may need refreshing.
 
-Entregue o manifesto de execução, a cobertura histórica, os resultados de reconciliação e os procedimentos de publicação, retomada e reversão.
+Deliver the run manifest, historical coverage, reconciliation results, and publication, resumption, and rollback procedures.
 
-### Exemplo
+### Example
 
-Para recalcular três meses de uma métrica enquanto a carga diária continua, processe por partições em lotes retomáveis, isole a escrita do backfill da produção e compare o resultado com a fonte antes de publicar.
+To recompute three months of a metric while daily ingestion continues, process partitions in resumable batches, isolate backfill writes from production, and compare output with the source before publishing.
 
-## Skills relacionadas
+## Related skills
 
-- [data-pipeline-orchestration](../data-pipeline-orchestration/SKILL.md) para orquestrar a execução dos pipelines.
-- [incremental-analytics-transformations](../incremental-analytics-transformations/SKILL.md) para manter transformações analíticas incrementais.
+- [data-pipeline-orchestration](../data-pipeline-orchestration/SKILL.md) for coordinating pipeline execution.
+- [incremental-analytics-transformations](../incremental-analytics-transformations/SKILL.md) for maintaining incremental analytics transformations.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
