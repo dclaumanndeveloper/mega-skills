@@ -3,40 +3,40 @@ name: computer-vision-pipelines
 description: "Use when building or reviewing computer vision pipelines for image and video classification, detection, or segmentation: data, labeling, training, evaluation, deployment, and privacy. Use para construir ou revisar pipelines de visão computacional para classificação, detecção ou segmentação de imagens e vídeo: dados, rotulagem, treino, avaliação, implantação e privacidade."
 ---
 
-# Pipelines de visão computacional
+# Computer vision pipelines
 
-Esta skill trata de **modelos que interpretam imagens e vídeo**. A extração de campos de documentos fica em [document-extraction-and-validation](../document-extraction-and-validation/SKILL.md), a qualidade de rótulos em [annotation-and-label-quality](../annotation-and-label-quality/SKILL.md), o ciclo geral de modelos em [machine-learning-development](../machine-learning-development/SKILL.md), a edição de imagens em [image-production-and-editing](../image-production-and-editing/SKILL.md) e a proteção de pessoas em vídeos em [video-privacy-and-redaction](../video-privacy-and-redaction/SKILL.md).
+This skill covers **models that interpret images and video**. See [document-extraction-and-validation](../document-extraction-and-validation/SKILL.md) for document fields, [annotation-and-label-quality](../annotation-and-label-quality/SKILL.md) for label quality, [machine-learning-development](../machine-learning-development/SKILL.md) for the model lifecycle, [image-production-and-editing](../image-production-and-editing/SKILL.md) for image editing, and [video-privacy-and-redaction](../video-privacy-and-redaction/SKILL.md) for protecting people in video.
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Defina a tarefa (classificar, detectar objetos, segmentar, contar, medir), a decisão que ela apoia, o custo de cada tipo de erro, a latência, o hardware (nuvem, borda, celular) e a precisão exigida. Verifique se uma regra simples, um serviço pronto ou um modelo pré-treinado resolve antes de treinar um modelo próprio.
-2. Levante os dados reais: condições de captura (luz, ângulo, resolução, câmera, ruído), variação entre locais e épocas, classes raras, e dados pessoais, como rostos e placas. Obtenha base legal e consentimento e minimize o que é guardado.
-3. Planeje a rotulagem com guia, exemplos e concordância entre anotadores conforme [annotation-and-label-quality](../annotation-and-label-quality/SKILL.md), com formato adequado à tarefa (caixas, máscaras, classes).
-4. Planeje a avaliação com divisão sem vazamento (separar por cena, local ou dia, não por quadro), métricas por classe (precisão, revocação, mAP para detecção, IoU para segmentação) e um conjunto de casos difíceis, incluindo condições adversas.
+1. Define the task (classification, object detection, segmentation, counting, or measurement), the decision it supports, error costs, latency, target hardware, and required accuracy. Check whether a simple rule, existing service, or pretrained model can solve it before training a custom model.
+2. Inventory real capture conditions, including lighting, angle, resolution, camera, noise, variations across sites and times, rare classes, and personal data such as faces and license plates. Establish a lawful basis and obtain consent as applicable. Minimize retained data.
+3. Plan annotation guidelines, examples, and annotator agreement using [annotation-and-label-quality](../annotation-and-label-quality/SKILL.md). Select labels suited to the task, such as boxes, masks, or classes.
+4. Prevent evaluation leakage by splitting by scene, site, or day. Select per-class metrics such as precision, recall, detection mAP, or segmentation IoU. Include challenging examples and adverse conditions.
 
-Em **modo somente leitura**, entregue os achados sobre um pipeline existente no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem alterar o projeto.
+In **read-only mode**, deliver findings about the existing pipeline using `Severity | Source | Evidence | Applicability/Status | Recommended action` without changing the project.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Comece com um modelo pré-treinado e ajuste fino em seus dados, usando aumento de dados que reflita variações reais (luz, rotação, desfoque) e sem alterar o significado do rótulo.
-2. Avalie por classe e por condição de captura, analise os erros em imagens, corrija rótulos e dados, e reavalie no conjunto de teste ao final. Meça o desempenho em um subgrupo e em ambientes diferentes do treino.
-3. Otimize para o ambiente de execução (quantização, tamanho de entrada, lotes) medindo precisão e latência juntas, e teste em dispositivos reais com a câmera real.
-4. Implante com versionamento do modelo e do pré-processamento, limiar de confiança configurável, caminho de revisão humana para casos incertos e reversão para a versão anterior.
-5. Proteja a privacidade: processar na borda quando possível, borrar ou descartar rostos e placas que não são necessários, definir retenção e controlar o acesso às imagens.
-6. Monitore em produção: distribuição das previsões e da confiança, mudanças de câmera ou de iluminação, amostras revisadas por pessoas e retreino programado.
+1. Fine-tune a pretrained model on your data. Use augmentations that reflect real changes in lighting, rotation, or blur and preserve label meaning.
+2. Evaluate by class and capture condition. Inspect image-level errors, correct labels and data, and run the held-out evaluation at the end. Measure performance for a subgroup and in environments outside training.
+3. Optimize quantization, input size, and batching for the target runtime. Measure accuracy and latency together and test on physical devices with the actual camera.
+4. Version the deployed model and preprocessing. Use configurable confidence thresholds, a human review path for uncertain cases, and rollback to the previous version.
+5. Protect privacy by processing at the edge when practical, blurring or discarding unnecessary faces and plates, defining retention, and controlling access to images.
+6. Monitor prediction and confidence distributions, changes in cameras or lighting, and samples reviewed by people. Schedule retraining.
 
-## Entrega
+## Deliverables
 
-Entregue a tarefa e as métricas, a descrição dos dados e das condições, a avaliação por classe e por condição, o modelo versionado com o pré-processamento, os limiares e o fluxo de revisão, o plano de privacidade e de monitoramento e as limitações.
+Deliver the task and metrics, data and capture conditions, evaluation by class and condition, versioned model and preprocessing, thresholds and review flow, privacy and monitoring plans, and limitations.
 
-### Exemplo
+### Example
 
-Para detectar capacetes ausentes em câmeras de obra, ajuste um detector pré-treinado com imagens de várias obras e horários, divida os dados por obra, avalie a revocação com luz fraca, borre rostos fora da detecção e envie à revisão humana os casos de baixa confiança.
+To detect missing hard hats on construction sites, fine-tune a detector with images from multiple sites and time periods. Split by site, measure recall in low light, blur faces unrelated to detection, and route low-confidence cases for human review.
 
-## Skills relacionadas
+## Related skills
 
-- [annotation-and-label-quality](../annotation-and-label-quality/SKILL.md) para o guia de anotação e a concordância entre anotadores.
-- [machine-learning-development](../machine-learning-development/SKILL.md) para treino, implantação e monitoramento.
-- [video-privacy-and-redaction](../video-privacy-and-redaction/SKILL.md) para proteger pessoas em imagens e vídeos.
+- [annotation-and-label-quality](../annotation-and-label-quality/SKILL.md) for annotation guidance and agreement.
+- [machine-learning-development](../machine-learning-development/SKILL.md) for training, deployment, and monitoring.
+- [video-privacy-and-redaction](../video-privacy-and-redaction/SKILL.md) for protecting people in images and video.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
