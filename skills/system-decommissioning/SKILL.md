@@ -3,24 +3,24 @@ name: system-decommissioning
 description: "Use when retiring an entire application, service, or platform after migration or end of life. Use ao desativar um sistema legado e verificar dependências, retenção e baixa dos recursos."
 ---
 
-# Desativação segura de sistemas legados
+# Safe decommissioning of legacy systems
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and assessment
 
-1. Identifique o responsável pelo sistema, a data de corte e o escopo da retirada. Inventarie tráfego, consumidores externos, tarefas periódicas, filas, contas de serviço, credenciais, DNS, monitoramento e infraestrutura. Marque recursos compartilhados e confirme seus responsáveis.
-2. Cruze telemetria com configurações, agendadores e evidências dos responsáveis. Use uma janela que cubra ciclos relevantes, como fechamento mensal, ou ensaie a execução de dependências raras. Ausência de tráfego durante uma janela curta deixa a verificação pendente. Valide o destino substituto e o tratamento do trabalho já iniciado.
-3. Identifique dados, cópias e registros sujeitos a retenção ou guarda obrigatória. Defina responsável, acesso, prazo e recuperação após encerrar o sistema. Inclua chaves de descriptografia, formato e ferramentas necessárias para ler o arquivo. Use `data-retention-lifecycle` para aplicar a política.
-4. Ordene etapas reversíveis e irreversíveis. Registre as evidências necessárias para encerrar a janela de reversão, o impacto de religar o legado após novas escritas e a autorização aplicável a cada etapa. Em modo somente leitura, entregue o inventário e o parecer por etapa.
+1. Identify the system owner, cutoff date, and retirement scope. Inventory traffic, external consumers, recurring jobs, queues, service accounts, credentials, DNS, monitoring, and infrastructure. Mark shared resources and confirm their owners.
+2. Cross-check telemetry against configuration, schedulers, and evidence from owners. Observe a window that covers relevant cycles such as month-end close, or rehearse rare dependencies. A short period without traffic leaves verification pending. Verify the replacement and how it handles work already started.
+3. Identify data, copies, and records subject to retention or legal hold. Define ownership, access, retention period, and recovery after shutdown. Include decryption keys, formats, and tools required to read archives. Apply the policy using `data-retention-lifecycle`.
+4. Sequence reversible and irreversible steps. Record evidence needed to close the rollback window, the impact of restarting the legacy system after new writes, and authorization for each step. In read-only mode, deliver the inventory and an assessment for each step.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Ensaie a retirada. Quando autorizado, interrompa a entrada de novos trabalhos e retire rotas e agendamentos em etapas reversíveis. Drene ou reconcilie filas e tarefas em andamento. Mantenha a observabilidade necessária para detectar tentativas de uso, falhas em consumidores e efeitos tardios.
-2. Verifique a nova aplicação, os fluxos raros e a recuperação dos dados retidos. Use `backup-and-recovery` para testar a restauração ou leitura com as permissões e chaves que permanecerão disponíveis. Em caso de dependência recém-descoberta, pause a etapa e retome somente após encaminhar o consumidor ou validar uma reversão compatível com o estado atual.
-3. Após confirmar as condições de encerramento da janela de reversão, revise o plano de baixa e o impacto sobre dependências compartilhadas. Com autorização para a operação específica, retire os recursos exclusivos e revogue os acessos obsoletos. Preserve o acesso e as chaves necessários para arquivos retidos. Use `infrastructure-as-code` quando os recursos já forem gerenciados pelo código.
-4. Verifique que o legado não recebe novos trabalhos, a operação de destino continua íntegra e os arquivos retidos seguem acessíveis apenas a perfis autorizados. Atualize o catálogo de serviços, a documentação operacional e os alertas. Registre recursos ainda ativos, motivo, responsável e próxima data de revisão.
+1. Rehearse decommissioning. When authorized, stop accepting new work and remove routes and schedules in reversible stages. Drain or reconcile queues and in-progress work. Retain observability to catch attempted use, consumer failures, and delayed effects.
+2. Verify the replacement, rare workflows, and recovery of retained data. Use `backup-and-recovery` to test restores or reads with the permissions and keys that will remain available. If a dependency surfaces, pause and resume only after redirecting the consumer or verifying a rollback compatible with current state.
+3. After confirming conditions for closing the rollback window, review resource removal and its impact on shared dependencies. With authorization for the specific operation, remove dedicated resources and revoke obsolete access. Preserve the access and keys required for retained archives. Use `infrastructure-as-code` for resources already managed as code.
+4. Confirm that the legacy system receives no new work, the replacement remains healthy, and only authorized roles can access retained archives. Update the service catalog, operational documentation, and alerts. Record remaining active resources, rationale, owners, and next review dates.
 
-Entregue o inventário com o estado de cada recurso, as evidências de desligamento, o registro de retenção e recuperação e as pendências.
+Deliver the inventory with each resource's status, shutdown evidence, retention and recovery records, and outstanding work.
 
-### Exemplo
+### Example
 
-Para desativar um sistema legado, confirme que ninguém mais o usa, migre ou arquive os dados pela política de retenção, avise as dependências, desligue em etapas reversíveis e remova os recursos por último.
+To retire a legacy system, verify that consumers have moved, migrate or archive data according to retention policy, notify affected owners, shut down in reversible stages, and remove resources last.
