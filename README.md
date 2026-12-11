@@ -196,12 +196,12 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Dados | 50 |
 | Desenvolvimento | 102 |
 | Entrega e CI/CD | 13 |
-| Operação e desempenho | 29 |
+| Operação e desempenho | 30 |
 | IA e agentes | 26 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 31 |
 | Produto e gestão de engenharia | 10 |
-| **Total do repositório** | **358** |
+| **Total do repositório** | **359** |
 
 ### Segurança
 
@@ -495,6 +495,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`on-call-and-operational-readiness`](skills/on-call-and-operational-readiness/SKILL.md) | Estrutura plantão, escalonamento, qualidade dos alertas e revisões de prontidão operacional antes de assumir um serviço. |
 | [`business-continuity-and-disaster-recovery-planning`](skills/business-continuity-and-disaster-recovery-planning/SKILL.md) | Planeja continuidade e recuperação de desastres: impacto, RTO e RPO por serviço, planos, governança e exercícios. |
 | [`sentry-error-monitoring-and-triage`](skills/sentry-error-monitoring-and-triage/SKILL.md) | Configura captura e triagem de erros no Sentry para web, APIs e aplicativos móveis. |
+| [`mobile-app-observability`](skills/mobile-app-observability/SKILL.md) | Monitora abertura, travamentos e jornadas móveis por versão e faixa de aparelho. |
 | [`incident-response`](skills/incident-response/SKILL.md) | Investiga incidentes, executa mitigações autorizadas, verifica a recuperação e conduz a revisão pós-incidente com runbooks. |
 | [`browser-monitoring`](skills/browser-monitoring/SKILL.md) | Monitora jornadas de sites e diagnostica consumo de recursos do navegador local. |
 | [`real-user-monitoring`](skills/real-user-monitoring/SKILL.md) | Instrumenta RUM e mede regressões por jornada, dispositivo e versão com privacidade. |
