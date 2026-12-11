@@ -3,40 +3,40 @@ name: sustainable-software-and-carbon-aware-computing
 description: "Use when measuring and reducing the energy use and carbon emissions of software and infrastructure: measurement, efficient design, region and time selection, workload scheduling, and honest reporting. Use para medir e reduzir o consumo de energia e as emissões de carbono de software e infraestrutura: medição, desenho eficiente, escolha de região e horário, agendamento de cargas e relato honesto."
 ---
 
-# Software sustentável e computação com consciência de carbono
+# Sustainable software and carbon-aware computing
 
-Esta skill trata de **reduzir o impacto ambiental de executar software**. O custo financeiro fica em [cloud-cost-optimization](../cloud-cost-optimization/SKILL.md), o dimensionamento em [autoscaling-and-capacity-management](../autoscaling-and-capacity-management/SKILL.md), o desempenho do cliente em [frontend-performance-optimization](../frontend-performance-optimization/SKILL.md), a otimização de código em [application-profiling](../application-profiling/SKILL.md) e jobs adiáveis em [scheduled-jobs-and-background-processing](../scheduled-jobs-and-background-processing/SKILL.md).
+This skill focuses on **reducing the environmental impact of running software**. See [cloud-cost-optimization](../cloud-cost-optimization/SKILL.md) for financial costs, [autoscaling-and-capacity-management](../autoscaling-and-capacity-management/SKILL.md) for sizing, [frontend-performance-optimization](../frontend-performance-optimization/SKILL.md) for client performance, [application-profiling](../application-profiling/SKILL.md) for code optimization, and [scheduled-jobs-and-background-processing](../scheduled-jobs-and-background-processing/SKILL.md) for deferrable jobs.
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Review and planning
 
-1. Defina o objetivo e o escopo: redução de emissões, atendimento a uma exigência de cliente ou regulatória, ou economia de energia. Decida o que entra na conta (infraestrutura própria e em nuvem, dispositivos dos usuários, transferência de dados, treinamento e uso de modelos de IA).
-2. Levante o consumo: uso de computação, armazenamento e rede por serviço, região e ambiente, e dados do provedor de nuvem sobre emissões. Quando não houver medição direta, estime com fatores de emissão públicos e registre as premissas e a incerteza.
-3. Identifique os maiores consumidores: recursos ociosos e superdimensionados, ambientes de teste ligados o tempo todo, jobs em lote, modelos de IA, dados guardados sem uso, páginas e imagens pesadas e tráfego redundante.
-4. Reconheça as restrições: latência, residência de dados, disponibilidade e custo, para que a redução de carbono não degrade o serviço nem a conformidade.
+1. Define the objective and scope, such as reducing emissions, meeting customer or regulatory requirements, or saving energy. Decide whether to include owned and cloud infrastructure, user devices, data transfer, and AI training and inference.
+2. Collect compute, storage, and network usage by service, region, and environment, along with cloud provider emissions data. Where direct measurements are unavailable, estimate with public emissions factors and document assumptions and uncertainty.
+3. Identify the largest contributors, including idle or oversized resources, always-on test environments, batch jobs, AI models, unused stored data, heavy pages and images, and redundant traffic.
+4. Account for latency, data residency, availability, and cost to preserve service quality and compliance.
 
-Em **modo somente leitura**, entregue os achados sobre consumo e emissões no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem alterar o projeto.
+In **read-only mode**, deliver findings about consumption and emissions using `Severity | Source | Evidence | Applicability/Status | Recommended action`.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Elimine o desperdício primeiro: desligue o que está ocioso, reduza o tamanho dos recursos, defina validade para ambientes de teste, apague ou mova dados frios e remova funcionalidades e jobs sem uso, conforme [unused-code-and-data-cleanup](../unused-code-and-data-cleanup/SKILL.md).
-2. Aumente a eficiência: perfil e otimização dos trechos caros, cache e compressão, consultas e transferências menores, imagens e scripts mais leves no cliente, e modelos menores ou em lotes quando a qualidade permitir.
-3. Escolha onde e quando executar: regiões com energia de menor intensidade de carbono quando latência e residência permitirem, e adie cargas flexíveis (processamento em lote, treinamento, backups) para janelas de energia mais limpa, com limite máximo de atraso.
-4. Prefira dimensionamento elástico e processadores eficientes para o perfil da carga, e evite reservas muito acima do uso real.
-5. Meça antes e depois com a mesma metodologia, separe a redução real da variação de uso, e acompanhe emissões por usuário ou por transação, para que o crescimento não esconda a melhora.
-6. Relate com honestidade: inclua o escopo, as premissas e a incerteza, evite alegações sem base (como neutralidade por compensação) e trate emissões e custo juntos no painel de [cloud-cost-optimization](../cloud-cost-optimization/SKILL.md).
+1. Remove waste first. Turn off idle resources, right-size capacity, set expiration dates for test environments, delete or relocate cold data, and remove unused features and jobs according to [unused-code-and-data-cleanup](../unused-code-and-data-cleanup/SKILL.md).
+2. Improve efficiency with profiling and optimization, caching, compression, smaller queries and transfers, lighter client images and scripts, and smaller models or batching where quality permits.
+3. Select lower-carbon regions when latency and residency allow. Schedule flexible batch workloads, training, and backups for cleaner energy windows with a maximum delay.
+4. Prefer elastic capacity and efficient processors suited to the workload. Avoid reserving substantially more capacity than actual demand.
+5. Compare before and after using the same method. Distinguish real reductions from usage fluctuations and track emissions per user or transaction to account for growth.
+6. Report scope, assumptions, and uncertainty. Avoid unsupported claims such as carbon neutrality through offsets, and track emissions alongside cost in the [cloud-cost-optimization](../cloud-cost-optimization/SKILL.md) dashboard.
 
-## Entrega
+## Deliverables
 
-Entregue o escopo e a metodologia, o consumo e as emissões estimadas por serviço, as ações priorizadas com economia esperada, as mudanças de região e agendamento, os resultados antes e depois e o relatório com premissas e incertezas.
+Deliver the scope and methodology, consumption and estimated emissions by service, prioritized actions and expected savings, region and scheduling changes, before-and-after results, and the report with assumptions and uncertainty.
 
-### Exemplo
+### Example
 
-Para um serviço com processamento noturno em lote, desligue os ambientes de teste fora do expediente, mova o lote para a janela do dia em que a rede elétrica é mais limpa com prazo máximo de seis horas e compare as emissões estimadas por transação no mês seguinte.
+For a service with overnight batch processing, turn off test environments outside working hours, schedule the batch in the cleaner grid window with a six-hour maximum delay, and compare estimated emissions per transaction the following month.
 
-## Skills relacionadas
+## Related skills
 
-- [cloud-cost-optimization](../cloud-cost-optimization/SKILL.md) para custo e emissões juntos.
-- [autoscaling-and-capacity-management](../autoscaling-and-capacity-management/SKILL.md) para dimensionar conforme a demanda real.
-- [application-profiling](../application-profiling/SKILL.md) para encontrar o código que mais consome.
+- [cloud-cost-optimization](../cloud-cost-optimization/SKILL.md) for tracking costs with emissions.
+- [autoscaling-and-capacity-management](../autoscaling-and-capacity-management/SKILL.md) for sizing to actual demand.
+- [application-profiling](../application-profiling/SKILL.md) for locating the most resource-intensive code.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply equivalent minimum checks and record pending items.
