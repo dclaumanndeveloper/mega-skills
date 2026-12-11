@@ -34,5 +34,6 @@ If a PR changes a shared library, test the library and its consumers. For an out
 ## Related skills
 
 - [test-driven-development](../test-driven-development/SKILL.md) for test-driven implementation.
+- [qa-planning-and-exploratory-testing](../qa-planning-and-exploratory-testing/SKILL.md) for QA planning, manual exploration, and defect triage.
 
 In a partial installation, apply the equivalent minimum checks and record any pending work.

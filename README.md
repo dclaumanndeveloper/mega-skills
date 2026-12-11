@@ -174,14 +174,14 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Segurança | 47 |
 | Arquitetura | 36 |
 | Dados | 46 |
-| Desenvolvimento | 78 |
+| Desenvolvimento | 79 |
 | Entrega e CI/CD | 13 |
 | Operação e desempenho | 19 |
 | IA e agentes | 25 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 31 |
 | Produto e gestão de engenharia | 10 |
-| **Total do repositório** | **319** |
+| **Total do repositório** | **320** |
 
 ### Segurança
 
@@ -367,6 +367,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`cache-strategy-and-invalidation`](skills/cache-strategy-and-invalidation/SKILL.md) | Audita e implementa cache e invalidação no navegador, na CDN e no backend. |
 | [`offline-first-and-data-sync`](skills/offline-first-and-data-sync/SKILL.md) | Implementa consulta e edição offline, sincronização e resolução de conflitos em aplicações web. |
 | [`automated-regression-testing`](skills/automated-regression-testing/SKILL.md) | Cria ou amplia testes e configura checks obrigatórios de merge. |
+| [`qa-planning-and-exploratory-testing`](skills/qa-planning-and-exploratory-testing/SKILL.md) | Planeja QA por risco, conduz testes exploratórios manuais e orienta triagem e revalidação de defeitos. |
 | [`test-driven-development`](skills/test-driven-development/SKILL.md) | Aplica o ciclo vermelho, verde e refatoração a funcionalidades novas e mudanças em código legado. |
 | [`mutation-testing-and-assertion-quality`](skills/mutation-testing-and-assertion-quality/SKILL.md) | Mede a qualidade das asserções com testes de mutação, orienta melhorias e integra a análise ao CI. |
 | [`property-based-testing`](skills/property-based-testing/SKILL.md) | Verifica invariantes de funções e fluxos com estado usando entradas geradas e contraexemplos reproduzíveis. |
