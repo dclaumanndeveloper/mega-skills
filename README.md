@@ -194,14 +194,14 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Segurança | 47 |
 | Arquitetura | 36 |
 | Dados | 50 |
-| Desenvolvimento | 102 |
+| Desenvolvimento | 103 |
 | Entrega e CI/CD | 13 |
 | Operação e desempenho | 30 |
 | IA e agentes | 26 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 31 |
 | Produto e gestão de engenharia | 10 |
-| **Total do repositório** | **359** |
+| **Total do repositório** | **360** |
 
 ### Segurança
 
@@ -389,6 +389,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`visual-regression-testing`](skills/visual-regression-testing/SKILL.md) | Detecta regressões visuais de páginas e jornadas com capturas reproduzíveis e revisão de referências no CI. |
 | [`cross-browser-and-device-compatibility`](skills/cross-browser-and-device-compatibility/SKILL.md) | Define e audita o suporte a navegadores e dispositivos com detecção de recursos, polyfills e melhoria progressiva. |
 | [`desktop-and-browser-extension-development`](skills/desktop-and-browser-extension-development/SKILL.md) | Desenvolve e revisa apps desktop e extensões de navegador: isolamento, permissões, IPC, assinatura e atualização. |
+| [`native-desktop-application-development`](skills/native-desktop-application-development/SKILL.md) | Desenvolve e revisa apps desktop nativos em WPF, WinUI 3, SwiftUI/AppKit e Qt, com testes de ciclo de vida e integração por sistema. |
 | [`technical-seo-and-indexing`](skills/technical-seo-and-indexing/SKILL.md) | Audita e implementa rastreamento, indexação, metadados e validação de migrações de sites. |
 | [`application-search-and-relevance`](skills/application-search-and-relevance/SKILL.md) | Implementa busca interna no banco ou em motor dedicado e avalia relevância, latência e permissões. |
 | [`transactional-notifications-and-delivery`](skills/transactional-notifications-and-delivery/SKILL.md) | Implementa e-mail transacional, push e avisos no aplicativo com filas, deduplicação e acompanhamento de entrega. |
@@ -629,7 +630,7 @@ Para projetos com múltiplas camadas, use [`project-review-router`](skills/proje
 | **Pré-PR** | `cybersecurity-review` -> `api-contract-compatibility` -> `orm-schema-validation` -> `automated-regression-testing` |
 | **Pré-release** | `cybersecurity-review` -> `secrets-and-credential-management` -> `ci-cd-workflow-hardening` -> `sbom-and-artifact-provenance` -> `vulnerability-status-and-vex` -> `dependency-license-compliance` -> `zero-downtime-schema-migrations` -> `api-contract-compatibility` -> `release-readiness-review` |
 | **Auditoria de segurança e dados** | `cybersecurity-review` -> `injection-and-ssrf-prevention` -> `defensive-red-team` -> `secrets-and-credential-management` -> `orm-schema-validation` -> `data-retention-lifecycle` -> `privacy-rights-and-consent-management` (se houver dados pessoais) -> `security-testing-automation` |
-| **Monorepo híbrido** | Perfil da fase em todos os ecossistemas + skills dos componentes ativos (`idempotency-and-reconciliation`, `rate-limiting-and-backpressure`, `docker-compose-performance`, `accessibility-audit-and-remediation`, `frontend-performance-optimization`, `database-performance-optimization`, `cache-strategy-and-invalidation`, `web-end-to-end-testing`, `graphql-api-design-and-security`, `mobile-app-security`, `serverless-architecture`, `multi-region-architecture`, `application-error-handling`, `application-profiling`, `host-and-runtime-patch-management`, `kubernetes-operations`, `api-gateway-and-edge-routing`, `desktop-and-browser-extension-development`, `concurrency-and-race-condition-diagnosis`, `cloud-migration-planning`, `enterprise-sso-and-user-provisioning`, `security-compliance-controls-and-evidence`, `ai-system-improvement`, `llm-output-safety-guardrails`, `vector-search-and-embedding-indexes`, `annotation-and-label-quality`). |
+| **Monorepo híbrido** | Perfil da fase em todos os ecossistemas + skills dos componentes ativos (`idempotency-and-reconciliation`, `rate-limiting-and-backpressure`, `docker-compose-performance`, `accessibility-audit-and-remediation`, `frontend-performance-optimization`, `database-performance-optimization`, `cache-strategy-and-invalidation`, `web-end-to-end-testing`, `graphql-api-design-and-security`, `mobile-app-security`, `serverless-architecture`, `multi-region-architecture`, `application-error-handling`, `application-profiling`, `host-and-runtime-patch-management`, `kubernetes-operations`, `api-gateway-and-edge-routing`, `desktop-and-browser-extension-development`, `native-desktop-application-development`, `concurrency-and-race-condition-diagnosis`, `cloud-migration-planning`, `enterprise-sso-and-user-provisioning`, `security-compliance-controls-and-evidence`, `ai-system-improvement`, `llm-output-safety-guardrails`, `vector-search-and-embedding-indexes`, `annotation-and-label-quality`). |
 
 ## Adicionar uma skill
 
