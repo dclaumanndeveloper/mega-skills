@@ -5,7 +5,7 @@ description: "Use when diagnosing or preventing race conditions, deadlocks, lost
 
 # Concurrency and race conditions
 
-This skill covers **defects caused by execution order or overlap**. See `../systematic-bug-diagnosis/SKILL.md) for general diagnosis, `../idempotency-and-reconciliation/SKILL.md) for duplicate effects on redelivery, `../flaky-test-diagnosis-and-remediation/SKILL.md` for flaky tests, and `../database-performance-optimization/SKILL.md` for slow database workloads.
+This skill covers **defects caused by execution order or overlap**. See `../systematic-bug-diagnosis/SKILL.md` for general diagnosis, `../idempotency-and-reconciliation/SKILL.md` for duplicate effects on redelivery, `../flaky-test-diagnosis-and-remediation/SKILL.md` for flaky tests, and `../database-performance-optimization/SKILL.md` for slow database workloads.
 
 ## Part 1 — Reading and diagnosis
 
