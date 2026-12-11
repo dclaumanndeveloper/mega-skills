@@ -51,5 +51,8 @@ Em um painel de faturas, descubra se a tarefa principal é comparar valores e ve
 - [Roteamento e navegação web](../frontend-routing-and-navigation/SKILL.md)
 - [Arrastar e soltar acessível](../accessible-drag-and-drop/SKILL.md)
 - [Instalação e atualização de PWAs](../pwa-installation-and-updates/SKILL.md)
+- [Desenvolvimento de editores de texto rico](../rich-text-editor-development/SKILL.md)
+- [Paletas de comandos e atalhos de teclado](../command-palette-and-keyboard-shortcuts/SKILL.md)
+- [Layouts de impressão pelo navegador](../browser-print-layouts/SKILL.md)
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
