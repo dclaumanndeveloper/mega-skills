@@ -34,6 +34,12 @@ Implement observability for the critical flows, from the initial request to the 
 - Simulate a rule violation and the return to normal. Confirm triggering, delivery and resolution through the authorized test channel. Validate the behavior when the collector is unavailable.
 - Deliver the instrumentation, collection configuration, dashboards, rules and operating instructions. Record coverage, thresholds, the checks run and the deployment items pending per environment.
 
+## End-to-end completion for asynchronous workflows
+
+1. Define durable acceptance, the terminal business outcome, deadline, and eligible cohort. Correlate producer, worker and downstream states by a stable operation ID. Keep IDs in traces and logs and use bounded metric labels.
+2. Measure acceptance-to-completion latency and deadline attainment per logical operation. Count retries and redeliveries as separate attempts. Evaluate cohorts whose deadlines have elapsed and count overdue pending work as misses. Report younger pending work separately. Define cancellation, permanent failure and late completion semantics. Reconcile against authoritative state and distinguish missing telemetry from an idle workflow.
+3. Alert on sustained misses or overdue work and link queue age, retries and completion rate. Delay a worker in staging while the API accepts requests. Verify overdue work appears before completion, delayed success is recorded once and recovery does not rewrite earlier misses.
+
 ### Example
 
 An API accepts orders, publishes to a queue and returns success, but the worker is behind. Propagate the context through the message and link the processing attempts to the original event. Show the queue's age, the completion rate and the worker's errors on the dashboard. Fire the lag alert even when the API is available and validate the flow with synthetic data.
