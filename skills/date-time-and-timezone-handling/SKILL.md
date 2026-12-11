@@ -32,3 +32,5 @@ For a weekly 9 a.m. meeting in São Paulo viewed by someone in Lisbon, store 09:
 - [internationalization-and-localization](../internationalization-and-localization/SKILL.md) for locale-specific date and time formats.
 
 In a partial installation, apply the equivalent minimum checks and record any pending work.
+
+See [appointment-booking-and-availability](../appointment-booking-and-availability/SKILL.md).
