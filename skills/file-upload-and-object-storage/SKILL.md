@@ -3,30 +3,30 @@ name: file-upload-and-object-storage
 description: "Use when designing or implementing backend uploads, presigned direct uploads, or authorized object downloads. Use ao planejar, implementar ou revisar upload de arquivos e armazenamento de objetos."
 ---
 
-# Upload e armazenamento de arquivos
+# File uploads and object storage
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Leia os fluxos de envio e download, o modelo de contas e permissões, o armazenamento atual e os limites do provedor. Identifique os tipos aceitos, tamanhos, cotas, prazos de retenção e casos que exigem retomada.
-2. Defina quais fluxos passam pelo backend e quais enviam diretamente ao armazenamento. Documente a autorização de criação e leitura, os estados do arquivo e a política para uploads incompletos, rejeitados e excluídos.
-3. Planeje a validação de conteúdo, integridade e tamanho, além de quarentena e verificação antimalware quando exigidas. Defina critérios de aceite para interrupções, concorrência, expiração de links e limpeza de objetos órfãos.
-4. Entregue o inventário, as lacunas e o plano priorizado. Para pedidos de auditoria, encerre após o relatório.
+1. Review upload and download flows, account and permission models, storage, and provider limits. Identify allowed types, sizes, quotas, retention, and resumability requirements.
+2. Choose backend-mediated or direct uploads by flow. Define create and read permissions, file states, and handling for incomplete, rejected, and deleted uploads.
+3. Plan content, integrity, and size validation, plus quarantine and malware scanning where required. Set acceptance criteria for interruption, concurrency, link expiry, and orphan cleanup.
+4. Deliver the inventory, gaps, and prioritized plan. Stop after the report for audits.
 
-## Parte 2 — Implementação e testes
+## Part 2 — Implementation and testing
 
-1. Mantenha objetos privados por padrão. Autorize o envio com base na conta e no recurso, gere chaves no servidor e use o nome original apenas como metadado sanitizado. Registre o arquivo e seu estado para reconciliar o banco com o armazenamento.
-2. Para upload pelo backend, transmita o conteúdo em fluxo com limites de tamanho e tempo. Valide o tipo por inspeção do conteúdo quando aplicável e encerre o envio em caso de falha. Confirme a persistência antes de marcar o arquivo como recebido.
-3. Para upload direto, gere uma URL ou política assinada de curta duração para o método e a chave de uma sessão autorizada. Configure limites no provedor quando suportados e confira tamanho, integridade e vínculo com a sessão na finalização. Use multipart ou retomada quando necessário e encerre sessões abandonadas.
-4. Mantenha o objeto recebido indisponível para download enquanto houver validações pendentes. Vincule a finalização à versão validada ou promova o conteúdo validado para uma chave que o cliente não possa sobrescrever. Faça a finalização idempotente e concilie falhas entre armazenamento e banco.
-5. Revalide a permissão antes de emitir uma URL assinada de leitura ou servir o conteúdo pelo backend. Encurte a validade do link conforme o caso e use resposta de anexo quando o conteúdo deva ser baixado. Documente retenção, exclusão e limpeza de sessões incompletas.
-6. Teste os dois fluxos conforme o escopo, incluindo arquivos inválidos, excesso de tamanho, interrupção e retomada, link expirado, finalização repetida, isolamento entre contas e tentativa de baixar antes da validação. Entregue as alterações e as evidências de teste.
+1. Keep objects private by default. Authorize uploads by account and resource, generate keys server-side, and store the original name as sanitized metadata. Record file states for database and storage reconciliation.
+2. Stream backend uploads with size and time limits. Inspect content type where applicable and stop on failure. Confirm durability before marking receipt.
+3. For direct uploads, issue a short-lived signed URL or policy restricted to the method and key of an authorized session. Apply provider limits where supported. Verify size, integrity, and session binding on finalization. Support multipart or resumption when needed and close abandoned sessions.
+4. Block downloads while validation is pending. Finalize only the validated version or promote it to a key the client cannot overwrite. Make finalization idempotent and reconcile storage and database failures.
+5. Recheck permission before signed download URLs or backend delivery. Use short-lived links and attachment disposition when appropriate. Document retention, deletion, and incomplete-session cleanup.
+6. Test in-scope flows for invalid and oversized files, interruption and resumption, expiry, duplicate finalization, tenant isolation, and attempted downloads before validation. Deliver changes and test evidence.
 
-### Exemplo
+### Example
 
-Para uploads de imagens, gere uma URL assinada de curta duração com tipo e tamanho limitados, valide o arquivo depois do envio e entregue downloads apenas a usuários autorizados.
+Issue an expiring signed image upload URL with supported type and size limits, validate the stored file, and serve downloads only to authorized users.
 
-## Skills relacionadas
+## Related skills
 
-- [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md) para finalizações repetidas e reconciliação de estado.
+- [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md) for repeated finalization and state reconciliation.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
