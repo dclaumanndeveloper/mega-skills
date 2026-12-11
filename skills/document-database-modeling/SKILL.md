@@ -3,30 +3,30 @@ name: document-database-modeling
 description: "Use when designing document database schemas, choosing embedded data versus references, or reviewing document growth and atomic update boundaries. Use ao modelar coleções e documentos com base nos acessos e na consistência."
 ---
 
-# Modelagem de bancos de documentos
+# Document database modeling
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Review and diagnosis
 
-1. Mapeie consultas, filtros, ordenação, paginação e operações de escrita. Registre frequência, cardinalidade e crescimento esperado. Identifique os dados lidos em conjunto, os que mudam de forma independente e quais invariantes uma operação precisa preservar.
-2. Compare incorporar dados ao documento, guardar referências e copiar um subconjunto de campos. Incorpore dados de tamanho limitado quando fizer sentido lê-los e atualizá-los junto com o documento. Use referências quando o ciclo de vida for independente ou a coleção de itens puder crescer sem limite. Defina uma fonte oficial e a tolerância a atraso para cada cópia derivada. Diferencie cópia histórica deliberada, como o preço pago, de uma descrição corrente que pode mudar.
-3. Identifique limites de tamanho, contenção e garantias de atomicidade do motor. Para invariantes entre documentos, verifique se o modelo pode manter a decisão em uma fronteira atômica suportada ou se precisa de transação ou reconciliação. Registre versões antigas, campos ausentes e garantias de leitura durante a transição. Em revisão somente leitura, entregue o desenho e os riscos com evidências.
+1. Map queries, filters, sorting, pagination, and writes. Record frequency, cardinality, and expected growth. Identify data read together, data updated independently, and invariants each operation must preserve.
+2. Compare embedding data, storing references, and copying selected fields. Embed bounded data when it makes sense to read and update it with the document. Use references for independent lifecycles or unbounded collections. Define a source of truth and acceptable lag for each derived copy. Distinguish an intentional historical snapshot, such as the price paid, from a current description that can change.
+3. Identify engine size limits, contention, and atomicity guarantees. For cross-document invariants, check whether a supported atomic operation can preserve them or whether a transaction or reconciliation is needed. Record older document versions, missing fields, and read guarantees during transition. In read-only mode, deliver the design and risks with evidence.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Modele uma coleção piloto com identificadores estáveis, validação de esquema e índices alinhados aos acessos reais. Separe listas de crescimento ilimitado em uma coleção paginável ou limite explicitamente a parcela incorporada. Defina o que o leitor faz quando uma referência estiver ausente, removida ou inacessível.
-2. Aplique atualizações atômicas ou condicionais conforme as garantias exigidas. Defina como lidar com repetição e concorrência, inclusive atualizações de campos diferentes. Quando a aplicação mantiver cópias atualizadas, teste a propagação e a recuperação após falhas parciais. Preserve os campos históricos conforme a regra de negócio.
-3. Valide leitores e escritores nas versões de documento que coexistem. Diferencie campo ausente, nulo e preenchido por padrão. Use validação gradual e um mecanismo compatível de migração quando preciso. Para mudanças em tráfego ativo, consulte `zero-downtime-schema-migrations` e confirme as garantias específicas do banco de documentos.
-4. Teste pelo ponto de entrada real a consulta principal, documentos no limite de crescimento, atualizações concorrentes, dados antigos e referências inválidas. Use um pedido com preço congelado, descrição atualizada e histórico de eventos crescente para conferir as decisões de modelagem. Compare documentos examinados, latência e custo de escrita em volume representativo. Use `database-performance-optimization` para aprofundar a análise dos planos.
+1. Model a pilot collection with stable identifiers, schema validation, and indexes aligned with actual access patterns. Move unbounded lists to a paginated collection or explicitly cap the embedded portion. Define reader behavior when a reference is missing, deleted, or inaccessible.
+2. Apply atomic or conditional updates according to required guarantees. Define retry and concurrency behavior, including concurrent changes to different fields. Where applications maintain derived copies, test propagation and recovery after partial failure. Preserve historical fields according to business rules.
+3. Validate readers and writers against coexisting document versions. Distinguish absent, null, and defaulted fields. Use gradual validation and a compatible migration mechanism as needed. For changes under live traffic, see `zero-downtime-schema-migrations` and confirm the document database's specific guarantees.
+4. Test the main query, documents near their size limit, concurrent updates, legacy data, and invalid references through the actual entry point. Use an order with a frozen price, updated description, and growing event history to validate the design. Compare examined documents, latency, and write cost at representative scale. Use `database-performance-optimization` for deeper plan analysis.
 
-Entregue o desenho das coleções, as decisões de incorporação e referência, as fronteiras de consistência, a estratégia para versões antigas e os resultados dos testes.
+Deliver the collection design, embedding and referencing decisions, consistency boundaries, legacy version strategy, and test results.
 
-### Exemplo
+### Example
 
-Para pedidos com itens, decida entre embutir os itens (leitura em um acesso) e referenciá-los (itens ilimitados), confirme o limite de tamanho do documento e as atualizações atômicas necessárias.
+For orders with line items, evaluate embedding for single-read retrieval and references for unbounded item counts. Confirm document size limits and required atomic updates.
 
-## Skills relacionadas
+## Related skills
 
-- [graph-data-modeling-and-queries](../graph-data-modeling-and-queries/SKILL.md) para modelar relações como grafo.
-- [geospatial-data-modeling-and-queries](../geospatial-data-modeling-and-queries/SKILL.md) para modelar dados geoespaciais.
+- [graph-data-modeling-and-queries](../graph-data-modeling-and-queries/SKILL.md) for modeling relationships as a graph.
+- [geospatial-data-modeling-and-queries](../geospatial-data-modeling-and-queries/SKILL.md) for geospatial modeling.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, perform equivalent minimum checks and record pending items.
