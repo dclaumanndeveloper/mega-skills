@@ -27,6 +27,12 @@ Em **modo somente leitura**, entregue o plano de coleta e os achados com evidên
 
 Entregue a linha de base, os perfis relevantes (sem dados sensíveis), a causa confirmada, as mudanças, as medições antes e depois e o controle de regressão. Registre cenários e ambientes ainda não medidos.
 
+## Profiling contínuo em produção
+
+1. Confirme se o runtime e a plataforma suportam os tipos de perfil desejados e escolha um backend compatível, como Grafana Pyroscope. Defina amostragem, retenção, acesso e orçamento de recursos antes de implantar. Restrinja acesso aos perfis e mantenha identificadores de usuários e requisições fora dos rótulos.
+2. Ative a coleta em um canário. Verifique resolução de símbolos e rótulos de cardinalidade limitada para serviço, ambiente e versão. Confira a entrega dos perfis e compare CPU, memória e latência de cauda com um grupo sem instrumentação sob carga equivalente. Desative ou ajuste a coleta se exceder o limite acordado.
+3. Compare perfis de versões com cargas e janelas de amostragem equivalentes. Diferencie ausência de amostras de atividade zero e registre diferenças de volume ou perfil de requisições. Monitore a ingestão e documente evidências, sobrecarga medida, retenção e procedimento para desativar a coleta.
+
 ### Exemplo
 
 Para uma rota com latência alta sob carga, colete um perfil de CPU em homologação, identifique que a serialização domina o tempo, troque a estratégia de serialização e confirme a queda do p95 em uma nova rodada com a mesma carga.
