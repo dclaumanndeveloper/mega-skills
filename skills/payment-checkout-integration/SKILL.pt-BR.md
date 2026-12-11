@@ -36,3 +36,5 @@ Em instalação parcial, aplique as verificações mínimas equivalentes e regis
 Consulte [payment-disputes-and-chargebacks](../payment-disputes-and-chargebacks/SKILL.md).
 
 Consulte [inventory-and-stock-reservations](../inventory-and-stock-reservations/SKILL.md).
+
+Consulte [shopping-cart-and-price-quotes](../shopping-cart-and-price-quotes/SKILL.md).
