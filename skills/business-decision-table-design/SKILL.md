@@ -3,23 +3,23 @@ name: business-decision-table-design
 description: "Use when business outcomes such as discounts, eligibility, or shipping depend on multiple conditions and need explicit precedence or effective dates. Use ao modelar e versionar tabelas de decisão de negócio."
 ---
 
-# Tabelas de decisão para regras de negócio
+# Decision tables for business rules
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Review and diagnosis
 
-1. Escolha uma decisão, identifique seu responsável e mapeie as regras atuais nos pontos de entrada que a utilizam. Liste entradas, unidades, origem dos dados, valores ausentes, resultados e exceções. Registre a referência de comportamento e se o resultado já foi comunicado ou gravado, como numa cotação emitida.
-2. Modele cada regra com identificador, condições, resultado e vigência. Defina a política para múltiplas correspondências, como resultado único, precedência explícita ou composição de resultados. Defina o caso sem correspondência e diferencie ausência de dados de uma decisão válida que retorna um resultado vazio.
-3. Revise lacunas, sobreposições, regras inalcançáveis e limites inclusivos ou exclusivos com o responsável. Defina o instante de avaliação, o fuso do negócio, a versão aplicável a operações em andamento e o tratamento de mudanças retroativas. Em modo somente leitura, entregue a tabela, os achados e o plano de validação.
+1. Select a decision, identify its owner, and map current rules across entry points. List inputs, units, sources, missing values, outcomes, and exceptions. Record baseline behavior and whether outcomes are communicated or persisted, as with an issued quote.
+2. Model each rule with an identifier, conditions, outcome, and effective period. Specify how to handle multiple matches, such as a unique result, explicit precedence, or combined outcomes. Define no-match behavior and distinguish missing input from a valid empty outcome.
+3. Review gaps, overlaps, unreachable rules, and inclusive or exclusive boundaries with the owner. Specify evaluation time, business time zone, the revision applicable to in-flight operations, and retroactive changes. In read-only mode, deliver the table, findings, and validation plan.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Implemente a decisão piloto com o mecanismo adequado à complexidade e à stack, como tabela em código, configuração declarativa ou DMN. Mantenha a avaliação determinística a partir das entradas, do instante e da revisão escolhida. Aplique efeitos fora da avaliação. Selecione uma versão inteira por operação e mantenha identificáveis as revisões já publicadas.
-2. Registre a revisão, os identificadores das regras aplicadas e o motivo do resultado, minimizando dados sensíveis. Para cotações e decisões já emitidas, preserve a revisão e o resultado conforme a política acordada. Se houver reavaliação autorizada, registre uma nova decisão vinculada à anterior.
-3. Teste o ponto de entrada real com casos representativos, fronteiras de valores, dados ausentes, regras simultâneas e falta de correspondência. Teste imediatamente antes e no instante da mudança de vigência e confirme o comportamento de uma cotação emitida anteriormente. Compare uma revisão candidata com a referência usando entradas equivalentes sem disparar efeitos no caminho de comparação. Faça as divergências intencionais constarem nos critérios de aceite.
-4. Ensaie ativação e reversão quando houver publicação independente. Verifique propagação e compatibilidade com `distributed-service-configuration`. Use `domain-state-machine-design` para as transições que consomem a decisão e `domain-driven-architecture` para esclarecer sua propriedade.
+1. Implement a pilot using an approach suited to complexity and stack, such as a table in code, declarative configuration, or DMN. Keep evaluation deterministic given inputs, timestamp, and revision. Apply side effects outside evaluation. Select a complete revision per operation and keep published revisions identifiable.
+2. Record the revision, matched rule IDs, and decision rationale while minimizing sensitive data. Retain versions and outcomes for issued quotes and decisions according to policy. If reevaluation is authorized, record a new decision linked to the original.
+3. Test the actual entry point with representative cases, boundary values, missing inputs, overlapping rules, and no matches. Test immediately before and at an effective-date change and verify behavior for previously issued quotes. Compare candidate and baseline revisions with equivalent inputs without triggering side effects in the comparison path. Include intentional differences in acceptance criteria.
+4. Rehearse activation and rollback if rules are published independently. Check propagation and compatibility with `distributed-service-configuration`. Use `domain-state-machine-design` for transitions that consume the decision and `domain-driven-architecture` to clarify ownership.
 
-Entregue a tabela versionada, o contrato de avaliação, as regras de vigência e precedência e os resultados dos testes.
+Deliver the versioned table, evaluation contract, effective-date and precedence rules, and test results.
 
-### Exemplo
+### Example
 
-Para regras de desconto que dependem de plano, volume e data, modele uma tabela com precedência e vigência, versione-a e teste os casos de sobreposição e de borda entre datas.
+For discounts based on plan, volume, and date, define a table with precedence and effective periods. Version it and test overlapping conditions and date boundaries.
