@@ -3,31 +3,31 @@ name: database-replication-and-failover
 description: "Use when designing or validating primary-replica database replication, read routing, planned switchovers, or failover. Use para configurar replicação de bancos, rotear leituras e ensaiar a troca segura de primário."
 ---
 
-# Replicação e failover de bancos de dados
+# Database replication and failover
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Review and diagnosis
 
-1. Identifique motor, versão, serviço gerenciado ou autogerido, primário, réplicas e domínios de falha. Verifique quem decide a promoção, como o quórum funciona e quem pode escrever por cada endpoint, inclusive por conexões diretas ou já abertas.
-2. Defina RTO e RPO com os responsáveis. Documente onde o motor confirma uma escrita e onde ela pode ser relida. Compare replicação síncrona e assíncrona considerando latência, perda admissível e disponibilidade quando uma réplica cai. Confirme quais garantias valem para a configuração efetiva.
-3. Meça atraso de envio, persistência e aplicação do log conforme os indicadores do motor. Separe leituras que toleram atraso das que precisam enxergar uma escrita recém-confirmada. Defina limites de atraso, capacidade para redirecionar leituras e alertas para perda de quórum ou falha de replicação.
-4. Defina critérios distintos para troca planejada e promoção após falha. Identifique como comprovar que o antigo primário perdeu a capacidade de escrever e comparar posições do log na mesma linhagem. Se a perda possível for incerta, registre-a como indeterminada.
+1. Identify the engine, version, management model, primary, replicas, and failure domains. Check who decides promotion, how quorum works, and who can write through each endpoint, including via direct connections and existing sessions.
+2. Agree on RTO and RPO with owners. Document where the engine acknowledges a write and where it can be read back. Compare synchronous and asynchronous replication by latency, acceptable loss, and availability when a replica fails. Verify the guarantees of the actual configuration.
+3. Measure log transmission, persistence, and replay lag using engine metrics. Classify reads by whether they tolerate lag or must see a recently acknowledged write. Set lag thresholds, capacity for rerouted reads, and alerts for quorum loss or replication failure.
+4. Define separate criteria for planned switchover and failover. Determine how to prove the old primary can no longer write and how to compare log positions in the same lineage. Record possible loss as unknown when it cannot be determined.
 
-Em **modo somente leitura**, entregue topologia, métricas observadas, riscos e plano de ensaio. Registre achados em `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`.
+In **read-only mode**, deliver the topology, observed metrics, risks, and drill plan. Record findings as `Severity | Source | Evidence | Applicability/Status | Recommended action`.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Configure replicação, roteamento e alertas em ambiente isolado com recursos do motor ou provedor. Direcione leituras que exigem consistência ao primário ou use uma garantia equivalente comprovada. Retire réplicas atrasadas do roteamento conforme a política da aplicação.
-2. Na troca planejada, drene as escritas e aguarde a réplica alcançar o ponto de corte. Após uma falha, escolha uma candidata íntegra e verifique quanto do log reconhecido está preservado. Suspenda a promoção se faltar quórum, se o bloqueio do antigo primário for incerto ou se a perda estimada ultrapassar o limite aceito. Escale perdas acima do limite ou indeterminadas ao responsável pela decisão.
-3. Antes de promover uma única réplica, comprove o bloqueio de escrita do antigo primário pelo mecanismo suportado pelo motor ou provedor. Teste conexões antigas e acessos diretos. Após a promoção, atualize o roteamento, recicle conexões e valide o retorno de leituras e escritas pela aplicação.
-4. Reconcilie transações de resultado ambíguo usando identificadores duráveis ou registros de negócio antes de repetir operações. Mantenha o antigo primário isolado até verificar divergências e reconstruí-lo ou reintegrá-lo como réplica com procedimento suportado. Trate a volta ao nó original como nova troca planejada.
-5. Ensaie partição de rede com o primário antigo ainda ativo, réplica atrasada e timeout após confirmação no servidor. Use escritas identificáveis para medir perdas e duplicações, confirme um único primário gravável e meça o RTO da falha até a retomada verificada pela aplicação.
+1. Configure replication, routing, and alerts in isolation with engine or provider features. Route consistency-sensitive reads to the primary or use a verified equivalent guarantee. Remove lagging replicas from routing according to application policy.
+2. For a planned switchover, drain writes and wait for the replica to reach the cutover point. After a failure, select a healthy candidate and check how much acknowledged log data it retains. Suspend promotion if quorum is missing, fencing is uncertain, or estimated loss exceeds the accepted limit. Escalate excessive or unknown loss to the decision owner.
+3. Before promoting a single replica, verify that writes to the old primary are fenced using a supported mechanism. Test existing sessions and direct access. After promotion, update routing, recycle connections, and validate recovery of reads and writes through the application.
+4. Reconcile ambiguous transaction outcomes with durable identifiers or business records before retrying. Keep the former primary isolated until divergence is checked and the server is rebuilt or rejoined as a replica using a supported procedure. Treat a return to the original node as another planned switchover.
+5. Drill a network partition with an active former primary, replica lag, and a timeout after the server acknowledges a write. Use identifiable writes to measure loss and duplication, confirm a single writable primary, and measure RTO from failure to application-verified recovery.
 
-## Entrega e limites
+## Deliverables and limits
 
-Entregue diagrama, configurações, política de leitura, alertas, procedimento de promoção e reintegração, medições e critérios de interrupção. Execute promoções e ensaios em produção apenas no escopo autorizado.
+Deliver the diagram, configuration, read policy, alerts, promotion and rejoin procedure, measurements, and stop criteria. Limit production promotions and drills to authorized scope.
 
-Consulte `../backup-and-recovery/SKILL.md` para restauração e `../service-resilience-testing/SKILL.md` para falhas que envolvam vários serviços. Em instalação parcial, use os procedimentos equivalentes do motor e do projeto.
+See `../backup-and-recovery/SKILL.md` for restoration and `../service-resilience-testing/SKILL.md` for failures spanning services. In a partial installation, use equivalent engine and project procedures.
 
-### Exemplo
+### Example
 
-Para direcionar leituras a uma réplica, trate o atraso de replicação (leia do primário logo após escrever), ensaie uma troca planejada em ambiente de teste e meça o tempo de recuperação e a perda de dados.
+When routing reads to a replica, accommodate lag by reading from the primary immediately after a write. Rehearse a planned switchover in a test environment and measure recovery time and data loss.
