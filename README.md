@@ -194,14 +194,14 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Segurança | 47 |
 | Arquitetura | 36 |
 | Dados | 48 |
-| Desenvolvimento | 97 |
+| Desenvolvimento | 98 |
 | Entrega e CI/CD | 13 |
 | Operação e desempenho | 19 |
 | IA e agentes | 26 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 31 |
 | Produto e gestão de engenharia | 10 |
-| **Total do repositório** | **341** |
+| **Total do repositório** | **342** |
 
 ### Segurança
 
@@ -398,6 +398,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`real-time-collaborative-editing`](skills/real-time-collaborative-editing/SKILL.md) | Projeta edição simultânea por vários usuários com CRDT ou OT, presença, desfazer e testes de convergência. |
 | [`scheduled-jobs-and-background-processing`](skills/scheduled-jobs-and-background-processing/SKILL.md) | Implementa tarefas periódicas e processamento assíncrono com filas, workers e recuperação de falhas. |
 | [`date-time-and-timezone-handling`](skills/date-time-and-timezone-handling/SKILL.md) | Trata datas, horas, fusos, horário de verão e eventos recorrentes sem erros de conversão. |
+| [`appointment-booking-and-availability`](skills/appointment-booking-and-availability/SKILL.md) | Implementa disponibilidade, reservas concorrentes, cancelamentos e remarcações de pessoas e recursos. |
 | [`workflow-automation-and-integrations`](skills/workflow-automation-and-integrations/SKILL.md) | Automatiza fluxos entre sistemas com low-code ou scripts: gatilhos, mapeamento, erros, credenciais e monitoramento. |
 | [`cache-strategy-and-invalidation`](skills/cache-strategy-and-invalidation/SKILL.md) | Audita e implementa cache e invalidação no navegador, na CDN e no backend. |
 | [`offline-first-and-data-sync`](skills/offline-first-and-data-sync/SKILL.md) | Implementa consulta e edição offline, sincronização e resolução de conflitos em aplicações web. |
