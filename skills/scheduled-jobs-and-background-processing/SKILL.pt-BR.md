@@ -21,6 +21,12 @@ description: "Use when designing or implementing recurring schedules and asynchr
 5. Teste viradas de horário quando aplicável, janelas perdidas, sobreposição, disparos duplicados, aumento de fila, timeout, queda do worker após um efeito e recuperação sem duplicidade. Valide a pausa de agendamentos e o reprocessamento controlado.
 6. Entregue as alterações, as evidências dos testes e instruções operacionais. Acompanhe atraso de disparo, idade das mensagens, duração, falhas definitivas e tarefas que excedem o prazo.
 
+## Monitoramento de disparos e conclusões ausentes
+
+1. Derive as ocorrências esperadas do agendamento versionado e do fuso em um monitor que execute de forma independente do agendador e do worker. Use identificadores estáveis e prazos explícitos de início e conclusão. Considere horário de verão, pausas autorizadas e janelas de manutenção.
+2. Concilie ocorrências esperadas com registros persistidos de início e de resultado final. Diferencie disparo ausente, execução atrasada em andamento, falha definitiva e evidência indisponível. Agrupe retentativas na ocorrência original e registre conclusões tardias sem apagar o atraso.
+3. Monitore o verificador por um sinal periódico e uma rota de alerta independentes. Em homologação, interrompa o agendador antes de uma ocorrência e confira o alerta de disparo ausente mesmo sem logs do job. Teste também worker travado, falha definitiva, pausa autorizada e recuperação. Registre roteamento, prazos e evidências.
+
 ### Exemplo
 
 Para um job que envia um relatório toda manhã, defina o fuso e o tratamento de janelas perdidas, impeça execuções duplicadas entre réplicas e teste a queda do worker no meio do processamento.
