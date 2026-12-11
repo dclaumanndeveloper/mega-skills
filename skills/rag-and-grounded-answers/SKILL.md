@@ -33,3 +33,5 @@ For an assistant that answers from internal documentation, index only the source
 - [conversational-assistant-design](../conversational-assistant-design/SKILL.md) for the design of the conversation around cited answers.
 
 In a partial installation, apply the equivalent minimal checks and record what remained pending.
+
+See [rag-retrieval-and-grounding-evaluation](../rag-retrieval-and-grounding-evaluation/SKILL.md).
