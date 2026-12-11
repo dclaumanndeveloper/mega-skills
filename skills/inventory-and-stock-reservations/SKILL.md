@@ -24,3 +24,5 @@ Run two checkouts for the last unit at one warehouse. Verify that one hold succe
 In a partial installation, use equivalent reconciliation checks and report any gaps.
 
 See [order-fulfillment-and-shipment-tracking](../order-fulfillment-and-shipment-tracking/SKILL.md).
+
+See [product-catalog-and-variants](../product-catalog-and-variants/SKILL.md).
