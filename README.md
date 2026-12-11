@@ -194,14 +194,14 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Segurança | 47 |
 | Arquitetura | 36 |
 | Dados | 50 |
-| Desenvolvimento | 103 |
+| Desenvolvimento | 104 |
 | Entrega e CI/CD | 13 |
 | Operação e desempenho | 30 |
 | IA e agentes | 26 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 31 |
 | Produto e gestão de engenharia | 10 |
-| **Total do repositório** | **360** |
+| **Total do repositório** | **361** |
 
 ### Segurança
 
@@ -390,6 +390,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`cross-browser-and-device-compatibility`](skills/cross-browser-and-device-compatibility/SKILL.md) | Define e audita o suporte a navegadores e dispositivos com detecção de recursos, polyfills e melhoria progressiva. |
 | [`desktop-and-browser-extension-development`](skills/desktop-and-browser-extension-development/SKILL.md) | Desenvolve e revisa apps desktop e extensões de navegador: isolamento, permissões, IPC, assinatura e atualização. |
 | [`native-desktop-application-development`](skills/native-desktop-application-development/SKILL.md) | Desenvolve e revisa apps desktop nativos em WPF, WinUI 3, SwiftUI/AppKit e Qt, com testes de ciclo de vida e integração por sistema. |
+| [`desktop-end-to-end-testing`](skills/desktop-end-to-end-testing/SKILL.md) | Automatiza jornadas em apps desktop instalados, com diálogos nativos, foco, persistência e evidências no CI. |
 | [`technical-seo-and-indexing`](skills/technical-seo-and-indexing/SKILL.md) | Audita e implementa rastreamento, indexação, metadados e validação de migrações de sites. |
 | [`application-search-and-relevance`](skills/application-search-and-relevance/SKILL.md) | Implementa busca interna no banco ou em motor dedicado e avalia relevância, latência e permissões. |
 | [`transactional-notifications-and-delivery`](skills/transactional-notifications-and-delivery/SKILL.md) | Implementa e-mail transacional, push e avisos no aplicativo com filas, deduplicação e acompanhamento de entrega. |
