@@ -194,14 +194,14 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Segurança | 47 |
 | Arquitetura | 36 |
 | Dados | 48 |
-| Desenvolvimento | 96 |
+| Desenvolvimento | 97 |
 | Entrega e CI/CD | 13 |
 | Operação e desempenho | 19 |
 | IA e agentes | 26 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 31 |
 | Produto e gestão de engenharia | 10 |
-| **Total do repositório** | **340** |
+| **Total do repositório** | **341** |
 
 ### Segurança
 
@@ -446,6 +446,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`idempotency-and-reconciliation`](skills/idempotency-and-reconciliation/SKILL.md) | Evita efeitos duplicados e reconcilia operações com resultado incerto em APIs, webhooks e filas. |
 | [`subscription-billing`](skills/subscription-billing/SKILL.md) | Planeja e implementa assinaturas de valor fixo e cobrança por consumo. |
 | [`payment-checkout-integration`](skills/payment-checkout-integration/SKILL.md) | Planeja e implementa checkout de pagamentos avulsos e assinaturas, confirmação e estornos. |
+| [`inventory-and-stock-reservations`](skills/inventory-and-stock-reservations/SKILL.md) | Gerencia estoque, reservas, expiração e transferências por produto e local. |
 | [`payment-disputes-and-chargebacks`](skills/payment-disputes-and-chargebacks/SKILL.md) | Trata disputas e chargebacks, acompanha prazos e concilia lançamentos com o provedor. |
 | [`subscription-entitlements-and-quotas`](skills/subscription-entitlements-and-quotas/SKILL.md) | Define e aplica permissões, limites de assentos e cotas de consumo por plano. |
 | [`windows-wsl-setup`](skills/windows-wsl-setup/SKILL.md) | Instala e diagnostica WSL e configura Git, Docker e VS Code. |
