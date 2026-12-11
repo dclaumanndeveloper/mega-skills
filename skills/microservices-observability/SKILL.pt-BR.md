@@ -46,3 +46,5 @@ Em instalação parcial, use verificações equivalentes e registre pendências.
 
 - [Operação de Prometheus e Grafana](../prometheus-and-grafana-operations/SKILL.md)
 - [Governança e custo de telemetria](../telemetry-governance-and-cost-control/SKILL.md)
+
+Consulte [telemetry-schema-and-compatibility](../telemetry-schema-and-compatibility/SKILL.md).
