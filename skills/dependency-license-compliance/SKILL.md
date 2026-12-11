@@ -3,31 +3,31 @@ name: dependency-license-compliance
 description: "Use when auditing dependency licenses, generating third-party notices, or enforcing approved distribution policies in CI and releases. Use ao auditar licenças e automatizar verificações de distribuição."
 ---
 
-# Licenças de dependências e conformidade de distribuição
+# Dependency licensing and distribution compliance
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Review and planning
 
-1. Leia manifests, lockfiles, SBOMs e artefatos finais. Inventarie componentes diretos, transitivos, incorporados e presentes em imagens, incluindo recursos de terceiros quando distribuídos. Registre versão, origem, caminho de introdução e artefato afetado.
-2. Compare metadados do pacote com textos de licença e avisos da versão efetivamente usada. Normalize identificadores e expressões SPDX, preservando alternativas, combinações e exceções. Registre evidência e encaminhe licenças ausentes, personalizadas ou conflitantes para revisão.
-3. Identifique os canais de distribuição e consulte a política aprovada do projeto. Documente avisos, textos de licença e demais obrigações confirmadas para cada artefato. Encaminhe interpretações ou conflitos ao responsável jurídico. Quando a política não existir, registre a lacuna e peça uma decisão antes de adotar regras de bloqueio.
-4. Entregue um relatório por componente e versão, com evidência, aplicabilidade, estado e ação recomendada. Encerre após o relatório quando o pedido for de auditoria.
+1. Read manifests, lockfiles, SBOMs, and final artifacts. Inventory direct, transitive, bundled, and image components, including distributed third-party assets. Record versions, sources, introduction paths, and affected artifacts.
+2. Compare package metadata with license texts and notices for the exact version in use. Normalize SPDX identifiers and expressions while preserving alternatives, combinations, and exceptions. Record evidence and flag missing, custom, or conflicting licenses for review.
+3. Identify distribution channels and consult approved project policy. Document notices, license texts, and other confirmed obligations per artifact. Refer interpretation questions and conflicts to legal counsel. If policy is missing, document the gap and obtain a decision before enforcing blocks.
+4. Deliver a report by component and version with evidence, applicability, status, and recommended action. For audits, finish with the report.
 
-## Parte 2 — Implementação e testes
+## Part 2 — Implementation and tests
 
-1. Reutilize o inventário ou SBOM e a ferramenta de análise adotada. Versione as regras aprovadas, distinguindo licenças permitidas, bloqueadas e pendentes de revisão. Avalie expressões completas e registre exceções aprovadas com escopo, responsável, justificativa e vigência.
-2. Configure o CI para revisar dependências novas ou alteradas e o fluxo de release para conferir os componentes presentes no artefato final. Diferencie violações da política, dados inconclusivos e falhas da ferramenta conforme as regras aprovadas.
-3. Gere avisos de terceiros e inclua os textos de licença exigidos no local em que os consumidores recebem o artefato. Valide o conteúdo empacotado para cada variante distribuída e associe o inventário e os avisos à versão do release.
-4. Teste casos de licença permitida, bloqueada, desconhecida e dupla, exceção vencida, dependência transitiva e componente incorporado. Confirme que os avisos produzidos estão presentes no artefato final.
-5. Entregue a política implementada, o relatório, os avisos gerados, as evidências de teste e os casos pendentes de decisão.
+1. Reuse the adopted inventory or SBOM and analysis tooling. Version approved rules for allowed, blocked, and review-pending licenses. Evaluate complete expressions and record approved exceptions with scope, owner, rationale, and validity.
+2. Configure CI to review new or changed dependencies and the release workflow to verify final artifact contents. Handle policy violations, inconclusive data, and tool errors according to approved rules.
+3. Generate third-party notices and place required license texts where consumers receive the artifact. Verify packaged content for each distributed variant and associate inventory and notices with the release version.
+4. Test allowed, blocked, unknown, and dual licenses, expired exceptions, transitive dependencies, and bundled components. Verify generated notices are present in final artifacts.
+5. Deliver the implemented policy, report, notices, test evidence, and decisions still outstanding.
 
-### Exemplo
+### Example
 
-Para uma biblioteca com licença incompatível com a distribuição do produto, gere o inventário de licenças, identifique o caminho da dependência, substitua ou obtenha autorização e adicione a verificação ao CI.
+For a library with terms incompatible with product distribution, generate an inventory, identify the dependency path, replace the library or obtain authorization, and add the check to CI.
 
-## Skills relacionadas
+## Related skills
 
-- [sbom-and-artifact-provenance](../sbom-and-artifact-provenance/SKILL.md) para inventário e vínculo com o artefato.
-- [release-versioning-and-publishing](../release-versioning-and-publishing/SKILL.md) para empacotamento e publicação.
-- [build-vs-buy-and-vendor-evaluation](../build-vs-buy-and-vendor-evaluation/SKILL.md) para avaliar licenças e fornecedores antes de adotar.
+- [sbom-and-artifact-provenance](../sbom-and-artifact-provenance/SKILL.md) for inventory and artifact linkage.
+- [release-versioning-and-publishing](../release-versioning-and-publishing/SKILL.md) for packaging and publishing.
+- [build-vs-buy-and-vendor-evaluation](../build-vs-buy-and-vendor-evaluation/SKILL.md) for evaluating licenses and vendors before adoption.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply equivalent minimum checks and record pending items.
