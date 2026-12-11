@@ -15,6 +15,12 @@ Map signals, OTLP transports, deployment topology, Collector distribution and ba
 2. Configure memory limits, batch sizes, bounded queues and retries according to throughput and loss targets. Use persistent storage where restart durability is required and supported. Remove sensitive attributes before export. For tail sampling, route spans for the same trace consistently.
 3. Validate configuration and test with synthetic metrics, logs and traces. Check accepted, exported and dropped signals, queue usage and recovery after an exporter outage. Deliver configuration, limits, evidence and rollout or rollback steps.
 
+## End-to-end monitoring of telemetry delivery
+
+1. Emit identifiable synthetic signals without sensitive data through critical pipelines. Use bounded-cardinality identity, a delivery window, and a representative ingestion and export route.
+2. Verify arrival at the backend using a probe independent of the monitored Collector. Alert on missing or late signals and monitor the probe itself through an independent channel. Distinguish idle applications, failed emission, pipeline lag, and failed backend verification.
+3. In staging, simulate disconnected ingestion, blocked export, and an interrupted probe. Verify lag, alerting, recovery and signal loss. Deliver configuration, evidence, and response steps per scenario.
+
 ### Example
 
 Stop a test exporter temporarily and verify the Collector queues data within its limits and drains after recovery.
