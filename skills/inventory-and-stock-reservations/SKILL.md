@@ -22,3 +22,5 @@ description: "Use when managing stock balances by location and implementing rese
 Run two checkouts for the last unit at one warehouse. Verify that one hold succeeds and that expiring it restores exactly one available unit.
 
 In a partial installation, use equivalent reconciliation checks and report any gaps.
+
+See [order-fulfillment-and-shipment-tracking](../order-fulfillment-and-shipment-tracking/SKILL.md).
