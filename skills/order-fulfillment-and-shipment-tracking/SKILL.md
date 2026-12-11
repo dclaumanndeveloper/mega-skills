@@ -22,3 +22,5 @@ description: "Use when implementing order fulfillment, split shipments, carrier 
 Split an order into two packages. Deliver one and process an older transit event for the other. The order stays partially delivered until all required items are confirmed delivered.
 
 In a partial installation, use equivalent inventory checks and record pending integrations.
+
+See [order-returns-and-exchanges](../order-returns-and-exchanges/SKILL.md).
