@@ -3,34 +3,34 @@ name: safe-test-data
 description: Use when generating synthetic test data or masking authorized datasets for development, CI, load testing, migrations, or staging. Use também para gerar dados sintéticos ou mascarar cópias autorizadas para testes e homologação.
 ---
 
-# Dados seguros para testes e homologação
+# Safe data for testing and staging
 
-Prepare dados que cubram o comportamento esperado e os casos de borda. Preserve contratos, relações e características relevantes da carga.
+Prepare data that covers expected behavior and edge cases while preserving contracts, relationships, and relevant workload characteristics.
 
-## 1. Definir requisitos
+## 1. Define requirements
 
-- Identifique ambiente de destino, motores e formatos, versão do esquema, volume, cenários, consumidores e critérios de aceitação. Reutilize geradores, fixtures, seeds e pipelines do projeto.
-- Identifique chaves, referências, restrições, distribuições necessárias e regras de negócio. Inclua casos como nulos permitidos, limites de precisão, datas e estados de erro. Use [data-quality-validation](../data-quality-validation/SKILL.md) para verificar regras e [data-lineage-catalog](../data-lineage-catalog/SKILL.md) para localizar campos replicados e dependências.
+- Identify destination environment, engines and formats, schema version, volume, scenarios, consumers, and acceptance criteria. Reuse project generators, fixtures, seeds, and pipelines.
+- Identify keys, references, constraints, relevant distributions, and business rules. Include allowed nulls, precision limits, dates, and error states. Use [data-quality-validation](../data-quality-validation/SKILL.md) to verify rules and [data-lineage-catalog](../data-lineage-catalog/SKILL.md) to find replicated fields and dependencies.
 
-## 2. Gerar do zero
+## 2. Generate synthetic data
 
-- Gere fixtures pequenas para regressão e conjuntos configuráveis para carga ou migração. Fixe sementes e datas de referência quando a reprodutibilidade importar. Registre versão do gerador, parâmetros e comando de execução.
-- Crie relações na ordem correta. Preserve valores de fronteira e consistência entre itens, totais e estados. Use endereços de teste, identificadores fictícios e sandboxes de pagamentos. Isole e-mail, SMS, webhooks e outras integrações externas.
+- Build small fixtures for regression tests and configurable datasets for load tests or migrations. Pin random seeds and reference dates when reproducibility matters. Record generator version, parameters, and commands.
+- Create related records in dependency order. Preserve boundary values and consistency among line items, totals, and states. Use test addresses, fictional identifiers, and payment sandboxes. Isolate email, SMS, webhooks, and other external integrations.
 
-## 3. Mascarar uma cópia autorizada
+## 3. Mask an authorized copy
 
-- Confirme autorização para origem, recorte, tratamento e destino. Extraia o mínimo necessário por acesso de leitura. Processe o material bruto em área isolada e restrita antes de copiar para homologação, CI ou qualquer ambiente de consumo.
-- Inventarie identificadores diretos e indiretos, texto livre, JSON, anexos, logs e segredos. Prefira excluir campos desnecessários e substituir valores sensíveis. Use mapeamento consistente entre tabelas quando necessário. Teste colisões, unicidade e integridade referencial. Proteja chaves e tabelas de mapeamento separadamente.
-- Avalie reidentificação por combinações raras e cruzamentos com outras fontes. Trate dados pseudonimizados como sensíveis. Mantenha a saída bloqueada quando ainda houver identificadores originais, segredos ou cobertura insuficiente. Aplique a política de retenção para cópias intermediárias e resultados.
+- Confirm authorization for the source, selection, processing, and destination. Extract only necessary data through read-only access. Process raw data in an isolated, restricted area before transferring to staging, CI, or other consumer environments.
+- Inventory direct and indirect identifiers, free text, JSON, attachments, logs, and secrets. Drop unnecessary fields and replace sensitive values. Use consistent cross-table mappings where needed and test collisions, uniqueness, and referential integrity. Protect mapping tables and keys separately.
+- Assess reidentification risk from rare combinations and joins to other sources. Treat pseudonymized data as sensitive. Keep output blocked when original identifiers, secrets, or insufficient masking coverage remain. Apply retention policy to intermediate copies and results.
 
-## 4. Verificar e entregar
+## 4. Verify and deliver
 
-- Teste schema, relações, regras de negócio, cobertura dos cenários e tamanho. Faça verificações automatizadas de dados sensíveis residuais e revise superfícies não estruturadas no ambiente protegido. Para carga, compare distribuições relevantes e documente simplificações.
-- Carregue o conjunto em destino de teste autorizado e execute os fluxos pertinentes, incluindo reexecução do seed ou importação quando suportada. Confirme que o ambiente usa credenciais e destinos de teste.
-- Entregue gerador ou pipeline, fixtures ou referência de acesso, instruções reproduzíveis e relatório sanitizado com testes, limitações e pendências. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
+- Check schema, relationships, business rules, scenario coverage, and size. Scan for residual sensitive data and review unstructured fields in the protected environment. For load tests, compare relevant distributions and document simplifications.
+- Load into an authorized test destination and run relevant workflows, including reseeding or reimporting where supported. Confirm use of test credentials and destinations.
+- Deliver the generator or pipeline, fixtures or access reference, reproducible instructions, and a sanitized report with tests, limitations, and pending checks. In a partial installation, use equivalent minimum checks for unavailable related skills and document scope gaps.
 
-### Exemplo
+### Example
 
-Para testar arredondamento em pedidos, gere clientes fictícios, itens e pagamentos sandbox e fixe casos com descontos e valores no limite. Se o cenário exigir uma cópia autorizada, substitua identidades com o mesmo mapeamento entre tabelas e valide os totais e as referências antes de liberar o conjunto.
+To test order rounding, generate fictional customers, line items, and sandbox payments with discounts and boundary values. If an authorized copy is needed, replace identities consistently across tables and validate totals and references before release.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
