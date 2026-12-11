@@ -31,6 +31,15 @@ Detect the stack, scope, and phase of the request to select and order the smalle
 - Run the selected skills in order and respect read-only mode. Consolidate and deduplicate findings using `Severity | Source | Evidence | Applicability/Status | Recommended action`.
 - Deliver the detected stack by service, applied profile, skills run, skipped, or replaced by minimum checks, offline or environment limitations, and a prioritized remediation plan.
 
+### Complete review or audit report
+
+For a complete project review or audit, including a broad review across profiles, deliver the consolidated report as both `<report>.md` and `<report>.pdf`. Use Markdown as the source for the PDF so the evidence, statuses, and recommended actions agree. In read-only mode, write only the report artifacts to the designated output location. If none was specified, write them outside the audited source tree.
+
+1. Open with the project title, date, reviewed branch or revision, and scope. Add a confidentiality note when appropriate. Follow with an executive summary, a severity count table, and the top remediation priorities.
+2. Present prioritized findings in individually identified blocks. Include severity, ID, title, originating skill, technical evidence with file or source references, verification status and limitations, and recommended action. If prior findings exist, distinguish new issues from previously open ones and state which were revalidated. Include relevant changes and verified strengths when a comparison is possible.
+3. Close with skills used, checks run or skipped, coverage limits, and the prioritized remediation plan. Use a compact A4 layout with numbered or clearly named sections, readable evidence, severity labels in text, and repeating table headers. Apply `references/technical-audit.css` using the recipe in `references/technical-audit.md`, or use an equivalent local renderer.
+4. Open the generated PDF or inspect its rendered pages, verify readable text and intact tables and findings, then provide links to both files. If a renderer fails, retry with another available renderer and report the PDF as pending if generation is still blocked.
+
 ### Example
 
 For a read-only pre-release review of a monorepo with Next.js, FastAPI, Prisma, RabbitMQ, and Docker Compose, select the **Pre-release** profile plus `idempotency-and-reconciliation` and `docker-compose-performance`. Audit the JS and Python lockfiles and deliver a consolidated diagnosis without modifying code.
