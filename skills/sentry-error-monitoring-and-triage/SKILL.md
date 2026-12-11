@@ -30,3 +30,5 @@ For a web app, configure release-aware error capture and source maps, remove per
 - [incident-monitoring-setup](../incident-monitoring-setup/SKILL.md) for routing alerts into incident workflows.
 
 In a partial installation, apply the equivalent minimum checks and record any pending work.
+
+See [mobile-app-observability](../mobile-app-observability/SKILL.md).
