@@ -3,41 +3,41 @@ name: secure-remote-access-and-zero-trust
 description: "Use when securing how people and devices reach internal systems remotely: VPN or zero-trust access, conditional access, device posture, privileged access, and access logging. Use para proteger como pessoas e dispositivos acessam sistemas internos remotamente: VPN ou acesso zero trust, acesso condicional, postura do dispositivo, acesso privilegiado e registro de acessos."
 ---
 
-# Acesso remoto seguro e zero trust
+# Secure remote access and zero trust
 
-Esta skill trata do **acesso de pessoas e dispositivos aos sistemas internos**. Os limites de rede entre ambientes de nuvem ficam em [cloud-network-segmentation](../cloud-network-segmentation/SKILL.md), a identidade e o provisionamento em [enterprise-sso-and-user-provisioning](../enterprise-sso-and-user-provisioning/SKILL.md), sessões de aplicações em [authentication-and-session-management](../authentication-and-session-management/SKILL.md), o host em [linux-server-hardening-and-administration](../linux-server-hardening-and-administration/SKILL.md) e as permissões na nuvem em [cloud-iam-least-privilege](../cloud-iam-least-privilege/SKILL.md).
+This skill covers **how people and devices reach internal systems**. See [cloud-network-segmentation](../cloud-network-segmentation/SKILL.md) for cloud network boundaries, [enterprise-sso-and-user-provisioning](../enterprise-sso-and-user-provisioning/SKILL.md) for identity and provisioning, [authentication-and-session-management](../authentication-and-session-management/SKILL.md) for application sessions, [linux-server-hardening-and-administration](../linux-server-hardening-and-administration/SKILL.md) for hosts, and [cloud-iam-least-privilege](../cloud-iam-least-privilege/SKILL.md) for cloud permissions.
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Review and diagnosis
 
-1. Inventarie quem acessa o quê e de onde: equipe, terceiros e contas de serviço, aplicações e servidores acessados, dispositivos (gerenciados ou pessoais) e os caminhos atuais (VPN, SSH direto, painéis expostos, bastiões).
-2. Identifique a exposição: serviços administrativos acessíveis da internet, VPN com acesso à rede inteira, credenciais compartilhadas, contas sem autenticação multifator e acessos que nunca expiram.
-3. Compare o modelo atual com o princípio de zero trust: cada acesso é autenticado e autorizado por usuário, dispositivo e contexto, ao recurso específico e não à rede toda, sem confiar em estar dentro do perímetro.
-4. Avalie o acesso privilegiado: administradores com contas separadas, elevação sob demanda com prazo e justificativa, gravação ou registro das sessões e procedimento de emergência.
-5. Avalie a visibilidade: registro de cada acesso com usuário, dispositivo, origem e recurso, alertas para comportamento anormal e retenção compatível com a investigação.
+1. Inventory staff, third parties, and service accounts, along with the applications and servers they access, managed or personal devices they use, and current paths such as VPNs, direct SSH, exposed consoles, and bastions.
+2. Identify internet-accessible administrative services, network-wide VPN access, shared credentials, accounts without MFA, and grants without expiration.
+3. Compare the current model with zero trust. Authenticate and authorize each access by user, device, context, and specific resource. Evaluate requests regardless of network location.
+4. Assess privileged access, including separate administrator accounts, time-limited and justified elevation, session recording or logging, and emergency procedures.
+5. Assess visibility. Check whether records identify user, device, source, and resource, whether abnormal behavior triggers alerts, and whether retention supports investigations.
 
-Em **modo somente leitura**, entregue o inventário e os achados no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem alterar o ambiente.
+In **read-only mode**, deliver the inventory and findings as `Severity | Source | Evidence | Applicability/Status | Recommended action`. Leave the environment untouched.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Exija autenticação multifator resistente a phishing (chaves de segurança ou passkeys) para o acesso remoto, e desative métodos fracos de recuperação ou de segundo fator.
-2. Substitua o acesso amplo por acesso por aplicação: um proxy de acesso ou VPN com segmentos mínimos, políticas por grupo e por recurso, e os serviços administrativos sem exposição direta à internet.
-3. Aplique acesso condicional por postura do dispositivo (sistema atualizado, disco criptografado, proteção ativa) e por risco do contexto, com alternativa clara para quem for bloqueado.
-4. Implante acesso privilegiado sob demanda, com aprovação e prazo, e remova credenciais permanentes e compartilhadas. Dê acesso a terceiros com conta própria, escopo e data final.
-5. Mude por etapas, com um grupo piloto e uma via de acesso de emergência testada antes de fechar os caminhos antigos. Meça o efeito sobre o trabalho para evitar contornos.
-6. Valide testando acessos legítimos e indevidos: dispositivo fora da política, conta desativada, terceiro após o prazo, acesso a recurso não autorizado e falha do provedor de identidade.
+1. Require phishing-resistant MFA for remote access using security keys or passkeys. Disable weak recovery and second-factor methods.
+2. Replace broad access with per-application access through a proxy or narrowly segmented VPN. Enforce group and resource policies and keep administrative services off the public internet.
+3. Apply conditional access based on device posture, including updates, disk encryption, and active protection, and contextual risk. Provide a clear recovery path for blocked users.
+4. Introduce approved, time-limited privileged access and remove permanent shared credentials. Give third parties individual accounts with explicit scope and expiration.
+5. Roll out in stages to a pilot group and verify emergency access before closing old paths. Measure impact on work to discourage workarounds.
+6. Test authorized and denied paths, including noncompliant devices, disabled accounts, expired third-party access, unauthorized resources, and identity provider outages.
 
-## Entrega
+## Deliverables
 
-Entregue o inventário de acessos, o modelo de acesso adotado, as políticas por grupo e recurso, o procedimento de emergência, os resultados dos testes de acesso permitido e negado, o registro e os alertas configurados e as exceções com dono e data de revisão.
+Deliver the inventory, access model, policies by group and resource, emergency procedure, allow and deny test results, logging and alerts, and exceptions with owners and review dates.
 
-### Exemplo
+### Example
 
-Para uma equipe que acessa o painel administrativo por uma VPN com acesso total, publique o painel atrás de um proxy de acesso por usuário e dispositivo, exija chave de segurança, dê aos administradores elevação com prazo e teste o bloqueio de um notebook sem criptografia.
+For a team using a broad VPN to reach an admin console, put the console behind a proxy enforcing user and device policies. Require security keys, give administrators time-limited elevation, and verify denial for a laptop without disk encryption.
 
-## Skills relacionadas
+## Related skills
 
-- [enterprise-sso-and-user-provisioning](../enterprise-sso-and-user-provisioning/SKILL.md) para a identidade e o ciclo de vida das contas.
-- [cloud-network-segmentation](../cloud-network-segmentation/SKILL.md) para os limites de rede na nuvem.
-- [security-audit-logging](../security-audit-logging/SKILL.md) para registros de acesso e retenção.
+- [enterprise-sso-and-user-provisioning](../enterprise-sso-and-user-provisioning/SKILL.md) for identity and account lifecycle.
+- [cloud-network-segmentation](../cloud-network-segmentation/SKILL.md) for cloud network boundaries.
+- [security-audit-logging](../security-audit-logging/SKILL.md) for access records and retention.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply equivalent minimum checks and record pending items.
