@@ -174,14 +174,14 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Segurança | 47 |
 | Arquitetura | 36 |
 | Dados | 46 |
-| Desenvolvimento | 80 |
+| Desenvolvimento | 81 |
 | Entrega e CI/CD | 13 |
 | Operação e desempenho | 19 |
 | IA e agentes | 25 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 31 |
 | Produto e gestão de engenharia | 10 |
-| **Total do repositório** | **321** |
+| **Total do repositório** | **322** |
 
 ### Segurança
 
@@ -350,6 +350,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`web-canvas-and-3d-graphics`](skills/web-canvas-and-3d-graphics/SKILL.md) | Constrói e revisa gráficos 2D e 3D no navegador com Canvas, WebGL e WebGPU, com desempenho e acessibilidade. |
 | [`iot-and-embedded-systems`](skills/iot-and-embedded-systems/SKILL.md) | Projeta e revisa IoT e firmware: restrições de energia e memória, identidade, atualização segura e operação de frotas. |
 | [`web-end-to-end-testing`](skills/web-end-to-end-testing/SKILL.md) | Projeta, estabiliza e executa testes de ponta a ponta de aplicações web no navegador, localmente e no CI. |
+| [`visual-regression-testing`](skills/visual-regression-testing/SKILL.md) | Detecta regressões visuais de páginas e jornadas com capturas reproduzíveis e revisão de referências no CI. |
 | [`cross-browser-and-device-compatibility`](skills/cross-browser-and-device-compatibility/SKILL.md) | Define e audita o suporte a navegadores e dispositivos com detecção de recursos, polyfills e melhoria progressiva. |
 | [`desktop-and-browser-extension-development`](skills/desktop-and-browser-extension-development/SKILL.md) | Desenvolve e revisa apps desktop e extensões de navegador: isolamento, permissões, IPC, assinatura e atualização. |
 | [`technical-seo-and-indexing`](skills/technical-seo-and-indexing/SKILL.md) | Audita e implementa rastreamento, indexação, metadados e validação de migrações de sites. |
