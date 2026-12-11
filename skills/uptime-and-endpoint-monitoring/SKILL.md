@@ -22,3 +22,5 @@ Probe a public API from two regions and verify that a probe outage and a failing
 - [microservices-observability](../microservices-observability/SKILL.md)
 
 In a partial installation, use equivalent checks and record pending items.
+
+See [network-observability-and-diagnostics](../network-observability-and-diagnostics/SKILL.md).
