@@ -3,32 +3,32 @@ name: security-detection-engineering
 description: "Use when designing, testing, or tuning defensive security detections from audit telemetry. Use para criar, validar e ajustar regras defensivas de detecção a partir de eventos de segurança e auditoria."
 ---
 
-# Engenharia de detecções de segurança
+# Security detection engineering
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Review and diagnosis
 
-1. Defina a condição que a equipe precisa investigar, o ambiente coberto, o responsável e a ação de triagem. Por exemplo, investigue uma concessão de privilégio administrativo sem mudança aprovada vinculada.
-2. Mapeie fontes e campos necessários, como ator, alvo, resultado, locatário e horário. Verifique cobertura, atraso de ingestão, esquema e qualidade dos identificadores. Diferencie ausência de evidência de ausência de ocorrência.
-3. Identifique operações legítimas semelhantes. Defina como correlacionar aprovações e exceções, com escopo, responsável e validade. Combine critérios de aceitação para atraso, duplicação, volume e falsos positivos.
+1. Define the condition to investigate, the covered environment, the owner, and the triage action. For example, look for an administrative privilege grant without a linked approved change.
+2. Map the required sources and fields, such as actor, target, outcome, tenant, and timestamp. Verify coverage, ingestion delay, schema, and identifier quality. Distinguish missing evidence from absence of activity.
+3. Identify similar legitimate operations. Define correlation with approvals and exceptions, including scope, owner, and expiration. Agree on acceptance criteria for latency, duplication, volume, and false positives.
 
-Em **modo somente leitura**, entregue a matriz `hipótese | telemetria | lógica esperada | lacunas | testes`. Registre achados em `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`.
+In **read-only mode**, deliver `Hypothesis | Telemetry | Expected logic | Gaps | Tests`. Record findings as `Severity | Source | Evidence | Applicability/Status | Recommended action`.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Versione a regra no mecanismo disponível, com identificador estável, dependências de esquema, janela, chave de agrupamento, severidade, responsável e procedimento de triagem. Correlacione eventos no escopo correto de conta ou locatário. Inclua no alerta apenas o contexto necessário e referências às evidências com acesso controlado.
-2. Use eventos sintéticos para testar casos que devem disparar, casos legítimos semelhantes e exceções expiradas. Cubra limites da janela, duplicatas, eventos fora de ordem, atraso e campos ausentes. Verifique se lacunas de ingestão ou mudanças de esquema geram um sinal separado de saúde da coleta.
-3. Verifique a quantidade esperada de alertas, a correlação com os eventos e o encaminhamento usando um destino de teste. Separe horário do evento, ingestão e detecção para medir atraso. Confirme que tentativas repetidas não geram alertas duplicados para a mesma ocorrência.
-4. Avalie a regra sem notificações operacionais em homologação ou com replay autorizado de eventos sanitizados. Compare resultados e atraso com os critérios definidos. Calcule métricas de acerto apenas sobre exemplos com classificação conhecida e registre as lacunas da amostra. Ajuste condições e exceções com base na revisão dos resultados.
-5. Ative notificações gradualmente após validar a regra e o procedimento de triagem. Monitore volume, atraso e saúde das fontes, defina condições de reversão e use os testes de regressão a cada mudança de regra ou esquema.
+1. Version the rule in the available engine with a stable ID, schema dependencies, window, grouping key, severity, owner, and triage procedure. Correlate events within the correct account or tenant. Include only necessary context and access-controlled evidence references in alerts.
+2. Test with synthetic events that should fire, similar legitimate cases, and expired exceptions. Cover window boundaries, duplicates, out-of-order and late events, and missing fields. Verify that collection gaps and schema changes emit a separate health signal.
+3. Verify alert counts, event correlation, and routing through a test destination. Track event, ingestion, and detection timestamps separately to measure delay. Confirm retries do not duplicate alerts for one occurrence.
+4. Evaluate without operational notifications in staging or via authorized replay of sanitized events. Compare results and delay with acceptance criteria. Measure accuracy on labeled examples and record sample gaps. Tune conditions and exceptions based on review.
+5. Enable notifications gradually after validating the rule and triage procedure. Monitor volume, delay, and source health, define rollback criteria, and rerun regression tests after rule or schema changes.
 
-## Entrega
+## Deliverables
 
-Entregue regras, fixtures sintéticas, resultados dos testes, métricas observadas, cobertura e procedimento de implantação e reversão. Registre fontes ausentes e cenários ainda não validados.
+Deliver rules, synthetic fixtures, test results, observed metrics, coverage, and rollout and rollback procedures. Record missing sources and unverified scenarios.
 
-Consulte `../security-audit-logging/SKILL.md` para produzir evidências e `../incident-monitoring-setup/SKILL.md` para roteamento de alertas. Use `../threat-hunting-and-attack-coverage/SKILL.md` para procurar atividade que as regras ainda não detectam.
+See `../security-audit-logging/SKILL.md` for producing evidence and `../incident-monitoring-setup/SKILL.md` for routing. Use `../threat-hunting-and-attack-coverage/SKILL.md` to investigate activity existing rules may miss.
 
-### Exemplo
+### Example
 
-Para detectar uma concessão de privilégio administrativo sem mudança aprovada vinculada, mapeie os campos de ator e alvo, correlacione com os pedidos de mudança, teste com eventos reais e simulados, meça falsos positivos por duas semanas e documente a triagem de cada alerta.
+To detect an administrative grant without a linked approved change, map actor and target fields, correlate with change requests, validate with observed and synthetic events, measure false positives for two weeks, and document triage.
 
-Em instalação parcial, use a coleta e o roteamento equivalentes do projeto.
+In a partial installation, use equivalent collection and routing procedures.
