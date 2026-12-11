@@ -3,36 +3,36 @@ name: spreadsheet-modeling-and-automation
 description: "Use when designing, auditing or automating spreadsheets in Excel or Google Sheets: model structure with separate inputs, calculations and outputs, formulas and named ranges, data validation, protection, error checking, version control, and scripted automation with Apps Script or office scripts (e.g. the sheet is slow and full of errors, formula breaks when rows are added, audit a financial model, automate a recurring report). Use para projetar, auditar ou automatizar planilhas no Excel ou no Google Sheets: estrutura do modelo com entradas, cálculos e saídas separados, fórmulas e intervalos nomeados, validação de dados, proteção, verificação de erros, controle de versão e automação com Apps Script ou scripts do Office (p. ex.: planilha lenta e cheia de erros, fórmula quebra ao inserir linhas, auditar um modelo financeiro, automatizar um relatório recorrente)."
 ---
 
-# Modelagem e automação de planilhas
+# Spreadsheet modeling and automation
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Review and diagnosis
 
-1. Identifique o propósito da planilha, quem a usa, quais decisões depende dela e quão crítico é o resultado, como um relatório financeiro, uma previsão ou um controle operacional. Registre o ambiente (Excel, Google Sheets), a versão, o volume de dados e se há compartilhamento e edição simultânea.
-2. Mapeie a estrutura: abas, intervalos de entrada, cálculos e saídas, fontes externas (importações, conexões, outras planilhas) e dependências entre abas. Procure números fixos dentro de fórmulas, células mescladas em áreas de dados, intervalos com limites fixos, referências circulares, fórmulas inconsistentes na mesma coluna e dados misturados com formatação e comentários.
-3. Verifique a qualidade dos dados e das fórmulas: tipos de dados (texto contra número e data), valores duplicados e em branco, erros ocultos por tratamentos como `SEERRO`, funções voláteis e de pesquisa que tornam a planilha lenta, e totais que não conferem com a fonte. Reconcilie os principais resultados com uma fonte independente.
-4. Avalie o risco operacional: controle de acesso, quem pode alterar fórmulas, ausência de histórico, cópias divergentes por e-mail, dados pessoais ou sensíveis e dependência de uma pessoa que conhece o arquivo.
-5. Entregue o diagnóstico com evidências por célula ou intervalo, a prioridade dos achados e os critérios de aceite. Em pedidos de auditoria, encerre com o relatório.
+1. Identify the spreadsheet's purpose, users, decisions it supports, and how critical its results are, such as for financial reporting, forecasting, or operational controls. Record the platform (Excel or Google Sheets), version, data volume, sharing, and concurrent editing.
+2. Map sheets, inputs, calculations, outputs, external sources, and dependencies between sheets. Look for hard-coded numbers in formulas, merged cells in data areas, fixed ranges, circular references, inconsistent formulas within a column, and data mixed with formatting and comments.
+3. Check data types (text, numbers, and dates), duplicates, blanks, errors hidden with functions such as `IFERROR`, volatile functions and lookup bottlenecks, and totals that disagree with the source. Reconcile key outputs with an independent source.
+4. Assess operational risks such as access control, formula editing permissions, missing history, conflicting email copies, sensitive or personal data, and dependence on a single person.
+5. Deliver the diagnosis with evidence by cell or range, prioritized findings, and acceptance criteria. For audit requests, finish with the report.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Reestruture o modelo em camadas: abas de entradas e premissas (com unidades e fonte), abas de cálculo e abas de saída e relatórios. Cada valor tem um lugar único, sem constantes escondidas em fórmulas, e as entradas ficam visíveis e identificadas por formatação consistente.
-2. Use tabelas estruturadas e intervalos nomeados em vez de referências de células soltas, para que as fórmulas acompanhem a inserção de linhas e colunas. Padronize fórmulas por coluna, substitua pesquisas lentas por funções adequadas (por exemplo, `XLOOKUP` ou `INDEX`/`MATCH` em vez de pesquisas repetidas), evite funções voláteis e matrizes em excesso e documente as premissas.
-3. Valide a entrada: listas suspensas, restrições de tipo e de intervalo, mensagens de erro claras e verificações de consistência (somas de controle, saldos que fecham, contagens de linhas). Mostre os erros em vez de escondê-los e crie uma aba ou área de verificações que sinalize quando algo não confere.
-4. Proteja o que importa: bloqueie as células de fórmulas e abra apenas as de entrada, controle quem edita, mantenha uma única versão compartilhada com histórico de alterações e registre mudanças relevantes. Para modelos críticos, adote revisão por uma segunda pessoa e, se possível, mantenha a lógica em um repositório com testes, em vez de apenas na planilha.
-5. Automatize com os recursos da plataforma: Apps Script ou scripts do Office para tarefas repetitivas, atualização e consolidação de dados, geração e envio de relatórios, com gatilhos agendados, tratamento de erros, registro de execuções e credenciais fora do código, conforme [secrets-and-credential-management](../secrets-and-credential-management/SKILL.md). Para grandes volumes ou lógica complexa, mova o processamento para um banco de dados ou script e deixe a planilha como camada de apresentação.
-6. Teste com casos conhecidos: calcule um cenário à mão, altere cada entrada principal e confira a saída, insira e remova linhas, teste valores extremos, em branco e inválidos, e confirme que a automação é idempotente e trata falhas parciais. Compare o resultado final com a fonte original.
-7. Entregue a planilha reestruturada, a documentação (propósito, entradas, premissas, como atualizar), as verificações embutidas, os scripts, as evidências dos testes e o que permanece como risco aceito.
+1. Organize the model into sheets for inputs and assumptions with units and sources, calculation sheets, and output and reporting sheets. Give each value a single home, keep constants visible outside formulas, and format inputs consistently.
+2. Use structured tables and named ranges so formulas adjust as rows and columns are inserted. Standardize formulas within each column, replace repeated slow lookups with suitable functions such as `XLOOKUP` or `INDEX`/`MATCH`, limit volatile functions and array formulas, and document assumptions.
+3. Validate inputs with dropdowns, type and range restrictions, clear error messages, and consistency checks such as control totals, balance reconciliation, and row counts. Surface errors in a dedicated verification area or sheet.
+4. Lock formula cells, keep input cells editable, restrict editing access, and keep a single shared version with change history. Record significant changes. Use a second reviewer for critical models and keep the logic in a tested repository where feasible.
+5. Use Apps Script or Office Scripts for repetitive work, data refresh and consolidation, and report generation and delivery. Add scheduled triggers, error handling, execution logs, and credentials outside source code per [secrets-and-credential-management](../secrets-and-credential-management/SKILL.md). Move large or complex processing to a database or script and use the spreadsheet for presentation.
+6. Test known scenarios by hand, change each main input, and verify outputs. Insert and remove rows, test boundary, blank, and invalid values, and verify that automation is idempotent and handles partial failures. Reconcile final results with the source.
+7. Deliver the restructured spreadsheet, documentation of purpose, inputs, assumptions and refresh steps, embedded checks, scripts, test evidence, and accepted residual risks.
 
-### Exemplo
+### Example
 
-Para um modelo de orçamento que quebra ao inserir linhas, mova as premissas para uma aba de entradas, converta os dados em uma tabela estruturada com intervalos nomeados, substitua constantes dentro das fórmulas por referências, adicione uma verificação de que os totais batem com o razão e proteja as células de fórmulas.
+For a budget model that breaks when rows are inserted, move assumptions to an input sheet, convert data to a structured table with named ranges, replace constants in formulas with references, reconcile totals to the ledger, and protect formula cells.
 
-## Skills relacionadas
+## Related skills
 
-- [bulk-data-import-and-export](../bulk-data-import-and-export/SKILL.md) para importar e exportar CSV e XLSX em lote.
-- [data-quality-validation](../data-quality-validation/SKILL.md) para validar a qualidade dos dados.
-- [data-visualization-and-dashboards](../data-visualization-and-dashboards/SKILL.md) para gráficos e painéis a partir dos dados.
-- [pdf-and-report-generation](../pdf-and-report-generation/SKILL.md) para relatórios gerados a partir da planilha.
-- [monetary-data-and-currency-conversion](../monetary-data-and-currency-conversion/SKILL.md) para valores monetários e arredondamento.
+- [bulk-data-import-and-export](../bulk-data-import-and-export/SKILL.md) for batch CSV and XLSX imports and exports.
+- [data-quality-validation](../data-quality-validation/SKILL.md) for data quality checks.
+- [data-visualization-and-dashboards](../data-visualization-and-dashboards/SKILL.md) for charts and dashboards.
+- [pdf-and-report-generation](../pdf-and-report-generation/SKILL.md) for reports generated from spreadsheets.
+- [monetary-data-and-currency-conversion](../monetary-data-and-currency-conversion/SKILL.md) for monetary values and rounding.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply equivalent minimum checks and record pending items.
