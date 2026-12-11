@@ -24,3 +24,5 @@ Execute dois checkouts para a última unidade de um depósito. Confirme que apen
 Em instalação parcial, use verificações equivalentes de conciliação e registre as lacunas.
 
 Consulte [order-fulfillment-and-shipment-tracking](../order-fulfillment-and-shipment-tracking/SKILL.md).
+
+Consulte [product-catalog-and-variants](../product-catalog-and-variants/SKILL.md).

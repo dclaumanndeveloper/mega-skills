@@ -32,3 +32,5 @@ After confirming a partial refund, post a new entry linked to the original captu
 - [electronic-invoicing-and-tax-compliance](../electronic-invoicing-and-tax-compliance/SKILL.md) for tax documents and calculations.
 
 In a partial installation, apply equivalent minimum checks and note what remains open.
+
+See [marketplace-seller-payouts](../marketplace-seller-payouts/SKILL.md).

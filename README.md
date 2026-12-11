@@ -193,15 +193,15 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | --- | ---: |
 | Segurança | 47 |
 | Arquitetura | 36 |
-| Dados | 48 |
-| Desenvolvimento | 99 |
+| Dados | 49 |
+| Desenvolvimento | 101 |
 | Entrega e CI/CD | 13 |
 | Operação e desempenho | 19 |
 | IA e agentes | 26 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 31 |
 | Produto e gestão de engenharia | 10 |
-| **Total do repositório** | **343** |
+| **Total do repositório** | **346** |
 
 ### Segurança
 
@@ -334,6 +334,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`document-database-modeling`](skills/document-database-modeling/SKILL.md) | Modela coleções e valida incorporação, referências e consistência em bancos de documentos. |
 | [`key-value-data-modeling`](skills/key-value-data-modeling/SKILL.md) | Modela chaves em bancos chave-valor persistentes e valida paginação, escritas condicionais e partições quentes. |
 | [`financial-ledger-and-audit-trail`](skills/financial-ledger-and-audit-trail/SKILL.md) | Modela e implementa partidas dobradas e trilha de auditoria para pagamentos, estornos e carteiras. |
+| [`marketplace-seller-payouts`](skills/marketplace-seller-payouts/SKILL.md) | Calcula comissões, saldos e repasses de vendedores com conciliação e reversões. |
 | [`electronic-invoicing-and-tax-compliance`](skills/electronic-invoicing-and-tax-compliance/SKILL.md) | Implementa emissão de documentos fiscais eletrônicos e cálculo de impostos com regras versionadas, idempotência e guarda. |
 | [`monetary-data-and-currency-conversion`](skills/monetary-data-and-currency-conversion/SKILL.md) | Padroniza valores monetários, câmbio, arredondamento e rateios reproduzíveis entre sistemas. |
 | [`data-lineage-catalog`](skills/data-lineage-catalog/SKILL.md) | Mapeia origens, transformações e consumidores e mantém catálogos de dados atualizados. |
@@ -448,7 +449,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`subscription-billing`](skills/subscription-billing/SKILL.md) | Planeja e implementa assinaturas de valor fixo e cobrança por consumo. |
 | [`payment-checkout-integration`](skills/payment-checkout-integration/SKILL.md) | Planeja e implementa checkout de pagamentos avulsos e assinaturas, confirmação e estornos. |
 | [`inventory-and-stock-reservations`](skills/inventory-and-stock-reservations/SKILL.md) | Gerencia estoque, reservas, expiração e transferências por produto e local. |
+| [`product-catalog-and-variants`](skills/product-catalog-and-variants/SKILL.md) | Modela produtos, SKUs, variantes e kits e controla publicação por canal. |
 | [`order-fulfillment-and-shipment-tracking`](skills/order-fulfillment-and-shipment-tracking/SKILL.md) | Implementa expedição, etiquetas, rastreamento e entregas parciais por pacote. |
+| [`order-returns-and-exchanges`](skills/order-returns-and-exchanges/SKILL.md) | Implementa devoluções e trocas por item, inspeção e estorno vinculado. |
 | [`payment-disputes-and-chargebacks`](skills/payment-disputes-and-chargebacks/SKILL.md) | Trata disputas e chargebacks, acompanha prazos e concilia lançamentos com o provedor. |
 | [`subscription-entitlements-and-quotas`](skills/subscription-entitlements-and-quotas/SKILL.md) | Define e aplica permissões, limites de assentos e cotas de consumo por plano. |
 | [`windows-wsl-setup`](skills/windows-wsl-setup/SKILL.md) | Instala e diagnostica WSL e configura Git, Docker e VS Code. |
