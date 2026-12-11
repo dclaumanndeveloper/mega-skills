@@ -3,29 +3,29 @@ name: ai-incident-response
 description: "Use when an AI application in production has unsafe or incorrect outputs, suspected data exposure, unintended tool actions, or unexpected cost spikes. Use na resposta a incidentes em aplicações de IA."
 ---
 
-# Resposta a incidentes em aplicações de IA
+# AI application incident response
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Review and diagnosis
 
-1. Acione o responsável e siga a coordenação de `incident-response`. Registre em UTC o primeiro e o último sinal conhecido, a severidade, os usuários ou organizações possivelmente afetados e o impacto confirmado. Distinga fatos de hipóteses. Encaminhe suspeitas de exposição à equipe responsável por segurança e privacidade pelo canal autorizado.
-2. Correlacione identificadores e horários de solicitações, conversas, versões do modelo, prompt, política, índice, cache, fallback, ferramentas e tarefas. Compare com a última configuração conhecida como estável. Em picos de custo, verifique volume, tokens, repetições, chamadas de ferramentas e filas por versão ou grupo. Em suspeita de acesso indevido, diferencie dados consultados, enviados a um provedor, exibidos e gravados.
-3. Preserve as evidências originais em local restrito e retenha referências no registro do incidente. Use amostras minimizadas ou sintéticas para análise e testes. Evite copiar prompts, segredos ou dados de clientes para canais amplos. Registre lacunas de telemetria e mantenha como indeterminado o que ainda não puder ser confirmado. Sinais de dano em andamento justificam contenção autorizada em paralelo à investigação.
+1. Notify the incident owner and follow `incident-response` coordination. Record the first and last known signals in UTC, severity, potentially affected users or organizations, and confirmed impact. Distinguish facts from hypotheses. Escalate suspected exposure to security and privacy owners through the authorized channel.
+2. Correlate IDs and timestamps for requests, conversations, model versions, prompts, policies, indexes, caches, fallbacks, tools, and tasks. Compare with the last known stable configuration. For cost spikes, check volume, tokens, retries, tool calls, and queues by version or cohort. For suspected unauthorized access, distinguish data retrieved, sent to a provider, displayed, and persisted.
+3. Preserve original evidence in restricted storage and keep references in the incident record. Analyze and test with minimized or synthetic samples. Keep prompts, secrets, and customer data out of broad channels. Record telemetry gaps and unresolved facts. When harm is ongoing, perform authorized containment alongside investigation.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Contenha o fluxo afetado com o controle autorizado mais específico que interrompa o impacto, como bloquear uma ferramenta, isolar uma fonte de dados, limitar tráfego e gasto ou reverter para uma configuração estável compatível. Verifique se o bloqueio cobre sessões abertas, tarefas reservadas, processos antigos, rotas de fallback, respostas em cache e transmissões em andamento. Quando uma ferramenta puder alterar estado, aplique o bloqueio no ponto de execução para alcançar tarefas já reservadas. Se houver risco entre organizações e o alcance ainda for desconhecido, suspenda o recurso compartilhado até confirmar o isolamento.
-2. Concilie chamadas com efeito externo usando o identificador da operação e o estado registrado no sistema de destino. Distinga ações bloqueadas, concluídas e indeterminadas. Mantenha operações indeterminadas em revisão antes de repetir ou compensar. Preserve a evidência antes de invalidar caches ou remover dados derivados. Execute correções, compensações ou comunicações somente dentro da autorização aplicável.
-3. Verifique a correção em teste com dados sintéticos. Cubra a permissão de cada grupo afetado, o resultado esperado, as sessões antigas e a fila. Confira o estado das ações no destino e a normalização dos indicadores pertinentes, como erros, custo e uso de ferramentas. Se a telemetria ou a evidência de isolamento for insuficiente, mantenha a contenção e registre o que falta verificar.
-4. Use `ai-progressive-delivery` para restaurar o tráfego em etapas, com critérios de interrupção e acompanhamento por versão e grupo. Registre a decisão de recuperação, o impacto residual e as ações de acompanhamento. Adicione casos a `agent-evaluation-and-regression` quando houver um cenário reproduzível.
+1. Contain the affected workflow with the narrowest authorized control that stops the impact, such as disabling a tool, isolating a data source, limiting traffic or spend, or reverting to a compatible stable configuration. Verify coverage across open sessions, leased jobs, old processes, fallback routes, cached responses, and ongoing streams. For tools with side effects, enforce the block at execution time so it also covers already leased jobs. If cross-tenant exposure is possible and scope is unknown, suspend the shared feature until isolation is verified.
+2. Reconcile calls with external effects using the operation ID and recorded state in the destination system. Distinguish blocked, completed, and indeterminate actions. Keep indeterminate actions under review before retrying or compensating. Preserve evidence before invalidating caches or deleting derived data. Carry out fixes, compensation, and communications within applicable authorization.
+3. Verify the fix in a test environment with synthetic data. Cover permissions for each affected group, expected outcomes, existing sessions, and queued work. Check action state at the destination and recovery in relevant signals such as errors, cost, and tool usage. If telemetry or isolation evidence is insufficient, maintain containment and record pending checks.
+4. Use `ai-progressive-delivery` to restore traffic in stages with stop criteria and monitoring by version and cohort. Record the recovery decision, remaining impact, and follow-up actions. Add reproducible cases to `agent-evaluation-and-regression`.
 
-Entregue a linha do tempo, o alcance confirmado e estimado, as ações tomadas, as evidências de recuperação e as pendências com responsáveis.
+Deliver the timeline, confirmed and estimated scope, actions taken, recovery evidence, and pending actions with owners.
 
-### Exemplo
+### Example
 
-Quando um assistente passa a expor trechos de documentos de outro cliente, contenha desativando a fonte afetada, preserve os registros, identifique a causa na camada de recuperação e confirme a correção com consultas de teste antes de reabrir.
+If an assistant starts exposing excerpts from another customer's documents, disable the affected data source, preserve records, identify the retrieval-layer cause, and verify the fix with test queries before restoring access.
 
-## Skills relacionadas
+## Related skills
 
-- [ai-governance-and-risk-management](../ai-governance-and-risk-management/SKILL.md) para critérios de desligamento e revisão após incidentes.
+- [ai-governance-and-risk-management](../ai-governance-and-risk-management/SKILL.md) for shutdown criteria and post-incident review.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply equivalent minimum checks and record pending items.
