@@ -36,3 +36,5 @@ For checkout, create a product and account through an API, simulate the payment 
 - [cross-browser-and-device-compatibility](../cross-browser-and-device-compatibility/SKILL.md) for browser and device support policy and test matrices.
 
 In a partial installation, apply the equivalent minimum checks and record any pending work.
+
+[visual-regression-testing](../visual-regression-testing/SKILL.md) for screenshot comparisons across complete journeys.
