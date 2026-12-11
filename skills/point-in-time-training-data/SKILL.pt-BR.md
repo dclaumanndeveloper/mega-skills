@@ -33,3 +33,5 @@ Para prever cancelamento, construa o dataset com cada exemplo no instante da dec
 ## Skills relacionadas
 
 - [reproducible-data-sampling](../reproducible-data-sampling/SKILL.md) para amostrar dados de forma reproduzível.
+
+Consulte [ml-feature-serving-and-consistency](../ml-feature-serving-and-consistency/SKILL.md).

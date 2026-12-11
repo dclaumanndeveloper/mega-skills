@@ -32,3 +32,5 @@ Create the checkout session on the server. Use the signed webhook as payment con
 - [electronic-invoicing-and-tax-compliance](../electronic-invoicing-and-tax-compliance/SKILL.md) for issuing tax documents after payment confirmation.
 
 In a partial installation, apply equivalent minimum checks and record open items.
+
+See [payment-disputes-and-chargebacks](../payment-disputes-and-chargebacks/SKILL.md).

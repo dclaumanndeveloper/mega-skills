@@ -193,15 +193,15 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | --- | ---: |
 | Segurança | 47 |
 | Arquitetura | 36 |
-| Dados | 46 |
-| Desenvolvimento | 95 |
+| Dados | 47 |
+| Desenvolvimento | 96 |
 | Entrega e CI/CD | 13 |
 | Operação e desempenho | 19 |
 | IA e agentes | 25 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 31 |
 | Produto e gestão de engenharia | 10 |
-| **Total do repositório** | **336** |
+| **Total do repositório** | **338** |
 
 ### Segurança
 
@@ -317,6 +317,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`reference-data-management`](skills/reference-data-management/SKILL.md) | Versiona códigos compartilhados e valida mapeamentos, leitura histórica e compatibilidade entre consumidores. |
 | [`historical-data-backfill`](skills/historical-data-backfill/SKILL.md) | Recalcula recortes históricos e valida sua publicação em paralelo à carga corrente. |
 | [`point-in-time-training-data`](skills/point-in-time-training-data/SKILL.md) | Reconstrói datasets históricos de ML e valida cortes temporais, dados atrasados e maturidade dos rótulos. |
+| [`ml-feature-serving-and-consistency`](skills/ml-feature-serving-and-consistency/SKILL.md) | Serve atributos de ML em lote e tempo real e valida consistência entre treino e inferência. |
 | [`lakehouse-table-maintenance`](skills/lakehouse-table-maintenance/SKILL.md) | Compacta tabelas lakehouse e valida a expiração de versões com ingestão e consultas ativas. |
 | [`data-pipeline-orchestration`](skills/data-pipeline-orchestration/SKILL.md) | Orquestra pipelines pela prontidão das partições e valida a publicação das saídas. |
 | [`incremental-analytics-transformations`](skills/incremental-analytics-transformations/SKILL.md) | Aplica mudanças em tabelas analíticas e compara a carga incremental com uma reconstrução completa. |
@@ -444,6 +445,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`idempotency-and-reconciliation`](skills/idempotency-and-reconciliation/SKILL.md) | Evita efeitos duplicados e reconcilia operações com resultado incerto em APIs, webhooks e filas. |
 | [`subscription-billing`](skills/subscription-billing/SKILL.md) | Planeja e implementa assinaturas de valor fixo e cobrança por consumo. |
 | [`payment-checkout-integration`](skills/payment-checkout-integration/SKILL.md) | Planeja e implementa checkout de pagamentos avulsos e assinaturas, confirmação e estornos. |
+| [`payment-disputes-and-chargebacks`](skills/payment-disputes-and-chargebacks/SKILL.md) | Trata disputas e chargebacks, acompanha prazos e concilia lançamentos com o provedor. |
 | [`subscription-entitlements-and-quotas`](skills/subscription-entitlements-and-quotas/SKILL.md) | Define e aplica permissões, limites de assentos e cotas de consumo por plano. |
 | [`windows-wsl-setup`](skills/windows-wsl-setup/SKILL.md) | Instala e diagnostica WSL e configura Git, Docker e VS Code. |
 

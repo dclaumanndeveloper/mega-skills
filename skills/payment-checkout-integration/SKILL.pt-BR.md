@@ -32,3 +32,5 @@ Para um checkout com provedor de pagamento, crie a sessão no servidor, confirme
 - [electronic-invoicing-and-tax-compliance](../electronic-invoicing-and-tax-compliance/SKILL.md) para a emissão fiscal após a confirmação do pagamento.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+
+Consulte [payment-disputes-and-chargebacks](../payment-disputes-and-chargebacks/SKILL.md).
