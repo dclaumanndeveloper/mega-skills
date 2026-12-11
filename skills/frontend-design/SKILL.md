@@ -48,5 +48,8 @@ For an invoice dashboard, determine whether users mainly compare amounts and dat
 - [complex-forms-and-multistep-flows](../complex-forms-and-multistep-flows/SKILL.md) Complex forms and multistep flows.
 - [ui-motion-and-transitions](../ui-motion-and-transitions/SKILL.md) UI motion and transitions.
 - [ui-microcopy-and-messaging](../ui-microcopy-and-messaging/SKILL.md) UI microcopy and messaging.
+- [Web routing and navigation](../frontend-routing-and-navigation/SKILL.md)
+- [Accessible drag and drop](../accessible-drag-and-drop/SKILL.md)
+- [PWA installation and updates](../pwa-installation-and-updates/SKILL.md)
 
 In a partial installation, apply the equivalent minimum checks and record any pending work.
