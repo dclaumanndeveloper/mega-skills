@@ -195,13 +195,13 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Arquitetura | 36 |
 | Dados | 50 |
 | Desenvolvimento | 104 |
-| Entrega e CI/CD | 13 |
+| Entrega e CI/CD | 14 |
 | Operação e desempenho | 30 |
 | IA e agentes | 26 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 31 |
 | Produto e gestão de engenharia | 10 |
-| **Total do repositório** | **361** |
+| **Total do repositório** | **362** |
 
 ### Segurança
 
@@ -465,6 +465,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Skill | Quando usar |
 | --- | --- |
 | [`mobile-release-and-distribution`](skills/mobile-release-and-distribution/SKILL.md) | Automatiza builds móveis assinados e valida a entrega pelo TestFlight e pelas faixas de teste do Google Play. |
+| [`desktop-release-and-distribution`](skills/desktop-release-and-distribution/SKILL.md) | Empacota, assina e distribui apps desktop nativos, com verificação de instalação, atualização e recuperação. |
 | [`delivery-verification`](skills/delivery-verification/SKILL.md) | Confere requisitos de código, PRs, deploys e artefatos publicados com evidências por entrega. |
 | [`ci-failure-diagnosis-and-remediation`](skills/ci-failure-diagnosis-and-remediation/SKILL.md) | Diagnostica, corrige e valida falhas em GitHub Actions, GitLab CI e Azure Pipelines. |
 | [`development-branch-integration`](skills/development-branch-integration/SKILL.md) | Integra branches por PR ou localmente, valida o resultado e orienta a limpeza segura. |
