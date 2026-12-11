@@ -23,3 +23,5 @@ Entregue o esquema e as convenções de coordenadas, a consulta piloto ou propos
 ### Exemplo
 
 Para buscar lojas em até 5 km, armazene coordenadas em um tipo geográfico com índice espacial, confirme a ordem longitude e latitude do GeoJSON, calcule a distância em metros e não em graus e teste com um ponto no limite e com uma loja fora da cobertura.
+
+Consulte [address-validation-and-geocoding](../address-validation-and-geocoding/SKILL.md).
