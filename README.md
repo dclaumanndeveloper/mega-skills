@@ -194,14 +194,14 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Segurança | 47 |
 | Arquitetura | 36 |
 | Dados | 50 |
-| Desenvolvimento | 104 |
+| Desenvolvimento | 105 |
 | Entrega e CI/CD | 14 |
 | Operação e desempenho | 31 |
 | IA e agentes | 26 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 31 |
 | Produto e gestão de engenharia | 10 |
-| **Total do repositório** | **363** |
+| **Total do repositório** | **364** |
 
 ### Segurança
 
@@ -382,6 +382,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`mobile-end-to-end-testing`](skills/mobile-end-to-end-testing/SKILL.md) | Implementa testes de ponta a ponta em Android e iOS, localmente e no CI. |
 | [`native-ios-android-development`](skills/native-ios-android-development/SKILL.md) | Constrói e revisa apps nativos Swift/SwiftUI e Kotlin/Compose: arquitetura, ciclo de vida, concorrência e permissões. |
 | [`mobile-accessibility`](skills/mobile-accessibility/SKILL.md) | Audita e corrige acessibilidade em apps móveis com VoiceOver, TalkBack, texto dinâmico e alvos de toque. |
+| [`desktop-accessibility-audit-and-remediation`](skills/desktop-accessibility-audit-and-remediation/SKILL.md) | Audita e corrige acessibilidade em apps desktop nativos com teclado, leitores de tela e APIs de plataforma. |
 | [`game-development`](skills/game-development/SKILL.md) | Projeta e revisa jogos em Unity, Unreal ou Godot: game loop, desempenho, dados salvos, multiplayer e playtests. |
 | [`web-canvas-and-3d-graphics`](skills/web-canvas-and-3d-graphics/SKILL.md) | Constrói e revisa gráficos 2D e 3D no navegador com Canvas, WebGL e WebGPU, com desempenho e acessibilidade. |
 | [`iot-and-embedded-systems`](skills/iot-and-embedded-systems/SKILL.md) | Projeta e revisa IoT e firmware: restrições de energia e memória, identidade, atualização segura e operação de frotas. |
