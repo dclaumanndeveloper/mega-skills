@@ -3,23 +3,23 @@ name: saas-tenant-placement-architecture
 description: "Use when a SaaS platform needs to place tenants in shared pools, deployment cells, or dedicated instances, or move them between placements. Use ao definir a alocação e o roteamento de clientes SaaS."
 ---
 
-# Arquitetura de distribuição de clientes SaaS
+# SaaS tenant placement architecture
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Review and diagnosis
 
-1. Inventarie unidades de implantação, regiões e dependências de cada cliente, incluindo processamento, bancos, filas, caches, busca, arquivos, telemetria e backups. Identifique o registro oficial que associa cada organização ao ambiente em que opera e todos os caminhos que consultam ou armazenam essa associação.
-2. Defina restrições de residência e compromissos contratuais antes de avaliar capacidade, custo e nível de serviço. Compare infraestrutura compartilhada, células de implantação com grupos de clientes e instâncias dedicadas. Registre critérios mensuráveis para alocação inicial, capacidade reservada e realocação. Considere carga de pico, contenção por cliente, impacto da falha de uma célula e margem no destino.
-3. Defina o contrato do registro de alocação, com identidade da organização, destino, região, revisão e estado da transferência. Mapeie as dependências que precisam se mover conjuntamente e as que podem permanecer compartilhadas. Planeje a condição que bloqueia novas operações no destino antigo e quem pode autorizar a transferência. Em modo somente leitura, entregue o diagnóstico e o plano.
+1. Inventory deployment units, regions, and per-tenant dependencies, including compute, databases, queues, caches, search, files, telemetry, and backups. Identify the authoritative tenant placement registry and every path that reads or caches its mappings.
+2. Establish residency restrictions and contractual commitments before evaluating capacity, cost, and service levels. Compare shared infrastructure, multi-tenant deployment cells, and dedicated instances. Record measurable criteria for initial placement, reserved capacity, and relocation. Include peak load, tenant contention, cell failure impact, and destination headroom.
+3. Define the placement registry contract with organization identity, destination, region, revision, and migration state. Map dependencies that must move together and those that can remain shared. Define how new operations at the old location will be blocked and who authorizes a move. In read-only mode, deliver findings and the plan.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Resolva o destino usando a organização autenticada e o registro oficial. Aplique a alocação em APIs e tarefas assíncronas. Valide se a organização pode operar no destino no ponto de leitura ou escrita. Quando a alocação estiver desconhecida ou a revisão estiver desatualizada, revalide antes de servir dados ou produzir efeitos. Preserve o isolamento conforme `authorization-and-tenant-isolation`.
-2. Antes de transferir, verifique se todos os componentes do destino atendem às restrições do cliente, inclusive cópias temporárias, logs, backups e rotas de recuperação. Reserve capacidade e ensaie com dados sintéticos. Reutilize `database-migration` para transportar e reconciliar os dados e `incremental-legacy-modernization` para a transferência de autoridade de escrita quando houver coexistência.
-3. No corte autorizado, trate filas e operações em andamento conforme sua revisão de alocação. Bloqueie operações antigas no ambiente de origem e publique a revisão nova após as verificações de integridade. Invalide caches de roteamento e confirme que workers com estado antigo não podem agir em nome daquela organização no destino incorreto.
-4. Teste mudança de pool compartilhado para ambiente dedicado, cache atrasado, worker reiniciado e destino incompatível com residência. Confira chamadas, eventos, filas e cópias de dados por organização. Se houver reversão, comprove que a rota escolhida continua autorizada e que os dados aceitos após o corte foram reconciliados antes de voltar. Ao encerrar a janela de reversão, aplique a política de retenção às cópias antigas e verifique a retirada das rotas legadas.
+1. Resolve the destination using the authenticated organization and authoritative registry. Enforce placement in APIs and asynchronous tasks. Verify that the organization can operate at the destination at the point of read or write. If placement is unknown or the revision is stale, revalidate before serving data or producing effects. Preserve isolation using `authorization-and-tenant-isolation`.
+2. Before moving a tenant, verify each destination component meets tenant constraints, including temporary copies, logs, backups, and recovery routes. Reserve capacity and rehearse on synthetic data. Reuse `database-migration` to move and reconcile data and `incremental-legacy-modernization` to transfer write authority where environments coexist.
+3. At authorized cutover, handle queued and in-flight operations according to their placement revision. Block stale operations at the source and publish the new revision after integrity checks. Invalidate routing caches and verify workers holding stale state cannot act for that organization at the wrong destination.
+4. Test a move from a shared pool to a dedicated environment, stale caches, worker restarts, and a destination that violates residency constraints. Check calls, events, queues, and copies per organization. Before rollback, verify the selected route is still authorized and reconcile data accepted since cutover. When the rollback window ends, apply retention policy to old copies and verify removal of legacy routes.
 
-Entregue a matriz de alocação, o contrato de roteamento, os critérios de capacidade e residência, o plano de transferência e as evidências dos testes. Para dimensionar réplicas dentro do ambiente escolhido, use `autoscaling-and-capacity-management`.
+Deliver the placement matrix, routing contract, capacity and residency criteria, migration plan, and test evidence. Use `autoscaling-and-capacity-management` to size replicas within a chosen environment.
 
-### Exemplo
+### Example
 
-Para um cliente grande com exigência de isolamento, defina em que modelo ele fica (pool compartilhado, célula ou instância dedicada), configure o roteamento e teste a migração de um tenant entre alocações.
+For a large tenant with isolation requirements, select shared pool, cell, or dedicated instance placement, configure routing, and test moving the tenant between placements.
