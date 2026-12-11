@@ -196,12 +196,12 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Dados | 49 |
 | Desenvolvimento | 102 |
 | Entrega e CI/CD | 13 |
-| Operação e desempenho | 19 |
+| Operação e desempenho | 22 |
 | IA e agentes | 26 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 31 |
 | Produto e gestão de engenharia | 10 |
-| **Total do repositório** | **347** |
+| **Total do repositório** | **350** |
 
 ### Segurança
 
@@ -480,6 +480,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Skill | Quando usar |
 | --- | --- |
 | [`microservices-observability`](skills/microservices-observability/SKILL.md) | Instrumenta métricas, logs e traces e configura painéis e alertas. |
+| [`datadog-agent-apm-and-monitors`](skills/datadog-agent-apm-and-monitors/SKILL.md) | Configura Datadog Agent, APM, correlação e monitores. |
+| [`opentelemetry-collector-configuration`](skills/opentelemetry-collector-configuration/SKILL.md) | Configura e valida pipelines, filas e exportação do OpenTelemetry Collector. |
+| [`uptime-and-endpoint-monitoring`](skills/uptime-and-endpoint-monitoring/SKILL.md) | Configura checagens externas HTTP, TCP e TLS e confirma incidentes por região. |
 | [`slo-and-error-budget`](skills/slo-and-error-budget/SKILL.md) | Define metas de confiabilidade, mede o orçamento de falhas e integra alertas e revisão de release. |
 | [`incident-monitoring-setup`](skills/incident-monitoring-setup/SKILL.md) | Versiona regras de alerta e testa disparo, entrega e resolução. |
 | [`on-call-and-operational-readiness`](skills/on-call-and-operational-readiness/SKILL.md) | Estrutura plantão, escalonamento, qualidade dos alertas e revisões de prontidão operacional antes de assumir um serviço. |

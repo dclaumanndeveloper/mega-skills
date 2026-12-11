@@ -1,0 +1,24 @@
+---
+name: opentelemetry-collector-configuration
+description: "Use when configuring or troubleshooting OpenTelemetry Collector pipelines, OTLP endpoints, and export reliability. Use para configurar ou diagnosticar pipelines, endpoints OTLP e confiabilidade de exportação do OpenTelemetry Collector."
+---
+
+# Configuração do OpenTelemetry Collector
+
+## Parte 1 — Leitura e planejamento
+
+Mapeie sinais, transportes OTLP, topologia, distribuição do Collector e limites do destino. Defina onde aplicar filtragem, lote, amostragem e filas. Em modo somente leitura, entregue o plano de pipelines e falhas.
+
+## Parte 2 — Implementação e validação
+
+1. Fixe a versão suportada do Collector e verifique a disponibilidade dos componentes. Configure receivers, processors e exporters por sinal e referencie-os nos pipelines. Restrinja interfaces de recepção e exija autenticação e TLS entre fronteiras de confiança. Carregue credenciais de fontes aprovadas.
+2. Configure limites de memória, lotes, filas limitadas e retentativas conforme vazão e perda toleradas. Use armazenamento persistente quando a fila precisar sobreviver a reinícios e houver suporte. Remova atributos sensíveis antes de exportar. Em amostragem posterior, encaminhe spans do mesmo trace de forma consistente.
+3. Valide a configuração com métricas, logs e traces sintéticos. Confira sinais aceitos, exportados e descartados, ocupação de filas e recuperação após indisponibilidade do exportador. Entregue configuração, limites, evidências e plano de implantação ou reversão.
+
+### Exemplo
+
+Interrompa temporariamente um exportador de teste e verifique que o Collector enfileira sinais dentro dos limites e esvazia a fila após a recuperação.
+
+- [microservices-observability](../microservices-observability/SKILL.md)
+
+Em instalação parcial, use verificações equivalentes e registre as pendências.

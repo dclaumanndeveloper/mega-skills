@@ -37,3 +37,9 @@ Implemente observabilidade para os fluxos críticos, da requisição inicial ao 
 ### Exemplo
 
 Uma API aceita pedidos, publica em uma fila e devolve sucesso, mas o worker está atrasado. Propague o contexto pela mensagem e relacione as tentativas de processamento ao evento original. Mostre no painel a idade da fila, a taxa de conclusão e os erros do worker. Dispare o alerta de atraso mesmo quando a API estiver disponível e valide o fluxo com dados sintéticos.
+
+- [Datadog Agent, APM e monitores](../datadog-agent-apm-and-monitors/SKILL.md)
+- [Configuração do OpenTelemetry Collector](../opentelemetry-collector-configuration/SKILL.md)
+- [Monitoramento de uptime e endpoints](../uptime-and-endpoint-monitoring/SKILL.md)
+
+Em instalação parcial, use verificações equivalentes e registre pendências.
