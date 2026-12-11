@@ -3,40 +3,40 @@ name: privacy-impact-assessment-and-privacy-by-design
 description: "Use when assessing the privacy impact of a new feature, system, or data use before building it: personal data mapping, legal basis, minimization, risks, safeguards, and a documented decision (DPIA/RIPD). Use para avaliar o impacto à privacidade de uma nova funcionalidade, sistema ou uso de dados antes de construí-lo: mapeamento de dados pessoais, base legal, minimização, riscos, salvaguardas e decisão documentada (DPIA/RIPD)."
 ---
 
-# Avaliação de impacto à privacidade e privacidade desde a concepção
+# Privacy impact assessment and privacy by design
 
-Esta skill trata de **decidir e documentar como dados pessoais serão usados antes de construir**. O atendimento de pedidos de titulares e o consentimento ficam em [privacy-rights-and-consent-management](../privacy-rights-and-consent-management/SKILL.md), o vazamento por exportações em [data-loss-prevention](../data-loss-prevention/SKILL.md), a modelagem de ameaças em [security-threat-modeling](../security-threat-modeling/SKILL.md), o risco de sistemas de IA em [ai-governance-and-risk-management](../ai-governance-and-risk-management/SKILL.md) e as técnicas estatísticas de proteção em [differential-privacy-for-analytics](../differential-privacy-for-analytics/SKILL.md). Esta skill não substitui a opinião jurídica; registre o que precisa da revisão de quem responde pela proteção de dados.
+Use this skill to **decide and document how personal data will be used before building**. See [privacy-rights-and-consent-management](../privacy-rights-and-consent-management/SKILL.md) for requests and consent, [data-loss-prevention](../data-loss-prevention/SKILL.md) for export leakage, [security-threat-modeling](../security-threat-modeling/SKILL.md) for threats, [ai-governance-and-risk-management](../ai-governance-and-risk-management/SKILL.md) for AI risk, and [differential-privacy-for-analytics](../differential-privacy-for-analytics/SKILL.md) for statistical protection. Record issues requiring legal or data protection review.
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Review and planning
 
-1. Descreva a proposta: objetivo, quem se beneficia, funcionalidades, volume e público (inclusive crianças e outros grupos vulneráveis) e o que acontece se a proposta não for feita. Confirme se há dados pessoais, dados sensíveis ou decisões automatizadas e se a avaliação de impacto é exigida ou recomendada.
-2. Mapeie o fluxo dos dados pessoais: quais campos, de onde vêm, por que são necessários, onde são armazenados, quem acessa, com quem são compartilhados (inclusive operadores e transferências internacionais), por quanto tempo são guardados e como são eliminados.
-3. Identifique a base legal de cada finalidade (consentimento, contrato, obrigação legal, legítimo interesse, proteção do crédito, entre outras) e, quando for legítimo interesse, registre o teste de necessidade e de equilíbrio com os direitos do titular.
-4. Liste as expectativas razoáveis do titular e o que seria uma surpresa desagradável. Se a avaliação esbarra em tema jurídico, registre as perguntas para quem responde pela proteção de dados.
+1. Describe the proposal, objective, beneficiaries, features, volume, audience (including children and other vulnerable groups), and consequences if the proposal does not proceed. Identify personal data, sensitive data, and automated decisions, and establish whether an impact assessment is required or recommended.
+2. Map personal data flows. Record fields, sources, necessity, storage, access, recipients (including processors and international transfers), retention, and deletion.
+3. Identify the lawful basis per purpose, such as consent, contract, legal obligation, legitimate interests, or credit protection. For legitimate interests, document necessity and balancing against data subject rights.
+4. List reasonable expectations and uses that people would find unexpected or unwelcome. Refer legal questions to the designated data protection owner.
 
-Em **modo somente leitura**, entregue os achados sobre o uso de dados pessoais na proposta no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem alterar o projeto.
+In **read-only mode**, deliver findings as `Severity | Source | Evidence | Applicability/Status | Recommended action` without changing the project.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Aplique a minimização: colete só os campos necessários, use dados agregados, pseudonimizados ou anonimizados quando bastar, reduza a retenção e separe os dados de identificação dos de análise. Remova o que não tem finalidade definida.
-2. Avalie os riscos para as pessoas, não só para a empresa: acesso indevido, uso para outra finalidade, discriminação, exposição, perda de controle e decisões injustas. Classifique cada risco por probabilidade e gravidade, com a justificativa.
-3. Defina as salvaguardas por risco: controles técnicos (criptografia, controle de acesso, registro de acessos, mascaramento), organizacionais (treinamento, contratos com operadores) e de transparência (aviso claro, canal para exercer direitos, opção de recusar). Registre o risco residual e quem o aceita.
-4. Projete para a privacidade por padrão: o valor mais protetor como padrão, consentimentos separados por finalidade, retirada tão fácil quanto a concessão e telas que explicam em linguagem simples.
-5. Decida e documente: seguir, seguir com condições, redesenhar ou não seguir, com o responsável, a data e a revisão futura. Quando o risco residual continuar alto, escale para a autoridade interna e, se exigido, consulte a autoridade de proteção de dados antes de iniciar.
-6. Transforme as condições em itens verificáveis no backlog e confirme no lançamento, conforme [privacy-rights-and-consent-management](../privacy-rights-and-consent-management/SKILL.md). Reavalie quando a finalidade, os dados, os fornecedores ou a escala mudarem.
+1. Minimize collection and retention. Use aggregation, pseudonymization, or anonymization where sufficient, separate identifying data from analytical data, and remove fields without a defined purpose.
+2. Assess risks to people, including unauthorized access, repurposing, discrimination, exposure, loss of control, and unfair decisions. Rate likelihood and severity with rationale.
+3. Specify safeguards per risk, including technical measures (encryption, access controls, access logs, and masking), organizational measures (training and processor agreements), and transparency measures (clear notices, a rights channel, and an option to decline). Record residual risk and who accepts it.
+4. Default to the most protective settings. Separate consent by purpose, make withdrawal as easy as granting consent, and explain choices in plain language.
+5. Document whether to proceed, proceed conditionally, redesign, or stop. Record the decision owner, date, and review schedule. Escalate high residual risk internally and consult the data protection authority before starting if required.
+6. Convert conditions into verifiable backlog items and check them at launch using [privacy-rights-and-consent-management](../privacy-rights-and-consent-management/SKILL.md). Reassess changes in purpose, data, providers, or scale.
 
-## Entrega
+## Deliverables
 
-Entregue a descrição do tratamento, o mapa dos dados, as bases legais, os riscos com classificação, as salvaguardas e o risco residual, a decisão documentada com responsável, as condições de lançamento e o calendário de reavaliação.
+Deliver the processing description, data map, lawful bases, risk ratings, safeguards and residual risk, documented decision and owner, launch conditions, and reassessment schedule.
 
-### Exemplo
+### Example
 
-Para um recurso que recomenda conteúdo com base no histórico de uso, registre os campos usados, troque o identificador por pseudônimo, limite a retenção a 90 dias, ofereça desativar a personalização com um toque e documente o risco residual aceito pelo responsável antes do lançamento.
+For recommendations based on usage history, document the fields used, replace direct identifiers with pseudonyms, limit retention to 90 days, offer one-tap personalization opt-out, and record the residual risk accepted by the owner before launch.
 
-## Skills relacionadas
+## Related skills
 
-- [privacy-rights-and-consent-management](../privacy-rights-and-consent-management/SKILL.md) para atender pedidos de titulares depois do lançamento.
-- [security-threat-modeling](../security-threat-modeling/SKILL.md) para mapear ameaças aos dados avaliados.
-- [ai-governance-and-risk-management](../ai-governance-and-risk-management/SKILL.md) para avaliar sistemas de IA que usam dados pessoais.
+- [privacy-rights-and-consent-management](../privacy-rights-and-consent-management/SKILL.md) for fulfilling requests after launch.
+- [security-threat-modeling](../security-threat-modeling/SKILL.md) for threats to the data under review.
+- [ai-governance-and-risk-management](../ai-governance-and-risk-management/SKILL.md) for evaluating AI systems that use personal data.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply equivalent minimum checks and record pending items.
