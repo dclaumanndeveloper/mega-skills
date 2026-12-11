@@ -3,34 +3,34 @@ name: threat-hunting-and-attack-coverage
 description: "Use when proactively looking for attacker activity that existing alerts miss, or measuring detection coverage against MITRE ATT&CK: hypothesis-driven hunts, telemetry gaps, threat intelligence indicators, and turning findings into detections (e.g. we have no alerts but suspect a compromise, which attacker techniques can we see, hunt for persistence or lateral movement, new threat report applies to us). Use para procurar de forma proativa atividade de atacantes que os alertas existentes não pegam, ou medir a cobertura de detecção contra o MITRE ATT&CK: caças orientadas por hipótese, lacunas de telemetria, indicadores de inteligência de ameaças e transformação dos achados em detecções (p. ex.: sem alertas mas suspeita de comprometimento, quais técnicas de atacantes conseguimos ver, caçar persistência ou movimento lateral, novo relatório de ameaça se aplica a nós)."
 ---
 
-# Caça a ameaças e cobertura do ATT&CK
+# Threat hunting and ATT&CK coverage
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Review and planning
 
-1. Defina o objetivo da caça: validar uma suspeita, testar uma técnica prioritária ou medir a cobertura. Registre o escopo autorizado (ambientes, contas, períodos), quem aprova o acesso aos dados e quais dados pessoais podem aparecer. Leia o inventário de ativos, as fontes de log e as detecções existentes.
-2. Priorize técnicas pelo que importa ao ambiente: tecnologias em uso, ativos de maior valor, incidentes anteriores e relatórios de ameaça relevantes. Mapeie cada técnica do MITRE ATT&CK escolhida à telemetria que a revelaria e marque o que está coberto por detecção, o que só tem dados e o que não tem nem dados.
-3. Escreva cada hipótese de forma testável: o comportamento esperado do atacante, onde ele deixaria rastro, a consulta que o mostraria, o que seria legítimo e o critério para considerá-la confirmada, refutada ou inconclusiva. Para indicadores de inteligência de ameaças, registre a fonte, a data, a confiança e a validade, e prefira comportamentos a indicadores isolados, como IPs e hashes, que envelhecem rápido.
-4. Entregue as hipóteses, o mapa de cobertura com as lacunas de telemetria e o plano da caça. Em pedidos de análise, encerre com o relatório.
+1. Define whether the hunt investigates a suspicion, evaluates visibility for a priority technique, or measures coverage. Record authorized environments, accounts, time ranges, data-access approvers, and personal data that may appear. Review asset inventories, log sources, and existing detections.
+2. Prioritize techniques by deployed technology, high-value assets, past incidents, and relevant threat reports. Map selected MITRE ATT&CK techniques to the telemetry that would show them. Record which have detections, which have telemetry only, and which lack telemetry.
+3. State each hypothesis in testable terms. Identify expected observable behavior, likely evidence sources, the query, legitimate explanations, and criteria for confirming, refuting, or leaving it inconclusive. Record intelligence indicator sources, dates, confidence, and validity. Prioritize behavioral evidence because individual indicators such as IP addresses and hashes can become stale.
+4. Deliver hypotheses, the coverage map and telemetry gaps, and the hunt plan. For analysis requests, finish with the report.
 
-## Parte 2 — Execução e validação
+## Part 2 — Execution and validation
 
-1. Execute as consultas em modo somente leitura, com o escopo e a janela definidos. Registre a consulta exata, a versão dos dados, o período e o resultado de cada hipótese. Estabeleça a linha de base do comportamento normal antes de chamar algo de anômalo e anote as exceções legítimas conhecidas, como automações e contas de serviço.
-2. Investigue cada resultado suspeito até concluir: confirmado, falso positivo explicado ou inconclusivo por falta de dado. Preserve a evidência conforme [incident-evidence-preservation](../incident-evidence-preservation/SKILL.md) e, diante de atividade maliciosa confirmada, acione [incident-response](../incident-response/SKILL.md) antes de qualquer mudança no ambiente.
-3. Para cada hipótese refutada ou confirmada que possa se repetir, converta a consulta em detecção com [security-detection-engineering](../security-detection-engineering/SKILL.md), com testes e critério de falsos positivos. Aposente consultas que não trazem mais valor.
-4. Para lacunas de telemetria, proponha a coleta necessária, o custo e a retenção, e priorize pelo risco da técnica não coberta. Diferencie ausência de evidência de ausência de atividade e registre isso em cada conclusão.
-5. Valide a caça com uma simulação autorizada e inofensiva do comportamento, como um teste de ATT&CK em ambiente de teste ou um exercício coordenado, e confirme que a consulta ou a detecção a encontra. Use apenas alvos e técnicas autorizados.
-6. Entregue o relatório com hipóteses, consultas, resultados, falsos positivos, detecções criadas, o mapa de cobertura antes e depois e as lacunas pendentes, com o plano para a próxima caça.
+1. Run read-only queries within the agreed scope and window. Record the exact query, data version, time range, and result per hypothesis. Establish a normal baseline and document known legitimate exceptions such as automation and service accounts.
+2. Investigate suspicious results and classify them as confirmed, explained false positives, or inconclusive due to missing data. Preserve evidence with [incident-evidence-preservation](../incident-evidence-preservation/SKILL.md). For confirmed malicious activity, activate [incident-response](../incident-response/SKILL.md) before making environmental changes.
+3. Convert useful, repeatable queries into tested detections with [security-detection-engineering](../security-detection-engineering/SKILL.md). Include false-positive criteria and retire queries that no longer provide value.
+4. For telemetry gaps, propose collection, costs, and retention. Prioritize by risk and document the distinction between missing evidence and absence of activity in conclusions.
+5. Validate coverage with authorized synthetic events or a benign tabletop exercise in a test environment. Confirm the query or rule finds the expected signal.
+6. Deliver hypotheses, queries, results, false positives, new detections, before-and-after coverage, remaining gaps, and the next hunt plan.
 
-### Exemplo
+### Example
 
-Para verificar persistência em servidores Linux, formule a hipótese de novas tarefas agendadas e chaves SSH fora de uma mudança aprovada, consulte as fontes de log por 30 dias, descarte as criadas por automação conhecida, converta a consulta numa detecção testada e registre que contêineres efêmeros ainda não enviam logs.
+To look for persistence on Linux servers, query 30 days of logs for scheduled jobs and SSH keys added outside approved changes. Account for known automation, turn the query into a tested detection, and record missing logs from ephemeral containers.
 
-## Skills relacionadas
+## Related skills
 
-- [security-detection-engineering](../security-detection-engineering/SKILL.md) para transformar achados em detecções.
-- [security-audit-logging](../security-audit-logging/SKILL.md) para a telemetria que a caça consome.
-- [incident-response](../incident-response/SKILL.md) para conduzir uma atividade maliciosa confirmada.
-- [incident-evidence-preservation](../incident-evidence-preservation/SKILL.md) para preservar a evidência encontrada.
-- [defensive-red-team](../defensive-red-team/SKILL.md) para validar a detecção com exercícios adversariais.
+- [security-detection-engineering](../security-detection-engineering/SKILL.md) to turn findings into detections.
+- [security-audit-logging](../security-audit-logging/SKILL.md) for telemetry.
+- [incident-response](../incident-response/SKILL.md) for confirmed malicious activity.
+- [incident-evidence-preservation](../incident-evidence-preservation/SKILL.md) for preserving evidence.
+- [defensive-red-team](../defensive-red-team/SKILL.md) to evaluate detection with defensive exercises.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply equivalent minimum checks and record pending items.
