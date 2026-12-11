@@ -174,14 +174,14 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Segurança | 47 |
 | Arquitetura | 36 |
 | Dados | 46 |
-| Desenvolvimento | 90 |
+| Desenvolvimento | 93 |
 | Entrega e CI/CD | 13 |
 | Operação e desempenho | 19 |
 | IA e agentes | 25 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 31 |
 | Produto e gestão de engenharia | 10 |
-| **Total do repositório** | **331** |
+| **Total do repositório** | **334** |
 
 ### Segurança
 
@@ -334,6 +334,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`project-review-router`](skills/project-review-router/SKILL.md) | Detecta stack e fase do pedido e seleciona e ordena as skills para revisão encadeada. |
 | [`skill-catalog-validation-and-maintenance`](skills/skill-catalog-validation-and-maintenance/SKILL.md) | Verifica arquivos de skills, links, subtotais, instalação e correspondência com o catálogo remoto. |
 | [`frontend-design`](skills/frontend-design/SKILL.md) | Cria e refina interfaces com identidade visual, acessibilidade e responsividade. |
+| [`rich-text-editor-development`](skills/rich-text-editor-development/SKILL.md) | Desenvolve editores de texto rico com colagem, histórico e documentos versionados. |
+| [`command-palette-and-keyboard-shortcuts`](skills/command-palette-and-keyboard-shortcuts/SKILL.md) | Implementa paletas de comandos e atalhos contextuais acessíveis. |
+| [`browser-print-layouts`](skills/browser-print-layouts/SKILL.md) | Implementa layouts de impressão web e valida paginação e registros incluídos. |
 | [`frontend-routing-and-navigation`](skills/frontend-routing-and-navigation/SKILL.md) | Implementa rotas web, links diretos, histórico e restauração de foco. |
 | [`accessible-drag-and-drop`](skills/accessible-drag-and-drop/SKILL.md) | Implementa ordenação e movimentação acessíveis com alternativas a arrastar. |
 | [`pwa-installation-and-updates`](skills/pwa-installation-and-updates/SKILL.md) | Configura instalação de PWAs e valida atualizações com sessões abertas. |
