@@ -33,3 +33,5 @@ To predict churn, build each example as of its decision time and use only featur
 ## Related skills
 
 - [reproducible-data-sampling](../reproducible-data-sampling/SKILL.md) for reproducible sampling.
+
+See [ml-feature-serving-and-consistency](../ml-feature-serving-and-consistency/SKILL.md).
