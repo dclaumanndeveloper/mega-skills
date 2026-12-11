@@ -23,3 +23,5 @@ Deliver the schema and coordinate conventions, the pilot or proposed query, boun
 ### Example
 
 To find stores within 5 km, store coordinates using a geographic type with a spatial index, confirm GeoJSON longitude-latitude order, compute distance in meters, and test a point on the boundary and a store outside the search area.
+
+See [address-validation-and-geocoding](../address-validation-and-geocoding/SKILL.md).
