@@ -1,0 +1,13 @@
+{
+  "name": "mega-skills",
+  "version": "0.1.0",
+  "description": "Bilingual agent skills for software engineering, data, security, operations, and AI.",
+  "author": {
+    "name": "dclaumanndeveloper"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Mega Skills",
+    "shortDescription": "Bilingual engineering skills for AI agents"
+  }
+}
