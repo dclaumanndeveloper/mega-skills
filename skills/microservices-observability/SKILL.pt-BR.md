@@ -34,6 +34,12 @@ Implemente observabilidade para os fluxos críticos, da requisição inicial ao 
 - Simule violação de uma regra e retorno à normalidade. Confirme disparo, entrega e resolução pelo canal de teste autorizado. Valide o comportamento quando o coletor fica indisponível.
 - Entregue instrumentação, configuração de coleta, painéis, regras e instruções de operação. Registre cobertura, limiares, verificações executadas e pendências de implantação por ambiente.
 
+## Medição ponta a ponta de fluxos assíncronos
+
+1. Defina o aceite persistido, o resultado final de negócio, o prazo e o grupo de operações elegíveis. Correlacione produtor, worker e estados posteriores por um identificador estável. Use IDs em logs e traces e limite a cardinalidade dos rótulos de métricas.
+2. Meça latência do aceite à conclusão e cumprimento de prazo por operação lógica. Conte retentativas e reentregas separadamente. Calcule o cumprimento em grupos com prazo já vencido e conte pendências vencidas como falhas de prazo. Informe separadamente pendências dentro do prazo. Defina cancelamento, falha definitiva e conclusão tardia. Concilie com o estado oficial e diferencie falta de telemetria de ausência de trabalho.
+3. Alerte por atrasos sustentados ou pendências vencidas e vincule idade da fila, retentativas e taxa de conclusão. Atrase um worker em homologação enquanto a API aceita solicitações. Confira se pendências vencidas aparecem antes da conclusão, se cada sucesso tardio é registrado uma vez e se a recuperação preserva os atrasos anteriores.
+
 ### Exemplo
 
 Uma API aceita pedidos, publica em uma fila e devolve sucesso, mas o worker está atrasado. Propague o contexto pela mensagem e relacione as tentativas de processamento ao evento original. Mostre no painel a idade da fila, a taxa de conclusão e os erros do worker. Dispare o alerta de atraso mesmo quando a API estiver disponível e valide o fluxo com dados sintéticos.
