@@ -3,37 +3,37 @@ name: ransomware-readiness-and-response
 description: "Use when preparing for or responding to ransomware: reducing the attack paths, immutable and isolated backups, containment steps, decisions under extortion, restoring in a clean order and verifying the environment is no longer compromised (e.g. files are encrypted, ransom note, are our backups safe from ransomware, how fast can we restore). Use para preparar-se para ransomware ou responder a um ataque: reduzir os caminhos de ataque, backups imutáveis e isolados, contenção, decisões diante da extorsão, restauração em ordem limpa e verificação de que o ambiente deixou de estar comprometido (p. ex.: arquivos criptografados, nota de resgate, nossos backups estão protegidos de ransomware, em quanto tempo restauramos)."
 ---
 
-# Preparação e resposta a ransomware
+# Ransomware readiness and response
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Review and diagnosis
 
-1. Identifique os sistemas críticos, suas dependências (identidade, DNS, rede, bancos, armazenamento) e a ordem de restauração necessária. Registre o tempo máximo tolerado de indisponibilidade e a perda de dados aceitável de cada um.
-2. Mapeie os caminhos de entrada e de propagação: acesso remoto exposto, credenciais de administrador compartilhadas, phishing, vulnerabilidades sem correção, contas de serviço amplas, compartilhamentos de arquivos graváveis, hipervisores e consoles de nuvem sem MFA, e confiança excessiva entre segmentos de rede.
-3. Avalie os backups pela ótica do atacante: se as credenciais de backup estão fora do domínio principal, se há cópia imutável ou isolada, se o atacante com privilégios administrativos consegue apagar ou criptografar as cópias, se a restauração foi testada e quanto tempo levou, e se a retenção cobre um ataque descoberto semanas depois.
-4. Entregue o diagnóstico com evidências, as lacunas priorizadas, o tempo real de restauração medido ou estimado e os critérios de aceite. Em pedidos de auditoria, encerre com o relatório.
+1. Identify critical systems, dependencies such as identity, DNS, networks, databases, and storage, and restore order. Record acceptable downtime and data loss per system.
+2. Review exposure and propagation risks, including public remote access, shared admin credentials, phishing, missing patches, overprivileged service accounts, writable shares, hypervisor and cloud consoles without MFA, and excessive trust between network segments.
+3. Check whether backup credentials are outside the primary domain, whether copies are immutable or isolated and survive administrative compromise, how long tested restoration takes, and whether retention covers delayed discovery.
+4. Deliver evidence, prioritized gaps, measured or estimated recovery times, and acceptance criteria. For an audit, finish with the report.
 
-## Parte 2 — Preparação, resposta e recuperação
+## Part 2 — Preparation, response, and recovery
 
-1. **Prepare.** Reduza as superfícies de ataque com MFA resistente a phishing e [secure-remote-access-and-zero-trust](../secure-remote-access-and-zero-trust/SKILL.md), correção das vulnerabilidades exploradas com frequência, privilégio mínimo e [cloud-network-segmentation](../cloud-network-segmentation/SKILL.md). Mantenha backups com cópia imutável ou isolada e credenciais separadas, conforme [backup-and-recovery](../backup-and-recovery/SKILL.md), e teste a restauração dos sistemas críticos na ordem de dependência.
-2. **Escreva o roteiro.** Registre quem decide, quem comunica, os contatos jurídicos, de seguro e de autoridades, o canal de comunicação fora do ambiente comprometido e as primeiras ações de contenção. Treine o roteiro com um exercício de mesa, como em [defensive-red-team](../defensive-red-team/SKILL.md).
-3. **Contenha.** Ao detectar a criptografia, isole os sistemas afetados da rede sem desligá-los, quando possível, para preservar a memória e os indícios, e desative as contas e sessões usadas pelo atacante. Proteja os backups antes de qualquer outra ação e confirme que estão intactos. Preserve evidências conforme [incident-evidence-preservation](../incident-evidence-preservation/SKILL.md) e acione [incident-response](../incident-response/SKILL.md).
-4. **Investigue o alcance.** Determine o ponto de entrada, as contas e os sistemas comprometidos, a presença de dados exfiltrados e a data provável do primeiro acesso, para escolher um ponto de restauração anterior a ele. Trate a exfiltração como um incidente de dados, com as obrigações legais de notificação aplicáveis.
-5. **Decida sobre a extorsão** com a liderança, o jurídico e especialistas, ponderando riscos legais, a garantia limitada de recuperação, o financiamento de criminosos e as alternativas de restauração. Esta skill não recomenda nem executa pagamentos, e não faz contato com o atacante sem autorização formal.
-6. **Recupere em ordem limpa.** Reconstrua a identidade e as credenciais primeiro, depois a infraestrutura e as aplicações, a partir de imagens e backups verificados e de um ponto anterior ao comprometimento. Redefina senhas, chaves e segredos, corrija o ponto de entrada e restaure os dados com validação de integridade. Mantenha monitoramento reforçado e uma segunda varredura antes de reconectar.
-7. **Verifique e aprenda.** Confirme que não há persistência remanescente, com [threat-hunting-and-attack-coverage](../threat-hunting-and-attack-coverage/SKILL.md), e conduza a revisão pós-incidente com ações para as lacunas encontradas.
-8. Entregue o plano ou o relatório, os tempos de restauração medidos, as evidências de contenção e recuperação, as decisões registradas com quem as tomou e as lacunas ainda abertas.
+1. **Prepare.** Use phishing-resistant MFA and [secure-remote-access-and-zero-trust](../secure-remote-access-and-zero-trust/SKILL.md), patch commonly exploited vulnerabilities, enforce least privilege, and use [cloud-network-segmentation](../cloud-network-segmentation/SKILL.md). Maintain immutable or isolated backups and separate credentials following [backup-and-recovery](../backup-and-recovery/SKILL.md). Test restoration in dependency order.
+2. **Write the playbook.** Document decision-makers, communication owners, legal, insurance, and authority contacts, an out-of-band communications channel, and initial containment actions. Rehearse with a tabletop exercise as in [defensive-red-team](../defensive-red-team/SKILL.md).
+3. **Contain.** On detecting encryption, isolate affected systems from the network while keeping them powered on where feasible to preserve volatile evidence. Disable accounts and sessions used in the incident. Prioritize protecting backups and verify their integrity. Preserve evidence with [incident-evidence-preservation](../incident-evidence-preservation/SKILL.md) and activate [incident-response](../incident-response/SKILL.md).
+4. **Investigate scope.** Determine the entry point, affected accounts and systems, potential exfiltration, and earliest likely access to select a preceding restore point. Treat exfiltration as a data incident and follow applicable notice obligations.
+5. **Escalate extortion decisions.** Work with leadership, legal counsel, and specialists. Consider legal exposure, uncertain recovery, financing of criminal activity, and restoration alternatives. Refer payment decisions to leadership and contact the attacker only with formal authorization.
+6. **Recover in a clean order.** Rebuild identity and credentials first, followed by infrastructure and applications, using verified images and backups predating compromise. Rotate passwords, keys, and secrets, remove the entry point, and verify restored data integrity. Increase monitoring and scan again before reconnecting.
+7. **Verify and learn.** Look for remaining persistence using [threat-hunting-and-attack-coverage](../threat-hunting-and-attack-coverage/SKILL.md). Conduct a post-incident review and assign actions for discovered gaps.
+8. Deliver the plan or report, measured restoration times, containment and recovery evidence, decisions and decision-makers, and open gaps.
 
-### Exemplo
+### Example
 
-Se um servidor de arquivos aparece criptografado, isole-o da rede sem desligá-lo, confirme que os backups imutáveis estão intactos, descubra por logs que o acesso inicial foi uma conta VPN sem MFA dez dias antes, restaure a partir de um ponto anterior a essa data depois de redefinir as credenciais e valide a integridade dos dados antes de reabrir o acesso.
+If a file server is encrypted, isolate it without powering it down if possible, verify immutable backups, and use logs to estimate when the compromise began. Reset credentials, restore from before that date, and verify data integrity before reopening access.
 
-## Skills relacionadas
+## Related skills
 
-- [backup-and-recovery](../backup-and-recovery/SKILL.md) para backups imutáveis e testes de restauração.
-- [business-continuity-and-disaster-recovery-planning](../business-continuity-and-disaster-recovery-planning/SKILL.md) para objetivos de recuperação e continuidade do negócio.
-- [incident-response](../incident-response/SKILL.md) para a condução geral do incidente.
-- [incident-evidence-preservation](../incident-evidence-preservation/SKILL.md) para a preservação de evidências.
-- [phishing-defense-and-reporting](../phishing-defense-and-reporting/SKILL.md) para a principal porta de entrada.
-- [data-incident-response](../data-incident-response/SKILL.md) para a exfiltração de dados.
+- [backup-and-recovery](../backup-and-recovery/SKILL.md) for immutable backups and restoration testing.
+- [business-continuity-and-disaster-recovery-planning](../business-continuity-and-disaster-recovery-planning/SKILL.md) for recovery objectives and business continuity.
+- [incident-response](../incident-response/SKILL.md) for overall incident coordination.
+- [incident-evidence-preservation](../incident-evidence-preservation/SKILL.md) for evidence preservation.
+- [phishing-defense-and-reporting](../phishing-defense-and-reporting/SKILL.md) for phishing as an entry vector.
+- [data-incident-response](../data-incident-response/SKILL.md) for data exfiltration.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply equivalent minimum checks and record pending items.
