@@ -54,5 +54,7 @@ For an invoice dashboard, determine whether users mainly compare amounts and dat
 - [Rich text editor development](../rich-text-editor-development/SKILL.md)
 - [Command palettes and keyboard shortcuts](../command-palette-and-keyboard-shortcuts/SKILL.md)
 - [Browser print layouts](../browser-print-layouts/SKILL.md)
+- [Accessible web media players](../accessible-web-media-player/SKILL.md)
+- [Frontend file upload experience](../frontend-file-upload-experience/SKILL.md)
 
 In a partial installation, apply the equivalent minimum checks and record any pending work.
