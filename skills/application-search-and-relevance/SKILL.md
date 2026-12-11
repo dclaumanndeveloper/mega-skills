@@ -3,29 +3,29 @@ name: application-search-and-relevance
 description: "Use when implementing or tuning application search with database full-text search or dedicated search engines. Use ao planejar, implementar ou avaliar busca interna, indexação e relevância."
 ---
 
-# Busca interna e relevância de resultados
+# Application search and result relevance
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Reading and planning
 
-1. Leia o esquema, as fontes de dados, as permissões e os pontos de entrada da busca. Identifique os idiomas, os campos pesquisáveis, os filtros, a ordenação, a paginação e o comportamento esperado quando não houver resultados.
-2. Monte um conjunto de consultas representativas com resultados esperados. Inclua nomes exatos, sinônimos relevantes, acentos, erros de digitação e filtros combinados. Defina critérios para relevância nos primeiros resultados, latência p95 e atraso aceitável de atualização do índice.
-3. Compare a busca textual nativa do banco e motores dedicados, como OpenSearch ou Meilisearch, com base nas capacidades reais da stack, no volume, na frequência de atualizações e no custo operacional. Escolha a abordagem para o projeto e registre como medir seus limites.
-4. Mapeie onde as permissões devem ser aplicadas e quais campos podem aparecer em sugestões, trechos, contagens e facetas. Entregue diagnóstico, critérios de aceite e plano de implementação. Encerre nesta etapa quando o pedido for somente de revisão.
+1. Review schema, data sources, permissions, and search entry points. Identify languages, searchable fields, filters, ordering, pagination, and no-results behavior.
+2. Build representative queries and expected results, including exact names, synonyms, accents, typos, and combined filters. Set top-result relevance, p95 latency, and index freshness criteria.
+3. Compare native full-text search with engines such as OpenSearch or Meilisearch based on stack capabilities, volume, update frequency, and operational cost. Choose an approach and document how to measure its limits.
+4. Map authorization and fields permitted in snippets, suggestions, counts, and facets. Deliver findings, acceptance criteria, and an implementation plan. Stop here for reviews.
 
-## Parte 2 — Implementação e testes
+## Part 2 — Implementation and testing
 
-1. Para busca no banco, use os recursos de texto do dialeto e índices compatíveis com os filtros. Parametrize as consultas, use ordenação com critério de desempate estável e verifique o plano de execução com volume representativo.
-2. Para motor dedicado, use identificadores estáveis e mantenha o sistema de origem como fonte de verdade. Planeje carga inicial, atualizações e exclusões idempotentes, com controle de versão para eventos atrasados. Valide a reconstrução do índice e preveja troca reversível de versão quando a ferramenta oferecer suporte.
-3. Aplique isolamento por conta e permissões no servidor antes de retornar resultados, facetas, contagens ou sugestões. Trate revogações e exclusões enquanto o índice estiver atrasado. Se a projeção de permissões ficar desatualizada, confirme a autorização em uma fonte atual ou restrinja a resposta.
-4. Para autocompletar, use índice por prefixo ou sugestores do motor, aplique debounce e cancele requisições antigas no cliente, limite o número de sugestões, respeite as permissões, ordene por popularidade e relevância sem expor termos sensíveis de outros usuários e trate consultas vazias, muito curtas e com erros de digitação. Meça a latência por tecla digitada. Ajuste pesos, analisadores, sinônimos e tolerância a erros com as consultas de referência. Compare a qualidade antes e depois dos ajustes. Valide paginação, atualização, exclusão, reprocessamento, falha do serviço e ausência de acesso entre contas.
-5. Entregue as alterações, os resultados de relevância e latência e os procedimentos de operação. Acompanhe consultas sem resultado, erros e atraso do índice com cuidado para evitar a retenção desnecessária de dados pessoais de busca.
+1. For database search, use the dialect's full-text features and indexes compatible with filters. Parameterize queries, sort with a stable tie-breaker, and verify execution plans at representative volume.
+2. For dedicated engines, use stable IDs and keep the source system authoritative. Plan initial loading and idempotent updates and deletions, with version checks for late events. Test rebuilding and reversible index switching where supported.
+3. Enforce tenant isolation and authorization server-side before returning results, facets, counts, or suggestions. Handle revocations and deletions during index lag. If permissions are stale, verify against an authoritative source or restrict results.
+4. For autocomplete, use prefix indexing or engine suggesters. Debounce and cancel stale requests, limit suggestions, enforce permissions, and rank by popularity and relevance without exposing sensitive terms. Handle empty, short, and misspelled input and measure keystroke-to-result latency. Tune analyzers, weights, synonyms, and typo tolerance against reference queries. Compare relevance before and after and test pagination, updates, deletion, reprocessing, outages, and account isolation.
+5. Deliver changes, relevance and latency results, and operational procedures. Track no-result queries, errors, and index lag with minimal retention of personal search data.
 
-### Exemplo
+### Example
 
-Se a busca de produtos retorna resultados irrelevantes, comece pela busca textual do banco, monte um conjunto de consultas com resultados esperados, ajuste pesos e sinônimos e meça a relevância antes e depois.
+For irrelevant product results, begin with database full-text search, create a query set with expected results, tune weights and synonyms, and measure relevance before and after.
 
-## Skills relacionadas
+## Related skills
 
-- [recommendation-and-ranking-systems](../recommendation-and-ranking-systems/SKILL.md) para recomendação por comportamento.
+- [recommendation-and-ranking-systems](../recommendation-and-ranking-systems/SKILL.md) for behavior-based recommendations.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
