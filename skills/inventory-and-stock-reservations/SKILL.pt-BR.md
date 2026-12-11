@@ -22,3 +22,5 @@ description: "Use when managing stock balances by location and implementing rese
 Execute dois checkouts para a última unidade de um depósito. Confirme que apenas uma reserva é criada e que sua expiração devolve exatamente uma unidade ao saldo disponível.
 
 Em instalação parcial, use verificações equivalentes de conciliação e registre as lacunas.
+
+Consulte [order-fulfillment-and-shipment-tracking](../order-fulfillment-and-shipment-tracking/SKILL.md).
