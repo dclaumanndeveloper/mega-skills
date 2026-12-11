@@ -193,15 +193,15 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | --- | ---: |
 | Segurança | 47 |
 | Arquitetura | 36 |
-| Dados | 47 |
+| Dados | 48 |
 | Desenvolvimento | 96 |
 | Entrega e CI/CD | 13 |
 | Operação e desempenho | 19 |
-| IA e agentes | 25 |
+| IA e agentes | 26 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 31 |
 | Produto e gestão de engenharia | 10 |
-| **Total do repositório** | **338** |
+| **Total do repositório** | **340** |
 
 ### Segurança
 
@@ -328,6 +328,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`data-incident-response`](skills/data-incident-response/SKILL.md) | Contém erros em dados publicados e verifica a correção nos consumidores afetados. |
 | [`federated-analytics-queries`](skills/federated-analytics-queries/SKILL.md) | Combina fontes em tempo de consulta e valida consistência, custo e impacto na origem. |
 | [`geospatial-data-modeling-and-queries`](skills/geospatial-data-modeling-and-queries/SKILL.md) | Modela pontos e áreas e valida consultas espaciais por distância e pertencimento. |
+| [`address-validation-and-geocoding`](skills/address-validation-and-geocoding/SKILL.md) | Normaliza, valida e geocodifica endereços com controle de precisão e revisão de ambiguidades. |
 | [`time-series-data-modeling`](skills/time-series-data-modeling/SKILL.md) | Modela séries temporais e valida agregações, retenção por resolução e medições atrasadas. |
 | [`graph-data-modeling-and-queries`](skills/graph-data-modeling-and-queries/SKILL.md) | Modela nós e relações e testa consultas em grafos com ciclos e múltiplos caminhos. |
 | [`document-database-modeling`](skills/document-database-modeling/SKILL.md) | Modela coleções e valida incorporação, referências e consistência em bancos de documentos. |
@@ -506,6 +507,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`ai-system-improvement`](skills/ai-system-improvement/SKILL.md) | Diagnostica e melhora sistemas com LLMs, RAG, agentes ou ML tradicional. |
 | [`agent-evaluation-and-regression`](skills/agent-evaluation-and-regression/SKILL.md) | Avalia agentes de programação, atendimento e automação com cenários reproduzíveis e testes de regressão. |
 | [`rag-and-grounded-answers`](skills/rag-and-grounded-answers/SKILL.md) | Implementa busca em Git, Notion e Google Drive com respostas citadas e controle de acesso. |
+| [`rag-retrieval-and-grounding-evaluation`](skills/rag-retrieval-and-grounding-evaluation/SKILL.md) | Avalia recuperação de evidências, fundamentação, citações e abstenção em RAG. |
 | [`llm-observability-and-cost-control`](skills/llm-observability-and-cost-control/SKILL.md) | Instrumenta chamadas a modelos, agentes e pipelines RAG com métricas, rastreamento e controle de custos. |
 | [`llm-routing-and-fallback`](skills/llm-routing-and-fallback/SKILL.md) | Configura seleção de modelos e fallback entre provedores com testes de compatibilidade e falhas. |
 | [`prompt-versioning-and-release`](skills/prompt-versioning-and-release/SKILL.md) | Versiona, avalia, publica e reverte prompts de aplicações, agentes e pipelines RAG. |
