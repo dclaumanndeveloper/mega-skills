@@ -22,4 +22,6 @@ description: "Use when planning risk-based software QA, running manual explorato
 
 For a checkout change, explore interrupted payment, returning to the cart, and retrying after a decline with test data. Document any lost cart state with the build and reproduction steps, then verify the fix on the updated build.
 
+[user-acceptance-testing](../user-acceptance-testing/SKILL.md) for business sign-off with user representatives.
+
 In a partial installation, use equivalent project checks and record pending work.
