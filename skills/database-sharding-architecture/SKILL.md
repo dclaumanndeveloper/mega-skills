@@ -3,29 +3,29 @@ name: database-sharding-architecture
 description: "Use when selecting a database shard key, designing cross-shard routing, or rebalancing data across database instances. Use ao projetar sharding de bancos, escolher a chave de distribuição ou rebalancear shards."
 ---
 
-# Arquitetura de sharding de bancos de dados
+# Database sharding architecture
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Review and diagnosis
 
-1. Meça tamanho, crescimento e vazão, além de latência e saturação nos picos. Identifique os acessos que dominam a carga, suas chaves e a distribuição por volume e frequência. Confirme qual limite exige sharding e avalie o impacto das opções que mantêm um banco único.
-2. Compare chaves candidatas quanto a cardinalidade, estabilidade, concentração de carga, localidade das consultas e fronteiras transacionais. Compare distribuição por faixa, hash ou diretório segundo o padrão de acesso. Verifique se a unidade mais quente pode ser subdividida sem violar invariantes. Distinga concentração em uma faixa de concentração em uma única chave. Registre como tratar unicidade, consultas sem a chave, ordenação e transações entre shards.
-3. Defina o mapa oficial que associa partições lógicas a instâncias físicas, sua versão e a autoridade de escrita por partição. Defina critérios para dividir ou mover partições e limites de atraso, divergência e impacto no tráfego. Inclua capacidade temporária, cópias auxiliares e restrições de residência. Em revisão somente leitura, entregue diagnóstico e plano.
+1. Measure size, growth, throughput, peak latency, and saturation. Identify dominant access patterns, keys, and their distribution by volume and frequency. Confirm which limit requires sharding and assess options that retain a single database.
+2. Compare key candidates by cardinality, stability, load concentration, query locality, and transaction boundaries. Compare range, hash, and directory distribution against access patterns. Verify whether the hottest unit can be subdivided without breaking invariants. Distinguish hot ranges from hot individual keys. Document uniqueness, queries without a shard key, ordering, and cross-shard transactions.
+3. Define the authoritative map from logical partitions to physical instances, its revision, and write authority per partition. Set split and move criteria and bounds on lag, divergence, and traffic impact. Include temporary capacity, auxiliary copies, and residency restrictions. In read-only mode, deliver findings and a plan.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Use o roteamento nativo do banco quando ele atender aos requisitos. Caso exista um roteador da aplicação, mantenha a resolução centralizada. Confira a associação da chave no destino antes de aceitar operações. Defina como recarregar um mapa desatualizado. Limite a concorrência e o tempo de consultas entre shards e especifique como retornar erros ou resultados parciais.
-2. Ensaie o rebalanceamento em ambiente de teste. Mantenha a origem como única autoridade de escrita durante a cópia e sincronização. Reutilize `database-migration` para validar paridade no mesmo ponto lógico e reconciliar alterações e exclusões. Antes de transferir a autoridade, bloqueie escritas antigas no ponto de persistência, confirme a aplicação das alterações até o marco final e valide a integridade. Serialize mudanças que atinjam partições sobrepostas para evitar duas transferências concorrentes.
-3. Valide a revisão do mapa no caminho de escrita, inclusive para roteadores e workers desatualizados. Reenvie apenas operações que tenham sido rejeitadas antes de produzir efeito ou cujo resultado tenha sido conciliado. Se o destino já aceitou escritas, pause e reconcilie as alterações antes de devolver a autoridade à origem. Quando essa reconciliação não puder ser confirmada, mantenha o destino como autoridade ou pause as operações afetadas.
-4. Teste com carga representativa, incluindo chave quente, consultas entre shards, mapa antigo, falha durante cópia ou corte e reversão após novas escritas. Compare a distribuição de carga e a latência de cauda por shard. Verifique que cada operação teve um único destino de escrita válido, preservou as invariantes e continua visível pelas rotas autorizadas.
+1. Use native database routing when it meets the requirements. If routing is application-managed, centralize resolution. Check key placement at the destination before accepting operations. Define how stale maps are refreshed. Bound cross-shard query duration and concurrency and specify error and partial-result behavior.
+2. Rehearse rebalancing in a test environment. Keep the source as the sole write authority during copy and synchronization. Reuse `database-migration` to validate parity at the same logical point and reconcile updates and deletes. Before transferring authority, fence stale writers at persistence, confirm changes are applied through the final checkpoint, and verify integrity. Serialize changes covering overlapping partitions to prevent concurrent transfers.
+3. Validate the map revision in the write path, including for stale routers and workers. Retry only operations rejected before producing effects or with reconciled outcomes. If the destination accepted writes, pause and reconcile those changes before transferring authority back. If reconciliation cannot be verified, keep the destination authoritative or pause affected operations.
+4. Test representative traffic, hot keys, cross-shard queries, stale maps, copy and cutover failures, and rollback after new writes. Compare load distribution and tail latency per shard. Verify that each operation had exactly one valid write destination, preserved invariants, and remains visible through authorized routes.
 
-Entregue a justificativa da chave, o mapa e o contrato de roteamento, a estratégia de rebalanceamento e os resultados dos testes. Use `distributed-transactions-and-sagas` quando uma operação de negócio exigir coordenação entre fronteiras independentes.
+Deliver the shard key rationale, map and routing contract, rebalancing strategy, and test results. Use `distributed-transactions-and-sagas` when business operations require coordination across independent boundaries.
 
-### Exemplo
+### Example
 
-Ao escolher a chave de distribuição de uma tabela de pedidos, evite uma chave que concentre tráfego em um shard, defina o roteamento e as consultas entre shards e teste o rebalanceamento com dados de exemplo.
+When selecting a shard key for orders, avoid concentrating traffic on one shard, define routing and cross-shard queries, and test rebalancing with example data.
 
-## Skills relacionadas
+## Related skills
 
-- [key-value-data-modeling](../key-value-data-modeling/SKILL.md) para modelar dados chave-valor.
+- [key-value-data-modeling](../key-value-data-modeling/SKILL.md) for key-value modeling.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply equivalent minimum checks and record pending items.
