@@ -48,5 +48,8 @@ Em um painel de faturas, descubra se a tarefa principal é comparar valores e ve
 - [complex-forms-and-multistep-flows](../complex-forms-and-multistep-flows/SKILL.md) Implementa formulários em etapas com ramificações, rascunho e retomada.
 - [ui-motion-and-transitions](../ui-motion-and-transitions/SKILL.md) Implementa animações de interface acessíveis e interrompíveis.
 - [ui-microcopy-and-messaging](../ui-microcopy-and-messaging/SKILL.md) Define e valida rótulos, mensagens de erro, feedback e confirmações.
+- [Roteamento e navegação web](../frontend-routing-and-navigation/SKILL.md)
+- [Arrastar e soltar acessível](../accessible-drag-and-drop/SKILL.md)
+- [Instalação e atualização de PWAs](../pwa-installation-and-updates/SKILL.md)
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
