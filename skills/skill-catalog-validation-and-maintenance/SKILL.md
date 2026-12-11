@@ -9,7 +9,7 @@ description: "Use when validating or maintaining an Agent Skills repository, its
 
 1. Identify the reference branch, skill layout, catalog format, and supported agents. Read the README, installation commands, and contribution rules.
 2. Compare SKILL.md paths with catalog entries. Identify missing skills, orphaned entries, duplicate paths, and discrepancies among category subtotals, their sum, and the file count.
-3. Validate YAML frontmatter. Verify that the name matches the directory, the description explains when to use the skill, and relative links resolve. Allow for incomplete availability of related skills in a partial installation.
+3. Validate YAML frontmatter. Verify that the name matches the directory, the description explains when to use the skill, and relative links resolve. In a partial installation, note which related skills are unavailable.
 4. Before approving a new skill, search related terms and synonyms across all categories. Compare candidate `SKILL.md` files by triggers, goals, workflow, and deliverables. Extend or consolidate an existing skill if scopes duplicate or overlap. Verify that a new skill documents the candidates compared and the gap it fills.
 5. For content changes, use examples of in-scope and out-of-scope requests. Record which checks can run automatically and which require a live agent session. For audits, deliver only the diagnosis, evidence, and proposed fixes.
 
