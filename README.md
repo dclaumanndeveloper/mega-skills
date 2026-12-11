@@ -407,7 +407,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`appointment-booking-and-availability`](skills/appointment-booking-and-availability/SKILL.md) | Implementa disponibilidade, reservas concorrentes, cancelamentos e remarcações de pessoas e recursos. |
 | [`workflow-automation-and-integrations`](skills/workflow-automation-and-integrations/SKILL.md) | Automatiza fluxos entre sistemas com low-code ou scripts: gatilhos, mapeamento, erros, credenciais e monitoramento. |
 | [`cache-strategy-and-invalidation`](skills/cache-strategy-and-invalidation/SKILL.md) | Audita e implementa cache e invalidação no navegador, na CDN e no backend. |
-| [`offline-first-and-data-sync`](skills/offline-first-and-data-sync/SKILL.md) | Implementa consulta e edição offline, sincronização e resolução de conflitos em aplicações web. |
+| [`offline-first-and-data-sync`](skills/offline-first-and-data-sync/SKILL.md) | Implementa consulta e edição offline, sincronização e resolução de conflitos em aplicações web e desktop. |
 | [`automated-regression-testing`](skills/automated-regression-testing/SKILL.md) | Cria ou amplia testes e configura checks obrigatórios de merge. |
 | [`changed-code-test-coverage`](skills/changed-code-test-coverage/SKILL.md) | Mede cobertura de linhas e ramificações alteradas no PR e valida critérios no CI. |
 | [`combinatorial-testing-and-coverage`](skills/combinatorial-testing-and-coverage/SKILL.md) | Gera matrizes de testes combinatórios e verifica a cobertura de interações no CI. |

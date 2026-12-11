@@ -1,9 +1,9 @@
 ---
 name: offline-first-and-data-sync
-description: "Use when adding offline reads, offline edits, or data synchronization to web applications. Use ao planejar, implementar ou testar consulta e edição offline com sincronização."
+description: "Use when adding offline reads, offline edits, or data synchronization to web or installed desktop applications. Use ao planejar, implementar ou testar consulta e edição offline com sincronização em apps web ou desktop instalados."
 ---
 
-# Offline web applications and data synchronization
+# Offline applications and data synchronization
 
 ## Part 1 — Reading and planning
 
@@ -24,6 +24,13 @@ description: "Use when adding offline reads, offline edits, or data synchronizat
 ### Example
 
 For an offline notes app, save edits locally and synchronize them when connectivity returns. Define the conflict rule and test simultaneous edits to the same note on two devices.
+
+## Installed desktop apps
+
+- **Plan the lifecycle.** Determine what works on a first offline launch and after sign-in, which OS and versions are supported, and how the app behaves on suspend, resume, restart, profile lock, and account change. Define when a queue can be retained or must be cleared, and how the user learns about edits that have not reached the server.
+- **Persist and resume.** In a per-account embedded store such as SQLite, commit the edit and its queued operation in one transaction. Preserve the operation ID and base record version across restarts and upgrades. Coordinate concurrent app instances so only one worker claims a pending operation at a time, and reclaim abandoned work after a crash using the same ID. Resume on launch, wake, or successful connectivity check without blocking the UI. For storage durability, use [Desktop local data and recovery](../desktop-local-data-and-recovery/SKILL.md).
+- **Reconcile server outcomes.** Scope idempotency to the correct account and operation. If the connection drops after the server commits, retry with the same ID and recover the original outcome. Apply acknowledgements only to the originating account and operation. Retain rejected or conflicting edits where policy permits and show both versions when user resolution is needed.
+- **Verify the installed build.** Edit offline, terminate the process, reopen, and confirm the queue survives. Suspend during an upload and drop the response after server commit. On resume, verify one server-side effect. Repeat with another instance, an account switch during upload, remote edit or deletion, and an upgrade with pending entries. Record pending, confirmed, conflict, and failed states and the results by OS.
 
 ## Related skills
 

@@ -1,9 +1,9 @@
 ---
 name: offline-first-and-data-sync
-description: "Use when adding offline reads, offline edits, or data synchronization to web applications. Use ao planejar, implementar ou testar consulta e edição offline com sincronização."
+description: "Use when adding offline reads, offline edits, or data synchronization to web or installed desktop applications. Use ao planejar, implementar ou testar consulta e edição offline com sincronização em apps web ou desktop instalados."
 ---
 
-# Aplicações web offline e sincronização de dados
+# Aplicações offline e sincronização de dados
 
 ## Parte 1 — Leitura e planejamento
 
@@ -24,6 +24,13 @@ description: "Use when adding offline reads, offline edits, or data synchronizat
 ### Exemplo
 
 Para um app de anotações que funciona sem conexão, grave as alterações localmente, sincronize quando a rede voltar, defina a regra de conflito e teste a edição simultânea do mesmo item em dois dispositivos.
+
+## Aplicativos desktop instalados
+
+- **Planeje o ciclo de vida.** Determine o que funciona na primeira abertura offline e após a autenticação, quais versões de sistema são suportadas e como o app se comporta ao suspender, retomar, reiniciar, bloquear o perfil e trocar de conta. Defina quando a fila pode ser retida ou deve ser limpa e como avisar sobre edições ainda não recebidas pelo servidor.
+- **Persista e retome.** Em um banco embarcado por conta, como SQLite, confirme a edição e a operação pendente na mesma transação. Preserve o identificador da operação e a versão-base do registro após reinícios e atualizações. Coordene instâncias concorrentes para que apenas um processo assuma cada operação pendente por vez e reassuma trabalhos abandonados após uma falha usando o mesmo identificador. Retome na abertura, ao sair da suspensão ou após verificar a conectividade, sem bloquear a interface. Para durabilidade do armazenamento, use [Persistência e recuperação de dados locais](../desktop-local-data-and-recovery/SKILL.md).
+- **Reconcilie os resultados do servidor.** Vincule a idempotência à conta e à operação corretas. Se cair a conexão depois que o servidor confirmar a gravação, reenvie com o mesmo identificador e recupere o resultado original. Aplique confirmações somente à conta e à operação de origem. Preserve edições rejeitadas ou em conflito quando a política permitir e mostre as duas versões quando o usuário precisar decidir.
+- **Verifique o build instalado.** Edite offline, encerre o processo, reabra e confirme que a fila continua disponível. Suspenda durante um envio e interrompa a resposta depois que o servidor confirmar a gravação. Ao retomar, verifique que houve um único efeito no servidor. Repita com outra instância, troca de conta durante o envio, edição ou exclusão remota e atualização com operações pendentes. Registre os estados de pendência, confirmação, conflito e falha e os resultados por sistema.
 
 ## Skills relacionadas
 
