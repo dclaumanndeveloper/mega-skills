@@ -3,30 +3,30 @@ name: sentry-error-monitoring-and-triage
 description: "Use when instrumenting or triaging Sentry errors for web, API, or mobile applications. Use ao configurar captura de erros, validar releases ou triar ocorrências no Sentry."
 ---
 
-# Instrumentação e triagem de erros com Sentry
+# Sentry instrumentation and error triage
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and assessment
 
-1. Identifique aplicações, SDKs, projetos Sentry, ambientes e versões publicadas. Revise pontos de captura, agrupamento, amostragem, filtros de dados e associação entre eventos e releases.
-2. Para triagem, restrinja a consulta ao projeto e período relevantes. Compare versões, volume, usuários afetados e primeiras ocorrências. Examine a pilha e as evidências disponíveis, distinguindo causa confirmada de hipótese.
-3. Verifique onde source maps e símbolos de depuração são gerados e publicados. Identifique quais campos podem conter dados pessoais, credenciais ou conteúdo sensível e quais alertas já existem.
-4. Entregue achados, prioridades e critérios de aceite. Em auditoria ou triagem somente leitura, encerre com o relatório e links de evidência sem dados sensíveis.
+1. Identify apps, SDKs, Sentry projects, environments, and deployed versions. Review capture points, grouping, sampling, data filters, and event-to-release associations.
+2. Scope triage to the relevant project and time range. Compare versions, event counts, affected users, and first occurrences. Review stack traces and evidence and distinguish confirmed causes from hypotheses.
+3. Identify where source maps and debug symbols are built and uploaded. Identify fields that could contain personal data, credentials, or sensitive content, and check existing alerts.
+4. Deliver findings, priorities, and acceptance criteria. For read-only audits or triage, stop after the report and include evidence links free of sensitive data.
 
-## Parte 2 — Implementação e testes
+## Part 2 — Implementation and testing
 
-1. Reutilize a integração existente quando adequada. Configure o SDK para capturar erros com contexto mínimo e identifique ambiente e versão. Preserve o tratamento de erros da aplicação e evite reportar duas vezes a mesma exceção.
-2. Para web, associe source maps ao JavaScript distribuído pelo mecanismo suportado pelo SDK e pelo build. Para APIs, padronize a captura nas fronteiras relevantes e verifique correlação com logs sem incluir payloads sensíveis.
-3. Para Android e iOS, publique os artefatos de depuração aplicáveis, como arquivos de mapeamento Android e dSYMs, vinculados ao build correspondente. Quando houver código JavaScript empacotado no app, valide também a resolução das pilhas JavaScript.
-4. Restrinja credenciais de upload ao CI e aplique filtragem de dados antes do envio. Defina alertas por impacto, ambiente e volume, respeitando canais e permissões autorizados.
-5. Em homologação autorizada, gere um erro sintético por plataforma disponível. Confira ambiente, release, agrupamento, pilha resolvida e ausência de dados sensíveis. Registre alterações, evidências e plataformas sem validação.
+1. Reuse the existing integration where suitable. Configure minimum useful context, environment, and version. Preserve application error handling and prevent duplicate exception reports.
+2. For web, associate source maps with distributed JavaScript using the supported SDK and build mechanism. For APIs, standardize boundary capture and verify log correlation without sending sensitive payloads.
+3. For Android and iOS, upload relevant debug artifacts, such as Android mapping files and dSYMs, for the matching build. Verify JavaScript stack resolution where the app bundles JavaScript.
+4. Limit upload credentials to CI and filter data before sending. Set alerts based on impact, environment, and volume, using authorized channels and permissions.
+5. Generate a synthetic error per available platform in authorized staging. Check environment, release, grouping, resolved stack, and that sensitive data is absent. Record changes, evidence, and platforms awaiting validation.
 
-### Exemplo
+### Example
 
-Para um app web, configure a captura de erros com a versão do release e os mapas de fonte, remova dados pessoais dos eventos e triagem os erros por frequência e impacto nos usuários.
+For a web app, configure release-aware error capture and source maps, remove personal data from events, and triage issues by frequency and user impact.
 
-## Referência e skill relacionada
+## Reference and related skills
 
-- [OpenAI Skills — Sentry](https://github.com/openai/skills/tree/main/skills/.curated/sentry) para consulta e triagem. Esta skill acrescenta instrumentação e validação de builds web e móveis.
-- [incident-monitoring-setup](../incident-monitoring-setup/SKILL.md) para integrar alertas aos fluxos de incidentes.
+- [OpenAI Skills — Sentry](https://github.com/openai/skills/tree/main/skills/.curated/sentry) for querying and triage. This skill adds instrumentation and validation for web and mobile builds.
+- [incident-monitoring-setup](../incident-monitoring-setup/SKILL.md) for routing alerts into incident workflows.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
