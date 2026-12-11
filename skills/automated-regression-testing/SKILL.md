@@ -36,5 +36,6 @@ If a PR changes a shared library, test the library and its consumers. For an out
 - [test-driven-development](../test-driven-development/SKILL.md) for test-driven implementation.
 - [qa-planning-and-exploratory-testing](../qa-planning-and-exploratory-testing/SKILL.md) for QA planning, manual exploration, and defect triage.
 - [combinatorial-testing-and-coverage](../combinatorial-testing-and-coverage/SKILL.md) for selecting combinations in large configuration matrices.
+- [changed-code-test-coverage](../changed-code-test-coverage/SKILL.md) for measuring coverage of PR changes.
 
 In a partial installation, apply the equivalent minimum checks and record any pending work.
