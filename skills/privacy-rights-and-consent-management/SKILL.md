@@ -3,34 +3,36 @@ name: privacy-rights-and-consent-management
 description: "Use when implementing or auditing data subject requests (access, correction, portability, erasure) and consent records for personal data under LGPD, GDPR, or similar laws. Use para implementar ou auditar pedidos de titulares (acesso, correção, portabilidade, eliminação) e o registro e a revogação de consentimento."
 ---
 
-# Direitos do titular e gestão de consentimento
+# Data subject rights and consent management
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Review and diagnosis
 
-1. Mapeie onde há dados pessoais de um titular: bancos, arquivos, logs, caches, índices de busca, analytics, e-mail, backups e fornecedores que tratam dados em nome do projeto. Use `../data-lineage-catalog/SKILL.md` quando houver catálogo. Identifique o identificador que liga os registros do mesmo titular e onde ele falta ou diverge.
-2. Levante os fluxos atuais de pedido: canal de entrada, verificação de identidade, prazo, responsável e registro do atendimento. Para consentimento, registre finalidade, texto e versão apresentados, data, origem, base legal quando definida pelo responsável jurídico e o caminho de revogação.
-3. Compare o que cada sistema faz ao receber uma revogação ou um pedido de eliminação: se o efeito chega a réplicas, derivados, filas, exportações, processadores externos e ao treinamento ou à memória de modelos. Identifique obrigações de guarda que impedem a eliminação e as categorias a reter com motivo e prazo.
+1. Map where a data subject's personal data resides, including databases, files, logs, caches, search indexes, analytics, email, backups, and processors. Use `../data-lineage-catalog/SKILL.md` when a catalog exists. Identify the key that links records to the same subject and where it is missing or inconsistent.
+2. Inventory current request workflows, including intake, identity verification, deadline, owner, and fulfillment records. For consent, record the purpose, presented text and version, date, source, lawful basis when determined by legal counsel, and withdrawal path.
+3. Compare how each system handles withdrawal or erasure requests. Check propagation to replicas, derived data, queues, exports, external processors, and model training or memory. Identify retention obligations that prevent erasure and record the affected categories, reasons, and deadlines.
 
-Em **modo somente leitura**, entregue a matriz `direito ou finalidade | sistemas com dados | ação por sistema | lacuna` e registre os achados em `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Questões de base legal e de prazos legais vão ao responsável jurídico; esta skill não substitui aconselhamento jurídico.
+In **read-only mode**, deliver the matrix `Right or purpose | Systems holding data | Action by system | Gap` and record findings as `Severity | Source | Evidence | Applicability/Status | Recommended action`. Refer questions about lawful bases and statutory deadlines to legal counsel.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Modele o pedido como entidade com tipo, titular verificado, estado, prazo, responsável e histórico. Verifique a identidade antes de entregar ou apagar dados e use a menor evidência necessária. Recuse ou limite pedidos de terceiros sem autorização verificável.
-2. Para acesso e portabilidade, monte o pacote a partir das fontes oficiais, em formato estruturado e legível por máquina. Exclua dados de outros titulares e segredos e entregue por canal autenticado e com expiração, aplicando `../data-loss-prevention/SKILL.md` às exportações.
-3. Para correção e eliminação, propague a operação a todos os sistemas mapeados e aos processadores, e guarde um registro de execução sem os dados eliminados. Respeite obrigações de guarda e use `../data-retention-lifecycle/SKILL.md` para exclusão em lote e para cópias que expiram. Impeça que restaurações de backup e reprocessamentos reintroduzam dados eliminados.
-4. Registre o consentimento como evento versionado e imutável, por finalidade, e aplique-o no ponto de uso, inclusive em analytics, comunicações e compartilhamentos. A revogação deve valer para novas operações imediatamente e alcançar filas e trabalhos já reservados. Mantenha a prova de consentimento anterior conforme a política definida.
-5. Valide com titulares sintéticos em ambiente isolado. Cubra pedido duplicado, identidade não verificada, titular com dados em vários sistemas, obrigação de guarda ativa, revogação durante um processamento, restauração de backup e prazo vencendo. Confirme que o titular deixou de aparecer nos sistemas, nos exports e nas buscas, e que registros retidos têm motivo registrado.
+1. Model requests with type, verified subject, status, deadline, owner, and history. Verify identity before delivering or deleting data and collect the minimum evidence necessary. Reject or limit third-party requests without verifiable authorization.
+2. For access and portability, assemble a structured, machine-readable package from authoritative sources. Exclude other subjects' data and secrets. Deliver it through an authenticated, expiring channel and apply `../data-loss-prevention/SKILL.md` to exports.
+3. Propagate corrections and erasure to all mapped systems and processors. Keep an execution record without retaining erased data in it. Respect retention obligations and use `../data-retention-lifecycle/SKILL.md` for batch deletion and expiring copies. Prevent backup restores and reprocessing from reintroducing erased records.
+4. Record consent as an immutable, versioned event per purpose. Enforce it at the point of use, including analytics, communications, and sharing. Apply withdrawal immediately to new operations and propagate it to queues and already claimed jobs. Retain evidence of prior consent according to policy.
+5. Test in isolation with synthetic subjects. Cover duplicate requests, unverified identity, multiple systems, active retention obligations, withdrawal during processing, backup restore, and approaching deadlines. Verify erasure across systems, exports, and search and confirm that retained records have documented reasons.
 
-## Entrega
+## Deliverables
 
-Entregue o fluxo de pedidos, a matriz de sistemas, o modelo de registro de consentimento, as evidências dos testes e o plano de implantação e reversão. Registre sistemas, processadores e fluxos ainda não verificados.
+Deliver the request workflow, systems matrix, consent record model, test evidence, rollout and rollback plan, and pending checks by system, processor, and workflow.
 
-### Exemplo
+### Example
 
-Em um pedido de eliminação, verifique a identidade, apague ou anonimize o titular no banco principal, no índice de busca e no analytics, solicite a eliminação ao processador de e-mail e registre a retenção de notas fiscais com o prazo. Teste que uma restauração de backup reaplica a eliminação antes de reabrir as consultas.
+For an erasure request, verify identity, remove or anonymize personal data in the primary database, search index, and analytics, request deletion by the email processor, and record the invoice retention deadline. Verify that backup restoration reapplies erasure before reopening reads.
 
-Consulte `../security-audit-logging/SKILL.md` para trilhas de auditoria e `../ai-agent-memory-governance/SKILL.md` para memória de agentes. ## Skills relacionadas
+See `../security-audit-logging/SKILL.md` for audit trails and `../ai-agent-memory-governance/SKILL.md` for agent memory.
 
-- [privacy-impact-assessment-and-privacy-by-design](../privacy-impact-assessment-and-privacy-by-design/SKILL.md) para avaliar o impacto à privacidade antes de construir.
+## Related skills
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+- [privacy-impact-assessment-and-privacy-by-design](../privacy-impact-assessment-and-privacy-by-design/SKILL.md) for assessing privacy impact before building.
+
+In a partial installation, apply equivalent minimum checks and record pending items.
