@@ -51,3 +51,5 @@ If a query does many reads to return few records, validate the filters, sorting 
 - [database-maintenance-and-version-upgrades](../database-maintenance-and-version-upgrades/SKILL.md) for statistics, bloat and maintenance that affect performance.
 
 In a partial installation, apply the equivalent minimal checks and record what remained pending.
+
+See [database-observability-and-alerting](../database-observability-and-alerting/SKILL.md).
