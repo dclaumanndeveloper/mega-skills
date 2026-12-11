@@ -174,14 +174,14 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Segurança | 47 |
 | Arquitetura | 36 |
 | Dados | 46 |
-| Desenvolvimento | 81 |
+| Desenvolvimento | 82 |
 | Entrega e CI/CD | 13 |
 | Operação e desempenho | 19 |
 | IA e agentes | 25 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 31 |
 | Produto e gestão de engenharia | 10 |
-| **Total do repositório** | **322** |
+| **Total do repositório** | **323** |
 
 ### Segurança
 
@@ -368,6 +368,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`cache-strategy-and-invalidation`](skills/cache-strategy-and-invalidation/SKILL.md) | Audita e implementa cache e invalidação no navegador, na CDN e no backend. |
 | [`offline-first-and-data-sync`](skills/offline-first-and-data-sync/SKILL.md) | Implementa consulta e edição offline, sincronização e resolução de conflitos em aplicações web. |
 | [`automated-regression-testing`](skills/automated-regression-testing/SKILL.md) | Cria ou amplia testes e configura checks obrigatórios de merge. |
+| [`combinatorial-testing-and-coverage`](skills/combinatorial-testing-and-coverage/SKILL.md) | Gera matrizes de testes combinatórios e verifica a cobertura de interações no CI. |
 | [`qa-planning-and-exploratory-testing`](skills/qa-planning-and-exploratory-testing/SKILL.md) | Planeja QA por risco, conduz testes exploratórios manuais e orienta triagem e revalidação de defeitos. |
 | [`user-acceptance-testing`](skills/user-acceptance-testing/SKILL.md) | Conduz homologação com usuários e registra o aceite de negócio para o build validado. |
 | [`test-driven-development`](skills/test-driven-development/SKILL.md) | Aplica o ciclo vermelho, verde e refatoração a funcionalidades novas e mudanças em código legado. |
