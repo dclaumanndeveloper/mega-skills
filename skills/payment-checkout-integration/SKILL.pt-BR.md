@@ -34,3 +34,5 @@ Para um checkout com provedor de pagamento, crie a sessão no servidor, confirme
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
 
 Consulte [payment-disputes-and-chargebacks](../payment-disputes-and-chargebacks/SKILL.md).
+
+Consulte [inventory-and-stock-reservations](../inventory-and-stock-reservations/SKILL.md).
