@@ -3,33 +3,33 @@ name: concurrency-and-race-condition-diagnosis
 description: "Use when diagnosing or preventing race conditions, deadlocks, lost updates, and thread-safety bugs in application code, jobs, and database transactions. Use para diagnosticar e prevenir condições de corrida, deadlocks, atualizações perdidas e falhas de thread safety em código, jobs e transações de banco."
 ---
 
-# Concorrência e condições de corrida
+# Concurrency and race conditions
 
-Esta skill trata de **defeitos causados pela ordem ou pela sobreposição de execuções**. O método geral de investigação fica em `../systematic-bug-diagnosis/SKILL.md`, efeitos duplicados por reentrega em `../idempotency-and-reconciliation/SKILL.md`, testes instáveis em `../flaky-test-diagnosis-and-remediation/SKILL.md` e lentidão de banco em `../database-performance-optimization/SKILL.md`.
+This skill covers **defects caused by execution order or overlap**. See `../systematic-bug-diagnosis/SKILL.md) for general diagnosis, `../idempotency-and-reconciliation/SKILL.md) for duplicate effects on redelivery, `../flaky-test-diagnosis-and-remediation/SKILL.md` for flaky tests, and `../database-performance-optimization/SKILL.md` for slow database workloads.
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Descreva o sintoma e quando ele aparece: resultado errado só sob carga, valor perdido, duplicidade, travamento, falha intermitente ou degradação com mais threads. Registre o runtime, o modelo de concorrência (threads, event loop, processos, workers, réplicas) e o banco ou cache envolvido.
-2. Localize o **estado compartilhado**: variáveis globais e singletons, caches em memória, arquivos, linhas e contadores no banco, filas e recursos externos. Marque as operações do tipo ler-decidir-escrever que não são atômicas.
-3. Classifique o padrão suspeito: condição de corrida (verificar e depois agir), atualização perdida, leitura suja ou não repetível, deadlock por ordem inconsistente de locks, inanição, vazamento de lock, publicação insegura de objeto e uso de estruturas não thread-safe.
-4. Reproduza de forma determinística quando possível: aumente a concorrência, insira atrasos ou pontos de sincronização no teste, use detectores do runtime (por exemplo, race detectors, thread sanitizers ou logs de deadlock do banco) em ambiente de teste e registre as condições que não foi possível reproduzir.
+1. Describe the symptom and when it occurs, such as wrong results under load, lost updates, duplicates, hangs, intermittent failures, or slower execution with more threads. Record the runtime, concurrency model, and database or cache.
+2. Locate **shared state** in globals, singletons, in-memory caches, files, database rows and counters, queues, and external resources. Flag non-atomic read-decide-write operations.
+3. Classify likely patterns, including check-then-act races, lost updates, dirty or nonrepeatable reads, inconsistent lock ordering, starvation, lock leaks, unsafe object publication, and non-thread-safe structures.
+4. Reproduce deterministically where practical. Increase concurrency, add test synchronization points or delays, and use runtime race detectors, thread sanitizers, or database deadlock logs in a test environment. Record conditions that could not be reproduced.
 
-Em **modo somente leitura**, entregue o inventário de estado compartilhado e os achados, no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem alterar código.
+In **read-only mode**, deliver the shared-state inventory and findings using `Severity | Source | Evidence | Applicability/Status | Recommended action` without modifying code.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Escreva primeiro um teste que falhe pelo motivo descrito, com concorrência forçada, e confirme que ele falha antes da correção.
-2. Escolha o mecanismo pela natureza do problema, na menor escala que resolva: operação atômica (incremento ou atualização condicional no banco), restrição de unicidade, lock otimista com coluna de versão, `SELECT ... FOR UPDATE` ou lock consultivo para seções críticas, nível de isolamento adequado, fila serializada por chave ou estrutura imutável. Prefira eliminar o estado compartilhado a protegê-lo.
-3. Evite deadlocks com ordem global de aquisição de locks, escopo mínimo, timeouts e detecção com repetição segura. Não segure locks durante chamadas de rede nem entre transações.
-4. Confirme que a correção não criou contenção: meça latência e vazão antes e depois sob carga representativa, conforme `../load-and-capacity-testing/SKILL.md`.
-5. Repita o teste de concorrência muitas vezes e com cargas diferentes, mantenha-o na suíte de regressão e registre causa, mecanismo escolhido, trade-offs e o que não pôde ser verificado.
+1. Write a test that forces the relevant overlap and verify that it fails for the expected reason before the fix.
+2. Choose the smallest suitable mechanism. Consider atomic increments or conditional database updates, uniqueness constraints, optimistic locking with a version column, `SELECT ... FOR UPDATE`, advisory locks, suitable isolation, queues serialized by key, or immutable structures. Eliminate unnecessary shared state where possible.
+3. Prevent deadlocks with consistent global lock ordering, narrow critical sections, timeouts, detection, and safe retry. Release locks before network calls and across transaction boundaries.
+4. Check for added contention by measuring latency and throughput before and after under representative load using `../load-and-capacity-testing/SKILL.md`.
+5. Repeat the concurrency test across workloads and keep it in the regression suite. Record the cause, chosen mechanism, trade-offs, and unverified conditions.
 
-## Entrega
+## Deliverables
 
-Entregue o relatório (estado compartilhado, causa demonstrada), o teste de regressão, a correção, as medições antes e depois e os cenários ainda sem cobertura.
+Deliver the shared-state and cause report, regression test, fix, before-and-after measurements, and remaining coverage gaps.
 
-### Exemplo
+### Example
 
-Se dois pedidos simultâneos reduzem o mesmo estoque e o saldo fica errado, escreva um teste com requisições paralelas, troque a leitura seguida de escrita por uma atualização condicional atômica e confirme que o saldo final fica correto em centenas de repetições.
+If simultaneous orders cause incorrect inventory, test parallel requests, replace read-then-write with an atomic conditional update, and verify the final count over hundreds of runs.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
