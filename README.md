@@ -194,14 +194,14 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Segurança | 47 |
 | Arquitetura | 36 |
 | Dados | 49 |
-| Desenvolvimento | 101 |
+| Desenvolvimento | 102 |
 | Entrega e CI/CD | 13 |
 | Operação e desempenho | 19 |
 | IA e agentes | 26 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 31 |
 | Produto e gestão de engenharia | 10 |
-| **Total do repositório** | **346** |
+| **Total do repositório** | **347** |
 
 ### Segurança
 
@@ -448,6 +448,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`idempotency-and-reconciliation`](skills/idempotency-and-reconciliation/SKILL.md) | Evita efeitos duplicados e reconcilia operações com resultado incerto em APIs, webhooks e filas. |
 | [`subscription-billing`](skills/subscription-billing/SKILL.md) | Planeja e implementa assinaturas de valor fixo e cobrança por consumo. |
 | [`payment-checkout-integration`](skills/payment-checkout-integration/SKILL.md) | Planeja e implementa checkout de pagamentos avulsos e assinaturas, confirmação e estornos. |
+| [`shopping-cart-and-price-quotes`](skills/shopping-cart-and-price-quotes/SKILL.md) | Implementa carrinho de visitante, mesclagem após login e cotação de preço antes do checkout. |
 | [`inventory-and-stock-reservations`](skills/inventory-and-stock-reservations/SKILL.md) | Gerencia estoque, reservas, expiração e transferências por produto e local. |
 | [`product-catalog-and-variants`](skills/product-catalog-and-variants/SKILL.md) | Modela produtos, SKUs, variantes e kits e controla publicação por canal. |
 | [`order-fulfillment-and-shipment-tracking`](skills/order-fulfillment-and-shipment-tracking/SKILL.md) | Implementa expedição, etiquetas, rastreamento e entregas parciais por pacote. |
