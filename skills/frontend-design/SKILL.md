@@ -44,5 +44,9 @@ For an invoice dashboard, determine whether users mainly compare amounts and dat
 ## Related skills
 
 - [ui-prototyping-and-design-handoff](../ui-prototyping-and-design-handoff/SKILL.md) for moving from an idea to approved design.
+- [interactive-data-tables-and-grids](../interactive-data-tables-and-grids/SKILL.md) Interactive data tables and grids.
+- [complex-forms-and-multistep-flows](../complex-forms-and-multistep-flows/SKILL.md) Complex forms and multistep flows.
+- [ui-motion-and-transitions](../ui-motion-and-transitions/SKILL.md) UI motion and transitions.
+- [ui-microcopy-and-messaging](../ui-microcopy-and-messaging/SKILL.md) UI microcopy and messaging.
 
 In a partial installation, apply the equivalent minimum checks and record any pending work.

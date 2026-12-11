@@ -44,5 +44,9 @@ Em um painel de faturas, descubra se a tarefa principal é comparar valores e ve
 ## Skills relacionadas
 
 - [ui-prototyping-and-design-handoff](../ui-prototyping-and-design-handoff/SKILL.md) para o caminho da ideia ao design aprovado.
+- [interactive-data-tables-and-grids](../interactive-data-tables-and-grids/SKILL.md) Implementa tabelas interativas, seleção entre páginas e ações em lote.
+- [complex-forms-and-multistep-flows](../complex-forms-and-multistep-flows/SKILL.md) Implementa formulários em etapas com ramificações, rascunho e retomada.
+- [ui-motion-and-transitions](../ui-motion-and-transitions/SKILL.md) Implementa animações de interface acessíveis e interrompíveis.
+- [ui-microcopy-and-messaging](../ui-microcopy-and-messaging/SKILL.md) Define e valida rótulos, mensagens de erro, feedback e confirmações.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

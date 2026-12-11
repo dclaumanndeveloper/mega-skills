@@ -174,14 +174,14 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Segurança | 47 |
 | Arquitetura | 36 |
 | Dados | 46 |
-| Desenvolvimento | 83 |
+| Desenvolvimento | 87 |
 | Entrega e CI/CD | 13 |
 | Operação e desempenho | 19 |
 | IA e agentes | 25 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 31 |
 | Produto e gestão de engenharia | 10 |
-| **Total do repositório** | **324** |
+| **Total do repositório** | **328** |
 
 ### Segurança
 
@@ -334,6 +334,10 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`project-review-router`](skills/project-review-router/SKILL.md) | Detecta stack e fase do pedido e seleciona e ordena as skills para revisão encadeada. |
 | [`skill-catalog-validation-and-maintenance`](skills/skill-catalog-validation-and-maintenance/SKILL.md) | Verifica arquivos de skills, links, subtotais, instalação e correspondência com o catálogo remoto. |
 | [`frontend-design`](skills/frontend-design/SKILL.md) | Cria e refina interfaces com identidade visual, acessibilidade e responsividade. |
+| [`interactive-data-tables-and-grids`](skills/interactive-data-tables-and-grids/SKILL.md) | Implementa tabelas interativas, seleção entre páginas e ações em lote. |
+| [`complex-forms-and-multistep-flows`](skills/complex-forms-and-multistep-flows/SKILL.md) | Implementa formulários em etapas com ramificações, rascunho e retomada. |
+| [`ui-motion-and-transitions`](skills/ui-motion-and-transitions/SKILL.md) | Implementa animações de interface acessíveis e interrompíveis. |
+| [`ui-microcopy-and-messaging`](skills/ui-microcopy-and-messaging/SKILL.md) | Define e valida rótulos, mensagens de erro, feedback e confirmações. |
 | [`ui-prototyping-and-design-handoff`](skills/ui-prototyping-and-design-handoff/SKILL.md) | Leva a ideia ao design aprovado: wireframes, protótipo clicável, revisão e entrega à engenharia com estados e especificações. |
 | [`design-system-and-component-library`](skills/design-system-and-component-library/SKILL.md) | Cria ou consolida design systems com tokens, componentes acessíveis e testes de regressão visual. |
 | [`react-component-composition`](skills/react-component-composition/SKILL.md) | Cria e refatora APIs de componentes React com composição, slots, variantes e testes de interação. |
