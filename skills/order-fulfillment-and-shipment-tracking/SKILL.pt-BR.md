@@ -22,3 +22,5 @@ description: "Use when implementing order fulfillment, split shipments, carrier 
 Divida um pedido em dois pacotes. Entregue um e processe um evento de trânsito antigo do outro. O pedido permanece parcialmente entregue até que todos os itens exigidos tenham entrega confirmada.
 
 Em instalação parcial, use verificações equivalentes de estoque e registre as integrações pendentes.
+
+Consulte [order-returns-and-exchanges](../order-returns-and-exchanges/SKILL.md).
