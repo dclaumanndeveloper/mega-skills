@@ -20,6 +20,13 @@ description: "Use when adding or auditing internationalization and localization 
 4. Teste seleção e troca de idioma, fallback, chaves ausentes, paridade de variáveis, regras de plural, textos longos, moeda, fuso e viradas de data. Confira páginas, mensagens de erro e notificações nos idiomas suportados. Use pseudolocalização para revelar textos fixos e problemas de layout.
 5. Entregue as alterações, os resultados dos testes e a lista de traduções pendentes, com instruções para adicionar um idioma e verificar sua cobertura.
 
+## QA linguístico antes do release
+
+1. Selecione jornadas de maior risco por localidade, incluindo checkout, confirmações e estados de erro e recuperação. Registre o build, a localidade exata, o dispositivo, o glossário e o texto de origem. Inclua notificações e e-mails quando fizerem parte da jornada.
+2. Peça a uma pessoa proficiente no idioma e familiarizada com o mercado que percorra o build localizado. Revise significado, terminologia, tom, clareza e expectativas regionais em contexto. Confira substituições e variantes, incluindo valores, plurais e rótulos curtos e longos. Encaminhe dúvidas de redação jurídica ou comercial ao responsável.
+3. Registre cada problema com localidade, build, tela ou chave da mensagem, passos, significado esperado, texto atual, proposta, severidade e evidência sanitizada. Priorize textos que possam induzir o usuário a erro sobre cobranças, obrigações ou próximas ações.
+4. Revalide as correções em contexto e confira as variantes afetadas. Entregue o resultado por localidade e jornada, com responsável pela revisão, pendências e localidades ainda não avaliadas. Registre a revisão humana como pendente quando não houver uma pessoa qualificada disponível.
+
 ### Exemplo
 
 Para internacionalizar uma tela, extraia os textos para arquivos de tradução, use formatação de datas, números e moedas por localidade e teste um idioma com textos mais longos e outro com escrita da direita para a esquerda.

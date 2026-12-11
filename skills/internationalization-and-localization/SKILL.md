@@ -20,6 +20,13 @@ description: "Use when adding or auditing internationalization and localization 
 4. Test language selection and switching, fallback, missing keys, variable parity, plural rules, long text, currency, time zones, and date boundaries. Check pages, error messages, and notifications across supported languages. Use pseudolocalization to expose hard-coded text and layout problems.
 5. Deliver changes, test results, and outstanding translations, with instructions for adding a language and verifying coverage.
 
+## Linguistic QA before release
+
+1. Select high-risk journeys per supported locale, including checkout, confirmations, and error and recovery states. Record the build, exact locale, device, glossary, and source copy. Include notifications and emails when they affect the journey.
+2. Have a reviewer proficient in the target language and familiar with the market walk through the actual localized build. Verify meaning, terminology, tone, clarity, and regional expectations in context. Check text with real substitutions and variants, including amounts, plurals, and short and long labels. Refer disputed legal or commercial wording to its owner.
+3. Record each issue with locale, build, screen or message key, steps, expected meaning, current text, proposed wording, severity, and sanitized evidence. Prioritize wording that can mislead users about charges, obligations, or next actions.
+4. Retest corrections in context and check affected variants. Deliver a record by locale and journey with reviewer, outcome, pending issues, and unreviewed locales. Mark human review as pending when a qualified reviewer is unavailable.
+
 ### Example
 
 To internationalize a screen, extract text into translation files, format dates, numbers, and currencies by locale, and test one language with longer strings and another with right-to-left writing.
