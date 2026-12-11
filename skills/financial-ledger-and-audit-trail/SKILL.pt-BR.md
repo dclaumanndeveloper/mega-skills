@@ -32,3 +32,5 @@ Após confirmar um estorno parcial, registre um novo lançamento vinculado à ca
 - [electronic-invoicing-and-tax-compliance](../electronic-invoicing-and-tax-compliance/SKILL.md) para documentos fiscais e cálculo de impostos.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+
+Consulte [marketplace-seller-payouts](../marketplace-seller-payouts/SKILL.md).
