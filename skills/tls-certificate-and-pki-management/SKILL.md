@@ -3,30 +3,30 @@ name: tls-certificate-and-pki-management
 description: "Use when auditing TLS certificates or automating certificate renewal, private CA rollover, trust bundles, and mTLS validation. Use para gerir certificados TLS, renovar cadeias de confiança e planejar trocas de autoridades certificadoras com mTLS."
 ---
 
-# Gestão de certificados TLS e autoridades certificadoras
+# TLS certificate and certificate authority management
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Review and diagnosis
 
-1. Mapeie as conexões e terminações TLS, incluindo gateways, proxies, balanceadores, serviços e conexões internas. Em mTLS, identifique onde cada ponta apresenta e valida certificados e como essa identidade é associada às permissões do serviço.
-2. Inventarie certificados, emissores, intermediárias, âncoras de confiança, nomes ou identidades, usos permitidos, validade e responsáveis. Registre a origem dos pacotes de confiança e identifique clientes com pinning, versões antigas ou períodos offline. Use metadados públicos e preserve as chaves privadas.
-3. Identifique a fonte de emissão, a forma de renovação e o mecanismo de recarga por componente. Defina a janela de renovação, os alertas e os critérios para trocar ou remover uma autoridade. Diferencie renovação de certificado final, troca planejada de autoridade e resposta a comprometimento.
+1. Map TLS connections and termination points, including gateways, proxies, load balancers, services, and internal connections. For mTLS, identify where each peer presents and validates certificates and how the identity maps to service permissions.
+2. Inventory certificates, issuers, intermediates, trust anchors, names or identities, permitted uses, expiration dates, and owners. Record trust bundle sources and identify clients with pinning, older versions, or offline periods. Use public metadata and protect private keys.
+3. Identify the issuer, renewal method, and reload mechanism for each component. Define renewal windows, alerts, and criteria for replacing or removing a certificate authority. Distinguish leaf renewal, planned CA rollover, and compromise response.
 
-Em **modo somente leitura**, entregue a matriz `conexão | identidade | emissor | verificador | método de renovação` e registre achados em `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`.
+In **read-only mode**, deliver the matrix `Connection | Identity | Issuer | Verifier | Renewal method` and record findings as `Severity | Source | Evidence | Applicability/Status | Recommended action`.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Automatize emissão e renovação com o gerenciador disponível, como ACME para serviços compatíveis ou uma PKI privada para identidades internas. Restrinja a emissão a nomes, identidades e usos autorizados. Monitore prazo de validade, falhas de renovação e o certificado realmente servido em cada terminação.
-2. Em homologação, substitua o certificado final e valide a correspondência com sua chave sem expô-la, cadeia completa, identidade esperada, uso de cliente ou servidor e validade. Confira recarga por instância, novos handshakes e comportamento de conexões persistentes ou reutilizadas.
-3. Para uma troca planejada de autoridade, distribua pacotes versionados com a confiança antiga e a nova a todos os verificadores antes de trocar os certificados. Confirme a propagação, incluindo clientes offline quando retornarem. Migre por grupos. Em mTLS, teste as combinações de certificados antigos e novos nos clientes e servidores.
-4. Teste com certificados benignos que uma identidade incorreta, uma cadeia não confiável e um certificado vencido sejam rejeitados. Valide revogação quando suportada. Monitore erros de handshake e verifique o estado efetivo antes de retirar a confiança antiga. Defina critérios de reversão que preservem a verificação e a autorização de identidade.
-5. Retire a autoridade antiga após comprovar que certificados, clientes e sessões dependentes foram migrados ou drenados. Uma autoridade comprometida exige contenção e substituição conforme o plano de incidente, com decisões explícitas sobre interrupção e remoção de confiança.
+1. Automate issuance and renewal through the available manager, using ACME for compatible services or private PKI for internal identities. Restrict issuance to authorized names, identities, and uses. Monitor expiration, renewal failures, and the certificate actually served at each termination point.
+2. Replace a leaf certificate in staging and verify its key match without exposing the key, the complete chain, expected identity, client or server usage, and validity. Check reload per instance, new handshakes, and persistent or reused connections.
+3. For planned CA rollover, distribute versioned bundles trusting both CAs to all verifiers before changing certificates. Verify propagation, including offline clients when they return. Migrate by cohort. For mTLS, test combinations of old and new client and server certificates.
+4. Use test certificates to verify rejection of an incorrect identity, an untrusted chain, and an expired certificate. Validate revocation where supported. Monitor handshake errors and verify effective state before withdrawing old trust. Define rollback criteria that preserve verification and identity authorization.
+5. Retire the old authority after verifying dependent certificates, clients, and sessions have migrated or drained. For CA compromise, follow the incident plan for containment and replacement, with explicit decisions on interruption and trust removal.
 
-## Entrega
+## Deliverables
 
-Entregue inventário, configuração de emissão e alertas, versões dos pacotes de confiança, evidências por terminação e plano de implantação e reversão. Registre clientes e cenários ainda pendentes.
+Deliver the inventory, issuance and alert configuration, trust bundle versions, evidence by termination point, and rollout and rollback plans. Record pending clients and scenarios.
 
-Consulte `../cryptographic-key-lifecycle/SKILL.md` para chaves gerenciadas e `../incident-response/SKILL.md` para contenção. Em instalação parcial, use os procedimentos equivalentes do provedor e do projeto.
+See `../cryptographic-key-lifecycle/SKILL.md` for managed keys and `../incident-response/SKILL.md` for containment. In a partial installation, use equivalent provider and project procedures.
 
-### Exemplo
+### Example
 
-Para evitar a expiração de certificados, inventarie-os com as datas, automatize a renovação com alerta antecipado e ensaie a troca de uma autoridade certificadora privada em homologação, com mTLS entre os serviços.
+To prevent expiration, inventory certificate dates, automate renewal with advance alerts, and rehearse private CA rollover in staging with mTLS between services.
