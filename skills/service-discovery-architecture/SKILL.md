@@ -3,23 +3,23 @@ name: service-discovery-architecture
 description: "Use when service clients need to discover runtime destinations or keep routes current during instance replacement, scaling, or resolver failures. Use ao projetar ou revisar a descoberta de serviços em execução."
 ---
 
-# Descoberta de serviços em tempo de execução
+# Runtime service discovery
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Review and diagnosis
 
-1. Rastreie um cliente desde o nome lógico até a conexão usada em produção. Identifique a fonte oficial de destinos, como DNS da plataforma, registro ou proxy. Mapeie onde resolução, seleção de instância, cache e pool de conexões acontecem. Inclua APIs, workers, gRPC e conexões longas quando aplicáveis.
-2. Registre como os destinos entram e saem da rotação. Meça a propagação das mudanças considerando TTL positivo e negativo, cache do runtime, frequência de consulta e tempo de vida das conexões. Defina os limites aceitáveis de descoberta e retirada. Documente como a prontidão da instância e o encerramento gradual afetam esses limites.
-3. Defina o comportamento para ausência de destinos prontos, indisponibilidade do resolvedor e registros vencidos. Se houver uso temporário de destinos previamente conhecidos, delimite idade e escopo e preserve os requisitos de identidade e autorização. Em pedidos somente leitura, entregue o mapa, as lacunas e o plano de validação.
+1. Trace a client from the logical service name to the connection it uses in production. Identify the source of truth for destinations, such as platform DNS, a registry, or a proxy. Map where resolution, instance selection, caching, and connection pooling occur. Include APIs, workers, gRPC, and long-lived connections where applicable.
+2. Record how destinations enter and leave rotation. Measure propagation with positive and negative TTLs, runtime caching, query frequency, and connection lifetime in mind. Set acceptable discovery and removal delays. Document how readiness and graceful shutdown affect those limits.
+3. Define behavior when no destinations are ready, the resolver is unavailable, or records expire. If previously known destinations may be used temporarily, bound their age and scope and preserve identity and authorization requirements. For read-only requests, deliver the map, gaps, and validation plan.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Reutilize a descoberta nativa da plataforma se ela atender às garantias exigidas. Configure os clientes com nomes lógicos no escopo correto. Verifique identidade do serviço e TLS independentemente do endereço resolvido. Configure o cliente ou proxy para acompanhar mudanças com limites de consulta e espera, incluindo atualização dos pools e canais persistentes. Teste a vida útil das conexões separadamente do TTL e distribua novas tentativas no tempo para evitar picos de reconexão.
-2. Adicione destinos depois da prontidão. Ao retirar uma instância, verifique quando os clientes deixam de enviar novas chamadas, inclusive pelas conexões abertas. Drene chamadas em andamento dentro de um prazo definido. Para fluxos longos que precisem ser retomados, valide o mecanismo de retomada do protocolo ou da aplicação. Reenvie operações com efeitos somente com garantias de idempotência ou após conciliação.
-3. Teste em ambiente descartável pelo cliente real. Substitua instâncias e simule cache positivo e negativo desatualizado, atraso na retirada, falha do resolvedor e ausência de destinos prontos. Inclua um canal gRPC persistente quando aplicável. Verifique para onde chamadas novas e existentes foram encaminhadas, quanto tempo levou a convergência e se o cliente rejeitou destinos fora do escopo esperado.
-4. Registre erros de resolução, idade dos destinos, falhas de conexão e atrasos de convergência. Documente os critérios de reversão antes de substituir um mecanismo de descoberta. Use `secure-redundant-apis` para disponibilidade da API e `autoscaling-and-capacity-management` para dimensionamento das réplicas.
+1. Reuse native platform discovery when it meets requirements. Configure clients with logical names in the correct scope. Verify service identity and TLS independently of resolved addresses. Configure clients or proxies to track changes with bounded lookup rates and waiting times, including refresh of pools and persistent channels. Test connection lifetime separately from TTL and spread retries over time to avoid reconnection spikes.
+2. Add destinations after they become ready. When removing an instance, verify when clients stop sending new calls, including over open connections. Drain in-flight calls within a defined deadline. For long-lived flows that need to resume, verify the protocol or application resume mechanism. Retry operations with side effects only with idempotency guarantees or after reconciliation.
+3. Test in a disposable environment through the actual client. Replace instances and simulate stale positive and negative caches, delayed removal, resolver failure, and no ready destinations. Include a persistent gRPC channel where applicable. Check where new and existing calls go, how long convergence takes, and whether the client rejects out-of-scope destinations.
+4. Record resolution errors, destination age, connection failures, and convergence delays. Document rollback criteria before replacing a discovery mechanism. Use `secure-redundant-apis` for API availability and `autoscaling-and-capacity-management` for replica sizing.
 
-Entregue o mapa de resolução, as políticas de cache e atualização de conexões, o procedimento de retirada e os resultados dos testes.
+Deliver the resolution map, caching and connection refresh policies, instance removal procedure, and test results.
 
-### Exemplo
+### Example
 
-Para clientes que chamam um serviço escalado dinamicamente, registre as instâncias com verificação de saúde, atualize as rotas quando uma sai e teste o comportamento quando o resolvedor falha.
+For clients calling a dynamically scaled service, register instances with health checks, refresh routes when an instance leaves, and test behavior when the resolver fails.
