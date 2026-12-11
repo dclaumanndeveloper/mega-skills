@@ -66,3 +66,9 @@ Em instalação parcial, use verificações equivalentes e registre pendências.
 - [Governança e custo de telemetria](../telemetry-governance-and-cost-control/SKILL.md)
 
 Consulte [telemetry-schema-and-compatibility](../telemetry-schema-and-compatibility/SKILL.md).
+
+## Detecção de impacto isolado por locatário
+
+- **Avaliar a cobertura.** Identifique jornadas críticas do SaaS em que um SLO global saudável pode ocultar uma falha restrita a um locatário. Mapeie agrupamentos com cardinalidade limitada, como região, plano ou célula de implantação, e registre como investigar locatários com tráfego baixo ou ausente.
+- **Instrumentar e configurar alertas.** Agrupe taxas de erro e latência por dimensões com limite de cardinalidade. Mantenha os identificadores brutos de locatários fora dos rótulos das métricas e use logs ou rastreamentos com controle de acesso para o diagnóstico individual. Quando houver pouco tráfego, exija uma quantidade mínima de eventos para alertas baseados em taxas e cubra os fluxos críticos com verificações sintéticas em locatários de teste dedicados.
+- **Validar em homologação.** Simule uma falha na finalização da compra para um locatário de teste enquanto os demais continuam saudáveis. Confirme que a verificação sintética ou o alerta do agrupamento detecta o impacto, que a telemetria restrita identifica o locatário afetado e que locatários saudáveis com pouco tráfego não disparam alertas. Restaure a finalização da compra e confirme a recuperação.
