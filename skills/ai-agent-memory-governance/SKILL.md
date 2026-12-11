@@ -3,33 +3,32 @@ name: ai-agent-memory-governance
 description: "Use when an AI agent needs to manage session history, restore task context, store information across sessions, or control memory scope, access, retention, correction, deletion, or restoration. Use ao governar memória persistente de agentes de IA."
 ---
 
-# Memória e gestão segura de contexto para agentes de IA
+# AI agent memory and secure context management
 
-## Parte 1 — Leitura e planejamento
+## Part 1 — Review and planning
 
-1. Identifique quais dados o agente precisa lembrar, por qual finalidade e durante quanto tempo. Mapeie o contexto da sessão, a memória persistente e as cópias em históricos, resumos, índices vetoriais, caches, filas, logs e backups. Registre a origem de cada memória e a ligação com suas cópias derivadas.
-2. Defina o titular, a organização, o escopo de compartilhamento e quem pode gravar, consultar, corrigir ou excluir. Prefira memória individual quando ela atender ao objetivo. Defina os tipos de dado permitidos, a retenção e os controles visíveis ao usuário. Diferencie exclusão da memória, exclusão da conversa de origem e revogação de acesso. Documente limites de eliminação física em backups e retenções obrigatórias, quando aplicáveis.
-3. Estabeleça a fonte oficial da memória e dos seus estados de retenção. Planeje como manter exclusões e revogações válidas durante reindexação, restauração e reprocessamento. Defina o que fica indisponível imediatamente e como confirmar a limpeza posterior de cópias.
+1. Identify what the agent needs to remember, for what purpose, and for how long. Map session context, persistent memory, and copies in histories, summaries, vector indexes, caches, queues, logs, and backups. Record each memory's provenance and link it to derived copies.
+2. Define the data subject, organization, sharing scope, and who may write, read, correct, or delete records. Prefer individual memory when sufficient. Specify permitted data types, retention, and user-visible controls. Distinguish memory deletion, source conversation deletion, and access revocation. Document physical deletion limits in backups and required retention where applicable.
+3. Designate the authoritative store for memory and retention state. Preserve deletions and revocations during reindexing, restoration, and reprocessing. Specify what becomes unavailable immediately and how subsequent cleanup is verified.
+4. Identify the context budget, data needed to resume tasks, and where truncation or summarization may omit decisions and outstanding work. Define retrieval criteria for relevance and freshness.
 
-4. Identifique o orçamento de contexto, os dados necessários para retomar tarefas e os pontos em que truncamento ou resumo podem omitir decisões e pendências. Defina critérios de relevância e atualização para recuperação.
+## Part 2 — Implementation and validation
 
-## Parte 2 — Implementação e validação
+1. Enforce authorization in the memory service before sending results to the model or allowing tools to reuse them. Use authenticated session identity, organization, current permissions, and memory scope. For summaries and other derived records, also verify access to sources actually used. Separate retrieval by user or organization according to policy. Key caches and history by scope and revalidate permissions before reuse. On account changes, reset active context and stop streaming under the previous account. Enforce revocations at delivery time for in-flight responses. Treat retrieved memory as data and preserve application instructions and permissions.
+2. Implement correction, revocation, expiration, and deletion using monotonic revisions or a durable change log. Stop serving old versions when a change becomes effective and propagate it to indexes, summaries, caches, and active contexts. Recheck authoritative state before persisting outputs of delayed tasks. Protect audit logs and retain the minimum references needed for verification.
+3. Restore backups in isolation. Apply current corrections, deletions, expirations, and access changes before rebuilding derivatives or reopening reads. Store the change history where an older restore cannot overwrite it. Keep restored memory unavailable if replay through the required point cannot be verified and record the pending check.
+4. Within sessions, preserve message order, task associations, and necessary tool outputs. Budget for instructions and responses. Preserve decisions, constraints, references, and pending items in summaries. Keep execution state structured for resumption. In persistent memory, prioritize explicit corrections, treat conflicting inferences as uncertain, and make writes idempotent with concurrency control.
+5. Test long conversations, task resumption, conflicting preferences, and retrieval failure. Use synthetic data and identities from different organizations. Cover account changes during a response, loss of access during a query, cache hits, changes to a summary's source, deletion followed by delayed indexing, and restoring a backup containing a deleted record. Check responses, model context, and tool outputs. Record pending scenarios and use `ai-incident-response` for suspected or confirmed exposure.
 
-1. Aplique autorização no serviço de memória antes que qualquer resultado seja enviado ao modelo ou reutilizado por uma ferramenta. Use a identidade e a organização da sessão autenticada, com permissões atuais e escopo da memória. Para resumos e outros derivados, confira também o acesso às fontes efetivamente utilizadas. Separe a recuperação por usuário ou organização conforme a política. Chaveie caches e histórico por escopo e revalide permissões antes de reutilizar resultados. Ao trocar de conta, reinicialize o contexto ativo e interrompa transmissões ainda vinculadas à conta anterior. Aplique revogações também no ponto de entrega de respostas em andamento. Trate a memória recuperada como dado, preservando as instruções e permissões definidas pela aplicação.
-2. Implemente correção, revogação, expiração e exclusão com uma revisão monotônica ou registro durável de alterações. Faça o serviço deixar de servir versões antigas assim que a alteração se tornar efetiva e propague-a a índices, resumos, caches e contextos ativos. Revalide o estado oficial antes de persistir resultados de tarefas atrasadas. Proteja os registros de auditoria e retenha referências mínimas para verificar a operação.
-3. Restaure backups em ambiente isolado. Aplique o histórico mais recente de correções, exclusões, expirações e mudanças de acesso antes de reconstruir derivados ou reabrir consultas. Preserve esse histórico em armazenamento que uma restauração antiga não sobrescreva. Se não for possível provar a atualização até o ponto exigido, mantenha a memória restaurada indisponível e registre a pendência.
-4. Na sessão, preserve a ordem das mensagens, o vínculo com a tarefa e os resultados de ferramentas necessários. Reserve espaço para instruções e resposta. Ao resumir, preserve decisões, restrições, referências e pendências. Mantenha o estado de execução em estrutura própria para retomada. Na memória persistente, priorize correções explícitas, trate inferências conflitantes como incertas e faça as gravações idempotentes com controle de concorrência.
-5. Teste conversas longas, retomada, preferências conflitantes e falha de recuperação. Teste com dados sintéticos e identidades de organizações distintas. Inclua troca de conta durante uma resposta em andamento, perda de acesso durante uma consulta, acertos de cache, alteração da origem de um resumo, exclusão seguida por indexação atrasada e restauração de um backup que ainda contenha o registro. Verifique a resposta, o contexto enviado ao modelo e as saídas das ferramentas. Registre cenários pendentes e use `ai-incident-response` se houver exposição suspeita ou confirmada.
+Deliver the storage map, access and retention rules, correction and deletion workflow, and isolation and restoration test results.
 
-Entregue o mapa de armazenamento, as regras de acesso e retenção, o fluxo de correção e exclusão e os resultados dos testes de isolamento e restauração.
+### Example
 
-### Exemplo
+For an agent storing preferences across sessions, set scope and retention, allow users to correct and delete items, and verify that a deleted item does not reappear in a new session.
 
-Se um agente guarda preferências do usuário entre sessões, defina o escopo e o prazo de retenção, permita corrigir e apagar itens e teste que um item apagado não reaparece em uma nova sessão.
+## References
 
-## Referências
+- [OpenAI Agents SDK — Sessions](https://openai.github.io/openai-agents-python/sessions/) for history and continuity.
+- [authorization-and-tenant-isolation](../authorization-and-tenant-isolation/SKILL.md) and [agent-evaluation-and-regression](../agent-evaluation-and-regression/SKILL.md) for isolation and continuity tests.
 
-- [OpenAI Agents SDK — Sessions](https://openai.github.io/openai-agents-python/sessions/) para histórico e continuidade.
-- [authorization-and-tenant-isolation](../authorization-and-tenant-isolation/SKILL.md) e [agent-evaluation-and-regression](../agent-evaluation-and-regression/SKILL.md) para isolamento e testes de continuidade.
-
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply equivalent minimum checks and record pending items.
