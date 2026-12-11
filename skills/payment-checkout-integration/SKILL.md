@@ -34,3 +34,5 @@ Create the checkout session on the server. Use the signed webhook as payment con
 In a partial installation, apply equivalent minimum checks and record open items.
 
 See [payment-disputes-and-chargebacks](../payment-disputes-and-chargebacks/SKILL.md).
+
+See [inventory-and-stock-reservations](../inventory-and-stock-reservations/SKILL.md).
