@@ -3,30 +3,30 @@ name: oauth-app-consent-governance
 description: "Use when reviewing, approving, narrowing, or revoking third-party OAuth app grants in SaaS tenants. Use para revisar, aprovar, reduzir ou revogar concessões OAuth a aplicativos de terceiros em ambientes SaaS."
 ---
 
-# Governança de aplicativos OAuth de terceiros
+# Third-party OAuth app governance
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Review and diagnosis
 
-1. Inventarie aplicativos e integrações no Microsoft 365, Google Workspace, GitHub ou serviço equivalente. Registre identificadores estáveis, editor, organização ou locatário, responsável interno, usuários ou instalações afetados e data da última revisão.
-2. Mapeie consentimentos de usuário ou administrador, escopos delegados, permissões de aplicativo e outras concessões específicas da plataforma. Inclua delegação em todo o domínio ou instalações de GitHub Apps quando aplicáveis e mantenha explícito o tipo de acesso. Diferencie permissões pedidas, concedidas e efetivas.
-3. Relacione cada permissão a dados, operações e finalidade aprovados. Verifique origens de evidência e dependências como tarefas agendadas. Use ausência de atividade como sinal para revisão e confirme a necessidade com responsáveis antes de remover acessos raros.
-4. Confirme na documentação o efeito de remover consentimento, revogar tokens ou desativar uma integração. Identifique a janela residual de acesso, mecanismos de propagação e os procedimentos suportados para reduzir privilégios e restabelecer operações.
+1. Inventory applications and integrations in Microsoft 365, Google Workspace, GitHub, or equivalent services. Record stable IDs, publisher, organization or tenant, internal owner, affected users or installations, and last review date.
+2. Map user and administrator consent, delegated scopes, app permissions, and platform-specific grants. Include domain-wide delegation and GitHub App installations where applicable, and identify the access type explicitly. Distinguish requested, granted, and effective permissions.
+3. Connect each permission to approved data, operations, and purpose. Verify evidence sources and dependencies such as scheduled jobs. Treat inactivity as a review signal and confirm occasional access needs with owners before revoking grants.
+4. Check platform documentation for the effects of removing consent, revoking tokens, or disabling an integration. Identify residual access windows, propagation behavior, and supported procedures for reducing privileges and restoring operations.
 
-Em **modo somente leitura**, entregue a matriz `aplicativo | concessão | acesso efetivo | finalidade | responsável | decisão proposta`. Registre achados em `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`.
+In **read-only mode**, deliver the matrix `App | Grant | Effective access | Purpose | Owner | Proposed decision`. Record findings as `Severity | Source | Evidence | Applicability/Status | Recommended action`.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Configure aprovação para novas integrações e ampliações de escopo conforme os controles da plataforma. Valide editor, identificador, finalidade e permissões solicitadas. Registre aprovações, exceções, validade e responsável sem armazenar tokens.
-2. Reduza concessões em etapas. Quando a plataforma exigir nova autorização, substitua a concessão pelo conjunto aprovado e verifique se acessos anteriores deixaram de existir. Reavalie permissões delegadas e de aplicativo, inclusive por caminhos distintos da mesma integração.
-3. Em ambiente autorizado e isolado, use aplicativo e dados de teste para verificar operações permitidas e recusas esperadas. Após a revogação, teste novas autorizações, renovação e tokens já emitidos, conforme a plataforma. Confirme o resultado no recurso protegido, registre o tempo de propagação e valide o comportamento de tarefas enfileiradas ou agendadas.
-4. Após cada etapa, verifique a saúde das integrações autorizadas e as permissões em cada locatário afetado. Prepare recuperação por responsável autorizado, limitada ao escopo aprovado. Monitore solicitações de escopo novo, aplicativos sem responsável e exceções a vencer.
+1. Use platform controls to require approval for new integrations and scope expansion. Verify publisher, identifier, purpose, and requested permissions. Record approvals, exceptions, expiration dates, and owners without storing tokens.
+2. Narrow grants in stages. Where reauthorization is required, replace the grant with the approved scopes and verify old access is removed. Reassess delegated and app permissions, including separate access paths within the same integration.
+3. In an authorized isolated environment, use a test app and test data to verify allowed and denied operations. After revocation, test new authorization, refresh, and previously issued tokens as supported. Confirm outcomes at the protected resource, record propagation time, and check queued or scheduled tasks.
+4. After each stage, verify authorized integration health and permissions in each affected tenant. Prepare recovery by an authorized owner within approved scope. Monitor new scope requests, applications without owners, and expiring exceptions.
 
-## Entrega
+## Deliverables
 
-Entregue inventário, decisões, mudanças, evidências sanitizadas e plano de reversão ou nova autorização. Registre lacunas de visibilidade e janelas residuais observadas ou ainda não verificadas.
+Deliver the inventory, decisions, changes, sanitized evidence, and rollback or reauthorization plan. Record visibility gaps and residual access windows observed or pending verification.
 
-Consulte `../authentication-and-session-management/SKILL.md` para sessões da aplicação e `../cloud-iam-least-privilege/SKILL.md` para acesso a recursos de nuvem. Em instalação parcial, use os controles nativos do serviço e o fluxo de aprovação do projeto.
+See `../authentication-and-session-management/SKILL.md` for application sessions and `../cloud-iam-least-privilege/SKILL.md` for cloud resource access. In a partial installation, use native service controls and the project's approval process.
 
-### Exemplo
+### Example
 
-Ao revisar os aplicativos de terceiros de um tenant, liste as concessões e os escopos, remova os sem uso e os com permissões excessivas e confirme com os responsáveis antes de revogar.
+When reviewing a tenant's third-party apps, list grants and scopes, confirm dependencies with owners, and revoke unused or excessive permissions.
