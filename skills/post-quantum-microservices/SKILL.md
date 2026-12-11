@@ -3,41 +3,41 @@ name: post-quantum-microservices
 description: Use when extracting microservices from an existing codebase or building new microservices with secure, post-quantum-capable service-to-service communication. Use também para extrair ou criar microserviços com comunicação segura e suporte pós-quântico.
 ---
 
-# Microserviços com comunicação pós-quântica
+# Microservices with post-quantum communication
 
-Implemente um serviço executável e seus pontos de integração. Use [post-quantum-api-security](../post-quantum-api-security/SKILL.md) para os controles de API, padrões criptográficos e gestão de chaves.
+Implement a runnable service and its integrations. Use [post-quantum-api-security](../post-quantum-api-security/SKILL.md) for API controls, cryptographic standards, and key management.
 
-## Definir fronteiras e contratos
+## Define boundaries and contracts
 
-- Detecte a stack, infraestrutura e convenções existentes. Delimite cada serviço pela capacidade de negócio e pela propriedade dos dados. Identifique consumidores, dependências, transações, requisitos de latência e consistência.
-- Use chamadas síncronas quando o consumidor precisar de uma resposta imediata. Use eventos quando a reação puder ocorrer de forma assíncrona. Defina schemas versionados, identidade, autorização, erros, timeouts e compatibilidade com consumidores.
-- Para mensagens persistidas, considere redelivery e ordenação conforme o contrato. Use idempotência no consumidor. Se uma gravação e sua publicação precisarem ser consistentes, use outbox transacional ou mecanismo equivalente.
+- Identify the existing stack, infrastructure, and conventions. Define services by business capability and data ownership. Identify consumers, dependencies, transactions, latency requirements, and consistency requirements.
+- Use synchronous calls when consumers need an immediate answer and events when reactions can be asynchronous. Define versioned schemas, identity, authorization, errors, timeouts, and consumer compatibility.
+- For durable messages, account for redelivery and ordering according to the contract. Make consumers idempotent. Use a transactional outbox or equivalent when a write and publication must remain consistent.
 
-## Implementar em código novo ou existente
+## Implement in new or existing code
 
-| Origem | Fluxo |
+| Starting point | Workflow |
 | --- | --- |
-| Código novo | Implemente uma capacidade de negócio completa, com configuração, armazenamento sob responsabilidade do serviço, contrato e testes de integração. Reutilize infraestrutura compatível do projeto. |
-| Código existente | Mapeie consumidores, acessos ao banco e comportamento atual. Extraia uma capacidade por vez. Preserve contratos com uma camada de compatibilidade quando necessária e transfira tráfego de forma gradual. |
+| New code | Implement a complete business capability with configuration, service-owned storage, contracts, and integration tests. Reuse compatible project infrastructure. |
+| Existing code | Map consumers, database access, and current behavior. Extract one capability at a time. Preserve contracts with a compatibility layer when needed and shift traffic gradually. |
 
-- Quando houver banco compartilhado na transição, identifique a fonte de verdade e o único responsável por gravar cada conjunto de dados. Planeje cópia inicial, sincronização das alterações, validação de paridade e transferência de escrita. Considere os dados gravados após o corte ao definir a reversão.
-- Defina timeouts, retries limitados e monitoramento de falhas. Propague identificadores de correlação entre chamadas e eventos. Preserve a confidencialidade de payloads, credenciais e chaves em logs.
+- If a database is shared during transition, identify the source of truth and sole writer for each dataset. Plan initial copying, change synchronization, parity checks, and transfer of write authority. Account for post-cutover writes when designing rollback.
+- Define timeouts, bounded retries, and failure monitoring. Propagate correlation IDs across calls and events. Keep payloads, credentials, and keys confidential in logs.
 
-## Proteger a comunicação entre serviços
+## Protect service-to-service communication
 
-- Inventarie as conexões HTTP ou gRPC, os trechos via proxy ou service mesh e as conexões de produtores, consumidores e réplicas do broker. Para cada trecho, registre as pontas, o ponto de terminação TLS, as versões instaladas e o requisito de proteção.
-- Use identidades de serviço, autorização por chamada ou tópico e TLS com validação de certificados. Onde ambas as pontas suportarem um perfil híbrido padronizado com ML-KEM e o ambiente permitir, configure-o e confirme o grupo negociado. Documente a autenticação do par separadamente. Em um mesh, verifique o trecho efetivamente protegido pelos proxies.
-- Para eventos persistidos, avalie proteção do conteúdo e das chaves conforme retenção e acesso no broker. Se precisar de proteção ponta a ponta além do TLS, use um protocolo publicado e suportado pelos emissores e consumidores.
-- Se um componente não suportar o perfil exigido, registre o trecho e prepare a atualização ou substituição. Quando a política permitir transição, mantenha TLS autenticado e documente a exceção com alcance, telemetria, prazo e critério de encerramento. Para trechos obrigatórios, faça a conexão falhar quando o perfil exigido não for negociado.
+- Inventory HTTP and gRPC connections, proxy and service mesh hops, and broker producer, consumer, and replication connections. Record peers, TLS termination, installed versions, and protection requirements per hop.
+- Use service identities, authorization per call or topic, and TLS certificate verification. When both peers support a standardized hybrid profile with ML-KEM and policy allows it, configure it and confirm the negotiated group. Document peer authentication separately. For a mesh, verify the exact hop the proxies protect.
+- For durable events, assess payload and key protection against broker retention and access. If end-to-end protection beyond TLS is needed, use a published protocol supported by producers and consumers.
+- If a component lacks the required profile, identify the hop and prepare an upgrade or replacement. Where policy allows a transition, retain authenticated TLS and document exception scope, telemetry, expiration, and exit criteria. Fail connections on mandatory hops when the required profile cannot be negotiated.
 
-## Validar e entregar
+## Validate and deliver
 
-- Execute testes de contrato e integração para o caminho síncrono e para entrega repetida quando houver eventos. Na extração, verifique paridade, consistência em falha parcial e viabilidade de corte e reversão. Teste com dependências representativas quando disponíveis.
-- Verifique em ambiente de teste o perfil negociado por trecho, comportamento diante de pares incompatíveis, rotação de credenciais e impacto de latência. Registre quais trechos foram medidos e quais dependem da infraestrutura de destino.
-- Entregue código, contratos e configuração necessários para executar o serviço. Resuma propriedade dos dados, integrações, cobertura pós-quântica e pendências. Inclua sequência de migração e reversão quando extrair código existente. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
+- Run contract and integration tests for synchronous calls and repeat delivery where events are used. For extractions, verify parity, consistency under partial failure, and cutover and rollback feasibility. Use representative dependencies when available.
+- Verify the negotiated profile per hop in a test environment. Test incompatible peers, credential rotation, and latency impact. Record measured hops and dependencies on target infrastructure.
+- Deliver runnable code, contracts, and configuration. Summarize data ownership, integrations, post-quantum coverage, and pending work. Include migration and rollback order for extractions.
 
-### Exemplo
+### Example
 
-Ao extrair pedidos, mantenha uma fonte de escrita durante a cópia inicial e a sincronização. Verifique a paridade antes de transferir a escrita e encaminhar o tráfego. Use outbox para publicar mudanças e trate entregas repetidas no consumidor. Se o broker não suportar o perfil híbrido, registre a lacuna de produtores e consumidores separadamente e valide a atualização antes de exigir o perfil nesses trechos.
+When extracting orders, keep a single writer during initial copy and synchronization. Verify parity before transferring authority and routing traffic. Use an outbox to publish changes and handle repeat deliveries in consumers. If the broker lacks the hybrid profile, document producer and consumer gaps separately and validate the upgrade before requiring the profile on those hops.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply equivalent minimum checks and record pending items.

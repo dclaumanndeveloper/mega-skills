@@ -3,55 +3,55 @@ name: post-quantum-api-security
 description: Use when building a secure API, hardening an existing API, or planning post-quantum migration for TLS, signatures, or encryption key management. Use também para auditar ou reforçar segurança de APIs, TLS, assinaturas e criptografia pós-quântica.
 ---
 
-# Segurança de APIs e criptografia pós-quântica
+# API security and post-quantum cryptography
 
-Implemente controles de segurança da API e avalie a migração pós-quântica por componente. Baseie cada decisão no risco, no tempo de proteção exigido e no suporte verificável da infraestrutura e dos consumidores.
+Implement API security controls and assess post-quantum migration by component. Base decisions on risk, required protection lifetime, and verified infrastructure and consumer support.
 
-**Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
+**Execution mode:** For reviews and audits, stay in read-only mode and deliver findings and a prioritized plan. Implement changes only when explicitly authorized.
 
-## 1. Identificar escopo e risco
+## 1. Identify scope and risk
 
-- Detecte framework, runtime, bibliotecas, clientes, gateway, proxies e serviço de chaves. Mapeie cada trecho de transporte e onde o TLS termina, além de assinaturas, webhooks, bancos, backups e mecanismos de encapsulamento de chaves. Registre versões e responsáveis sem expor segredos.
-- Em APIs novas, defina o contrato, as fronteiras de confiança e os controles desde o início. Em APIs existentes, verifique o comportamento e as configurações atuais, identifique consumidores legados e preserve contratos durante a migração planejada.
-- Priorize comunicações confidenciais cujo conteúdo precisa permanecer protegido por anos e assinaturas que precisam ser verificadas a longo prazo.
+- Identify the framework, runtime, libraries, clients, gateway, proxies, and key service. Map transport hops, TLS termination points, signatures, webhooks, databases, backups, and key encapsulation mechanisms. Record versions and owners without exposing secrets.
+- For new APIs, define contracts, trust boundaries, and controls from the start. For existing APIs, verify current behavior and configuration, identify legacy consumers, and preserve contracts during migration.
+- Prioritize confidential communications that must remain protected for years and signatures that need long-term verification.
 
-## 2. Implementar controles da API
+## 2. Implement API controls
 
-- Valide a identidade e os tokens com a biblioteca do projeto. Aplique autorização por operação, recurso e tenant no servidor. Valide payloads, limites e formatos. Use acesso parametrizado a dados, limitação de recursos e mensagens de erro que preservem dados sensíveis.
-- Proteja os trechos cliente–gateway e gateway–serviço conforme suas fronteiras de confiança. Configure quais proxies podem fornecer cabeçalhos encaminhados e descarte valores fornecidos diretamente por clientes. Valide certificados e identidades também nas conexões internas.
-- Para webhooks, use um protocolo de autenticação ou assinatura documentado. Verifique integridade, origem, janela temporal e unicidade do identificador antes de processar. Vincule chaves e algoritmos permitidos ao emissor e planeje a rotação com uma janela delimitada.
-- Armazene chaves em KMS, HSM ou serviço de segredos adequado. Defina permissões, rotação, revogação e auditoria. Preserve dados sensíveis em logs e métricas.
+- Verify identity and tokens with the project's library. Enforce server-side authorization per operation, resource, and tenant. Validate payloads, limits, and formats. Use parameterized data access, resource limits, and errors that protect sensitive data.
+- Protect client-to-gateway and gateway-to-service hops according to their trust boundaries. Accept forwarded headers only from trusted proxies and discard values supplied directly by clients. Verify certificates and identities on internal connections too.
+- Use a documented authentication or signature protocol for webhooks. Verify integrity, origin, freshness, and identifier uniqueness before processing. Bind permitted keys and algorithms to the issuer and plan rotation with a bounded overlap.
+- Store keys in a suitable KMS, HSM, or secrets service. Define permissions, rotation, revocation, and auditing. Keep sensitive data out of logs and metrics.
 
-## 3. Aplicar criptografia pós-quântica onde houver suporte
+## 3. Apply post-quantum cryptography where supported
 
-| Superfície | Decisão |
+| Surface | Decision |
 | --- | --- |
-| Transporte TLS | Use um perfil híbrido de troca de chaves suportado pelo protocolo e pelas versões de ambas as pontas, quando aprovado para o ambiente. Verifique o grupo negociado em cada trecho. Registre a autenticação por certificado separadamente da troca de chaves. |
-| Assinaturas | Avalie ML-DSA ou SLH-DSA quando o formato, o protocolo e todos os verificadores tiverem suporte. Use perfis documentados, incluindo regras de validação em transições com mais de uma assinatura. |
-| Dados armazenados | Use criptografia autenticada e gestão de chaves. Avalie separadamente os mecanismos assimétricos que protegem as chaves de dados, inclusive em backups. Use mecanismos pós-quânticos apenas em perfis suportados. |
+| TLS transport | Use a hybrid key exchange profile supported by the protocol and both peer versions and approved for the environment. Verify the negotiated group on each hop. Record certificate authentication separately from key exchange. |
+| Signatures | Evaluate ML-DSA or SLH-DSA when the format, protocol, and all verifiers support them. Use documented profiles, including verification rules for transitions involving multiple signatures. |
+| Stored data | Use authenticated encryption and key management. Evaluate asymmetric protection of data keys separately, including in backups. Use post-quantum mechanisms only in supported profiles. |
 
-ML-KEM é um mecanismo de encapsulamento de chaves. ML-DSA e SLH-DSA são algoritmos de assinatura. Consulte as versões vigentes dos padrões e a documentação do fornecedor. Use bibliotecas mantidas, configurações suportadas e protocolos publicados. Evite primitivas próprias e combinações improvisadas.
+ML-KEM is a key encapsulation mechanism. ML-DSA and SLH-DSA are signature algorithms. Check current standards and vendor documentation. Use maintained libraries, supported configurations, and published protocols. Avoid custom primitives and improvised combinations.
 
-## 4. Verificar a entrega e a migração
+## 4. Verify delivery and migration
 
-- Teste localmente autenticação, autorização e isolamento entre tenants. Para webhooks, verifique rejeição de mensagens alteradas, expiradas ou repetidas. Teste rotação com chaves novas e antigas conforme a política.
-- Em homologação, verifique negociação TLS por trecho, algoritmos efetivamente em uso, interoperabilidade com clientes e impacto de desempenho. Registre o que ficou sem verificação por falta de acesso ou suporte.
-- Se precisar manter compatibilidade legada, delimite os clientes autorizados, meça uso e falhas de negociação, defina prazo e critérios para encerrar a exceção e registre a estratégia de reversão. Se o perfil for obrigatório, trate negociação incompatível como falha.
-- Entregue as mudanças e um resumo com controles implementados, cobertura pós-quântica por trecho ou componente, testes executados e pendências, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Registre dependências de infraestrutura quando uma mudança no código da API não alcançar o ponto de terminação TLS.
+- Test authentication, authorization, and tenant isolation locally. For webhooks, verify rejection of modified, expired, and repeated messages. Test rotation with old and new keys according to policy.
+- In staging, verify TLS negotiation by hop, algorithms in actual use, client interoperability, and performance impact. Record checks blocked by unavailable access or support.
+- Where legacy compatibility is necessary, limit the exception to authorized clients, measure usage and negotiation failures, set an expiration and removal criteria, and record rollback. If a profile is mandatory, fail connections that cannot negotiate it.
+- Deliver changes and summarize controls, post-quantum coverage per hop or component, tests run, and pending work. Use `Severity | Source | Evidence | Applicability/Status | Recommended action` for findings. Record infrastructure dependencies where API code changes cannot reach the TLS termination point.
 
-### Exemplo
+### Example
 
-Para planejar a migração, inventarie onde há TLS, assinaturas e chaves de longa duração, priorize os dados que precisam permanecer confidenciais por anos e teste o suporte a algoritmos híbridos no ambiente de homologação.
+To plan migration, inventory TLS, signatures, and long-lived keys. Prioritize data that must remain confidential for years and test hybrid algorithm support in staging.
 
-### Referências
+### References
 
 - [NIST FIPS 203 — ML-KEM](https://csrc.nist.gov/pubs/fips/203/final)
 - [NIST FIPS 204 — ML-DSA](https://csrc.nist.gov/pubs/fips/204/final)
 - [NIST FIPS 205 — SLH-DSA](https://csrc.nist.gov/pubs/fips/205/final)
 - [OWASP API Security](https://owasp.org/API-Security/)
 
-## Skills relacionadas
+## Related skills
 
-- [post-quantum-microservices](../post-quantum-microservices/SKILL.md) para aplicar criptografia pós-quântica entre microsserviços.
+- [post-quantum-microservices](../post-quantum-microservices/SKILL.md) for post-quantum cryptography between microservices.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply equivalent minimum checks and record pending items.
