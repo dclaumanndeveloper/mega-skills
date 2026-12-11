@@ -3,46 +3,46 @@ name: frontend-design
 description: "Use when creating a frontend from scratch or refining an existing interface that feels generic, visually repetitive, or disconnected from its users, content, and brand (e.g. UI looks generic, build a distinctive interface, polished responsive design, redesign a dashboard or landing page). Use também para criar ou refinar interfaces frontend com identidade visual, acessibilidade e responsividade (p. ex.: interface com cara genérica, criar uma interface marcante, design responsivo e profissional, redesenhar painel ou landing page)."
 ---
 
-# Design de frontend com identidade
+# Distinctive frontend design
 
-Crie ou refine interfaces a partir da tarefa principal, do conteúdo e da identidade do produto. Use esses três elementos para decidir composição, tipografia, densidade, cor e mídia.
+Create or refine interfaces around the primary task, content, and product identity. Use them to guide composition, typography, density, color, and media.
 
-## 1. Entender a interface
+## 1. Understand the interface
 
-- Identifique público, tarefas principais, volume e variação dos dados, telas envolvidas e ação que precisa ficar mais evidente em cada tela. Use conteúdo representativo, inclusive nomes longos, traduções e volumes extremos quando relevantes.
-- Em uma interface existente, percorra o fluxo e inventarie ações, navegação, permissões, estados e feedback. Identifique tipografia, tokens, imagens, ícones, tom de voz e componentes que expressam a marca. Use o sistema visual e os componentes existentes quando atenderem à tarefa.
-- Em uma interface nova, defina uma direção visual a partir do produto: escala tipográfica, ritmo, contraste, densidade e tratamento de mídia. Implemente primeiro o fluxo principal com conteúdo representativo e use suas decisões para orientar as outras telas.
+- Identify users, primary tasks, data scale and variation, screens, and the action that needs prominence on each screen. Use representative content, including long names, translations, and extreme volumes where relevant.
+- For existing interfaces, walk through the flow and inventory actions, navigation, permissions, states, and feedback. Identify typography, tokens, imagery, icons, voice, and components that convey the brand. Reuse the visual system and components where they meet the task.
+- For new interfaces, define typography, rhythm, contrast, density, and media treatment based on the product. Implement the main flow with representative content first and use its decisions to guide other screens.
 
-## 2. Escolher composição e conteúdo
+## 2. Choose composition and content
 
-| Necessidade | Decisão de design |
+| Need | Design decision |
 | --- | --- |
-| Comparar registros por atributos comuns | Use tabela quando as colunas ajudarem a comparar. Ajuste a prioridade dos campos em telas estreitas. |
-| Navegar por itens com imagem ou ação própria | Use cartões se cada item precisar de uma unidade visual. |
-| Ler uma sequência, histórico ou lista de ações | Use linhas, agrupamento e divisórias conforme a densidade. |
-| Distinguir estado que afeta uma decisão | Use texto claro e tratamento visual proporcional à importância. |
-| Explicar um produto, lugar ou processo | Use mídia pertinente quando ela acrescentar informação. |
+| Compare records by shared attributes | Use a table when columns aid comparison. Prioritize fields on narrow screens. |
+| Browse items with their own imagery or action | Use cards when each item needs a distinct visual unit. |
+| Read a sequence, history, or action list | Use rows, grouping, and separators as appropriate to the density. |
+| Distinguish a state that affects decisions | Use clear text and visual emphasis proportional to importance. |
+| Explain a product, place, or process | Use relevant media when it adds information. |
 
-- Faça a hierarquia funcionar por posição, alinhamento, espaçamento e contraste. Revise repetições de cartões, gradientes, sombras, cantos exagerados, padrões idênticos de seção e badges. Mantenha os elementos que comunicam agrupamento, estado, interação ou identidade.
-- Use títulos e rótulos com o vocabulário do produto. Remova subtítulos que repetem o título, marcadores decorativos e texto promocional genérico. Preserve instruções, validações e feedback necessários ao fluxo.
-- Se a tela precisar de imagens, priorize ativos do projeto e use imagens realistas quando fizerem sentido para o conteúdo. Defina recorte, proporção e texto alternativo conforme o papel da imagem.
+- Establish hierarchy with position, alignment, spacing, and contrast. Review repeated cards, gradients, shadows, oversized corner radii, identical section patterns, and badges. Keep elements that communicate grouping, state, interaction, or identity.
+- Use product vocabulary in headings and labels. Remove redundant subtitles, decorative markers, and generic promotional copy. Preserve necessary instructions, validation, and feedback.
+- Prefer existing assets and use realistic imagery when it suits the content. Choose cropping, proportions, and alternative text based on the image's purpose.
 
-## 3. Implementar e verificar
+## 3. Implement and verify
 
-- Use a stack do projeto. Preserve os fluxos existentes, incluindo destinos de navegação, filtros, ordenação, permissões e ações. Implemente estados de carregamento, vazio, erro e sucesso que se apliquem, com uma forma de recuperação quando houver erro.
-- Confira semântica, rótulos, contraste, foco visível, ordem do teclado e redução de movimento. Garanta que cor e ícones tenham apoio textual quando carregarem informação essencial.
-- Valide o fluxo principal no navegador e confira tamanhos estreitos e largos com conteúdo representativo. Em um refinamento, compare as mesmas telas e ações antes e depois. Verifique legibilidade, quebra de texto, overflow, estados e uso por teclado. Informe o que foi verificado e o que ficou pendente.
+- Use the project's stack. Preserve navigation destinations, filters, sorting, permissions, and actions. Implement relevant loading, empty, error, and success states with recovery where possible.
+- Verify semantics, labels, contrast, visible focus, keyboard order, and reduced-motion behavior. Support essential information conveyed by colors or icons with text.
+- Verify the main flow in a browser at narrow and wide sizes with representative content. For refinements, compare the same screens and actions before and after. Check legibility, wrapping, overflow, states, and keyboard use. Report completed and pending checks.
 
-## Entrega
+## Deliverables
 
-Entregue a interface implementada, as decisões de composição e identidade visual, as verificações em tamanhos de tela e acessibilidade e o que não foi verificado.
+Deliver the interface, composition and visual identity decisions, responsive and accessibility checks, and unverified items.
 
-### Exemplo
+### Example
 
-Em um painel de faturas, descubra se a tarefa principal é comparar valores e vencimentos ou abrir documentos específicos. Se a comparação dominar, agrupe os filtros perto de uma tabela com valores alinhados e destaque legível para faturas vencidas. Conserve tipografia, tom e cores da marca. Em uma tela estreita, mantenha visíveis os campos decisivos e preserve o acesso aos demais detalhes. Confira abertura da fatura, filtros e estados de carregamento, vazio e erro.
+For an invoice dashboard, determine whether users mainly compare amounts and dates or open individual documents. If comparison dominates, place filters by a table with aligned amounts and clear overdue status. Preserve brand typography, voice, and colors. On narrow screens keep decisive fields visible and other details accessible. Verify opening invoices, filters, and loading, empty, and error states.
 
-## Skills relacionadas
+## Related skills
 
-- [ui-prototyping-and-design-handoff](../ui-prototyping-and-design-handoff/SKILL.md) para o caminho da ideia ao design aprovado.
+- [ui-prototyping-and-design-handoff](../ui-prototyping-and-design-handoff/SKILL.md) for moving from an idea to approved design.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
