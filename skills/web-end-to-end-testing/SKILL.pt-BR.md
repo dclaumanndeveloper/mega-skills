@@ -36,3 +36,5 @@ Para o fluxo de compra, crie o produto e a conta por API, simule o provedor de p
 - [cross-browser-and-device-compatibility](../cross-browser-and-device-compatibility/SKILL.md) para a política e a matriz de navegadores e dispositivos.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+
+[visual-regression-testing](../visual-regression-testing/SKILL.md) para comparar capturas de jornadas completas.
