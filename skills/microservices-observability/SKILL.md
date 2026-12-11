@@ -46,3 +46,5 @@ In a partial installation, use equivalent checks and record pending items.
 
 - [Prometheus and Grafana operations](../prometheus-and-grafana-operations/SKILL.md)
 - [Telemetry governance and cost control](../telemetry-governance-and-cost-control/SKILL.md)
+
+See [telemetry-schema-and-compatibility](../telemetry-schema-and-compatibility/SKILL.md).
