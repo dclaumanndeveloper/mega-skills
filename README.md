@@ -628,6 +628,8 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 
 ### Perfis de revisão (`project-review-router`)
 
+Revisões e auditorias completas entregam o relatório técnico em **Markdown e PDF**, com resumo por severidade, evidências, ações recomendadas e limites de cobertura.
+
 Para projetos com múltiplas camadas, use [`project-review-router`](skills/project-review-router/SKILL.md) para detectar a stack e encadear o perfil adequado em modo somente leitura:
 
 | Perfil | Skills encadeadas |

@@ -31,6 +31,15 @@ Detecte a stack, o escopo e a fase do pedido para selecionar e ordenar o menor c
 - Execute as skills selecionadas na ordem definida respeitando o modo somente leitura. Consolide e deduplique achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`.
 - Entregue stack detectada por serviço, perfil aplicado, skills executadas, puladas ou substituídas por verificação mínima, pendências offline ou de ambiente e plano de remediação priorizado.
 
+### Relatório de revisão ou auditoria completa
+
+Em uma revisão ou auditoria completa do projeto, inclusive em revisões amplas com vários perfis, entregue o relatório consolidado em `<relatorio>.md` e `<relatorio>.pdf`. Use o Markdown como fonte do PDF para manter evidências, estados e ações recomendadas consistentes. Em modo somente leitura, grave apenas os artefatos do relatório no local de saída indicado. Na ausência de um destino indicado, grave fora da árvore de código auditada.
+
+1. Abra com o título do projeto, data, branch ou revisão analisada e escopo. Inclua um aviso de confidencialidade quando aplicável. Apresente um resumo executivo, uma tabela de contagem por severidade e as prioridades de correção.
+2. Apresente os achados priorizados em blocos identificados. Inclua severidade, ID, título, skill de origem, evidência técnica com referência ao arquivo ou à fonte, estado da verificação e seus limites e ação recomendada. Quando houver achados anteriores, diferencie os novos dos que continuam abertos e indique quais foram revalidados. Se houver base de comparação, registre mudanças relevantes e pontos fortes verificados.
+3. Encerre com as skills usadas, verificações executadas ou puladas, limites de cobertura e plano de correção priorizado. Use layout A4 compacto com seções bem identificadas, evidências legíveis, severidade em texto e cabeçalhos de tabela repetidos. Aplique `references/technical-audit.css` seguindo o roteiro em `references/technical-audit.md` ou use um renderizador local equivalente.
+4. Abra o PDF ou inspecione as páginas renderizadas, verifique a legibilidade e a integridade das tabelas e dos achados e entregue links para os dois arquivos. Se a renderização falhar, tente outra ferramenta disponível e informe que o PDF ficou pendente caso o bloqueio persista.
+
 ### Exemplo
 
 Em um monorepo com Next.js, FastAPI, Prisma, RabbitMQ e Docker Compose em revisão pré-release somente leitura, selecione o perfil **Pré-release** acrescido de `idempotency-and-reconciliation` e `docker-compose-performance`, audite os lockfiles JS e Python e entregue o diagnóstico consolidado sem editar código.
