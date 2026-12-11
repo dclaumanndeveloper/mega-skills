@@ -22,4 +22,6 @@ description: "Use when planning risk-based software QA, running manual explorato
 
 Ao alterar o checkout, explore interrupção de pagamento, retorno ao carrinho e nova tentativa após recusa com dados de teste. Se o carrinho perder o estado, registre o build e os passos de reprodução e confirme a correção no build atualizado.
 
+[user-acceptance-testing](../user-acceptance-testing/SKILL.md) para homologação com representantes e aceite do negócio.
+
 Em instalação parcial, use as verificações equivalentes do projeto e registre as pendências.
