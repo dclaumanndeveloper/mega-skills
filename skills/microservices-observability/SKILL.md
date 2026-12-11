@@ -40,6 +40,12 @@ Implement observability for the critical flows, from the initial request to the 
 2. Measure acceptance-to-completion latency and deadline attainment per logical operation. Count retries and redeliveries as separate attempts. Evaluate cohorts whose deadlines have elapsed and count overdue pending work as misses. Report younger pending work separately. Define cancellation, permanent failure and late completion semantics. Reconcile against authoritative state and distinguish missing telemetry from an idle workflow.
 3. Alert on sustained misses or overdue work and link queue age, retries and completion rate. Delay a worker in staging while the API accepts requests. Verify overdue work appears before completion, delayed success is recorded once and recovery does not rewrite earlier misses.
 
+## Production change markers
+
+1. Publish deployment, feature flag, configuration and rollback events from authoritative systems. Record a stable event ID, service, environment, revision, effective UTC timestamp, affected region or cohort, and a link to the change record. Distinguish request, completion and verified traffic exposure. Exclude values that carry secrets or personal data.
+2. Upsert duplicate events by stable ID and preserve lifecycle transitions. Show markers in dashboards scoped to the service and environment. Compare exposed and control cohorts in matching windows and check traffic volume, concurrent changes, and telemetry gaps before attributing a regression. Keep unique change IDs out of metric labels.
+3. In staging, enable a flag for a small cohort and verify that the marker aligns with observed exposure. Compare errors and latency between cohorts. Reprocess an event and roll back the flag, checking that deduplication works and the rollback is visible. Record configuration, evidence and limitations.
+
 ### Example
 
 An API accepts orders, publishes to a queue and returns success, but the worker is behind. Propagate the context through the message and link the processing attempts to the original event. Show the queue's age, the completion rate and the worker's errors on the dashboard. Fire the lag alert even when the API is available and validate the flow with synthetic data.

@@ -40,6 +40,12 @@ Implemente observabilidade para os fluxos críticos, da requisição inicial ao 
 2. Meça latência do aceite à conclusão e cumprimento de prazo por operação lógica. Conte retentativas e reentregas separadamente. Calcule o cumprimento em grupos com prazo já vencido e conte pendências vencidas como falhas de prazo. Informe separadamente pendências dentro do prazo. Defina cancelamento, falha definitiva e conclusão tardia. Concilie com o estado oficial e diferencie falta de telemetria de ausência de trabalho.
 3. Alerte por atrasos sustentados ou pendências vencidas e vincule idade da fila, retentativas e taxa de conclusão. Atrase um worker em homologação enquanto a API aceita solicitações. Confira se pendências vencidas aparecem antes da conclusão, se cada sucesso tardio é registrado uma vez e se a recuperação preserva os atrasos anteriores.
 
+## Marcadores de mudanças em produção
+
+1. Publique eventos de deploy, feature flags, configuração e reversão a partir das fontes oficiais. Registre identificador estável, serviço, ambiente, revisão, horário efetivo em UTC, região ou grupo afetado e link para a mudança. Diferencie solicitação, conclusão e exposição verificada do tráfego. Exclua segredos e dados pessoais.
+2. Elimine duplicatas pelo identificador estável e preserve as transições. Mostre marcadores nos painéis por serviço e ambiente. Compare grupos expostos e de controle em janelas equivalentes e confira volume, mudanças simultâneas e lacunas de telemetria antes de atribuir uma regressão. Mantenha IDs únicos de mudanças fora dos rótulos de métricas.
+3. Em homologação, habilite uma flag para um grupo pequeno e verifique que o marcador coincide com a exposição observada. Compare erros e latência dos grupos. Reprocesse um evento e reverta a flag, verificando deduplicação e visibilidade da reversão. Registre configuração, evidências e limitações.
+
 ### Exemplo
 
 Uma API aceita pedidos, publica em uma fila e devolve sucesso, mas o worker está atrasado. Propague o contexto pela mensagem e relacione as tentativas de processamento ao evento original. Mostre no painel a idade da fila, a taxa de conclusão e os erros do worker. Dispare o alerta de atraso mesmo quando a API estiver disponível e valide o fluxo com dados sintéticos.
