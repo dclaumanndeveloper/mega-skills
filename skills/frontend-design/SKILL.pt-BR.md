@@ -54,5 +54,7 @@ Em um painel de faturas, descubra se a tarefa principal é comparar valores e ve
 - [Desenvolvimento de editores de texto rico](../rich-text-editor-development/SKILL.md)
 - [Paletas de comandos e atalhos de teclado](../command-palette-and-keyboard-shortcuts/SKILL.md)
 - [Layouts de impressão pelo navegador](../browser-print-layouts/SKILL.md)
+- [Players web acessíveis de áudio e vídeo](../accessible-web-media-player/SKILL.md)
+- [Upload de arquivos na interface](../frontend-file-upload-experience/SKILL.md)
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
