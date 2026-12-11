@@ -3,23 +3,23 @@ name: entity-resolution-and-record-linkage
 description: "Use when records across data sources lack a common reliable identifier or may represent duplicate entities. Use ao identificar correspondências entre registros de fontes diferentes e avaliar vínculos ambíguos."
 ---
 
-# Resolução de entidades entre fontes
+# Cross-source entity resolution
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Review and diagnosis
 
-1. Defina qual entidade precisa ser identificada, como pessoa, conta ou organização, e para qual finalidade. Mapeie o escopo de acesso e os identificadores por fonte, incluindo quais são únicos, compartilhados, reciclados ou incompletos. Trate ausência de um atributo como ausência de evidência.
-2. Avalie normalização e geração de pares candidatos sem perder os valores originais autorizados. Defina regras de correspondência, evidências contraditórias e critérios para aceitação, rejeição e revisão. Um contato compartilhado, como o telefone de uma família, pode indicar candidatos sem provar identidade individual.
-3. Prepare uma amostra rotulada com correspondências e não correspondências, incluindo casos ambíguos e dados ausentes. Defina o custo de um vínculo indevido e de uma correspondência perdida e os limites aceitáveis. Em modo somente leitura, entregue o diagnóstico e a proposta sem modificar vínculos ou fontes.
+1. Define the entity to identify, such as a person, account, or organization, and the purpose of linkage. Map access scope and identifiers by source, including unique, shared, recycled, and incomplete identifiers. Treat missing attributes as missing evidence.
+2. Evaluate normalization and candidate pair generation while retaining authorized original values. Define match rules, contradictory evidence, and criteria for acceptance, rejection, and review. A shared contact detail such as a household phone number can suggest candidates without establishing individual identity.
+3. Prepare a labeled sample of matches and nonmatches with ambiguous cases and missing data. Define the costs and acceptable limits for false links and missed matches. In read-only mode, deliver the diagnosis and proposal without changing links or source data.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Implemente o vínculo com identificadores confiáveis quando disponíveis e use comparação de atributos para os casos restantes. Use apenas atributos autorizados e preserve os limites entre organizações. Registre separadamente os resultados de aceitação, rejeição e revisão com motivo e versão da regra. Ao agrupar registros, verifique conflitos no grupo inteiro antes de aceitar correspondências transitivas.
-2. Versione o mapa entre identificadores das fontes e a entidade resolvida. Mantenha evidência e procedência suficientes para desfazer um vínculo, com acesso restrito e sem cópias desnecessárias de dados pessoais. Encaminhe casos ambíguos para revisão autorizada. Uma fusão de dados na fonte exige escopo, autorização e plano de reversão próprios.
-3. Valide em uma amostra rotulada independente da usada para ajustar regras e limites. Meça precisão, cobertura de correspondências verdadeiras, falsos vínculos e correspondências perdidas. Inclua a perda de pares na geração de candidatos, a taxa de revisão e a variação por fonte ou qualidade dos atributos. Teste identificadores conflitantes, contatos compartilhados e reprocessamento.
-4. Compare o mapa candidato com o anterior antes de disponibilizá-lo. Revise grupos que cresceram ou se dividiram e verifique o impacto nos consumidores. Use `data-lineage-catalog` para registrar a procedência e `cross-system-data-reconciliation` para comparar valores quando o vínculo já estiver estabelecido.
+1. Link records using reliable identifiers when available and compare attributes for remaining cases. Use authorized attributes and preserve organizational boundaries. Record acceptance, rejection, and review decisions separately with reasons and rule versions. Before accepting transitive matches, check for conflicts across the full group.
+2. Version the mapping from source identifiers to resolved entities. Keep enough evidence and provenance to undo links, restrict access, and minimize copies of personal data. Route ambiguous cases to authorized reviewers. Merging source records requires its own scope, authorization, and rollback plan.
+3. Validate on a labeled sample independent of rule and threshold tuning. Measure precision, recall, false links, and missed matches. Include pairs lost during candidate generation, the review rate, and variation by source or attribute quality. Test conflicting identifiers, shared contacts, and reprocessing.
+4. Compare the candidate mapping with the prior version before publishing it. Review groups that expanded or split and check downstream impact. Use `data-lineage-catalog` to record provenance and `cross-system-data-reconciliation` to compare values once a link is established.
 
-Entregue o contrato de identidade, as regras e limites, o mapa versionado ou proposto, os casos pendentes de revisão e as métricas da validação.
+Deliver the identity contract, rules and thresholds, versioned or proposed mapping, pending review cases, and validation metrics.
 
-### Exemplo
+### Example
 
-Para unir cadastros de dois sistemas sem identificador comum, compare nome, data e endereço normalizados, classifique os pares como certos, prováveis ou ambíguos e envie os ambíguos para revisão manual.
+To link records from two systems without a shared identifier, compare normalized names, dates, and addresses. Classify pairs as confirmed, likely, or ambiguous and send ambiguous pairs for manual review.

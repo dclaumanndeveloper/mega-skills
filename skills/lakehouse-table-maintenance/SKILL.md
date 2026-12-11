@@ -3,23 +3,23 @@ name: lakehouse-table-maintenance
 description: "Use when maintaining lakehouse tables with small files, compaction, or snapshot and file retention. Use ao planejar compactação e expiração segura em tabelas Iceberg ou Delta Lake."
 ---
 
-# Manutenção de tabelas lakehouse
+# Lakehouse table maintenance
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Review and diagnosis
 
-1. Identifique formato, catálogo, versões dos motores e operações suportadas. Mapeie escritores, leitores longos, streams, checkpoints e consultas históricas. Meça tamanho e número de arquivos, latência, custo de leitura e crescimento de metadados.
-2. Selecione partições e critérios de compactação com base na carga observada. Defina a janela mínima de retenção a partir das transações em andamento, do atraso e da recuperação dos leitores, das consultas históricas e das políticas aplicáveis. Registre snapshots ou referências que precisam ser preservados e quem os usa.
-3. Separe reescrita de arquivos, expiração de versões e remoção física. Identifique quais garantias vêm do formato e quais dependem do motor. Em modo somente leitura, entregue o inventário, os candidatos e o plano de validação.
+1. Identify the table format, catalog, engine versions, and supported operations. Map writers, long-running readers, streams, checkpoints, and historical queries. Measure file sizes and counts, latency, read cost, and metadata growth.
+2. Select partitions and compaction criteria based on observed workloads. Set minimum retention based on in-flight transactions, reader lag and recovery, historical queries, and applicable policies. Record snapshots or references that need protection and who uses them.
+3. Distinguish file rewrites, version expiration, and physical deletion. Identify guarantees provided by the format and those that depend on the engine. In read-only mode, deliver the inventory, candidates, and validation plan.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Use as operações nativas e compatíveis com os leitores. Compacte um subconjunto em teste e compare o mesmo recorte lógico antes e depois. Confira contagens, chaves, métricas e exclusões. Com escritas concorrentes, verifique se a publicação usa o controle transacional do formato. Em conflito, reavalie a versão atual antes de repetir a reescrita.
-2. Teste ingestão durante a compactação, consultas longas e retomada de streams a partir de checkpoints relevantes. Confirme que escritas novas e exclusões são preservadas e que leitores não interpretam a reescrita física como novos fatos. Meça arquivos, latência, custo e impacto no atraso de ingestão.
-3. Antes de expirar versões ou remover arquivos, confira a retenção vigente, referências protegidas e a retomada dos consumidores. Liste candidatos quando houver modo de simulação e confirme o recorte autorizado. Em Iceberg, considere as referências e as operações nativas de expiração e limpeza. Em Delta Lake, confira retenção do log e dos arquivos conforme a versão e os consumidores. Preserve recursos quando não conseguir verificar se ainda são referenciados. Use `data-retention-lifecycle` para as regras de guarda e `backup-and-recovery` quando houver requisito de restauração independente.
-4. Registre versões, partições e resultados. Verifique novamente as consultas e os checkpoints protegidos após as etapas autorizadas. Documente o que pode ser revertido enquanto os arquivos existem e como recuperar dados quando a remoção física inviabilizar essa reversão.
+1. Use native operations compatible with readers. Compact a subset in a test environment and compare the same logical slice before and after. Verify counts, keys, metrics, and deletes. With concurrent writes, confirm that publishing uses the format's transaction controls. On conflict, recheck the current version before retrying.
+2. Test ingestion during compaction, long queries, and stream recovery from relevant checkpoints. Confirm new writes and deletes are preserved and readers do not treat physical rewrites as new facts. Measure file counts, latency, cost, and impact on ingestion lag.
+3. Before expiring versions or deleting files, check current retention, protected references, and consumer recovery. List candidates when dry run is available and verify the authorized scope. For Iceberg, account for references and native expiration and cleanup operations. For Delta Lake, verify log and file retention for the version and consumers. Preserve resources whose references cannot be verified. Use `data-retention-lifecycle` for retention rules and `backup-and-recovery` when independent restoration is required.
+4. Record versions, partitions, and results. Recheck protected queries and checkpoints after authorized operations. Document rollback options while files still exist and recovery steps after physical deletion prevents rollback.
 
-Entregue o diagnóstico, a política de compactação e expiração, os resultados dos ensaios e as operações pendentes ou realizadas.
+Deliver the diagnosis, compaction and expiration policy, drill results, and pending or completed operations.
 
-### Exemplo
+### Example
 
-Se uma tabela acumulou milhares de arquivos pequenos, agende a compactação fora do horário de pico e a expiração de snapshots respeitando a retenção, e confirme que leituras e o histórico necessário continuam íntegros.
+When a table accumulates thousands of small files, schedule compaction outside peak hours and expire snapshots within retention rules. Verify that reads and required history remain intact.
