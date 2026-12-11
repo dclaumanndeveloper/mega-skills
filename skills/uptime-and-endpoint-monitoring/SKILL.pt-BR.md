@@ -22,3 +22,5 @@ Monitore uma API pública de duas regiões e confirme que falha na sonda e falha
 - [microservices-observability](../microservices-observability/SKILL.md)
 
 Em instalação parcial, use verificações equivalentes e registre as pendências.
+
+Consulte [network-observability-and-diagnostics](../network-observability-and-diagnostics/SKILL.md).
