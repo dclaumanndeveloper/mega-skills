@@ -3,31 +3,31 @@ name: react-nextjs-performance
 description: "Use when auditing or improving React and Next.js performance, including App Router and Pages Router. Use ao medir e corrigir gargalos de desempenho em React e Next.js."
 ---
 
-# Desempenho em React e Next.js
+# React and Next.js performance
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Identifique versões, rotas críticas, modelo de renderização e ferramentas de build. Em Next.js, determine se a rota usa App Router ou Pages Router. Leia as estratégias de busca de dados, cache e carregamento de componentes.
-2. Meça uma referência com build de produção e condições registradas, incluindo rota, dados, dispositivo, rede e estado do cache. Use perfis do navegador, React Profiler, análise de bundle e telemetria disponível. Distinga medições de laboratório de dados de usuários.
-3. Investigue requisições em cascata, volume de JavaScript por rota, custo de hidratação, renderizações repetidas e tarefas longas. Relacione cada achado à evidência e defina qual métrica deve melhorar, como LCP, latência de uma interação observada ou bytes transferidos.
-4. Entregue a referência, os gargalos priorizados e os critérios de aceite. Para pedidos de auditoria, encerre após o diagnóstico.
+1. Identify versions, critical routes, rendering model, and build tools. Determine whether each Next.js route uses App Router or Pages Router. Review data fetching, caching, and component loading.
+2. Establish a production-build baseline with recorded route, data, device, network, and cache state. Use browser profiling, React Profiler, bundle analysis, and available telemetry. Distinguish lab measurements from field data.
+3. Investigate waterfalls, JavaScript bytes per route, hydration cost, repeated renders, and long tasks. Tie each finding to evidence and choose the target metric, such as LCP, observed interaction latency, or transferred bytes.
+4. Deliver the baseline, prioritized bottlenecks, and acceptance criteria. For audits, stop after diagnosis.
 
-## Parte 2 — Implementação e testes
+## Part 2 — Implementation and testing
 
-1. Em React sem Next.js, elimine buscas redundantes ou sequenciais quando forem independentes, revise assinaturas e contextos que provoquem novas renderizações e adie código fora da jornada inicial. Aplique memoização a partir de um gargalo medido.
-2. No App Router, revise limites entre componentes de servidor e cliente, streaming e estratégias de busca e revalidação suportadas pela versão. Mantenha dados personalizados fora de caches compartilhados e preserve a interação onde ela exige código no cliente.
-3. No Pages Router, revise a escolha entre renderização no servidor, geração estática e busca no cliente conforme a necessidade de atualização e personalização. Meça o volume de propriedades serializadas, o JavaScript por página e as dependências carregadas globalmente.
-4. Compare a versão anterior e a candidata nas mesmas condições, com repetições suficientes para observar variação. Verifique carregamento inicial e navegação, interações, erros, estados de carregamento e isolamento de dados quando mudar o cache.
-5. Entregue as alterações, os resultados por rota, os comandos de reprodução e as condições não verificadas. Defina verificações de regressão quando a tarefa incluir integração ao CI.
+1. In React without Next.js, remove redundant fetches, parallelize independent requests, review subscriptions and contexts causing re-renders, and defer code outside the initial journey. Memoize only where measurements support it.
+2. In App Router, review server/client boundaries, streaming, and supported fetching and revalidation strategies. Keep personalized data out of shared caches and preserve interactions that require client code.
+3. In Pages Router, choose server rendering, static generation, or client fetching based on freshness and personalization needs. Measure serialized props, page JavaScript, and global dependencies.
+4. Compare old and candidate builds under the same conditions with enough runs to observe variation. Verify initial load, navigation, interactions, errors, loading states, and data isolation after cache changes.
+5. Deliver changes, route-level results, reproduction commands, and unverified conditions. Define regression checks when CI integration is requested.
 
-### Exemplo
+### Example
 
-Se uma página do Next.js carrega lenta, meça o LCP e o tamanho do JavaScript, mova a busca de dados para o servidor, carregue sob demanda os componentes pesados e confirme a melhora nas métricas.
+If a Next.js page loads slowly, measure LCP and JavaScript size, move suitable fetching to the server, lazy-load heavy components, and verify improvement.
 
-## Referência e skill relacionada
+## Reference and related skills
 
-- [Vercel Agent Skills — React Best Practices](https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices) para padrões de renderização e busca de dados. Esta skill acrescenta diagnóstico por roteador e comparação reproduzível antes e depois.
-- [frontend-performance-optimization](../frontend-performance-optimization/SKILL.md) para métricas e limites de desempenho no CI.
-- [frontend-state-and-data-fetching](../frontend-state-and-data-fetching/SKILL.md) para cache de dados e estados de carregamento.
+- [Vercel Agent Skills — React Best Practices](https://github.com/vercel-labs/agent-skills/tree/main/skills/react-best-practices) for rendering and data fetching patterns. This skill adds router-specific assessment and reproducible comparisons.
+- [frontend-performance-optimization](../frontend-performance-optimization/SKILL.md) for performance metrics and CI budgets.
+- [frontend-state-and-data-fetching](../frontend-state-and-data-fetching/SKILL.md) for query caching and loading states.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
