@@ -3,35 +3,35 @@ name: orm-schema-remediation
 description: Use when implementing fixes from an orm-schema-validation report covering ORM mappings, missing or pending migrations, and physical database schema drift. Use também para corrigir divergências de mapeamento ORM, migrations pendentes e drift no banco de dados.
 ---
 
-# Correção de divergências de esquema com ORM
+# ORM schema remediation
 
-Use o relatório de `orm-schema-validation`. Implemente as alterações de código e migrations justificadas pelas evidências. Registre o que foi validado localmente e o que depende do ambiente.
+Use the `orm-schema-validation` report. Implement code and migration changes supported by evidence. Record local validation and checks that depend on a specific environment.
 
-## 1. Confirmar cada divergência
+## 1. Confirm each discrepancy
 
-- Registre a revisão do relatório e a revisão atual. Confirme serviço, ORM e versão, datasource, dialeto, schema e ambiente pelas configurações do projeto. Preserve credenciais e mudanças locais.
-- Compare o mapeamento, o histórico versionado e, quando autorizado, o histórico aplicado e o catálogo em leitura. Se a evidência física vier de um dump, registre sua data. Se faltar evidência, peça o artefato necessário e avance com os achados independentes.
-- Determine o estado desejado pelas regras de negócio, decisões registradas e contratos da aplicação. Quando houver conflito que exija uma decisão de negócio, registre o ponto e preserve os dados até resolvê-lo.
+- Record the report revision and current revision. Confirm service, ORM and version, data source, dialect, schema, and environment through project configuration. Protect credentials and preserve local changes.
+- Compare the mappings with version-controlled migration history and, when authorized, read applied migration history and the physical catalog. Record the date of any dump used as physical evidence. If evidence is missing, request the relevant artifact and proceed with independent findings.
+- Determine the desired state from business rules, recorded decisions, and application contracts. Record conflicts that require a business decision and preserve the underlying data pending resolution.
 
-## 2. Implementar a correção adequada
+## 2. Implement the appropriate fix
 
-| Situação confirmada | Ação |
+| Confirmed situation | Action |
 | --- | --- |
-| Mapeamento incorreto | Corrija os modelos ou a configuração conforme o contrato do esquema. Verifique os consumidores afetados. |
-| Alteração desejada sem migration | Gere uma nova migration usando o fluxo do projeto e revise o DDL para o dialeto detectado. |
-| Migration pendente explica a diferença | Use a migration existente. Verifique seus pré-requisitos e registre a ordem de execução. |
-| Catálogo diverge do histórico aplicado | Investigue alterações manuais, falhas parciais e alvo incorreto. Se precisar reparar o esquema, preserve o histórico aplicado e prepare uma correção compatível com os estados de origem verificados. |
-| Diferença intencional, já corrigida ou sem evidência | Registre o estado e a evidência ou a verificação pendente. |
+| Incorrect mapping | Correct models or configuration according to the schema contract. Verify affected consumers. |
+| Intended change with no migration | Follow the project workflow to generate a migration and review its DDL for the detected dialect. |
+| A pending migration explains the discrepancy | Reuse the existing migration. Verify prerequisites and record execution order. |
+| The catalog diverges from applied history | Investigate manual changes, partial failure, and incorrect targets. If repair is needed, preserve applied history and prepare a correction compatible with verified starting states. |
+| Intentional, already fixed, or unsupported by evidence | Record the status and evidence or pending verification. |
 
-- Antes de impor restrições ou converter tipos, verifique quais dados existentes são incompatíveis. Use uma regra de tratamento confirmada para preencher ou transformar valores. Quando a regra estiver em aberto, deixe a etapa que depende dela pendente.
-- Quando versões da aplicação coexistirem, planeje a ordem entre código, preparação dos dados e restrições. Considere escritas concorrentes, bloqueios, transações suportadas pelo dialeto, recuperação após falha e reversão. Use etapas compatíveis com os estados intermediários.
-- Gere os artefatos no repositório. Execute migrations em banco isolado de teste quando disponível. Para aplicar em um banco compartilhado, confirme autorização para o ambiente e verifique as pré-condições naquele alvo.
+- Before imposing constraints or converting types, identify incompatible existing data. Use a confirmed rule to backfill or transform values. Defer dependent steps while the rule is undecided.
+- When app versions coexist, plan the order of code changes, data preparation, and constraints. Account for concurrent writes, locks, dialect-specific transaction support, failure recovery, and rollback. Use steps compatible with intermediate states.
+- Generate artifacts in the repository. Run migrations in an isolated test database when available. Before applying them to a shared database, confirm authorization for the environment and verify prerequisites against that target.
 
-## 3. Verificar e entregar
+## 3. Verify and deliver
 
-- Revise o diff e execute validações do ORM e os testes relevantes. Quando possível, teste a sequência desde um banco vazio e desde o estado anterior representativo. Confira o catálogo e o histórico resultantes com o procedimento de `orm-schema-validation`.
-- Resuma cada achado com a causa, a mudança, os arquivos e a evidência de verificação. Indique pré-condições, ordem de implantação, estratégia de recuperação e pendências por ambiente. Diferencie alterações preparadas no repositório de migrations efetivamente aplicadas.
+- Review the diff and run ORM validation and relevant tests. Where possible, test migrations from both an empty database and a representative prior state. Verify resulting catalog and history using the `orm-schema-validation` procedure.
+- Summarize each finding with its cause, change, files, and validation evidence. Record prerequisites, rollout order, recovery strategy, and pending checks per environment. Distinguish repository changes from migrations actually applied.
 
-### Exemplo
+### Example
 
-Uma coluna ainda aceita nulos e a migration de `NOT NULL` está pendente. Reutilize a migration. Verifique a existência de nulos, confirme a regra de preenchimento e garanta que a aplicação deixe de gravar nulos durante a transição. Teste a sequência em banco isolado e registre o que falta verificar no ambiente alvo.
+A column still accepts nulls and its `NOT NULL` migration is pending. Reuse the migration. Check for nulls, confirm the backfill rule, and ensure the app stops writing nulls during the transition. Test the sequence in an isolated database and document remaining checks for the target environment.

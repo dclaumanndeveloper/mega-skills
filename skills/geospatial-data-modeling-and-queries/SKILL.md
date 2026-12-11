@@ -3,23 +3,23 @@ name: geospatial-data-modeling-and-queries
 description: "Use when storing or querying points, polygons, distances, or service areas. Use ao modelar dados geoespaciais ou validar buscas por proximidade e pertencimento a áreas."
 ---
 
-# Modelagem e consultas geoespaciais
+# Geospatial data modeling and queries
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Review and diagnosis
 
-1. Escolha uma consulta piloto. Inventarie origem, sistema de referência de coordenadas (CRS), ordem dos eixos, precisão, unidades e cobertura dos dados. Confirme as convenções de cada formato. Em GeoJSON, por exemplo, a ordem é longitude e latitude. Use pontos de referência conhecidos para detectar eixos invertidos mesmo quando os dois valores estiverem dentro dos intervalos válidos.
-2. Defina o significado de cada operação. Para raio, documente unidade, precisão e inclusão do limite. Para áreas, defina como tratar bordas, buracos e áreas sobrepostas. Diferencie distância em linha reta de distância por rota quando ambas forem possíveis no produto.
-3. Avalie tipos espaciais, disponibilidade de índices e o CRS adequado ao alcance da consulta. Planeje o tratamento de geometrias inválidas, CRS desconhecido e coordenadas fora da cobertura. Documente restrições de acesso a localizações sensíveis. Em modo somente leitura, entregue o diagnóstico e o plano de teste.
+1. Choose a pilot query. Inventory sources, coordinate reference systems (CRS), axis order, precision, units, and coverage. Confirm the conventions of each format. GeoJSON, for example, uses longitude followed by latitude. Use known landmarks to detect swapped axes even when both coordinates fall within valid ranges.
+2. Define the semantics of each operation. For a radius, specify units, precision, and whether to include the boundary. For areas, define behavior for boundaries, holes, and overlaps. Distinguish straight-line and route distances where the product may use both.
+3. Assess spatial data types, index availability, and the CRS appropriate to the query's extent. Plan for invalid geometries, an unknown CRS, and coordinates outside coverage. Document access restrictions for sensitive locations. In read-only mode, deliver findings and a test plan.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Valide as entradas e declare o CRS de origem apenas quando conhecido. Transforme coordenadas com a operação adequada antes de consultar ou gravar. Diferencie atribuir um identificador de CRS de transformar os valores. Valide tipo, faixa, geometrias vazias, topologia e cobertura. Isole entradas duvidosas e revise o impacto de qualquer reparo.
-2. Use cálculo geodésico ou uma projeção adequada à região e à margem de erro aceita. Confira unidades e predicados na documentação do motor. No PostGIS, por exemplo, `ST_DWithin` sobre `geography` usa metros. Para incluir a borda de uma área, use um predicado de cobertura compatível, como `ST_Covers`, quando essa for a regra.
-3. Configure o índice que corresponda ao tipo e à expressão consultados. Confira o plano com volume e seletividade representativos. Use um predicado que possa aproveitar o índice e confirme o resultado exato quando a busca inicial for aproximada. Evite transformar a coluna indexada durante o filtro sem um índice adequado à expressão.
-4. Teste distâncias conhecidas, pontos no limite, dentro de buracos e fora da cobertura, eixos invertidos, CRS incorreto e polígonos inválidos. Inclua polos ou antimeridiano quando fizerem parte do alcance. Compare os resultados com uma referência e meça desempenho. Use `database-performance-optimization` para aprofundar o plano e `data-quality-validation` para automatizar verificações recorrentes.
+1. Validate inputs and declare the source CRS only when known. Apply the appropriate coordinate transformation before querying or storing data. Distinguish assigning a CRS identifier from transforming coordinate values. Validate geometry types, ranges, empty geometries, topology, and coverage. Isolate questionable inputs and review the impact of any repair.
+2. Use geodesic calculations or a projection suited to the query area and acceptable error margin. Check units and predicates in the engine documentation. In PostGIS, for example, `ST_DWithin` on `geography` uses meters. To include an area boundary, use a suitable coverage predicate such as `ST_Covers` when the rule calls for it.
+3. Configure an index that matches the type and queried expression. Check plans at representative volumes and selectivity. Use an index-compatible predicate and verify exact results after approximate filtering. Transform an indexed column in a filter only when its expression has a suitable index.
+4. Test known distances, boundary points, points inside holes and outside coverage, reversed axes, an incorrect CRS, and invalid polygons. Include the poles or antimeridian when in scope. Compare results with a reference and measure performance. Use `database-performance-optimization` to analyze plans and `data-quality-validation` to automate recurring checks.
 
-Entregue o esquema e as convenções de coordenadas, a consulta piloto ou proposta, as regras de fronteira e os resultados funcionais e de desempenho.
+Deliver the schema and coordinate conventions, the pilot or proposed query, boundary rules, and functional and performance results.
 
-### Exemplo
+### Example
 
-Para buscar lojas em até 5 km, armazene coordenadas em um tipo geográfico com índice espacial, confirme a ordem longitude e latitude do GeoJSON, calcule a distância em metros e não em graus e teste com um ponto no limite e com uma loja fora da cobertura.
+To find stores within 5 km, store coordinates using a geographic type with a spatial index, confirm GeoJSON longitude-latitude order, compute distance in meters, and test a point on the boundary and a store outside the search area.
