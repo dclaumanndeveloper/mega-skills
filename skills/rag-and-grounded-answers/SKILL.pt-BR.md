@@ -33,3 +33,5 @@ Para um assistente que responde com base na documentação interna, indexe só a
 - [conversational-assistant-design](../conversational-assistant-design/SKILL.md) para o desenho da conversa em torno das respostas citadas.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+
+Consulte [rag-retrieval-and-grounding-evaluation](../rag-retrieval-and-grounding-evaluation/SKILL.md).
