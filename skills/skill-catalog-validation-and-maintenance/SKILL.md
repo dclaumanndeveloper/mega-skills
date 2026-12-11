@@ -3,29 +3,29 @@ name: skill-catalog-validation-and-maintenance
 description: "Use when validating or maintaining an Agent Skills repository, its documentation, or installation workflow. Use ao conferir SKILL.md, catálogo, contagens, links e instalação de skills."
 ---
 
-# Validação e manutenção do catálogo de skills
+# Skill catalog validation and maintenance
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Review and diagnosis
 
-1. Identifique a branch de referência, a estrutura das skills, o formato do catálogo e os agentes que o projeto declara suportar. Leia o README, os comandos de instalação e as regras de contribuição existentes.
-2. Compare os caminhos dos arquivos SKILL.md com as entradas do catálogo. Identifique skills ausentes, entradas órfãs, caminhos repetidos e divergências entre os subtotais, a soma e o total de arquivos.
-3. Valide o cabeçalho YAML e confira se o campo name corresponde à pasta, a descrição indica quando aplicar a skill e os links relativos apontam para arquivos existentes. Considere que uma instalação parcial pode não incluir as skills relacionadas.
-4. Antes de aprovar uma skill nova, procure candidatas por termos e sinônimos em todas as categorias e compare os `SKILL.md` por gatilhos, objetivos, fluxo e entregáveis. Se houver duplicação ou sobreposição funcional, encaminhe a ampliação ou consolidação de uma skill existente. Para uma nova skill, verifique se a entrega registra as candidatas comparadas e a lacuna de escopo.
-5. Para mudanças de conteúdo, use exemplos de pedidos dentro e fora do escopo. Registre quais verificações podem rodar automaticamente e quais exigem uma sessão real no agente. Em pedidos de auditoria, entregue apenas diagnóstico, evidências e correções propostas.
+1. Identify the reference branch, skill layout, catalog format, and supported agents. Read the README, installation commands, and contribution rules.
+2. Compare SKILL.md paths with catalog entries. Identify missing skills, orphaned entries, duplicate paths, and discrepancies among category subtotals, their sum, and the file count.
+3. Validate YAML frontmatter. Verify that the name matches the directory, the description explains when to use the skill, and relative links resolve. In a partial installation, note which related skills are unavailable.
+4. Before approving a new skill, search related terms and synonyms across all categories. Compare candidate `SKILL.md` files by triggers, goals, workflow, and deliverables. Extend or consolidate an existing skill if scopes duplicate or overlap. Verify that a new skill documents the candidates compared and the gap it fills.
+5. For content changes, use examples of in-scope and out-of-scope requests. Record which checks can run automatically and which require a live agent session. For audits, deliver only the diagnosis, evidence, and proposed fixes.
 
-## Parte 2 — Implementação e testes
+## Part 2 — Implementation and testing
 
-1. Corrija a entrada do catálogo junto com a mudança da skill. Recalcule subtotais a partir das seções e cruze o total com o inventário real. Trate divergências de caminho mesmo quando os números coincidirem.
-2. Quando a tarefa incluir automação, reutilize o CI e as ferramentas existentes. Valide YAML com um parser, confira a correspondência entre arquivos e catálogo e faça a verificação apontar o arquivo, a seção ou a referência incorreta. Separe falhas locais determinísticas de indisponibilidade de links externos.
-3. Teste a instalação em um diretório isolado com o comando documentado e confira os arquivos instalados. Para agentes disponíveis, teste pedidos representativos e registre o resultado observado. Quando só for possível verificar a instalação, reporte a execução no agente como pendente.
-4. Se a skill usar material externo, escreva o fluxo em linguagem própria, registre a referência e verifique a licença antes de reutilizar conteúdo ou código. Preserve as atribuições exigidas.
-5. Após uma publicação autorizada, confirme a branch, releia o README e compare novamente o inventário remoto com o catálogo. Entregue as alterações, as contagens, as verificações executadas e o que ficou pendente.
+1. Update the catalog entry alongside the skill. Recalculate section subtotals and compare the overall count with the actual inventory. Resolve path discrepancies even when counts match.
+2. When the task includes automation, reuse existing CI and tooling. Parse YAML, verify that files and catalog entries correspond, and report the specific file, section, or reference that is incorrect. Distinguish deterministic local failures from unavailable external links.
+3. Test installation in an isolated directory using the documented command and verify the installed files. For available agents, try representative requests and record observed results. When you can only verify installation, report agent execution as pending.
+4. If a skill uses external materials, write the workflow in your own words, cite the reference, and verify the license before reusing content or code. Preserve required attribution.
+5. After an authorized publication, verify the branch, reread the README, and compare the remote inventory with the catalog again. Deliver the changes, counts, checks run, and pending items.
 
-### Exemplo
+### Example
 
-Antes de aceitar um PR que adiciona uma skill, confira que a pasta e o `name` coincidem, que a descrição diz quando usar, que os links relativos existem, que a linha do catálogo e as contagens batem com os arquivos e que a skill não duplica o escopo de outra já existente.
+Before accepting a PR that adds a skill, verify that the directory and `name` match, the description explains when to use it, relative links resolve, the catalog entry and counts match the files, and the skill does not duplicate existing scope.
 
-## Referência e skills relacionadas
+## Reference and related skills
 
-- [Anthropic Skills — skill-creator](https://github.com/anthropics/skills/tree/main/skills/skill-creator) para desenho, avaliação e refinamento de skills. O fluxo deste catálogo acrescenta conferência de inventário, subtotais e instalação.
-- [automated-regression-testing](../automated-regression-testing/SKILL.md) para integrar verificações ao CI.
+- [Anthropic Skills — skill-creator](https://github.com/anthropics/skills/tree/main/skills/skill-creator) for skill design, evaluation, and refinement. This catalog workflow adds inventory, subtotal, and installation checks.
+- [automated-regression-testing](../automated-regression-testing/SKILL.md) to integrate checks into CI.
