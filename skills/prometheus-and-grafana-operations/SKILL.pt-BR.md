@@ -22,3 +22,5 @@ Interrompa a coleta de um alvo em homologação e confirme que o painel e o aler
 - [microservices-observability](../microservices-observability/SKILL.md)
 
 Em instalação parcial, use verificações equivalentes e registre as pendências.
+
+Consulte [loki-and-tempo-operations](../loki-and-tempo-operations/SKILL.md).

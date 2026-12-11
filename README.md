@@ -196,12 +196,12 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Dados | 49 |
 | Desenvolvimento | 102 |
 | Entrega e CI/CD | 13 |
-| Operação e desempenho | 26 |
+| Operação e desempenho | 27 |
 | IA e agentes | 26 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 31 |
 | Produto e gestão de engenharia | 10 |
-| **Total do repositório** | **354** |
+| **Total do repositório** | **355** |
 
 ### Segurança
 
@@ -481,6 +481,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | --- | --- |
 | [`microservices-observability`](skills/microservices-observability/SKILL.md) | Instrumenta métricas, logs e traces e configura painéis e alertas. |
 | [`prometheus-and-grafana-operations`](skills/prometheus-and-grafana-operations/SKILL.md) | Configura coleta Prometheus, regras PromQL e painéis Grafana versionados. |
+| [`loki-and-tempo-operations`](skills/loki-and-tempo-operations/SKILL.md) | Opera ingestão, retenção, consultas e correlação de logs e traces com Loki e Tempo. |
 | [`telemetry-governance-and-cost-control`](skills/telemetry-governance-and-cost-control/SKILL.md) | Atribui custos de telemetria e valida limites de ingestão, cardinalidade e retenção. |
 | [`datadog-agent-apm-and-monitors`](skills/datadog-agent-apm-and-monitors/SKILL.md) | Configura Datadog Agent, APM, correlação e monitores. |
 | [`opentelemetry-collector-configuration`](skills/opentelemetry-collector-configuration/SKILL.md) | Configura e valida pipelines, filas e exportação do OpenTelemetry Collector. |

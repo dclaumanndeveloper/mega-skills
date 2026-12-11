@@ -22,3 +22,5 @@ Disable one scrape target in staging and verify dashboard and alert outcomes dif
 - [microservices-observability](../microservices-observability/SKILL.md)
 
 In a partial installation, use equivalent checks and record pending items.
+
+See [loki-and-tempo-operations](../loki-and-tempo-operations/SKILL.md).
