@@ -3,23 +3,23 @@ name: graph-data-modeling-and-queries
 description: "Use when designing graph data models or validating multi-hop queries with cycles, multiple paths, or high-degree nodes. Use ao modelar bancos de grafos ou testar consultas que percorrem relações."
 ---
 
-# Modelagem e consultas em bancos de grafos
+# Graph data modeling and queries
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Review and diagnosis
 
-1. Escolha as perguntas que dependem de percorrer relações. Compare o custo e a clareza de um grafo com o modelo atual e registre quais consultas justificam a mudança. Defina se o grafo será fonte oficial ou uma visão derivada e, nesse caso, indique a origem e a defasagem aceitável.
-2. Para grafos de conhecimento, modele entidades e relações a partir de uma ontologia simples e versionada (tipos, relações permitidas e sinônimos), registre a fonte e a data de cada fato, resolva entidades duplicadas e, quando usado com busca em documentos (RAG), recupere o subgrafo relevante e cite as fontes dos fatos. Mapeie tipos de nó e aresta, identidade estável, propriedades, direção e cardinalidade. Defina quando relações paralelas representam fatos distintos. Registre como tratar ciclos, registros ausentes, alterações e exclusões.
-3. Especifique o contrato das consultas. Declare ponto inicial, tipos e direções permitidos, profundidade máxima e se o resultado representa nós únicos, caminhos ou menor distância. Defina desempate, política para resultados truncados e limites de tempo e expansão. Documente o escopo autorizado de nós, arestas e propriedades. Em modo somente leitura, entregue o modelo, as consultas propostas e os testes.
+1. Identify questions that require traversing relationships. Compare the cost and clarity of a graph with the current model and record which queries justify the change. Decide whether the graph is authoritative or a derived view. For a derived view, identify sources and maximum acceptable lag.
+2. For knowledge graphs, model entities and relationships using a simple, versioned ontology of types, allowed relationships, and synonyms. Record each fact's source and date, resolve duplicate entities, and, when using document retrieval (RAG), retrieve the relevant subgraph and cite fact sources. Map node and edge types, stable identities, properties, direction, and cardinality. Define when parallel edges represent distinct facts and how to handle cycles, missing records, updates, and deletions.
+3. Define query contracts covering the starting point, allowed types and directions, maximum depth, and whether results represent unique nodes, paths, or shortest distance. Define tie-breaking, truncation policy, and time and expansion limits. Document authorized nodes, edges, and properties. In read-only mode, deliver the model, proposed queries, and tests.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Implemente um grafo piloto com o motor disponível. Use chaves e restrições de unicidade compatíveis com as identidades definidas. Garanta que a reexecução da carga ou sincronização não duplique nós ou arestas e preserve a distinção entre relações legítimas e duplicatas. Para grafos derivados, valide a representação de alterações, exclusões e referências ausentes.
-2. Implemente a consulta a partir de um ponto inicial seletivo. Limite profundidade e expansão e aplique filtros de tipo, direção e acesso durante a travessia. Separe as regras de visita usadas para alcançar nós das usadas para enumerar caminhos. Quando a consulta se limitar aos nós alcançáveis, devolva cada destino uma vez mesmo se houver vários caminhos válidos. Explique a cobertura quando um limite operacional for atingido.
-3. Compare com um conjunto pequeno de resultados conhecidos. Por exemplo, teste um produto que pode ser alcançado por dois caminhos a partir do mesmo fornecedor, um ciclo, um nó desconectado e um caminho imediatamente além do limite. Inclua um nó de alto grau e verifique que dados fora do escopo não aparecem nos resultados nem por caminhos intermediários.
-4. Confira o plano e as métricas em dados representativos, incluindo fan-out, latência e linhas intermediárias. Meça o efeito de índices, filtros e limites. Use `entity-resolution-and-record-linkage` para definir identidades entre fontes e `database-performance-optimization` para aprofundar o diagnóstico de desempenho.
+1. Build a pilot graph with the available engine. Use keys and uniqueness constraints consistent with the chosen identities. Ensure that repeated loads or synchronization preserve distinct legitimate relationships and never duplicate nodes or edges. For derived graphs, verify how updates, deletions, and missing references appear.
+2. Start queries from a selective entry point. Limit depth and expansion and apply type, direction, and access filters during traversal. Use visitation rules appropriate to node reachability or path enumeration. For reachability queries, return each destination once even if several valid paths lead to it. Explain result coverage when an operational limit is reached.
+3. Compare against a small set of known results. Test a product reachable by two paths from one supplier, a cycle, a disconnected node, and a path just beyond the depth limit. Include a high-degree node and verify that out-of-scope data stays out of results and intermediate paths.
+4. Check plans and metrics with representative data, including fan-out, latency, and intermediate rows. Measure the impact of indexes, filters, and limits. Use `entity-resolution-and-record-linkage` for cross-source identities and `database-performance-optimization` for further performance diagnosis.
 
-Entregue o modelo de nós e arestas, o contrato de travessia, as consultas piloto ou propostas e os resultados dos testes funcionais e de desempenho.
+Deliver the node and edge model, traversal contract, pilot or proposed queries, and functional and performance test results.
 
-### Exemplo
+### Example
 
-Para recomendar produtos comprados por quem comprou o mesmo item, modele clientes, produtos e compras como nós e arestas, parta de um cliente específico, limite a profundidade a dois saltos, trate nós muito conectados e compare o resultado com uma amostra conhecida e com a consulta relacional.
+To recommend products bought by customers who bought the same item, model customers, products, and purchases as nodes and edges. Start from one customer, cap depth at two hops, account for highly connected nodes, and compare results with a known sample and the relational query.
