@@ -3,29 +3,29 @@ name: systematic-bug-diagnosis
 description: "Use when diagnosing application bugs and validating fixes with regression tests. Use ao investigar bugs de aplicação, documentar a causa e validar correções."
 ---
 
-# Diagnóstico sistemático de bugs
+# Systematic bug diagnosis
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Reading and diagnosis
 
-1. Identifique o comportamento esperado, o observado, o impacto, o ambiente e a versão. Leia os contratos, o código e os testes do caminho afetado. Colete evidências sem expor dados pessoais ou segredos.
-2. Reproduza pelo ponto de entrada normal com dados representativos em ambiente de teste. Registre comando, entradas, estado inicial e resultado. Se a falha for intermitente ou faltar acesso, documente as condições verificadas e o que falta para confirmar a causa.
-3. Acompanhe o estado e os dados entre componentes até localizar o primeiro desvio. Compare com um caso bem-sucedido. Quando houver uma faixa confiável de revisões, considere uma busca binária em checkout isolado.
-4. Formule uma hipótese por vez e escolha uma verificação cujo resultado possa confirmá-la ou descartá-la. Entregue um relatório com reprodução, comportamento esperado e observado, evidências, causa confirmada ou hipótese, impacto e correção proposta. Para pedidos de diagnóstico, encerre após o relatório.
+1. Identify expected and observed behavior, impact, environment, and version. Review contracts, code, and tests for the affected path. Collect evidence without exposing personal data or secrets.
+2. Reproduce through the normal entry point with representative data in a test environment. Record commands, inputs, initial state, and outcomes. For intermittent failures or unavailable access, document verified conditions and what remains unknown.
+3. Trace state and data across components until you find the first divergence. Compare with a successful run. With a reliable revision range, consider bisecting in an isolated checkout.
+4. Test one hypothesis at a time with a check that can confirm or rule it out. Deliver a report with reproduction, expected and observed behavior, evidence, confirmed cause or hypothesis, impact, and proposed fix. For diagnosis requests, stop after the report.
 
-## Parte 2 — Implementação e testes
+## Part 2 — Implementation and testing
 
-1. Crie um teste de regressão pelo ponto de entrada que manifesta o problema. Confirme que ele falha antes da correção pelo motivo descrito. Quando a falha exigir infraestrutura indisponível, use a evidência reproduzível mais próxima e declare a limitação.
-2. Corrija a causa no componente responsável com a menor mudança que preserve os contratos existentes. Quando houver efeitos persistentes ou resultados parciais, trate a consistência e a possibilidade de reprocessamento no escopo autorizado.
-3. Execute o teste de regressão, os testes relacionados e o fluxo original de reprodução quando possível. Compare os resultados. Se o problema continuar, retome a investigação a partir da evidência nova.
-4. Entregue a correção, a causa demonstrada, os comandos e os resultados antes e depois. Identifique o que permaneceu sem verificação.
+1. Add a regression test through the entry point that exhibits the bug. Verify it fails for the expected reason before the fix. If required infrastructure is unavailable, use the closest reproducible evidence and state the limitation.
+2. Fix the cause in the responsible component with the smallest change that preserves existing contracts. For persistent effects or partial results, address state consistency and potential reprocessing within authorized scope.
+3. Run the regression test, related tests, and original reproduction where possible. Compare outcomes and resume diagnosis with the new evidence if the failure persists.
+4. Deliver the fix, demonstrated cause, commands, before-and-after results, and unverified items.
 
-### Exemplo
+### Example
 
-Se um pedido é cobrado duas vezes, reproduza com dados de teste, siga o fluxo até o primeiro ponto errado, escreva um teste que falha pelo motivo certo, corrija a causa e confirme que o teste passa.
+If an order is charged twice, reproduce with test data, trace the first divergence, write a test that fails for the expected reason, fix the cause, and confirm that the test passes.
 
-## Referência e skills relacionadas
+## Reference and related skills
 
-- [Superpowers — Systematic Debugging](https://github.com/obra/superpowers/tree/main/skills/systematic-debugging) para investigação por evidências e hipóteses. Esta skill acrescenta um relatório de diagnóstico e validação pelos pontos de entrada do projeto.
-- [automated-regression-testing](../automated-regression-testing/SKILL.md) para organizar os testes de regressão.
+- [Superpowers — Systematic Debugging](https://github.com/obra/superpowers/tree/main/skills/systematic-debugging) for evidence-driven investigation. This skill adds reporting and validation through normal project entry points.
+- [automated-regression-testing](../automated-regression-testing/SKILL.md) for organizing regression tests.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply the equivalent minimum checks and record any pending work.
