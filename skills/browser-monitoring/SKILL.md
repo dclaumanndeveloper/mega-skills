@@ -34,3 +34,7 @@ Report what was checked, when, results, impact, and limits using `Severity | Sou
 ### Example
 
 If checkout returns HTTP 200 without showing the order summary, record the functional failure and inspect relevant errors. Use a test account and stop before charging unless the purchase is authorized. If local memory grows during repeated runs, compare the same load in a clean profile and identify the processes involved before assigning a cause.
+
+See [real-user-monitoring](../real-user-monitoring/SKILL.md).
+
+In a partial installation, use equivalent checks and record pending items.
