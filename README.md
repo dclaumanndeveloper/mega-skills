@@ -193,7 +193,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | --- | ---: |
 | Segurança | 47 |
 | Arquitetura | 36 |
-| Dados | 49 |
+| Dados | 50 |
 | Desenvolvimento | 102 |
 | Entrega e CI/CD | 13 |
 | Operação e desempenho | 28 |
@@ -201,7 +201,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 31 |
 | Produto e gestão de engenharia | 10 |
-| **Total do repositório** | **356** |
+| **Total do repositório** | **357** |
 
 ### Segurança
 
@@ -343,6 +343,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`data-retention-lifecycle`](skills/data-retention-lifecycle/SKILL.md) | Audita retenção e implementa rotinas de arquivamento, anonimização e exclusão aprovadas. |
 | [`safe-test-data`](skills/safe-test-data/SKILL.md) | Gera dados sintéticos e mascara cópias autorizadas para testes e homologação. |
 | [`database-performance-optimization`](skills/database-performance-optimization/SKILL.md) | Diagnostica gargalos em bancos relacionais e NoSQL e compara o efeito de melhorias. |
+| [`database-observability-and-alerting`](skills/database-observability-and-alerting/SKILL.md) | Configura coleta contínua e alertas de conexões, latência, bloqueios e replicação em bancos. |
 | [`database-connection-pooling`](skills/database-connection-pooling/SKILL.md) | Dimensiona pools de banco e testa saturação, reconexão e compatibilidade de sessões. |
 | [`orm-schema-validation`](skills/orm-schema-validation/SKILL.md) | Detecta ORMs, compara modelos, migrations e catálogo e gera um relatório. |
 | [`orm-schema-remediation`](skills/orm-schema-remediation/SKILL.md) | Implementa correções a partir do relatório de validação do ORM. |

@@ -51,3 +51,5 @@ Se uma consulta fizer muitas leituras para retornar poucos registros, valide fil
 - [database-maintenance-and-version-upgrades](../database-maintenance-and-version-upgrades/SKILL.md) para estatísticas, inchaço e manutenção que afetam o desempenho.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+
+Consulte [database-observability-and-alerting](../database-observability-and-alerting/SKILL.md).
