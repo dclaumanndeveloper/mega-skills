@@ -66,3 +66,9 @@ In a partial installation, use equivalent checks and record pending items.
 - [Telemetry governance and cost control](../telemetry-governance-and-cost-control/SKILL.md)
 
 See [telemetry-schema-and-compatibility](../telemetry-schema-and-compatibility/SKILL.md).
+
+## Detecting isolated tenant impact
+
+- **Assess coverage.** Identify critical SaaS journeys where a healthy global SLO can hide a tenant-specific failure. Map bounded cohorts such as region, plan, or deployment cell, and record how to investigate individual tenants with little or no traffic.
+- **Instrument and alert.** Group error rate and latency by bounded cohorts with a cardinality budget. Keep raw tenant identifiers out of metric labels and use access-controlled logs or traces for tenant-level diagnosis. For sparse traffic, apply minimum evidence thresholds to rate alerts and use synthetic checks with dedicated test tenants to cover critical paths.
+- **Verify in staging.** Introduce a checkout failure for one test tenant while other tenants remain healthy. Verify that the synthetic check or cohort alert detects the impact, that restricted telemetry identifies the affected tenant, and that healthy low-traffic peers do not trigger alerts. Restore checkout and verify recovery.
