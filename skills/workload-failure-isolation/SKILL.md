@@ -3,23 +3,23 @@ name: workload-failure-isolation
 description: "Use when workloads contend for shared resources and a critical flow needs isolation from saturation or dependency failures. Use ao projetar bulkheads entre cargas de trabalho."
 ---
 
-# Isolamento de falhas entre cargas de trabalho
+# Workload failure isolation
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Review and diagnosis
 
-1. Identifique as jornadas críticas e as cargas que competem com elas. Trace filas, executores, pools de conexão e recursos compartilhados nas dependências. Inclua limites por réplica e globais, como CPU, I/O, conexões, locks e cotas do provedor.
-2. Meça a referência por jornada em condições normais e de pico. Defina a vazão mínima, a latência e o limite de erros da jornada protegida. Identifique onde a espera ou a falha se propaga e qual recurso precisa de reserva, teto ou isolamento físico.
-3. Defina como cada classe será identificada e o que ocorrerá quando sua capacidade acabar. Considere atraso, rejeição ou degradação compatível com o contrato. Defina um teto global que caiba na capacidade medida da dependência e critérios para reavaliar a reserva. Em modo somente leitura, entregue o mapa e o plano de validação.
+1. Identify critical user journeys and workloads competing with them. Trace queues, executors, connection pools, and shared dependency resources. Include per-replica and global limits such as CPU, I/O, connections, locks, and provider quotas.
+2. Measure each journey's baseline under normal and peak conditions. Define minimum throughput, latency, and error targets for the protected journey. Identify where waits and failures propagate and which resources need reserved capacity, caps, or physical isolation.
+3. Define how to identify each workload class and what happens when its capacity runs out. Consider deferral, rejection, or degradation consistent with the contract. Set a global cap within measured dependency capacity and criteria for reviewing reservations. In read-only mode, deliver the contention map and validation plan.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Separe filas, executores ou pools no ponto de contenção identificado. Reserve capacidade para a jornada crítica e limite o consumo das demais. Valide o orçamento agregado após escalonamento e deploys com versões simultâneas. Se a mesma dependência continuar compartilhando CPU, I/O ou locks, imponha limites também nessa camada ou use um recurso isolado conforme a necessidade.
-2. Use classificação confiável no ponto de entrada. Preserve a classe em tarefas assíncronas e aplique o limite antes de adquirir o recurso escasso. Limite espera e repetição e libere recursos no cancelamento. Quando houver empréstimo de capacidade ociosa, comprove que a reserva pode ser recuperada a tempo. Reutilize `rate-limiting-and-backpressure` para as políticas de admissão e fluxo.
-3. Em ambiente de teste, reproduza carga simultânea nas jornadas. Compare checkout e exportações com o mesmo banco, por exemplo. Sature as exportações e verifique se o checkout preserva suas metas mesmo quando consultas de exportação ocupam CPU, I/O ou locks. Inclua dependência lenta, fila cheia, aumento de réplicas e recuperação do trabalho acumulado. Use `service-resilience-testing` para ensaios controlados de falha.
-4. Registre por classe latência de cauda, sucesso, rejeição, espera e uso dos recursos. Verifique o teto global e o tempo de recuperação da fila. Antes de ampliar a mudança, defina como reverter o roteamento e drenar filas sem perder ou processar duas vezes o trabalho em andamento.
+1. Separate queues, executors, or pools at the identified contention point. Reserve capacity for the critical journey and cap other workloads. Validate the aggregate budget after scaling and during deployments with mixed versions. If a downstream dependency still shares CPU, I/O, or locks, enforce limits at that layer or use an isolated resource as needed.
+2. Classify requests reliably at entry points and preserve classification in asynchronous tasks. Apply caps before acquiring scarce resources. Bound waits and retries and release resources on cancellation. When unused capacity can be borrowed, verify the reservation can be reclaimed in time. Reuse `rate-limiting-and-backpressure` for admission and flow policies.
+3. Reproduce concurrent workloads in a test environment. For example, run checkout and exports against the same database. Saturate exports and verify checkout maintains its targets while export queries consume CPU, I/O, or locks. Test a slow dependency, full queue, replica scale-up, and backlog recovery. Use `service-resilience-testing` for controlled failure drills.
+4. Record tail latency, success, rejection, queue wait, and resource usage by class. Verify the global cap and queue recovery time. Before expanding the change, define how to roll back routing and drain queues without losing or duplicating in-flight work.
 
-Entregue o mapa de contenção, os recursos isolados, os orçamentos por classe e global, os resultados dos testes e a estratégia de reversão.
+Deliver the contention map, isolated resources, per-class and global budgets, test results, and rollback strategy.
 
-### Exemplo
+### Example
 
-Para que um job de relatórios não derrube o checkout, reserve um pool de conexões e uma fila separados para cada carga, defina um teto de concorrência para o relatório, deixe-o rejeitar ou atrasar quando o limite acabar e prove em teste de carga que o checkout mantém a latência.
+To protect checkout from a reporting job, assign each workload a separate connection pool and queue. Cap reporting concurrency, allow deferral or rejection once the cap is reached, and load test to verify checkout latency holds.
