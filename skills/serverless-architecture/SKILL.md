@@ -3,30 +3,30 @@ name: serverless-architecture
 description: "Use when designing, reviewing, or migrating workloads to serverless functions and managed event triggers, including cold starts, timeouts, concurrency limits, and cost. Use para projetar, revisar e migrar cargas para funções serverless e gatilhos gerenciados: cold start, timeouts, limites de concorrência e custo."
 ---
 
-# Arquitetura serverless
+# Serverless architecture
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Review and diagnosis
 
-1. Identifique a carga e a plataforma (funções, contêineres sob demanda, orquestração gerenciada), os gatilhos (HTTP, fila, evento de armazenamento, agenda), a latência esperada, o volume e a variação do tráfego. Verifique se o perfil da carga favorece serverless: tráfego irregular, execuções curtas e independentes. Registre quando o custo ou a latência favorecem um serviço sempre ativo.
-2. Mapeie os limites da plataforma que afetam o desenho: tempo máximo de execução, memória, tamanho do pacote, concorrência por conta e por função, cota de conexões e comportamento de nova tentativa de cada gatilho. Identifique estado local, sessões, conexões persistentes a bancos e escritas que assumem execução única.
-3. Avalie o ciclo de vida: cold start e seu impacto por rota, inicialização fora do handler, dependências pesadas, versões e aliases, variáveis de ambiente, segredos e permissões por função. Procure funções com permissões amplas, funções que se chamam em cadeia síncrona e filas sem fila de mensagens mortas.
+1. Identify the workload, platform (functions, on-demand containers, or managed orchestration), triggers (HTTP, queues, storage events, or schedules), expected latency, traffic volume, and variability. Check whether irregular traffic and short, independent executions favor serverless. Record when cost or latency favors an always-on service.
+2. Map platform limits for runtime, memory, package size, account and function concurrency, connection quotas, and trigger-specific retry behavior. Identify local state, sessions, persistent database connections, and writes that assume a single execution.
+3. Assess the lifecycle, including cold-start impact by route, initialization outside the handler, heavy dependencies, versions and aliases, environment variables, secrets, and per-function permissions. Look for broad permissions, synchronous chains of functions, and queues without dead-letter handling.
 
-Em **modo somente leitura**, entregue a matriz `função ou gatilho | limite relevante | risco | ajuste proposto` e registre os achados em `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`.
+In **read-only mode**, deliver a matrix of `Function or trigger | Relevant limit | Risk | Proposed adjustment` and record findings as `Severity | Source | Evidence | Applicability/Status | Recommended action`.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Projete funções sem estado, com uma responsabilidade e entradas validadas. Guarde estado em serviços gerenciados. Torne os handlers idempotentes, pois gatilhos entregam pelo menos uma vez, e use `../idempotency-and-reconciliation/SKILL.md` para efeitos externos e `../transactional-inbox/SKILL.md` para deduplicação.
-2. Controle a concorrência para proteger dependências. Defina limites por função, use pool de conexões gerenciado ou proxy para bancos e use filas para absorver picos, com `../rate-limiting-and-backpressure/SKILL.md`. Evite cadeias síncronas e prefira eventos ou orquestração gerenciada com compensação, conforme `../distributed-transactions-and-sagas/SKILL.md`.
-3. Reduza o cold start com pacotes menores, inicialização preguiçosa e capacidade reservada apenas onde a latência exigir, e meça o efeito. Fixe versões, publique por alias e mantenha reversão para a versão anterior. Aplique permissões mínimas por função e segredos em gerenciador, conforme `../cloud-iam-least-privilege/SKILL.md`.
-4. Configure tempo limite, nova tentativa com recuo, fila de mensagens mortas, alarmes e observabilidade com correlação entre gatilho, função e dependências, conforme `../microservices-observability/SKILL.md`. Modele o custo por invocação, duração e transferência, e compare com a alternativa sempre ativa.
-5. Valide em ambiente isolado com carga representativa: pico súbito, nova tentativa duplicada, timeout no meio do processamento, dependência lenta e limite de concorrência atingido. Confirme que não há efeito duplicado, que o banco não esgota conexões e que a latência por percentil atende ao objetivo.
+1. Design stateless functions with one responsibility and validated inputs. Store state in managed services. Make handlers idempotent for triggers with at-least-once delivery. Use `../idempotency-and-reconciliation/SKILL.md` for external effects and `../transactional-inbox/SKILL.md` for deduplication.
+2. Control concurrency to protect dependencies. Set per-function caps, use a managed connection pool or database proxy, and buffer spikes with queues using `../rate-limiting-and-backpressure/SKILL.md`. Prefer events or managed orchestration with compensation over synchronous chains, following `../distributed-transactions-and-sagas/SKILL.md`.
+3. Reduce cold starts with smaller packages, lazy initialization, and provisioned capacity where latency requires it. Measure the effect. Pin versions, publish with aliases, and preserve rollback to the previous version. Apply least privilege per function and store secrets in a manager, following `../cloud-iam-least-privilege/SKILL.md`.
+4. Configure timeouts, retries with backoff, dead-letter queues, alarms, and correlated observability across triggers, functions, and dependencies, following `../microservices-observability/SKILL.md`. Model invocation, duration, and transfer costs and compare with an always-on design.
+5. Test in isolation under representative load. Cover sudden spikes, duplicate deliveries, timeouts during processing, slow dependencies, and concurrency caps. Verify that effects are not duplicated, database connections stay within limits, and latency percentiles meet targets.
 
-## Entrega
+## Deliverables
 
-Entregue o desenho por função, os limites e a política de concorrência, a estratégia de nova tentativa e de reversão, o modelo de custo e as evidências dos testes. Registre gatilhos, plataformas e cargas ainda não verificados.
+Deliver the function-level design, limits and concurrency policy, retry and rollback strategy, cost model, and test evidence. Record triggers, platforms, and workloads still awaiting verification.
 
-### Exemplo
+### Example
 
-Em uma função que processa uploads, torne o handler idempotente pela chave do objeto, limite a concorrência para não saturar o banco, configure fila de mensagens mortas e teste a entrega duplicada do mesmo evento.
+For a function that processes uploads, make the handler idempotent by object key, cap concurrency to protect the database, configure a dead-letter queue, and test duplicate delivery of the same event.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply equivalent minimum checks and record pending items.
