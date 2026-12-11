@@ -37,3 +37,9 @@ Implement observability for the critical flows, from the initial request to the 
 ### Example
 
 An API accepts orders, publishes to a queue and returns success, but the worker is behind. Propagate the context through the message and link the processing attempts to the original event. Show the queue's age, the completion rate and the worker's errors on the dashboard. Fire the lag alert even when the API is available and validate the flow with synthetic data.
+
+- [Datadog Agent, APM, and monitors](../datadog-agent-apm-and-monitors/SKILL.md)
+- [OpenTelemetry Collector configuration](../opentelemetry-collector-configuration/SKILL.md)
+- [Uptime and endpoint monitoring](../uptime-and-endpoint-monitoring/SKILL.md)
+
+In a partial installation, use equivalent checks and record pending items.
