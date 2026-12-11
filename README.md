@@ -196,12 +196,12 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Dados | 50 |
 | Desenvolvimento | 102 |
 | Entrega e CI/CD | 13 |
-| Operação e desempenho | 28 |
+| Operação e desempenho | 29 |
 | IA e agentes | 26 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 31 |
 | Produto e gestão de engenharia | 10 |
-| **Total do repositório** | **357** |
+| **Total do repositório** | **358** |
 
 ### Segurança
 
@@ -488,6 +488,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`datadog-agent-apm-and-monitors`](skills/datadog-agent-apm-and-monitors/SKILL.md) | Configura Datadog Agent, APM, correlação e monitores. |
 | [`opentelemetry-collector-configuration`](skills/opentelemetry-collector-configuration/SKILL.md) | Configura e valida pipelines, filas e exportação do OpenTelemetry Collector. |
 | [`uptime-and-endpoint-monitoring`](skills/uptime-and-endpoint-monitoring/SKILL.md) | Configura checagens externas HTTP, TCP e TLS e confirma incidentes por região. |
+| [`network-observability-and-diagnostics`](skills/network-observability-and-diagnostics/SKILL.md) | Diagnostica DNS, TCP, TLS e resposta da aplicação a partir da rede das cargas. |
 | [`slo-and-error-budget`](skills/slo-and-error-budget/SKILL.md) | Define metas de confiabilidade, mede o orçamento de falhas e integra alertas e revisão de release. |
 | [`incident-monitoring-setup`](skills/incident-monitoring-setup/SKILL.md) | Versiona regras de alerta e testa disparo, entrega e resolução. |
 | [`status-page-and-incident-communications`](skills/status-page-and-incident-communications/SKILL.md) | Opera páginas de status, assinaturas e atualizações autorizadas de incidentes e manutenção. |
