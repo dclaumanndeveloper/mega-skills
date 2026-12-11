@@ -1,0 +1,16 @@
+{
+  "name": "mega-skills",
+  "owner": {
+    "name": "dclaumanndeveloper"
+  },
+  "metadata": {
+    "description": "Bilingual agent skills for software engineering, data, security, operations, and AI."
+  },
+  "plugins": [
+    {
+      "name": "mega-skills",
+      "source": "./",
+      "description": "Bilingual agent skills for software engineering, data, security, operations, and AI."
+    }
+  ]
+}

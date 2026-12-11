@@ -46,6 +46,26 @@ Not sure where to begin? Install a focused bundle of 11 to 12 skills instead of 
 
 Each command prints a ready-to-run `npx skills add` line; copy and run it.
 
+### Plugins nativos para Antigravity, Codex e Cursor
+
+Os três plugins usam o catálogo em `skills/`, com o mesmo conteúdo disponível para o Claude Code.
+
+**Antigravity** — instale diretamente pelo CLI.
+
+```bash
+agy plugin install https://github.com/dclaumanndeveloper/mega-skills
+```
+
+**Codex** — adicione o marketplace pelo CLI e selecione **Mega Skills** no diretório de plugins do Codex.
+
+```bash
+codex plugin marketplace add dclaumanndeveloper/mega-skills
+```
+
+**Cursor** — em **Customize → From GitHub Repository**, importe `dclaumanndeveloper/mega-skills` e instale **Mega Skills**. Em versões com marketplace de equipe, o mesmo repositório pode ser usado como fonte do catálogo.
+
+Para instalar somente uma seleção de skills, use o comando `npx skills add` da seção de instalação.
+
 ### Claude Code plugins
 
 The repository is also a Claude Code plugin marketplace. Add it once:
