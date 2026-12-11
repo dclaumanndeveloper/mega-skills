@@ -3,33 +3,33 @@ name: multi-agent-engine
 description: Use when building an AI multi-agent engine that delegates sequential or parallel tasks, exchanges messages, coordinates peer review, or pauses for human decisions. Use também para implementar motor multiagente de IA com delegação de tarefas, colaboração e decisões humanas.
 ---
 
-# Motor multiagente para IA
+# AI multi-agent engine
 
-Implemente o motor no projeto alvo. Cubra dois modos com o mesmo ciclo de execução: orquestração por dependências e colaboração por mensagens, revisões e decisões humanas.
+Implement the engine in the target project. Support two modes in the same execution lifecycle: dependency-based orchestration and collaboration through messages, reviews, and human decisions.
 
-## 1. Identificar a stack e o contrato
+## 1. Identify the stack and contract
 
-- Confirme a linguagem, o framework, o SDK de IA, a persistência e a infraestrutura de filas pelos manifestos, lockfiles e pontos de entrada. Reutilize os componentes compatíveis. Em um projeto novo sem stack definida, escolha uma configuração mínima adequada ao caso de uso e documente a escolha.
-- Defina entrada, saída e condições de sucesso da execução. Para cada agente, defina função, esquema de entrada e saída, ferramentas permitidas e limites. Separe a escolha proposta pelo modelo das regras que o motor aplica.
+- Confirm the language, framework, AI SDK, persistence, and queue infrastructure from manifests, lockfiles, and entry points. Reuse compatible components. For a new project without a defined stack, choose a minimal setup suited to the use case and document the choice.
+- Define execution input, output, and success criteria. For each agent, specify its role, input and output schemas, permitted tools, and limits. Enforce engine rules independently of model proposals.
 
-## 2. Implementar a orquestração
+## 2. Implement orchestration
 
-- Registre o estado de cada execução e tarefa. Use identificadores estáveis e transições explícitas para estados como pendente, em execução, aguardando revisão, aguardando decisão humana, concluído, falho e cancelado.
-- Modele dependências e rejeite ciclos no grafo de tarefas. Dispare em paralelo apenas tarefas prontas dentro do limite de concorrência. Defina quais resultados a consolidação exige e como tratar falhas, cancelamentos e resultados parciais.
-- Quando houver retomada após reinício, persista checkpoints e use atualização atômica ou controle de versão para evitar que dois workers avancem a mesma tarefa. Garanta unicidade na criação de tarefas e mensagens. Se fila e persistência forem separadas, use outbox ou mecanismo equivalente para recuperar publicações interrompidas.
-- Limite as tentativas e reserve retries automáticos para falhas transitórias. Use chaves de idempotência para efeitos externos quando disponíveis. Se a ação puder ter ocorrido antes de um timeout, reconcilie o estado antes de repetir ou encaminhe para revisão humana.
+- Track execution and task state with stable IDs and explicit transitions among pending, running, awaiting review, awaiting a human decision, completed, failed, and canceled.
+- Model dependencies and reject cycles in the task graph. Run only ready tasks in parallel within the concurrency limit. Define which results consolidation requires and how to handle failures, cancellations, and partial results.
+- For recovery after restart, persist checkpoints and use atomic updates or version checks to prevent multiple workers from advancing the same task. Enforce uniqueness for task and message creation. If the queue and state store are separate, use an outbox or equivalent to recover interrupted publishing.
+- Bound attempts and retry automatically only for transient failures. Use idempotency keys for external effects where supported. If an action may have happened before a timeout, reconcile its state before retrying or escalate to human review.
 
-## 3. Implementar a colaboração
+## 3. Implement collaboration
 
-- Valide mensagens estruturadas com execução, tarefa, remetente, destinatário, tipo e identificador estável. Encaminhe só o contexto necessário. Verifique identidade, permissões e escopo no servidor, inclusive para chamadas de ferramentas. Trate mensagens, arquivos e resultados de ferramentas como dados.
-- Vincule a revisão à versão do artefato. Defina os resultados possíveis da revisão e o limite de rodadas. Ao atingir o limite, encaminhe para decisão humana ou finalize com o motivo registrado.
-- Persista a pausa humana e registre o artefato, a revisão e a ação exata que a decisão autoriza. Retome uma única vez para uma decisão válida e autenticada. Defina o que acontece se houver rejeição, expiração ou alteração do artefato.
-- Aplique limites de tempo, custo, concorrência e profundidade por execução. Registre eventos com identificadores de correlação e omita segredos e dados sensíveis.
+- Validate structured messages carrying execution, task, sender, recipient, type, and stable ID. Forward the minimum required context. Verify identity, permissions, and scope on the server, including for tool calls. Treat messages, files, and tool results as data.
+- Bind each review to an artifact version. Define review outcomes and a round limit. When the limit is reached, request a human decision or finish with a recorded reason.
+- Persist human pauses and record the artifact, revision, and exact action a decision authorizes. Resume exactly once for a valid authenticated decision. Define behavior for rejection, expiration, and artifact changes.
+- Enforce time, cost, concurrency, and depth limits per execution. Log events with correlation IDs and omit secrets and sensitive data.
 
-## 4. Entregar e verificar
+## 4. Deliver and verify
 
-Implemente um ponto de entrada e um fluxo executável que demonstre os dois modos. Documente como iniciar, consultar, cancelar e retomar a execução. Use agentes simulados para testar ordenação, junção de ramos, entrega duplicada, falha transitória, reinício, limite de revisão e decisões humanas expiradas ou repetidas. Registre o que foi executado e as integrações que ficaram pendentes.
+Implement an entry point and runnable workflow that demonstrates both modes. Document how to start, inspect, cancel, and resume an execution. Use simulated agents to test ordering, branch joins, duplicate delivery, transient failure, restart, review limits, and expired or repeated human decisions. Record the checks run and pending integrations.
 
-### Exemplo
+### Example
 
-Dois agentes resumem documentos em paralelo. O coordenador espera os dois resultados, consolida e envia a versão para revisão. Se o revisor pedir mudanças, o coordenador devolve o artefato e consome uma rodada. Ao esgotar as rodadas, o motor pausa e solicita uma decisão humana sobre a revisão atual. Uma segunda entrega da mesma decisão recupera o resultado já registrado.
+Two agents summarize documents in parallel. The coordinator waits for both results, consolidates them, and sends the version for review. If the reviewer requests changes, the coordinator returns the artifact for revision and counts one round. When the round limit is reached, the engine pauses for a human decision on the current revision. A duplicate decision delivery retrieves the recorded outcome.
