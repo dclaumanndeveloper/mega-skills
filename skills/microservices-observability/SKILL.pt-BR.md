@@ -43,3 +43,6 @@ Uma API aceita pedidos, publica em uma fila e devolve sucesso, mas o worker est�
 - [Monitoramento de uptime e endpoints](../uptime-and-endpoint-monitoring/SKILL.md)
 
 Em instalação parcial, use verificações equivalentes e registre pendências.
+
+- [Operação de Prometheus e Grafana](../prometheus-and-grafana-operations/SKILL.md)
+- [Governança e custo de telemetria](../telemetry-governance-and-cost-control/SKILL.md)

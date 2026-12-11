@@ -43,3 +43,6 @@ An API accepts orders, publishes to a queue and returns success, but the worker 
 - [Uptime and endpoint monitoring](../uptime-and-endpoint-monitoring/SKILL.md)
 
 In a partial installation, use equivalent checks and record pending items.
+
+- [Prometheus and Grafana operations](../prometheus-and-grafana-operations/SKILL.md)
+- [Telemetry governance and cost control](../telemetry-governance-and-cost-control/SKILL.md)
