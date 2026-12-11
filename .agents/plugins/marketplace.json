@@ -1,0 +1,20 @@
+{
+  "name": "mega-skills",
+  "interface": {
+    "displayName": "Mega Skills"
+  },
+  "plugins": [
+    {
+      "name": "mega-skills",
+      "source": {
+        "source": "local",
+        "path": "./"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
