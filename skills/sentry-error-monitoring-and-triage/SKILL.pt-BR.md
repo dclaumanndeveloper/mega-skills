@@ -30,3 +30,5 @@ Para um app web, configure a captura de erros com a versão do release e os mapa
 - [incident-monitoring-setup](../incident-monitoring-setup/SKILL.md) para integrar alertas aos fluxos de incidentes.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+
+Consulte [mobile-app-observability](../mobile-app-observability/SKILL.md).
