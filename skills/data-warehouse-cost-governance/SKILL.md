@@ -3,23 +3,23 @@ name: data-warehouse-cost-governance
 description: "Use when attributing or controlling warehouse costs for queries, dashboards, teams, or data pipelines. Use ao medir, atribuir e controlar gastos de data warehouses."
 ---
 
-# Gestão de custos de data warehouses
+# Data warehouse cost governance
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Review and diagnosis
 
-1. Identifique a plataforma, o modelo de cobrança e os responsáveis pelas cargas. Separe custos de consulta, capacidade provisionada, armazenamento e transferência quando aplicável. Compare a telemetria por trabalho com faturamento na mesma janela e moeda. Diferencie custo observado, estimado e ainda não atribuído.
-2. Relacione consultas e trabalhos a equipes e produtos por etiquetas, contas de execução, identificadores de jobs ou linhagem. Quando a capacidade for compartilhada, documente a regra de rateio e reporte ociosidade e consumo sem atribuição. Preserve a distinção entre reduzir consumo de trabalho e reduzir a cobrança efetiva de capacidade contratada.
-3. Priorize cargas por gasto, frequência e impacto. Registre metas de latência, atualização, concorrência e exatidão. Capture a referência com volume, horários, estado de cache e perfil da carga. Em modo somente leitura, entregue a atribuição, as estimativas e o plano de validação.
+1. Identify the platform, billing model, and workload owners. Break down query, provisioned capacity, storage, and transfer costs as applicable. Compare per-job telemetry and billing for the same window and currency. Distinguish observed, estimated, and unattributed costs.
+2. Attribute queries and jobs to teams and products using tags, execution accounts, job IDs, or lineage. Document allocation rules for shared capacity and report idle capacity and unattributed usage. Distinguish reduced workload consumption from savings on billed, contracted capacity.
+3. Prioritize workloads by spend, frequency, and impact. Record latency, freshness, concurrency, and accuracy goals. Capture baseline data volume, schedules, cache state, and workload profile. In read-only mode, deliver attribution, estimates, and the validation plan.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Configure etiquetas, responsáveis, painéis e alertas com os recursos disponíveis. Verifique o atraso do faturamento e a cobertura de atribuição. Use orçamento e limite rígido conforme as garantias do fornecedor e as metas da carga. Quando o limite puder interromper trabalhos, defina quais cargas podem ser adiadas e preserve a capacidade das cargas críticas.
-2. Aplique uma melhoria piloto, como reduzir leituras desnecessárias, ajustar materializações ou separar a capacidade de backfill. Reutilize `incremental-analytics-transformations` quando o custo vier de reconstruções recorrentes e `lakehouse-table-maintenance` quando o layout dos arquivos for determinante.
-3. Compare antes e depois em condições equivalentes. Separe consultas com e sem cache. Verifique resultados, bytes lidos ou créditos, duração, latência de cauda e tempo de atualização. Inclua custo de armazenamento e manutenção de materializações. Teste a convivência entre painéis, cargas periódicas e backfill.
-4. Verifique se a economia aparece no faturamento após a conciliação da janela. Registre custos deslocados, limites de atribuição e condições de reversão. Se o custo observado cair mas a meta de atualização falhar, revise ou reverta o ajuste. Use `cloud-cost-optimization` para despesas mais amplas de infraestrutura.
+1. Configure tags, ownership, dashboards, and alerts with available platform features. Verify billing lag and attribution coverage. Use budgets and hard limits consistent with provider guarantees and workload goals. If a limit can stop jobs, determine which workloads can be deferred and preserve capacity for critical ones.
+2. Pilot an improvement such as reducing unnecessary reads, tuning materializations, or isolating backfill capacity. Reuse `incremental-analytics-transformations` for recurring rebuild costs and `lakehouse-table-maintenance` when file layout drives cost.
+3. Compare before and after under equivalent conditions. Separate cached and uncached queries. Check results, bytes scanned or credits, runtime, tail latency, and freshness. Include storage and materialization maintenance costs. Test dashboards, recurring jobs, and backfills running together.
+4. Verify savings on the bill once the window is reconciled. Record shifted costs, attribution limits, and rollback criteria. If spend falls but freshness misses its target, revise or roll back the change. Use `cloud-cost-optimization` for broader infrastructure expenses.
 
-Entregue a matriz de atribuição, a referência de custo e desempenho, os controles adotados, os resultados comparados e as pendências de faturamento.
+Deliver the attribution matrix, cost and performance baseline, controls implemented, comparison results, and pending billing checks.
 
-### Exemplo
+### Example
 
-Se uma consulta de dashboard consome metade do orçamento, atribua o custo à equipe e ao painel, reduza o volume lido com partição e agregação e defina um limite com alerta por equipe.
+If one dashboard query consumes half the budget, attribute it to the team and dashboard, reduce scans through partitioning and aggregation, and configure a per-team limit and alert.
