@@ -32,3 +32,5 @@ Para uma reunião semanal às 9h em São Paulo vista por um usuário em Lisboa, 
 - [internationalization-and-localization](../internationalization-and-localization/SKILL.md) para formatos de data e hora por idioma e região.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+
+Consulte [appointment-booking-and-availability](../appointment-booking-and-availability/SKILL.md).
