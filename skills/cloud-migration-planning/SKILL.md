@@ -3,38 +3,38 @@ name: cloud-migration-planning
 description: "Use when planning and executing a migration of workloads from on-premises or another provider to the cloud: inventory, strategy, wave planning, cutover, and rollback. Use para planejar e executar a migração de cargas de infraestrutura própria ou de outro provedor para a nuvem: inventário, estratégia, ondas, virada e reversão."
 ---
 
-# Planejamento de migração para a nuvem
+# Cloud migration planning
 
-Esta skill trata da **migração de cargas de trabalho** entre ambientes de infraestrutura. Dados entre bancos ficam em `../database-migration/SKILL.md`, provisionamento em `../infrastructure-as-code/SKILL.md`, desenho multirregião em `../multi-region-architecture/SKILL.md`, custos em `../cloud-cost-optimization/SKILL.md` e modernização gradual do código em `../incremental-legacy-modernization/SKILL.md`.
+This skill covers **moving workloads between infrastructure environments**. See `../database-migration/SKILL.md` for moves between databases, `../infrastructure-as-code/SKILL.md` for provisioning, `../multi-region-architecture/SKILL.md` for multi-region design, `../cloud-cost-optimization/SKILL.md` for costs, and `../incremental-legacy-modernization/SKILL.md` for gradual code modernization.
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Review and diagnosis
 
-1. Defina o objetivo e as restrições: custo, fim de contrato do datacenter, resiliência, prazo, conformidade e residência de dados. Registre o que significa sucesso e quem aprova a virada.
-2. Inventarie as cargas e as dependências: aplicações, bancos, filas, jobs, certificados, DNS, integrações, licenças de software, acessos de rede e volumes de dados. Descubra dependências implícitas (IPs fixos, compartilhamentos de arquivos, tarefas agendadas no servidor) com tráfego observado, não só documentação.
-3. Classifique cada carga por estratégia (manter, rehost, replatform, refatorar, substituir ou aposentar), com justificativa, risco e esforço. Aposentar o que não é usado reduz a migração.
-4. Planeje as ondas: comece por cargas de baixo risco, agrupe o que depende entre si, defina a ordem, a capacidade, a conectividade entre ambientes durante a transição e as janelas.
-5. Para cada carga, defina RTO e RPO, critérios de aceite, plano de virada e plano de reversão com ponto sem retorno explícito, e a estimativa de custo comparada ao ambiente atual.
+1. Define goals and constraints, including cost, data center contract expiration, resilience, timeline, compliance, and data residency. Record success criteria and who approves cutover.
+2. Inventory workloads and dependencies, including applications, databases, queues, jobs, certificates, DNS, integrations, software licenses, network access, and data volumes. Use observed traffic alongside documentation to uncover implicit dependencies such as fixed IPs, file shares, and server-scheduled tasks.
+3. Classify workloads by strategy (retain, rehost, replatform, refactor, replace, or retire). Record rationale, risk, and effort. Retire unused workloads to reduce migration scope.
+4. Plan waves. Start with low-risk workloads, group dependencies, and define order, capacity, connectivity between environments during transition, and migration windows.
+5. For each workload, set RTO and RPO, acceptance criteria, cutover and rollback plans with an explicit point of no return, and estimated cost compared with the current environment.
 
-Em **modo somente leitura**, entregue o inventário, a classificação, as ondas e os riscos, no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem alterar ambientes.
+In **read-only mode**, deliver the inventory, classification, waves, and risks without changing environments. Record findings as `Severity | Source | Evidence | Applicability/Status | Recommended action`.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Construa o ambiente de destino como código, com rede, identidade, segredos e observabilidade desde o início, e aplique os controles de segurança do destino antes de receber dados reais.
-2. Ensaie cada onda em ambiente isolado: cópia dos dados, desempenho, integrações, falhas e reversão. Meça latência e vazão contra a linha de base de origem, conforme `../load-and-capacity-testing/SKILL.md`.
-3. Execute a virada na janela aprovada, com redução prévia do TTL de DNS, pausa ou drenagem de escritas quando necessário, verificação por checklist e critérios claros para avançar ou reverter.
-4. Mantenha a origem disponível pelo período acordado, acompanhe erros, custo e desempenho e só desligue a origem após a validação, conforme `../system-decommissioning/SKILL.md`.
-5. Registre as lições de cada onda e ajuste o plano das próximas.
+1. Build the target environment as code with networking, identity, secrets, and observability from the start. Apply target security controls before receiving real data.
+2. Rehearse each wave in isolation, covering data copying, performance, integrations, failures, and rollback. Measure latency and throughput against the source baseline using `../load-and-capacity-testing/SKILL.md`.
+3. Execute cutover in the approved window. Lower DNS TTL in advance, pause or drain writes as necessary, verify a checklist, and enforce clear go/no-go and rollback criteria.
+4. Keep the source available for the agreed period. Monitor errors, cost, and performance and shut down the source only after validation, following `../system-decommissioning/SKILL.md`.
+5. Capture lessons from each wave and update plans for subsequent waves.
 
-## Entrega
+## Deliverables
 
-Entregue o inventário, a classificação por estratégia, o plano de ondas, os resultados dos ensaios, a virada e a reversão de cada carga, a comparação de custo e o que permaneceu sem verificar.
+Deliver the inventory, strategy classification, wave plan, rehearsal results, cutover and rollback procedures per workload, cost comparison, and pending checks.
 
-### Exemplo
+### Example
 
-Para uma aplicação web com banco e um job agendado em um servidor próprio, classifique como replatform, mapeie as dependências observadas no tráfego, ensaie a onda com uma cópia dos dados, reduza o TTL do DNS e faça a virada com o servidor antigo mantido para reversão.
+For a web application with a database and a scheduled job on an on-premises server, choose replatforming, map dependencies observed in traffic, rehearse the wave with a data copy, lower DNS TTL, and cut over with the old server available for rollback.
 
-## Skills relacionadas
+## Related skills
 
-- [build-vs-buy-and-vendor-evaluation](../build-vs-buy-and-vendor-evaluation/SKILL.md) para a escolha de serviços e fornecedores da migração.
+- [build-vs-buy-and-vendor-evaluation](../build-vs-buy-and-vendor-evaluation/SKILL.md) for choosing migration services and providers.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply equivalent minimum checks and record pending items.
