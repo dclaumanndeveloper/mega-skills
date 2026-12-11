@@ -1,0 +1,10 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "mega-skills",
+  "version": "0.1.0",
+  "description": "Bilingual agent skills for software engineering, data, security, operations, and AI.",
+  "author": {
+    "name": "dclaumanndeveloper"
+  },
+  "displayName": "Mega Skills"
+}
