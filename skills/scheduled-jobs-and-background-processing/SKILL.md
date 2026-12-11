@@ -21,6 +21,12 @@ description: "Use when designing or implementing recurring schedules and asynchr
 5. Test clock changes where applicable, missed windows, overlap, duplicate triggers, growing queues, timeouts, worker failure after an effect, and recovery without duplicate effects. Verify schedule pausing and controlled reprocessing.
 6. Deliver changes, test evidence, and operating instructions. Monitor trigger lag, message age, duration, permanent failures, and overdue jobs.
 
+## Monitoring missed starts and completions
+
+1. Derive expected occurrences from the versioned schedule and its time zone in a monitor that runs independently of the scheduler and worker. Use stable occurrence IDs and explicit start and completion deadlines. Account for daylight-saving rules, authorized pauses, and maintenance windows.
+2. Reconcile expected occurrences with durable start and terminal records. Distinguish a missed start, an overdue running job, a terminal failure, and unavailable evidence. Group retries under the original occurrence and keep late completion visible without erasing the missed deadline.
+3. Monitor the checker itself through a separate heartbeat and alert route. In staging, stop the scheduler before a known occurrence and verify a missed-start alert without job logs. Also test a hung worker, a terminal failure, an authorized pause, and recovery. Record routing, deadlines, and evidence.
+
 ### Example
 
 For a job that sends a report every morning, define the time zone and missed-run behavior, prevent duplicate execution across replicas, and test worker failure during processing.
