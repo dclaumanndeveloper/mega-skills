@@ -34,3 +34,7 @@ Informe o que foi verificado, quando, resultados, impacto e limitações, report
 ### Exemplo
 
 Se o checkout responde HTTP 200 mas o resumo do pedido nunca aparece, registre a falha funcional nessa etapa e confira erros relevantes. Use uma conta de teste e encerre o fluxo antes da cobrança se a compra não estiver autorizada. Se a memória local cresce ao repetir o fluxo, compare a mesma carga em um perfil de teste e registre os processos envolvidos antes de atribuir a causa.
+
+Consulte [real-user-monitoring](../real-user-monitoring/SKILL.md).
+
+Em instalação parcial, use verificações equivalentes e registre as pendências.

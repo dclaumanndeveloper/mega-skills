@@ -36,3 +36,5 @@ If the API responds normally while the age of the oldest message keeps growing, 
 - [on-call-and-operational-readiness](../on-call-and-operational-readiness/SKILL.md) for alert quality and the on-call rotation.
 
 In a partial installation, apply the equivalent minimal checks and record what remained pending.
+
+See [status-page-and-incident-communications](../status-page-and-incident-communications/SKILL.md).

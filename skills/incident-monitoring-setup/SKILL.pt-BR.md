@@ -36,3 +36,5 @@ Se a API responde normalmente enquanto a idade da mensagem mais antiga aumenta, 
 - [on-call-and-operational-readiness](../on-call-and-operational-readiness/SKILL.md) para a qualidade dos alertas e a escala de plantão.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+
+Consulte [status-page-and-incident-communications](../status-page-and-incident-communications/SKILL.md).
