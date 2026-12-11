@@ -46,6 +46,12 @@ Implemente observabilidade para os fluxos críticos, da requisição inicial ao 
 2. Elimine duplicatas pelo identificador estável e preserve as transições. Mostre marcadores nos painéis por serviço e ambiente. Compare grupos expostos e de controle em janelas equivalentes e confira volume, mudanças simultâneas e lacunas de telemetria antes de atribuir uma regressão. Mantenha IDs únicos de mudanças fora dos rótulos de métricas.
 3. Em homologação, habilite uma flag para um grupo pequeno e verifique que o marcador coincide com a exposição observada. Compare erros e latência dos grupos. Reprocesse um evento e reverta a flag, verificando deduplicação e visibilidade da reversão. Registre configuração, evidências e limitações.
 
+## Impacto das dependências nas jornadas
+
+1. Defina início, conclusão e resultado percebido pelo usuário. Mapeie chamadas em série e em paralelo, timeouts, retentativas e fallbacks. Use traces representativos com contexto propagado. Registre spans ausentes e limites de amostragem e verifique diferenças de relógio entre serviços.
+2. Identifique esperas no caminho crítico. Conte esperas sequenciais e o ramo que determina a conclusão de cada junção em paralelo, sem somar spans sobrepostos. Separe tempo e erros das tentativas do resultado final. Distinga falhas absorvidas pelo fallback das percebidas pelo usuário e meça também a latência e os resultados degradados do fallback.
+3. Compare grupos afetados e saudáveis sob cargas semelhantes. Correlacione achados dos traces com latência da jornada, taxa de erros e uso de fallback. Trate coincidência temporal como hipótese até obter evidência. Em homologação, atrase uma dependência de teste com fallback ativo e inativo em ensaios separados. Confira quais chamadas atrasam a conclusão, como o resultado ao usuário muda e como traces incompletos limitam a análise. Registre evidências, impacto e caminhos não verificados.
+
 ### Exemplo
 
 Uma API aceita pedidos, publica em uma fila e devolve sucesso, mas o worker está atrasado. Propague o contexto pela mensagem e relacione as tentativas de processamento ao evento original. Mostre no painel a idade da fila, a taxa de conclusão e os erros do worker. Dispare o alerta de atraso mesmo quando a API estiver disponível e valide o fluxo com dados sintéticos.

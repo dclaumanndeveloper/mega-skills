@@ -46,6 +46,12 @@ Implement observability for the critical flows, from the initial request to the 
 2. Upsert duplicate events by stable ID and preserve lifecycle transitions. Show markers in dashboards scoped to the service and environment. Compare exposed and control cohorts in matching windows and check traffic volume, concurrent changes, and telemetry gaps before attributing a regression. Keep unique change IDs out of metric labels.
 3. In staging, enable a flag for a small cohort and verify that the marker aligns with observed exposure. Compare errors and latency between cohorts. Reprocess an event and roll back the flag, checking that deduplication works and the rollback is visible. Record configuration, evidence and limitations.
 
+## Dependency impact on user journeys
+
+1. Define journey start, completion and user-visible outcome. Map sequential and parallel calls, timeouts, retries and fallbacks. Use representative traces with propagated context. Record missing spans and sampling limitations, and check cross-service timestamps for clock skew.
+2. Identify waits on the critical path. Count sequential waits and the branch that gates each parallel join without summing overlapping spans. Track retry time and attempt errors separately from the final outcome. Distinguish a dependency failure masked by fallback from user-visible failure, and measure fallback latency and degraded results.
+3. Compare affected and healthy cohorts under similar load. Correlate trace findings with journey latency, error rates and fallback metrics. Treat temporal association as a hypothesis until supported by evidence. In staging, delay a test dependency with fallback enabled and disabled in separate runs. Verify which calls delay completion, how the user outcome changes, and how incomplete traces affect confidence. Document evidence, impact and unverified paths.
+
 ### Example
 
 An API accepts orders, publishes to a queue and returns success, but the worker is behind. Propagate the context through the message and link the processing attempts to the original event. Show the queue's age, the completion rate and the worker's errors on the dashboard. Fire the lag alert even when the API is available and validate the flow with synthetic data.
