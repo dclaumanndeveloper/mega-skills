@@ -3,33 +3,33 @@ name: web-scraping-and-data-collection
 description: "Use when collecting data from websites or public APIs by scraping or crawling: legal and ethical limits, robots.txt, rate limits, parsing, resilience, storage, and data quality. Use para coletar dados de sites ou APIs públicas por scraping ou crawling: limites legais e éticos, robots.txt, limite de taxa, parsing, resiliência, armazenamento e qualidade dos dados."
 ---
 
-# Web scraping e coleta de dados
+# Web scraping and data collection
 
-Esta skill trata de **coletar dados de fontes externas na web**. Importação de arquivos fica em `../bulk-data-import-and-export/SKILL.md`, extração de documentos em `../document-extraction-and-validation/SKILL.md`, qualidade em `../data-quality-validation/SKILL.md`, limites de taxa do próprio serviço em `../rate-limiting-and-backpressure/SKILL.md`, SEO do seu site em `../technical-seo-and-indexing/SKILL.md` e execução isolada em `../untrusted-code-execution-sandboxing/SKILL.md`. Esta skill não é aconselhamento jurídico.
+This skill covers **collecting data from external web sources**. See `../bulk-data-import-and-export/SKILL.md` for file imports, `../document-extraction-and-validation/SKILL.md` for document extraction, `../data-quality-validation/SKILL.md` for data quality, `../rate-limiting-and-backpressure/SKILL.md` for your service's rate limits, `../technical-seo-and-indexing/SKILL.md` for your site's SEO, and `../untrusted-code-execution-sandboxing/SKILL.md` for isolated execution. Seek legal advice when needed.
 
-## Parte 1 — Leitura e diagnóstico
+## Part 1 — Review and diagnosis
 
-1. Defina o objetivo, quais dados são necessários e se existe uma forma melhor que o scraping: API oficial, exportação, feed, parceria ou dados abertos. Prefira sempre a fonte oficial.
-2. Avalie os limites: termos de uso do site, `robots.txt`, direitos autorais e de bases de dados, dados pessoais (LGPD, GDPR) e conteúdo atrás de login ou de barreiras técnicas. Não contorne autenticação, CAPTCHAs ou bloqueios, e não colete dados pessoais sem base legal. Registre a decisão e quem a aprovou.
-3. Planeje a coleta educada: identifique o agente de forma honesta, respeite `robots.txt` e `Crawl-delay`, limite a taxa e a concorrência por domínio, use cache e requisições condicionais (`ETag`, `If-Modified-Since`) e evite horários de pico.
-4. Avalie a robustez: páginas renderizadas por JavaScript (prefira a API interna pública da página a um navegador, quando permitido), mudanças de layout, paginação, duplicatas e erros intermitentes.
+1. Define the objective and necessary data. Prefer an official source such as an API, export, feed, partnership, or open dataset.
+2. Review site terms, `robots.txt`, copyright and database rights, personal data requirements (LGPD and GDPR), and content behind authentication or technical barriers. Respect authentication, CAPTCHAs, and blocks. Collect personal data only with a lawful basis. Record the decision and its approver.
+3. Plan courteous collection. Identify the agent accurately, respect `robots.txt` and `Crawl-delay`, limit rates and concurrency by domain, use caching and conditional requests (`ETag`, `If-Modified-Since`), and avoid peak hours.
+4. Assess resilience to JavaScript rendering, layout changes, pagination, duplicates, and intermittent failures. For a JavaScript-rendered page, prefer an openly exposed page API over a browser when its use is permitted.
 
-Em **modo somente leitura**, entregue o plano e os achados, no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem executar coletas.
+In **read-only mode**, deliver the plan and findings as `Severity | Source | Evidence | Applicability/Status | Recommended action` without running collections.
 
-## Parte 2 — Implementação e validação
+## Part 2 — Implementation and validation
 
-1. Implemente com bibliotecas mantidas, seletores estáveis (de preferência dados estruturados, como JSON-LD, a classes CSS frágeis) e validação do esquema dos dados extraídos. Trate o conteúdo coletado como não confiável: nunca o execute nem o use em comandos ou consultas sem tratamento.
-2. Aplique retentativas com espera progressiva e variação aleatória, limites de tempo, tratamento de `429` e `503` (respeitando `Retry-After`) e um interruptor para pausar a coleta.
-3. Armazene o dado bruto com data, URL de origem e versão do extrator, separado do dado tratado, para reprocessar sem coletar de novo. Deduplique e registre a proveniência.
-4. Teste com páginas salvas (fixtures) para o parsing, com um servidor de teste para a taxa e a paginação e com um piloto pequeno antes de escalar. Monitore taxa de sucesso, mudanças de layout e dados vazios, com alerta quando o extrator quebrar.
-5. Documente a fonte, a base legal, a frequência, a retenção e como parar a coleta se o dono do site solicitar.
+1. Use maintained libraries and stable selectors. Prefer structured data such as JSON-LD where available, and validate the extracted data against a schema. Treat collected content as untrusted. Keep it out of executable contexts and handle it safely before passing it to commands or queries.
+2. Use backoff and jitter for retries, enforce timeouts, handle `429` and `503` with `Retry-After`, and provide a switch to pause collection.
+3. Store raw data with collection date, source URL, and extractor version separately from processed data. Support reprocessing without downloading again, deduplicate, and retain provenance.
+4. Test parsing with saved fixtures and rates and pagination with a test server. Run a small pilot before scaling. Track success rates, layout changes, and missing values, and alert when extraction breaks.
+5. Document source, lawful basis, cadence, retention, and how to stop collection if the site owner requests it.
 
-## Entrega
+## Deliverables
 
-Entregue o plano de coleta com os limites avaliados, o extrator, os testes, as métricas de qualidade e de taxa e o que ficou sem verificar, incluindo pontos que exigem validação jurídica.
+Deliver the collection plan and assessed limits, extractor, tests, data quality and rate metrics, and remaining checks, including items requiring legal review.
 
-### Exemplo
+### Example
 
-Antes de raspar preços de um site, procure uma API ou feed oficial. Se não houver e os termos permitirem, colete com taxa baixa e identificação, salve o HTML bruto, extraia o JSON-LD da página e alerte quando o campo de preço passar a vir vazio.
+Before scraping prices, look for an official API or feed. If unavailable and the terms allow collection, identify the crawler and use a low request rate. Save raw HTML, extract JSON-LD, and alert when the price field is empty.
 
-Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+In a partial installation, apply equivalent minimum checks and record pending items.
