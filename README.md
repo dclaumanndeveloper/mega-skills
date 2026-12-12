@@ -1,13 +1,13 @@
 # mega-skills
 
-> **English first, Português abaixo.** A curated collection of **300+ skills** for AI coding agents across security, architecture, data, development, delivery, operations, AI, education, content production and engineering management. Each skill is a `SKILL.md` that says when to use it, how to run the workflow and what to verify before delivering.
+> **English first, Português abaixo.** A curated collection of **365 skills** for AI coding agents across security, architecture, data, development, delivery, operations, AI, education, content production and engineering management. Each skill is a `SKILL.md` that says when to use it, how to run the workflow and what to verify before delivering.
 
 ## Overview
 
 - One skill per folder: `skills/<name>/SKILL.md`, usable alone or chained with related skills.
 - Every skill follows the same format and is checked in CI (`scripts/check-conventions.py`): frontmatter, bilingual description, links between skills, no orphans, and an index that matches the folders.
 - New skills must be compared with the existing ones first, so the catalog grows by gaps, not duplicates. See [CONTRIBUTING.md](CONTRIBUTING.md) and [ROADMAP.md](ROADMAP.md).
-- Skill descriptions are bilingual (English and Portuguese). The skill bodies are currently in Portuguese; English versions are on the roadmap.
+- Skill descriptions are bilingual (English and Portuguese). Every skill ships in both languages: `SKILL.md` in English (the file installers read) and `SKILL.pt-BR.md` in Portuguese, and CI requires both. The catalog table below is still in Portuguese; an English catalog is on the roadmap.
 
 ## Install
 
@@ -96,7 +96,7 @@ Bundle plugins are named `mega-skills-<bundle>` (`security`, `backend-and-data`,
 
 Coleção de skills em português para agentes de IA. Os fluxos cobrem engenharia de software, segurança, bancos de dados, infraestrutura, operação, machine learning, produção de conteúdo e gestão de engenharia.
 
-Cada skill fica em `skills/<nome>/SKILL.md` e define quando usar o fluxo, como executá-lo e o que verificar antes de entregar. Você pode usar uma skill isoladamente ou encadear várias no mesmo projeto.
+Cada skill fica em `skills/<nome>/` com `SKILL.md` (inglês) e `SKILL.pt-BR.md` (português) e define quando usar o fluxo, como executá-lo e o que verificar antes de entregar. Você pode usar uma skill isoladamente ou encadear várias no mesmo projeto.
 
 ## Instalação em um comando
 
@@ -643,6 +643,6 @@ Para projetos com múltiplas camadas, use [`project-review-router`](skills/proje
 
 **Regra obrigatória de escopo.** Antes de criar uma skill, pesquise o catálogo e leia os `SKILL.md` das candidatas, inclusive em outras categorias. Compare quando cada uma é usada, seu objetivo, fluxo e entregáveis. Se a proposta duplicar ou sobrepor responsabilidades existentes, amplie a skill que já cobre o assunto ou consolide as relacionadas. Crie uma skill somente quando houver uma lacuna com escopo próprio. Registre no PR ou na entrega quais candidatas foram comparadas e qual lacuna justifica a criação.
 
-Crie `skills/<nome-em-kebab-case>/SKILL.md` (~30–55 linhas) com os campos `name` e `description` bilíngue (EN + PT) no cabeçalho YAML. Descreva entradas, fluxo, verificações, entrega e limites. Em skills mistas de auditoria e implementação, explicite o **modo somente leitura** para pedidos de revisão; em skills de revisão/auditoria, alinhe a entrega ao **esquema mínimo de achados** (`Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`). Use links relativos para skills relacionadas, documente o fallback para instalações parciais quando houver links `` `../<outra-skill>/SKILL.md` `` e atualize a contagem por área e o total do catálogo.
+Crie `skills/<nome-em-kebab-case>/SKILL.md` em inglês e `SKILL.pt-BR.md` em português (~30–55 linhas cada) com os campos `name` e `description` bilíngue (EN + PT) no cabeçalho YAML. Descreva entradas, fluxo, verificações, entrega e limites. Em skills mistas de auditoria e implementação, explicite o **modo somente leitura** para pedidos de revisão; em skills de revisão/auditoria, alinhe a entrega ao **esquema mínimo de achados** (`Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`). Use links relativos para skills relacionadas, documente o fallback para instalações parciais quando houver links `` `../<outra-skill>/SKILL.md` `` e atualize a contagem por área e o total do catálogo.
 
 Antes de abrir o PR, rode `python3 scripts/check-conventions.py` (somente biblioteca padrão). O mesmo script roda no CI (`.github/workflows/conventions.yml`) e falha se houver: frontmatter com chaves além de `name`/`description` ou `name` diferente do diretório; descrição sem "Use when/for" (EN) ou "Use para/ao/…" (PT); skill sem a seção `### Exemplo` ou sem orientação de entrega; link para skill inexistente ou para si mesma; skill que referencia outras sem a linha de instalação parcial; skill órfã; espaço no fim de linha, tabulação ou fim de arquivo irregular; README divergente dos diretórios, com linha duplicada ou com contagem de área/total errada. Um segundo script, `python3 scripts/check-overlap.py`, também roda no CI e falha se duas descrições forem quase idênticas (semelhança de 0,70 ou mais), o que indica escopo repetido. Para diagnóstico, `python3 scripts/retrieval-test.py` mede se o exemplo de cada skill a recupera a partir da descrição; é um indicador lexical aproximado, não uma meta. A medida principal é `python3 scripts/retrieval-eval.py`, que usa pedidos escritos como as pessoas pedem (`evals/retrieval-queries.tsv`, em inglês e português) e roda no CI, falhando se o top-3 ficar abaixo de 90%. Hoje o conjunto cobre as 36 skills que tinham as descrições mais fracas; ampliá-lo é um dos próximos passos do roadmap.
