@@ -29,5 +29,6 @@ For a project that only runs on one machine, pin versions in the lockfile and in
 
 - [monorepo-build-and-ci](../monorepo-build-and-ci/SKILL.md) for workspace setup and CI alignment.
 - [developer-onboarding-and-knowledge-transfer](../developer-onboarding-and-knowledge-transfer/SKILL.md) for onboarding that relies on this environment.
+- [python-packaging-and-pyproject](../python-packaging-and-pyproject/SKILL.md) for Python dependency declaration, lockfiles, and clean installs.
 
 In a partial installation, apply the equivalent minimum checks and record any pending work.

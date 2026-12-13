@@ -38,5 +38,6 @@ For an online consultation with up to four people, use a managed SFU, issue shor
 - [realtime-updates-and-streaming](../realtime-updates-and-streaming/SKILL.md) for application events and WebSocket signaling.
 - [live-streaming-production](../live-streaming-production/SKILL.md) for broadcasts to large audiences.
 - [rate-limiting-and-backpressure](../rate-limiting-and-backpressure/SKILL.md) for protecting signaling from abuse.
+- [realtime-voice-agents](../realtime-voice-agents/SKILL.md) for speech-to-text, text-to-speech, and voice agents on top of the audio stream.
 
 In a partial installation, apply the equivalent minimum checks and record any pending work.

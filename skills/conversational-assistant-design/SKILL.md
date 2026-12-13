@@ -36,5 +36,6 @@ For a WhatsApp order assistant, handle status requests and duplicate copies of o
 - [llm-structured-outputs-and-tool-contracts](../llm-structured-outputs-and-tool-contracts/SKILL.md) for assistant actions.
 - [llm-output-safety-guardrails](../llm-output-safety-guardrails/SKILL.md) for personal data, refusals, and prohibited content.
 - [chat-bot-and-messaging-app-development](../chat-bot-and-messaging-app-development/SKILL.md) for publishing on Slack, Teams, Discord, Telegram, or WhatsApp.
+- [realtime-voice-agents](../realtime-voice-agents/SKILL.md) for assistants that talk by voice, with turn-taking and latency limits.
 
 In a partial installation, apply the equivalent minimum checks and record any pending work.

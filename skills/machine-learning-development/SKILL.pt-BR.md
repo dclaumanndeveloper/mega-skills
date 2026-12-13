@@ -41,5 +41,6 @@ Para prever churn em 30 dias, gere atributos disponíveis até a data da previs�
 
 - [text-classification-and-nlp-pipelines](../text-classification-and-nlp-pipelines/SKILL.md) para modelos e pipelines sobre texto.
 - [ml-model-lifecycle-and-registry](../ml-model-lifecycle-and-registry/SKILL.md) para operar vários modelos ao longo do tempo.
+- [llm-fine-tuning-and-evaluation](../llm-fine-tuning-and-evaluation/SKILL.md) para adaptar um modelo de linguagem com LoRA ou QLoRA e avaliar antes e depois.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

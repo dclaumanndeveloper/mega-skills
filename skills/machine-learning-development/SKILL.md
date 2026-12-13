@@ -41,5 +41,6 @@ To predict churn within 30 days, build features available as of prediction time 
 
 - [text-classification-and-nlp-pipelines](../text-classification-and-nlp-pipelines/SKILL.md) for text models and pipelines.
 - [ml-model-lifecycle-and-registry](../ml-model-lifecycle-and-registry/SKILL.md) for operating multiple models over time.
+- [llm-fine-tuning-and-evaluation](../llm-fine-tuning-and-evaluation/SKILL.md) for adapting a language model with LoRA or QLoRA and evaluating before and after.
 
 In a partial installation, apply the equivalent minimum checks and record any pending work.

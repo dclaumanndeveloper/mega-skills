@@ -29,5 +29,6 @@ When changing an assistant's prompt, version it with its parameters, validate it
 - [progressive-delivery](../progressive-delivery/SKILL.md) for gradual promotion criteria.
 - [rag-and-grounded-answers](../rag-and-grounded-answers/SKILL.md) to validate the use of documents and citations.
 - [ml-model-lifecycle-and-registry](../ml-model-lifecycle-and-registry/SKILL.md) for the equivalent lifecycle in ML models.
+- [llm-fine-tuning-and-evaluation](../llm-fine-tuning-and-evaluation/SKILL.md) for when prompt changes are not enough and the model weights must be adapted.
 
 In a partial installation, apply the equivalent minimal checks and record what remained pending.

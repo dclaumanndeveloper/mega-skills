@@ -29,5 +29,6 @@ Refactor a `Card` with 14 boolean props into compound parts such as `Card.Header
 - [design-system-and-component-library](../design-system-and-component-library/SKILL.md) for shared UI patterns.
 - [accessibility-audit-and-remediation](../accessibility-audit-and-remediation/SKILL.md) for accessibility review.
 - [frontend-state-and-data-fetching](../frontend-state-and-data-fetching/SKILL.md) for component data and state.
+- [typescript-strict-typing](../typescript-strict-typing/SKILL.md) for typing props and component APIs strictly.
 
 In a partial installation, apply the equivalent minimum checks and record any pending work.

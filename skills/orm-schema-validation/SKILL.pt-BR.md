@@ -40,5 +40,6 @@ Um serviço Prisma tem dois schemas e o dump homologado mostra uma coluna ausent
 ## Skills relacionadas
 
 - [database-modeling](../database-modeling/SKILL.md) para modelar o banco antes de validar o ORM.
+- [dotnet-csharp-development](../dotnet-csharp-development/SKILL.md) para Entity Framework Core e outras práticas de acesso a dados em .NET.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

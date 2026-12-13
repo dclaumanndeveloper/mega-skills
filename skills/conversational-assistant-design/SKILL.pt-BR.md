@@ -36,5 +36,6 @@ Para um assistente de pedidos no WhatsApp, resolva consulta de status e segunda 
 - [llm-structured-outputs-and-tool-contracts](../llm-structured-outputs-and-tool-contracts/SKILL.md) para as ações que o assistente executa.
 - [llm-output-safety-guardrails](../llm-output-safety-guardrails/SKILL.md) para dados pessoais, recusas e conteúdo proibido.
 - [chat-bot-and-messaging-app-development](../chat-bot-and-messaging-app-development/SKILL.md) para publicar o assistente em Slack, Teams, Discord, Telegram ou WhatsApp.
+- [realtime-voice-agents](../realtime-voice-agents/SKILL.md) para assistentes que falam por voz, com troca de turnos e limites de latência.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

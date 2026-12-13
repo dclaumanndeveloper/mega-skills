@@ -27,5 +27,6 @@ Ao transcrever uma entrevista, gere o texto, corrija nomes e termos técnicos a 
 
 - [OpenAI Skills — Transcribe](https://github.com/openai/skills/tree/main/skills/.curated/transcribe) para transcrição e diarização.
 - [professional-video-editing](../professional-video-editing/SKILL.md) para revisão das legendas na edição final.
+- [realtime-voice-agents](../realtime-voice-agents/SKILL.md) para reconhecimento de fala ao vivo, em streaming, e agentes de voz.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

@@ -27,5 +27,6 @@ When transcribing an interview, generate the text, fix names and technical terms
 
 - [OpenAI Skills — Transcribe](https://github.com/openai/skills/tree/main/skills/.curated/transcribe) for transcription and diarization.
 - [professional-video-editing](../professional-video-editing/SKILL.md) to review the captions in the final edit.
+- [realtime-voice-agents](../realtime-voice-agents/SKILL.md) for live, streaming speech recognition and voice agents.
 
 In a partial installation, apply the equivalent minimal checks and record what remained pending.

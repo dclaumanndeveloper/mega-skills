@@ -39,5 +39,6 @@ Para uma loja que vende produtos físicos, emita a nota ao confirmar o pagamento
 - [financial-ledger-and-audit-trail](../financial-ledger-and-audit-trail/SKILL.md) para o registro contábil das operações.
 - [payment-checkout-integration](../payment-checkout-integration/SKILL.md) para o evento de pagamento que dispara a emissão.
 - [data-retention-lifecycle](../data-retention-lifecycle/SKILL.md) para guarda e descarte pelo prazo legal.
+- [pix-and-boleto-payments](../pix-and-boleto-payments/SKILL.md) para confirmar pagamentos Pix e boleto antes de emitir a nota.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

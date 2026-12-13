@@ -29,5 +29,6 @@ Para um projeto que "só roda na minha máquina", fixe as versões no lockfile e
 
 - [monorepo-build-and-ci](../monorepo-build-and-ci/SKILL.md) para configuração de workspaces e alinhamento com CI.
 - [developer-onboarding-and-knowledge-transfer](../developer-onboarding-and-knowledge-transfer/SKILL.md) para o onboarding que depende desse ambiente.
+- [python-packaging-and-pyproject](../python-packaging-and-pyproject/SKILL.md) para declaração de dependências Python, lockfiles e instalações limpas.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

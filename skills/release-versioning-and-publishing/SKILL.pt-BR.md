@@ -29,5 +29,6 @@ Para publicar uma biblioteca, derive a versão semântica dos commits, gere o ch
 
 - [release-readiness-review](../release-readiness-review/SKILL.md) para critérios de prontidão antes de publicar.
 - [api-documentation-and-sdks](../api-documentation-and-sdks/SKILL.md) para gerar e validar clientes de API.
+- [python-packaging-and-pyproject](../python-packaging-and-pyproject/SKILL.md) para construir e publicar pacotes Python a partir do pyproject.toml.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

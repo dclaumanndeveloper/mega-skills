@@ -30,6 +30,7 @@ Create the checkout session on the server. Use the signed webhook as payment con
 - [subscription-billing](../subscription-billing/SKILL.md) for renewal, usage billing, and delinquency.
 - [financial-ledger-and-audit-trail](../financial-ledger-and-audit-trail/SKILL.md) for accounting records and audit trails.
 - [electronic-invoicing-and-tax-compliance](../electronic-invoicing-and-tax-compliance/SKILL.md) for issuing tax documents after payment confirmation.
+- [pix-and-boleto-payments](../pix-and-boleto-payments/SKILL.md) for Pix and boleto charges, webhooks, and bank reconciliation in Brazil.
 
 In a partial installation, apply equivalent minimum checks and record open items.
 
