@@ -22,7 +22,7 @@ Em **modo somente leitura**, entregue os achados no esquema `Severidade | Origem
 2. Torne a E/S assíncrona de ponta a ponta, repasse o `CancellationToken` da requisição e evite chamadas bloqueantes. Use `IHttpClientFactory` ou clientes tipados com timeouts e políticas de resiliência.
 3. Registre as dependências com os tempos de vida corretos e valide o contêiner na inicialização em desenvolvimento (`ValidateScopes`, `ValidateOnBuild`). Vincule a configuração a classes de opções validadas e mantenha segredos em user secrets, variáveis de ambiente ou um cofre.
 4. No EF Core, projete só os dados necessários, use `AsNoTracking` nas leituras, evite N+1 com includes explícitos ou projeções e revise o SQL gerado nos caminhos quentes. Mantenha as migrações revisadas e reversíveis.
-5. Adicione testes unitários para a lógica de domínio e testes de integração com o host real (`WebApplicationFactory`) e dependências descartáveis. Rode `dotnet format --verify-no-changes`, `dotnet build -warnaserror` e `dotnet test` no CI e execute `dotnet list package --vulnerable` e `--outdated` com regularidade.
+5. Adicione testes unitários para a lógica de domínio e testes de integração com o host real (`WebApplicationFactory`) e dependências descartáveis. Rode `dotnet format --verify-no-changes`, `dotnet build -warnaserror` e `dotnet test` no CI e liste com regularidade os pacotes vulneráveis e desatualizados em execuções separadas (`dotnet list package --vulnerable` e depois `--outdated`; SDKs mais novos chamam o comando de `dotnet package list`).
 6. Verifique a mudança executando o build e os testes e exercitando o endpoint ou job alterado. Informe qualquer verificação que não pôde ser executada.
 
 ## Entrega

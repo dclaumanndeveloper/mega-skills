@@ -22,7 +22,7 @@ In **read-only mode**, deliver findings as `Severity | Source | Evidence | Appli
 2. Make I/O asynchronous end to end, pass `CancellationToken` from the request, and avoid blocking calls. Use `IHttpClientFactory` or typed clients with timeouts and resilience policies.
 3. Register dependencies with the correct lifetimes and validate the container at startup in development (`ValidateScopes`, `ValidateOnBuild`). Bind configuration to validated options classes and keep secrets in user secrets, environment variables, or a vault.
 4. With EF Core, project to the data you need, use `AsNoTracking` for reads, avoid N+1 with explicit includes or projections, and review the SQL generated for hot paths. Keep migrations reviewed and reversible.
-5. Add unit tests for domain logic and integration tests that use the real host (`WebApplicationFactory`) with disposable dependencies. Run `dotnet format --verify-no-changes`, `dotnet build -warnaserror`, and `dotnet test` in CI, and run `dotnet list package --vulnerable` and `--outdated` regularly.
+5. Add unit tests for domain logic and integration tests that use the real host (`WebApplicationFactory`) with disposable dependencies. Run `dotnet format --verify-no-changes`, `dotnet build -warnaserror`, and `dotnet test` in CI, and regularly list vulnerable and outdated packages in separate runs (`dotnet list package --vulnerable`, then `--outdated`; newer SDKs name the command `dotnet package list`).
 6. Verify the change by running the build and tests, and exercise the changed endpoint or job. Report any check that could not run.
 
 ## Deliverables
