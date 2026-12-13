@@ -31,5 +31,6 @@ For ten feature requests and one team, score each request with RICE using usage 
 - [agile-planning-and-estimation](../agile-planning-and-estimation/SKILL.md) for delivery estimates and planning.
 - [technical-debt-assessment-and-prioritization](../technical-debt-assessment-and-prioritization/SKILL.md) for technical debt in the roadmap.
 - [ab-testing-experimentation](../ab-testing-experimentation/SKILL.md) for validating bets before investing.
+- [engineering-okrs-and-one-on-ones](../engineering-okrs-and-one-on-ones/SKILL.md) for turning roadmap outcomes into team OKRs.
 
 In a partial installation, apply equivalent minimum checks and record open items.

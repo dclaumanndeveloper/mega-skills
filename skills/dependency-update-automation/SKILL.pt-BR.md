@@ -28,5 +28,6 @@ Para atualizar uma biblioteca com mudança incompatível, agrupe as atualizaçõ
 
 - [dependency-license-compliance](../dependency-license-compliance/SKILL.md) para verificar mudanças nas licenças.
 - [automated-regression-testing](../automated-regression-testing/SKILL.md) para validar os efeitos das atualizações.
+- [dotnet-csharp-development](../dotnet-csharp-development/SKILL.md) para pacotes NuGet e configurações de build do .NET.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

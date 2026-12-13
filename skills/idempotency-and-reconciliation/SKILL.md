@@ -35,5 +35,6 @@ If a payment returns a timeout, keep the outcome open and query the provider by 
 ## Related skills
 
 - [control-plane-reconciliation](../control-plane-reconciliation/SKILL.md) to reconcile desired and observed state in control planes.
+- [pix-and-boleto-payments](../pix-and-boleto-payments/SKILL.md) for an applied case: asynchronous Pix and boleto confirmation and reconciliation.
 
 In a partial installation, apply the equivalent minimal checks and record what remained pending.

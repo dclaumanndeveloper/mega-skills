@@ -38,5 +38,6 @@ When the only person familiar with the billing module is leaving, map the knowle
 - [agent-project-onboarding](../agent-project-onboarding/SKILL.md) for AI agents starting work on the project.
 - [reproducible-development-environments](../reproducible-development-environments/SKILL.md) for the environment a new team member uses on day one.
 - [service-catalog-and-ownership](../service-catalog-and-ownership/SKILL.md) to record who owns each system.
+- [engineering-hiring-and-interviews](../engineering-hiring-and-interviews/SKILL.md) for the hiring process that precedes onboarding.
 
 In a partial installation, apply the equivalent minimum checks and record any pending work.

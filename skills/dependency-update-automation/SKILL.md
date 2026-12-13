@@ -28,5 +28,6 @@ To update a library with a breaking change, group the low-risk updates, migrate 
 
 - [dependency-license-compliance](../dependency-license-compliance/SKILL.md) to verify license changes.
 - [automated-regression-testing](../automated-regression-testing/SKILL.md) to validate the effects of the updates.
+- [dotnet-csharp-development](../dotnet-csharp-development/SKILL.md) for NuGet packages and .NET build settings.
 
 In a partial installation, apply the equivalent minimal checks and record what remained pending.

@@ -38,5 +38,6 @@ Quando a única pessoa que conhece o módulo de faturamento vai sair, mapeie o q
 - [agent-project-onboarding](../agent-project-onboarding/SKILL.md) para agentes de IA que passam a trabalhar no projeto.
 - [reproducible-development-environments](../reproducible-development-environments/SKILL.md) para o ambiente que a pessoa nova usa no primeiro dia.
 - [service-catalog-and-ownership](../service-catalog-and-ownership/SKILL.md) para registrar quem é responsável por cada sistema.
+- [engineering-hiring-and-interviews](../engineering-hiring-and-interviews/SKILL.md) para o processo de contratação que antecede a integração.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

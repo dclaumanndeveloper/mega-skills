@@ -38,5 +38,6 @@ If commit-to-production lead time is two weeks, map the waits. If review and man
 - [agile-planning-and-estimation](../agile-planning-and-estimation/SKILL.md) for planning with observed throughput.
 - [slo-and-error-budget](../slo-and-error-budget/SKILL.md) for reliability goals alongside delivery goals.
 - [progressive-delivery](../progressive-delivery/SKILL.md) for reducing rollout risk.
+- [engineering-okrs-and-one-on-ones](../engineering-okrs-and-one-on-ones/SKILL.md) for turning outcomes into team goals and coaching individuals without ranking them.
 
 In a partial installation, apply equivalent minimum checks and record open items.

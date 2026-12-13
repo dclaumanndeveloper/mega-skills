@@ -33,5 +33,6 @@ Before adding a rule to a 300-line function, characterize its main inputs with t
 - [differential-testing-and-migration-validation](../differential-testing-and-migration-validation/SKILL.md) for comparing behavior before and after.
 - [incremental-legacy-modernization](../incremental-legacy-modernization/SKILL.md) for restructuring systems incrementally.
 - [code-review-and-pr-feedback](../code-review-and-pr-feedback/SKILL.md) for reviewing the change.
+- [typescript-strict-typing](../typescript-strict-typing/SKILL.md) for tightening types and compiler settings in TypeScript code.
 
 In a partial installation, apply equivalent minimum checks and record open items.

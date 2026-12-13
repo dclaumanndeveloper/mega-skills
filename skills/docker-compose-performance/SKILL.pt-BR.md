@@ -1,6 +1,6 @@
 ---
 name: docker-compose-performance
-description: "Use when measuring, monitoring, or improving Docker containers, Dockerfiles, or Docker Compose workloads in development or production (e.g. slow or memory-hungry containers, huge Docker images, Dockerfile optimization, Compose on WSL). Use também para auditar, medir e otimizar desempenho de Docker, Dockerfiles e Docker Compose (p. ex.: contêineres lentos ou que estouram a memória, imagem Docker enorme, otimizar Dockerfile, Compose no WSL)."
+description: "Use when measuring, monitoring, or improving Docker containers, Dockerfiles, or Docker Compose workloads in development or production (e.g. slow or memory-hungry containers, huge Docker images, Dockerfile optimization, multi-stage builds, slow image builds and build cache, Compose on WSL). Use também para auditar, medir e otimizar desempenho de Docker, Dockerfiles e Docker Compose (p. ex.: contêineres lentos ou que estouram a memória, imagem Docker enorme, otimizar Dockerfile, build multi-stage, build de imagem lento e cache de build, Compose no WSL)."
 ---
 
 # Desempenho de Docker e Docker Compose
@@ -27,6 +27,15 @@ Diagnostique o gargalo sob carga representativa, aplique a menor mudança susten
 - Edite `Dockerfile`, arquivos Compose ou configuração de aplicação conforme o diagnóstico. Use limites suportados pelo modo e versão em uso e confira o resultado no contêiner iniciado. Preserve volumes, permissões, healthchecks e contratos dos serviços. Prepare rollout gradual e reversão para configurações que recriem contêineres em produção.
 - Repita a carga com condições comparáveis. Confira latência, vazão, erros e efeitos sobre serviços dependentes. Registre o resultado e reverta se a mudança degradar a carga e puder ser revertida com segurança.
 
+### Build de imagem: multi-stage, cache e tamanho
+
+- Meça primeiro: registre os tempos de build frio e quente, o tamanho final, o tamanho das camadas (`docker history` ou uma ferramenta de análise de imagem) e o tamanho do contexto de build. Guarde a linha de base para comparar.
+- Construa em estágios: compile, instale ferramentas de build e rode testes em um estágio de construção e copie só os artefatos para um estágio final mínimo. Escolha a imagem base pela necessidade (slim ou distroless quando a aplicação permitir) e fixe-a por versão ou digest.
+- Ordene as instruções da que menos muda para a que mais muda: copie os manifestos de dependências e instale-as antes de copiar o código, para que alterações no código não invalidem a camada de dependências. Use cache mounts do BuildKit para gerenciadores de pacotes e reúna os comandos relacionados para limpar caches na mesma camada que os criou.
+- Mantenha o contexto pequeno com `.dockerignore` (dados do controle de versão, dependências instaladas no host, saída de build, segredos locais). Nunca coloque segredos em argumentos de build, variáveis de ambiente ou camadas; use secret mounts do BuildKit.
+- No CI, reaproveite o cache entre execuções com um registro ou o backend de cache do CI e construa para a plataforma de destino. Execute o contêiner como usuário sem privilégios no estágio final, conforme [container-runtime-hardening](../container-runtime-hardening/SKILL.md).
+- Verifique se a imagem ainda inicia, passa no healthcheck e contém o que a aplicação precisa (certificados, dados de fuso horário, bibliotecas compartilhadas). Registre o tamanho e o tempo de build antes e depois.
+
 ## 3. Monitorar continuamente
 
 - Reutilize a stack de observabilidade do projeto. Colete métricas por serviço, incluindo disponibilidade, latência, erros e vazão, e por infraestrutura, incluindo saturação, throttling, OOM, reinícios e espaço em disco. Correlacione com métricas de banco ou fila quando fizer parte da carga.
@@ -35,4 +44,11 @@ Diagnostique o gargalo sob carga representativa, aplique a menor mudança susten
 
 ### Exemplo
 
-Para uma API lenta sob carga com histórico de OOM, compare erros e latência com eventos de memória, throttling e capacidade do host antes de ajustar limites. Se um bind mount do Windows agravar a latência no WSL, meça a mudança no ambiente local e verifique separadamente o armazenamento usado em produção.
+Para uma API lenta sob carga com histórico de OOM, compare erros e latência com eventos de memória, throttling e capacidade do host antes de ajustar limites. Se um bind mount do Windows agravar a latência no WSL, meça a mudança no ambiente local e verifique separadamente o armazenamento usado em produção. Para uma imagem de 1,4 GB reconstruída do zero a cada commit, mova as ferramentas de build para um estágio de construção, copie os manifestos de dependências antes do código-fonte e compare tamanho e tempo de build antes e depois.
+
+## Skills relacionadas
+
+- [container-runtime-hardening](../container-runtime-hardening/SKILL.md) para permissões em execução, montagens e execução sem privilégios.
+- [sbom-and-artifact-provenance](../sbom-and-artifact-provenance/SKILL.md) para procedência e inventário das imagens construídas.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

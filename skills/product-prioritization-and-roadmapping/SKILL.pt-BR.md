@@ -31,5 +31,6 @@ Para dez pedidos de funcionalidade e um time, pontue cada um com RICE usando os 
 - [agile-planning-and-estimation](../agile-planning-and-estimation/SKILL.md) para estimar e planejar a entrega.
 - [technical-debt-assessment-and-prioritization](../technical-debt-assessment-and-prioritization/SKILL.md) para a parte do roadmap dedicada à dívida técnica.
 - [ab-testing-experimentation](../ab-testing-experimentation/SKILL.md) para validar apostas antes de investir.
+- [engineering-okrs-and-one-on-ones](../engineering-okrs-and-one-on-ones/SKILL.md) para transformar os resultados do roadmap em OKRs do time.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

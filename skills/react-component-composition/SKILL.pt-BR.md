@@ -29,5 +29,6 @@ Ao refatorar um componente `Card` com 14 props booleanas, use componentes compos
 - [design-system-and-component-library](../design-system-and-component-library/SKILL.md) para manter a biblioteca e os padrões de interface.
 - [accessibility-audit-and-remediation](../accessibility-audit-and-remediation/SKILL.md) para revisar acessibilidade.
 - [frontend-state-and-data-fetching](../frontend-state-and-data-fetching/SKILL.md) para estado e busca de dados que alimentam os componentes.
+- [typescript-strict-typing](../typescript-strict-typing/SKILL.md) para tipar props e APIs de componentes de forma estrita.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

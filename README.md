@@ -194,14 +194,14 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Segurança | 47 |
 | Arquitetura | 36 |
 | Dados | 51 |
-| Desenvolvimento | 105 |
+| Desenvolvimento | 109 |
 | Entrega e CI/CD | 14 |
 | Operação e desempenho | 31 |
-| IA e agentes | 26 |
+| IA e agentes | 28 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 31 |
-| Produto e gestão de engenharia | 10 |
-| **Total do repositório** | **365** |
+| Produto e gestão de engenharia | 12 |
+| **Total do repositório** | **373** |
 
 ### Segurança
 
@@ -425,6 +425,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`shell-scripting-and-automation`](skills/shell-scripting-and-automation/SKILL.md) | Escreve e reforça scripts de shell: aspas, erros, portabilidade, idempotência e testes. |
 | [`technical-debt-assessment-and-prioritization`](skills/technical-debt-assessment-and-prioritization/SKILL.md) | Identifica, mede e prioriza dívida técnica e define um plano de pagamento justificado. |
 | [`code-refactoring-and-safe-restructuring`](skills/code-refactoring-and-safe-restructuring/SKILL.md) | Reestrutura código sem mudar o comportamento: passos pequenos, testes de caracterização, codemods e separação da mudança de funcionalidade. |
+| [`dotnet-csharp-development`](skills/dotnet-csharp-development/SKILL.md) | Constrói e corrige aplicações .NET e C#: nulidade, async, injeção de dependência, EF Core, analisadores e testes. |
+| [`typescript-strict-typing`](skills/typescript-strict-typing/SKILL.md) | Adota TypeScript estrito: opções do tsconfig, remoção de any, estreitamento de tipos e validação nas fronteiras. |
+| [`python-packaging-and-pyproject`](skills/python-packaging-and-pyproject/SKILL.md) | Descreve, constrói e publica pacotes Python com pyproject.toml, dependências, wheels e publicação confiável. |
 | [`chat-bot-and-messaging-app-development`](skills/chat-bot-and-messaging-app-development/SKILL.md) | Cria bots e apps para Slack, Teams, Discord, Telegram e WhatsApp: eventos, assinatura, permissões, limites e entrega confiável. |
 | [`spreadsheet-modeling-and-automation`](skills/spreadsheet-modeling-and-automation/SKILL.md) | Projeta, audita e automatiza planilhas no Excel e no Google Sheets: estrutura, fórmulas, validação, proteção e scripts. |
 | [`application-error-handling`](skills/application-error-handling/SKILL.md) | Projeta e audita a classificação, a propagação, a retentativa, o registro e a comunicação de erros da aplicação. |
@@ -453,6 +456,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`idempotency-and-reconciliation`](skills/idempotency-and-reconciliation/SKILL.md) | Evita efeitos duplicados e reconcilia operações com resultado incerto em APIs, webhooks e filas. |
 | [`subscription-billing`](skills/subscription-billing/SKILL.md) | Planeja e implementa assinaturas de valor fixo e cobrança por consumo. |
 | [`payment-checkout-integration`](skills/payment-checkout-integration/SKILL.md) | Planeja e implementa checkout de pagamentos avulsos e assinaturas, confirmação e estornos. |
+| [`pix-and-boleto-payments`](skills/pix-and-boleto-payments/SKILL.md) | Cobra no Brasil com Pix e boleto: cobranças, QR Code, webhooks, devoluções e conciliação com o extrato. |
 | [`shopping-cart-and-price-quotes`](skills/shopping-cart-and-price-quotes/SKILL.md) | Implementa carrinho de visitante, mesclagem após login e cotação de preço antes do checkout. |
 | [`inventory-and-stock-reservations`](skills/inventory-and-stock-reservations/SKILL.md) | Gerencia estoque, reservas, expiração e transferências por produto e local. |
 | [`product-catalog-and-variants`](skills/product-catalog-and-variants/SKILL.md) | Modela produtos, SKUs, variantes e kits e controla publicação por canal. |
@@ -505,7 +509,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`incident-response`](skills/incident-response/SKILL.md) | Investiga incidentes, executa mitigações autorizadas, verifica a recuperação e conduz a revisão pós-incidente com runbooks. |
 | [`browser-monitoring`](skills/browser-monitoring/SKILL.md) | Monitora jornadas de sites e diagnostica consumo de recursos do navegador local. |
 | [`real-user-monitoring`](skills/real-user-monitoring/SKILL.md) | Instrumenta RUM e mede regressões por jornada, dispositivo e versão com privacidade. |
-| [`docker-compose-performance`](skills/docker-compose-performance/SKILL.md) | Mede, melhora e monitora o desempenho de Docker e Docker Compose. |
+| [`docker-compose-performance`](skills/docker-compose-performance/SKILL.md) | Mede, melhora e monitora o desempenho de Docker e Docker Compose, incluindo build de imagem multi-stage, cache e tamanho. |
 | [`windows-resource-management`](skills/windows-resource-management/SKILL.md) | Mede gargalos no Windows e aplica ajustes reversíveis. |
 | [`cross-platform-performance`](skills/cross-platform-performance/SKILL.md) | Diagnostica desempenho em diferentes sistemas e avalia upgrades de hardware. |
 | [`home-and-office-network-optimization`](skills/home-and-office-network-optimization/SKILL.md) | Diagnostica e melhora a internet doméstica ou de escritório: Wi-Fi, roteador, latência, DNS e QoS. |
@@ -523,6 +527,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | --- | --- |
 | [`multi-agent-engine`](skills/multi-agent-engine/SKILL.md) | Implementa coordenação de tarefas e colaboração entre agentes com decisões humanas. |
 | [`machine-learning-development`](skills/machine-learning-development/SKILL.md) | Treina, avalia, implanta e monitora modelos de machine learning. |
+| [`llm-fine-tuning-and-evaluation`](skills/llm-fine-tuning-and-evaluation/SKILL.md) | Adapta LLMs com fine-tuning (LoRA e QLoRA): dados, treino e avaliação antes e depois com regressão. |
 | [`ml-model-lifecycle-and-registry`](skills/ml-model-lifecycle-and-registry/SKILL.md) | Gerencia o ciclo de vida dos modelos em produção: registro, promoção, retreino, monitoramento, reversão e aposentadoria. |
 | [`recommendation-and-ranking-systems`](skills/recommendation-and-ranking-systems/SKILL.md) | Projeta e avalia recomendação e ranqueamento personalizado: candidatos, partida a frio, diversidade e experimentos. |
 | [`text-classification-and-nlp-pipelines`](skills/text-classification-and-nlp-pipelines/SKILL.md) | Constrói e avalia classificação de texto e pipelines de PLN, comparando modelos clássicos, embeddings e LLMs. |
@@ -543,6 +548,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`ai-provider-migration`](skills/ai-provider-migration/SKILL.md) | Migra integrações de IA entre provedores com testes de contrato, reindexação e reversão. |
 | [`llm-structured-outputs-and-tool-contracts`](skills/llm-structured-outputs-and-tool-contracts/SKILL.md) | Define e valida respostas JSON e contratos de entrada e saída de ferramentas de IA. |
 | [`conversational-assistant-design`](skills/conversational-assistant-design/SKILL.md) | Desenha assistentes conversacionais: fluxos de diálogo, memória, limites de canal e repasse a atendente humano. |
+| [`realtime-voice-agents`](skills/realtime-voice-agents/SKILL.md) | Constrói voz em tempo real: fala para texto, texto para fala e agentes de voz com interrupção e orçamento de latência. |
 | [`llm-output-safety-guardrails`](skills/llm-output-safety-guardrails/SKILL.md) | Projeta e valida filtros de entrada e saída de aplicações com LLM para dados pessoais, conteúdo proibido, recusas e políticas por tenant. |
 | [`ai-governance-and-risk-management`](skills/ai-governance-and-risk-management/SKILL.md) | Classifica o risco de sistemas de IA, documenta modelos e dados, define supervisão humana e controle de mudanças. |
 | [`durable-ai-workflows`](skills/durable-ai-workflows/SKILL.md) | Persiste e retoma pipelines de IA em lote e tarefas longas de agentes, com controle de falhas e duplicidade. |
@@ -617,6 +623,8 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`build-vs-buy-and-vendor-evaluation`](skills/build-vs-buy-and-vendor-evaluation/SKILL.md) | Decide entre construir, comprar ou adotar código aberto e avalia fornecedores com custo total, risco e plano de saída. |
 | [`business-case-and-proposal-writing`](skills/business-case-and-proposal-writing/SKILL.md) | Monta o caso de negócio e escreve propostas e respostas a RFP: alternativas, custos e benefícios, riscos e pedido. |
 | [`developer-onboarding-and-knowledge-transfer`](skills/developer-onboarding-and-knowledge-transfer/SKILL.md) | Integra pessoas a uma base de código e transfere conhecimento, reduzindo a dependência de pessoas-chave. |
+| [`engineering-hiring-and-interviews`](skills/engineering-hiring-and-interviews/SKILL.md) | Conduz a contratação de engenharia: matriz de competências, entrevistas estruturadas, testes práticos e decisão. |
+| [`engineering-okrs-and-one-on-ones`](skills/engineering-okrs-and-one-on-ones/SKILL.md) | Define OKRs do time e conduz 1:1, feedback e planos de crescimento sem ranquear pessoas. |
 
 ## Fluxos combinados
 
@@ -645,4 +653,4 @@ Para projetos com múltiplas camadas, use [`project-review-router`](skills/proje
 
 Crie `skills/<nome-em-kebab-case>/SKILL.md` (~30–55 linhas) com os campos `name` e `description` bilíngue (EN + PT) no cabeçalho YAML. Descreva entradas, fluxo, verificações, entrega e limites. Em skills mistas de auditoria e implementação, explicite o **modo somente leitura** para pedidos de revisão; em skills de revisão/auditoria, alinhe a entrega ao **esquema mínimo de achados** (`Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`). Use links relativos para skills relacionadas, documente o fallback para instalações parciais quando houver links `` `../<outra-skill>/SKILL.md` `` e atualize a contagem por área e o total do catálogo.
 
-Antes de abrir o PR, rode `python3 scripts/check-conventions.py` (somente biblioteca padrão). O mesmo script roda no CI (`.github/workflows/conventions.yml`) e falha se houver: frontmatter com chaves além de `name`/`description` ou `name` diferente do diretório; descrição sem "Use when/for" (EN) ou "Use para/ao/…" (PT); skill sem a seção `### Exemplo` ou sem orientação de entrega; link para skill inexistente ou para si mesma; skill que referencia outras sem a linha de instalação parcial; skill órfã; espaço no fim de linha, tabulação ou fim de arquivo irregular; README divergente dos diretórios, com linha duplicada ou com contagem de área/total errada. Um segundo script, `python3 scripts/check-overlap.py`, também roda no CI e falha se duas descrições forem quase idênticas (semelhança de 0,70 ou mais), o que indica escopo repetido. Para diagnóstico, `python3 scripts/retrieval-test.py` mede se o exemplo de cada skill a recupera a partir da descrição; é um indicador lexical aproximado, não uma meta. A medida principal é `python3 scripts/retrieval-eval.py`, que usa pedidos escritos como as pessoas pedem (`evals/retrieval-queries.tsv`, em inglês e português) e roda no CI, falhando se o top-3 ficar abaixo de 90%. Hoje o conjunto cobre as 36 skills que tinham as descrições mais fracas; ampliá-lo é um dos próximos passos do roadmap.
+Antes de abrir o PR, rode `python3 scripts/check-conventions.py` (somente biblioteca padrão). O mesmo script roda no CI (`.github/workflows/conventions.yml`) e falha se houver: frontmatter com chaves além de `name`/`description` ou `name` diferente do diretório; descrição sem "Use when/for" (EN) ou "Use para/ao/…" (PT); skill sem a seção `### Exemplo` ou sem orientação de entrega; link para skill inexistente ou para si mesma; skill que referencia outras sem a linha de instalação parcial; skill órfã; espaço no fim de linha, tabulação ou fim de arquivo irregular; README divergente dos diretórios, com linha duplicada ou com contagem de área/total errada. Um segundo script, `python3 scripts/check-overlap.py`, também roda no CI e falha se duas descrições forem quase idênticas (semelhança de 0,70 ou mais), o que indica escopo repetido. Para diagnóstico, `python3 scripts/retrieval-test.py` mede se o exemplo de cada skill a recupera a partir da descrição; é um indicador lexical aproximado, não uma meta. A medida principal é `python3 scripts/retrieval-eval.py`, que usa pedidos escritos como as pessoas pedem (`evals/retrieval-queries.tsv`, em inglês e português) e roda no CI, falhando se o top-3 ficar abaixo de 90%. Hoje o conjunto cobre as 36 skills que tinham as descrições mais fracas, mais as skills adicionadas depois com seus próprios pedidos; ampliá-lo é um dos próximos passos do roadmap.

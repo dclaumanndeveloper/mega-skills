@@ -29,5 +29,6 @@ To publish a library, derive the semantic version from the commits, generate the
 
 - [release-readiness-review](../release-readiness-review/SKILL.md) for readiness criteria before publishing.
 - [api-documentation-and-sdks](../api-documentation-and-sdks/SKILL.md) for generating and validating API clients.
+- [python-packaging-and-pyproject](../python-packaging-and-pyproject/SKILL.md) for building and publishing Python packages from pyproject.toml.
 
 In a partial installation, apply the equivalent minimum checks and record what is pending.

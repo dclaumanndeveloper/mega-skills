@@ -1,6 +1,6 @@
 ---
 name: docker-compose-performance
-description: "Use when measuring, monitoring, or improving Docker containers, Dockerfiles, or Docker Compose workloads in development or production (e.g. slow or memory-hungry containers, huge Docker images, Dockerfile optimization, Compose on WSL). Use também para auditar, medir e otimizar desempenho de Docker, Dockerfiles e Docker Compose (p. ex.: contêineres lentos ou que estouram a memória, imagem Docker enorme, otimizar Dockerfile, Compose no WSL)."
+description: "Use when measuring, monitoring, or improving Docker containers, Dockerfiles, or Docker Compose workloads in development or production (e.g. slow or memory-hungry containers, huge Docker images, Dockerfile optimization, multi-stage builds, slow image builds and build cache, Compose on WSL). Use também para auditar, medir e otimizar desempenho de Docker, Dockerfiles e Docker Compose (p. ex.: contêineres lentos ou que estouram a memória, imagem Docker enorme, otimizar Dockerfile, build multi-stage, build de imagem lento e cache de build, Compose no WSL)."
 ---
 
 # Docker and Docker Compose performance
@@ -27,6 +27,15 @@ Diagnose bottlenecks under representative load, make the smallest change support
 - Change the Dockerfile, Compose files, or application configuration based on the findings. Use settings supported by the deployment mode and version and verify them in the running container. Preserve volumes, permissions, health checks, and service contracts. Plan staged rollout and rollback for changes that recreate production containers.
 - Repeat under comparable conditions. Check latency, throughput, errors, and effects on dependencies. Record the result and roll back a regression when safe.
 
+### Image build: multi-stage, cache, and size
+
+- Measure first: record cold and warm build times, final size, and layer sizes (`docker history` or an image analysis tool) and the build context size. Keep the baseline to compare.
+- Build in stages: compile, install build tools, and run tests in a builder stage, then copy only the artifacts into a minimal runtime stage. Choose the base image by need (a slim or distroless image where the application allows it) and pin it by version or digest.
+- Order instructions from least to most frequently changed: copy dependency manifests and install dependencies before copying the source, so edits to code do not invalidate the dependency layer. Use BuildKit cache mounts for package managers and combine related commands to clean caches in the same layer that created them.
+- Keep the context small with `.dockerignore` (version control data, dependencies installed on the host, build output, local secrets). Never put secrets in build arguments, environment variables, or layers; use BuildKit secret mounts.
+- In CI, reuse the cache across runs with a registry or CI cache backend, and build for the target platform. Run the container as a non-root user in the runtime stage, following [container-runtime-hardening](../container-runtime-hardening/SKILL.md).
+- Verify the image still starts, passes its health check, and contains what the application needs (certificates, timezone data, shared libraries). Record before-and-after size and build time.
+
 ## 3. Monitor continuously
 
 - Reuse project observability. Collect service availability, latency, errors, and throughput, plus infrastructure saturation, throttling, OOM events, restarts, and disk space. Correlate database or queue metrics when relevant.
@@ -35,4 +44,11 @@ Diagnose bottlenecks under representative load, make the smallest change support
 
 ### Example
 
-For a slow API with past OOM events, correlate errors and latency with memory events, throttling, and host capacity before changing limits. If a Windows bind mount raises WSL latency, measure the local change and verify production storage separately.
+For a slow API with past OOM events, correlate errors and latency with memory events, throttling, and host capacity before changing limits. If a Windows bind mount raises WSL latency, measure the local change and verify production storage separately. For a 1.4 GB image that rebuilds from scratch on every commit, move build tools into a builder stage, copy dependency manifests before the source, and compare size and build time before and after.
+
+## Related skills
+
+- [container-runtime-hardening](../container-runtime-hardening/SKILL.md) for runtime permissions, mounts, and non-root execution.
+- [sbom-and-artifact-provenance](../sbom-and-artifact-provenance/SKILL.md) for provenance and inventory of built images.
+
+In a partial installation, apply the equivalent minimum checks and record any pending work.

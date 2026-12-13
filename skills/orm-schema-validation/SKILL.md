@@ -40,5 +40,6 @@ A Prisma service has two schemas and the staging dump shows a missing column. Ve
 ## Related skills
 
 - [database-modeling](../database-modeling/SKILL.md) to model the database before validating the ORM.
+- [dotnet-csharp-development](../dotnet-csharp-development/SKILL.md) for Entity Framework Core and other .NET data-access practice.
 
 In a partial installation, apply the equivalent minimal checks and record what remained pending.

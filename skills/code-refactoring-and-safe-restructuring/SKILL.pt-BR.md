@@ -33,5 +33,6 @@ Antes de acrescentar uma regra a uma função de 300 linhas, escreva testes de c
 - [differential-testing-and-migration-validation](../differential-testing-and-migration-validation/SKILL.md) para comparar o comportamento antes e depois.
 - [incremental-legacy-modernization](../incremental-legacy-modernization/SKILL.md) para reestruturar sistemas inteiros em etapas.
 - [code-review-and-pr-feedback](../code-review-and-pr-feedback/SKILL.md) para revisar a mudança.
+- [typescript-strict-typing](../typescript-strict-typing/SKILL.md) para endurecer tipos e configurações do compilador em código TypeScript.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

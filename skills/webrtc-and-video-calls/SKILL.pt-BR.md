@@ -38,5 +38,6 @@ Para uma sala de consulta online com até quatro pessoas, use um SFU gerenciado,
 - [realtime-updates-and-streaming](../realtime-updates-and-streaming/SKILL.md) para eventos da aplicação e sinalização por WebSocket.
 - [live-streaming-production](../live-streaming-production/SKILL.md) para transmissões a grandes plateias.
 - [rate-limiting-and-backpressure](../rate-limiting-and-backpressure/SKILL.md) para proteger a sinalização contra abuso.
+- [realtime-voice-agents](../realtime-voice-agents/SKILL.md) para fala para texto, texto para fala e agentes de voz sobre o fluxo de áudio.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.

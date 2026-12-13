@@ -39,5 +39,6 @@ For a physical goods store, issue the invoice after confirming payment using a p
 - [financial-ledger-and-audit-trail](../financial-ledger-and-audit-trail/SKILL.md) for accounting entries.
 - [payment-checkout-integration](../payment-checkout-integration/SKILL.md) for the payment event that triggers issuance.
 - [data-retention-lifecycle](../data-retention-lifecycle/SKILL.md) for retention and disposal.
+- [pix-and-boleto-payments](../pix-and-boleto-payments/SKILL.md) for confirming Pix and boleto payments before issuing the invoice.
 
 In a partial installation, apply equivalent minimum checks and record open items.

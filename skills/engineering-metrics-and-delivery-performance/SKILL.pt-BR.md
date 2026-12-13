@@ -38,5 +38,6 @@ Se o prazo entre o commit e a produção é de duas semanas, mapeie onde o traba
 - [agile-planning-and-estimation](../agile-planning-and-estimation/SKILL.md) para planejar com base no ritmo observado.
 - [slo-and-error-budget](../slo-and-error-budget/SKILL.md) para metas de confiabilidade em conjunto com as de entrega.
 - [progressive-delivery](../progressive-delivery/SKILL.md) para reduzir o risco de cada mudança publicada.
+- [engineering-okrs-and-one-on-ones](../engineering-okrs-and-one-on-ones/SKILL.md) para transformar resultados em metas do time e acompanhar pessoas sem ranqueá-las.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
