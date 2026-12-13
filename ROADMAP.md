@@ -8,17 +8,18 @@ Quality and discoverability come before volume. Phases are ordered by what most 
 
 - [x] MIT license, contributing guide, issue and PR templates
 - [x] Bilingual README entry point
-- [ ] Repository description and topics (owner action: settings writes are blocked for the assistant)
-- [ ] Make the repository public (owner action)
+- [x] Repository description and topics (set; confirmed through the GitHub API)
+- [x] Repository is public (confirmed: `visibility: public`, and the raw README opens without login)
 
 ## 2. Proven quality
 
-- [x] Description similarity check in CI (`scripts/check-overlap.py`, fails at 0.70; today the closest pair is 0.51 and they are intentional siblings)
+- [x] Description similarity check in CI (`scripts/check-overlap.py`, fails at 0.70; today, across 365 skills, the closest pair is 0.50 and they are intentional siblings)
 - [x] Every skill has a `### Exemplo` section, enforced in CI (44 older skills had none and now have specific examples)
 - [x] Retrieval diagnostic (`scripts/retrieval-test.py`). Finding: as a lexical proxy it is weak (top-1 about 45%, top-3 about 62%) because real requests use everyday words while descriptions use technical terms. Use it to compare descriptions, not as a target.
 - [x] Gold set of realistic requests (`evals/retrieval-queries.tsv`, `scripts/retrieval-eval.py`): 4 requests for each of the 36 weakest skills, 2 English and 2 Portuguese, split into `dev` (guided the edits) and `test` (kept aside). CI fails if top-3 drops below 90%.
-- [x] Everyday-language trigger phrases added to those 36 descriptions. Held-out `test` split: top-3 61% to 90%, top-1 40% to 81%; Portuguese top-3 39% to about 83%. Caveats: the requests were written by the same author as the edits, so the test split is not fully independent; and the other 272 skills lost about 2 points of top-3 on the lexical example proxy, because added vocabulary shifts rankings. That cost should fade as more descriptions are enriched.
-- [ ] Extend the gold set to the remaining 273 skills in batches of about 40, weakest first, and enrich their descriptions the same way
+- [x] Everyday-language trigger phrases added to those 36 descriptions. Held-out `test` split: top-3 61% to 90%, top-1 40% to 81%; Portuguese top-3 39% to about 83%. Caveats: the requests were written by the same author as the edits, so the test split is not fully independent; and the other 329 skills lost about 2 points of top-3 on the lexical example proxy, because added vocabulary shifts rankings. That cost should fade as more descriptions are enriched.
+- Current numbers (365 skills, 144 requests over 36 skills): top-1 88.2%, top-3 95.1%, MRR 0.917; English top-3 97.2%, Portuguese top-3 93.1% (`scripts/retrieval-eval.py`).
+- [ ] Extend the gold set to the remaining 329 skills in batches of about 40, weakest first, and enrich their descriptions the same way
 - [ ] Have requests written by people other than the author of the descriptions
 - [ ] Consolidate overlapping pairs found by the audit
 
@@ -34,7 +35,7 @@ Quality and discoverability come before volume. Phases are ordered by what most 
 Decision: English becomes the canonical `SKILL.md` that installers read, and the Portuguese version stays next to it as `SKILL.pt-BR.md`. The convention check will require both. Translation is done in batches, most-used skills first.
 
 - [x] Update `scripts/check-conventions.py` for the paired layout
-- [ ] Translate in batches by area. Done so far: the whole `security` bundle (`cybersecurity-review`, `security-threat-modeling`, `secrets-and-credential-management`, `authentication-and-session-management`, `authorization-and-tenant-isolation`, `injection-and-ssrf-prevention`, `ci-cd-workflow-hardening`, `sbom-and-artifact-provenance`, `vulnerability-status-and-vex`, `security-audit-logging`, `security-testing-automation`, `cybersecurity-remediation`). All eight bundles are now done: `delivery`, `backend-and-data`, `architecture`, `operations`, `ai-engineering`, `data-analytics` and `content-and-media` (90 of 319 in total). Outside the bundles, the video and media group is done too (17 more), and so is the API and integration group (12 more), and the infrastructure security group (12 more, 131 of 319 in total). Next: the remaining skills outside any bundle.
+- [x] Translate every skill: all 365 skills have an English `SKILL.md` and a `SKILL.pt-BR.md` (checked by `scripts/check-conventions.py`). The batches ran by area: the eight bundles first, then video and media, API and integration, infrastructure security, and the remaining skills.
 - [ ] English README catalog
 
 ## 5. Coverage
