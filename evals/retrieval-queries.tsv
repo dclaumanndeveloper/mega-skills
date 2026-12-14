@@ -212,3 +212,9 @@ security-compliance-controls-and-evidence	pt	test	criar campanhas de recertifica
 security-compliance-controls-and-evidence	en	test	schedule access recertification campaigns and escalate overdue reviews to managers
 api-product-and-developer-portal	pt	test	rotacionar chaves de API dos clientes sem interrupção e validar a revogação em cache
 api-product-and-developer-portal	en	test	secure customer API keys in the developer portal and verify revocation across regions
+authentication-and-session-management	pt	test	revisar a vinculação e desvinculação de contas com Google e Apple
+authentication-and-session-management	en	test	secure account linking and unlinking with external login providers
+authorization-and-tenant-isolation	pt	test	implementar convites para organizações com aceite único e papel limitado
+authorization-and-tenant-isolation	en	test	make organization invitations expire and verify the recipient before joining a tenant
+third-party-risk-management	pt	test	monitorar riscos de terceiros e certificados vencidos de fornecedores contratados
+third-party-risk-management	en	test	reassess third-party risk when a contracted vendor changes subcontractors

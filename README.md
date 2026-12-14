@@ -191,7 +191,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 
 | Área | Skills |
 | --- | ---: |
-| Segurança | 50 |
+| Segurança | 51 |
 | Arquitetura | 36 |
 | Dados | 51 |
 | Desenvolvimento | 110 |
@@ -201,7 +201,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 31 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **380** |
+| **Total do repositório** | **381** |
 
 ### Segurança
 
@@ -220,11 +220,11 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`email-domain-authentication`](skills/email-domain-authentication/SKILL.md) | Configura SPF, DKIM e DMARC e valida o alinhamento e a entrega dos remetentes autorizados. |
 | [`cloud-iam-least-privilege`](skills/cloud-iam-least-privilege/SKILL.md) | Revisa o acesso efetivo na nuvem e reduz permissões com testes e reversão. |
 | [`oauth-app-consent-governance`](skills/oauth-app-consent-governance/SKILL.md) | Revisa consentimentos OAuth de terceiros e valida redução, aprovação e revogação de acessos. |
-| [`authentication-and-session-management`](skills/authentication-and-session-management/SKILL.md) | Audita e implementa login, SSO, MFA, passkeys com WebAuthn/FIDO2, recuperação de conta e revogação de sessões. |
+| [`authentication-and-session-management`](skills/authentication-and-session-management/SKILL.md) | Audita e implementa login, SSO, MFA, passkeys com WebAuthn/FIDO2, vinculação e desvinculação de contas, recuperação de conta e revogação de sessões. |
 | [`enterprise-sso-and-user-provisioning`](skills/enterprise-sso-and-user-provisioning/SKILL.md) | Implementa e revisa SSO corporativo (SAML, OIDC) e provisionamento com SCIM e desligamento de usuários. |
 | [`dual-control-and-approval-workflows`](skills/dual-control-and-approval-workflows/SKILL.md) | Define e testa alçadas por valor e risco, segregação de funções e aprovação independente de operações críticas. |
 | [`secure-support-impersonation`](skills/secure-support-impersonation/SKILL.md) | Controla o acesso temporário do suporte à conta do cliente com consentimento, revogação e auditoria por operador. |
-| [`authorization-and-tenant-isolation`](skills/authorization-and-tenant-isolation/SKILL.md) | Implementa RBAC, ABAC e isolamento de dados e operações entre organizações. |
+| [`authorization-and-tenant-isolation`](skills/authorization-and-tenant-isolation/SKILL.md) | Implementa RBAC, ABAC, convites e isolamento de dados e operações entre organizações. |
 | [`security-threat-modeling`](skills/security-threat-modeling/SKILL.md) | Modela ameaças com evidências do projeto e orienta a implementação e validação de controles defensivos. |
 | [`sensitive-code-ownership`](skills/sensitive-code-ownership/SKILL.md) | Mapeia responsáveis por código sensível e corrige e valida a cobertura do CODEOWNERS. |
 | [`secure-mcp-server-development`](skills/secure-mcp-server-development/SKILL.md) | Cria ou reforça servidores MCP com autorização por operação, proteção de dados e testes de isolamento. |
@@ -242,6 +242,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`ci-cd-workflow-hardening`](skills/ci-cd-workflow-hardening/SKILL.md) | Reforça permissões, isolamento de runners e identidades de deploy e valida a separação entre PRs e releases. |
 | [`infrastructure-security-policy-as-code`](skills/infrastructure-security-policy-as-code/SKILL.md) | Versiona controles de segurança e valida planos de infraestrutura e exceções antes da aplicação. |
 | [`security-audit-logging`](skills/security-audit-logging/SKILL.md) | Registra ações sensíveis e valida integridade, acesso e entrega das evidências de auditoria. |
+| [`third-party-risk-management`](skills/third-party-risk-management/SKILL.md) | Reavalia riscos de fornecedores contratados, monitora evidências e verifica a retirada de acessos no desligamento. |
 | [`security-compliance-controls-and-evidence`](skills/security-compliance-controls-and-evidence/SKILL.md) | Mapeia controles a SOC 2, ISO 27001 ou PCI DSS, avalia lacunas, reúne evidências de auditoria e automatiza a recertificação de acessos. |
 | [`incident-evidence-preservation`](skills/incident-evidence-preservation/SKILL.md) | Preserva evidências digitais e valida integridade, proveniência e cadeia de custódia. |
 | [`data-loss-prevention`](skills/data-loss-prevention/SKILL.md) | Classifica conteúdo e aplica políticas de saída por canal e destino em exportações e compartilhamentos. |
