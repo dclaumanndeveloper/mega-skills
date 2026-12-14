@@ -191,7 +191,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 
 | Área | Skills |
 | --- | ---: |
-| Segurança | 48 |
+| Segurança | 49 |
 | Arquitetura | 36 |
 | Dados | 51 |
 | Desenvolvimento | 110 |
@@ -201,7 +201,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 31 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **378** |
+| **Total do repositório** | **379** |
 
 ### Segurança
 
@@ -222,6 +222,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`oauth-app-consent-governance`](skills/oauth-app-consent-governance/SKILL.md) | Revisa consentimentos OAuth de terceiros e valida redução, aprovação e revogação de acessos. |
 | [`authentication-and-session-management`](skills/authentication-and-session-management/SKILL.md) | Audita e implementa login, SSO, MFA, passkeys com WebAuthn/FIDO2, recuperação de conta e revogação de sessões. |
 | [`enterprise-sso-and-user-provisioning`](skills/enterprise-sso-and-user-provisioning/SKILL.md) | Implementa e revisa SSO corporativo (SAML, OIDC) e provisionamento com SCIM e desligamento de usuários. |
+| [`secure-support-impersonation`](skills/secure-support-impersonation/SKILL.md) | Controla o acesso temporário do suporte à conta do cliente com consentimento, revogação e auditoria por operador. |
 | [`authorization-and-tenant-isolation`](skills/authorization-and-tenant-isolation/SKILL.md) | Implementa RBAC, ABAC e isolamento de dados e operações entre organizações. |
 | [`security-threat-modeling`](skills/security-threat-modeling/SKILL.md) | Modela ameaças com evidências do projeto e orienta a implementação e validação de controles defensivos. |
 | [`sensitive-code-ownership`](skills/sensitive-code-ownership/SKILL.md) | Mapeia responsáveis por código sensível e corrige e valida a cobertura do CODEOWNERS. |
