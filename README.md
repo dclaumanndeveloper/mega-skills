@@ -283,7 +283,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`distributed-coordination-and-leader-election`](skills/distributed-coordination-and-leader-election/SKILL.md) | Coordena réplicas com eleição de líder, concessões temporárias e rejeição de escritas de líderes antigos. |
 | [`service-mesh-architecture`](skills/service-mesh-architecture/SKILL.md) | Avalia e implanta malhas de serviços com mTLS, autorização, controle de tráfego e medição de custos. |
 | [`distributed-consistency-architecture`](skills/distributed-consistency-architecture/SKILL.md) | Define e testa garantias de leitura entre serviços, caches e réplicas após escritas e durante falhas. |
-| [`long-running-operation-architecture`](skills/long-running-operation-architecture/SKILL.md) | Projeta operações de longa duração com HTTP 202, consulta de progresso, cancelamento e retomada por checkpoints. |
+| [`long-running-operation-architecture`](skills/long-running-operation-architecture/SKILL.md) | Projeta operações de longa duração com HTTP 202, consulta de progresso, cancelamento, retomada por checkpoints e migração entre versões. |
 | [`service-discovery-architecture`](skills/service-discovery-architecture/SKILL.md) | Resolve e atualiza destinos de serviços em execução e valida sua retirada e substituição. |
 | [`workload-failure-isolation`](skills/workload-failure-isolation/SKILL.md) | Isola recursos entre cargas e verifica se fluxos críticos resistem à saturação. |
 | [`multi-region-architecture`](skills/multi-region-architecture/SKILL.md) | Projeta e testa a arquitetura multirregião, com roteamento de tráfego, posicionamento de estado, consistência, residência de dados e failover regional. |

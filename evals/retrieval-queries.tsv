@@ -228,3 +228,5 @@ long-running-operation-architecture	pt	test	acompanhar o progresso de uma opera�
 long-running-operation-architecture	en	test	design a long-running operation with status polling and checkpoint recovery after restart
 secure-redundant-apis	pt	test	limitar retentativas entre réplicas da API para evitar falhas em cascata
 secure-redundant-apis	en	test	set a shared retry budget across API replicas to prevent cascading failures
+long-running-operation-architecture	pt	test	migrar fluxos em execução durante o deploy sem perder checkpoints nem repetir etapas
+long-running-operation-architecture	en	test	plan workflow versioning and migrate in-flight runs without repeating completed steps
