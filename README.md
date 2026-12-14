@@ -197,11 +197,11 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Desenvolvimento | 109 |
 | Entrega e CI/CD | 14 |
 | Operação e desempenho | 31 |
-| IA e agentes | 29 |
+| IA e agentes | 30 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 31 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **374** |
+| **Total do repositório** | **375** |
 
 ### Segurança
 
@@ -535,6 +535,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`annotation-and-label-quality`](skills/annotation-and-label-quality/SKILL.md) | Cria e audita conjuntos rotulados com guias de anotação, concordância entre anotadores, amostragem de qualidade e correção de ruído. |
 | [`computer-vision-pipelines`](skills/computer-vision-pipelines/SKILL.md) | Constrói pipelines de visão computacional: dados, rotulagem, avaliação por condição, implantação e privacidade. |
 | [`ai-system-improvement`](skills/ai-system-improvement/SKILL.md) | Diagnostica e melhora sistemas com LLMs, RAG, agentes ou ML tradicional. |
+| [`ai-context-engineering`](skills/ai-context-engineering/SKILL.md) | Seleciona arquivos, contratos e testes para o contexto de agentes de programação e valida o orçamento de tokens. |
 | [`skill-behavioral-testing`](skills/skill-behavioral-testing/SKILL.md) | Testa o comportamento de skills, efeitos permitidos e entregas entre idiomas. |
 | [`agent-evaluation-and-regression`](skills/agent-evaluation-and-regression/SKILL.md) | Avalia agentes de programação, atendimento e automação com cenários reproduzíveis e testes de regressão. |
 | [`rag-and-grounded-answers`](skills/rag-and-grounded-answers/SKILL.md) | Implementa busca em Git, Notion e Google Drive com respostas citadas e controle de acesso. |
