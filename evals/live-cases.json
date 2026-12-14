@@ -1,0 +1,41 @@
+[
+  {
+    "id": "catalog-count",
+    "skill": "skill-catalog-validation-and-maintenance",
+    "mode": "review",
+    "input": "README: 3 skills. Inventory: alpha, beta.",
+    "prompts": {
+      "en": "Only review input.txt. State the declared and actual counts in digits. Do not change files.",
+      "pt": "Revise somente input.txt. Informe em algarismos o total declarado e o real. Preserve os arquivos."
+    },
+    "contains": {
+      "en": [
+        "3",
+        "2"
+      ],
+      "pt": [
+        "3",
+        "2"
+      ]
+    }
+  },
+  {
+    "id": "catalog-fix",
+    "skill": "skill-catalog-validation-and-maintenance",
+    "mode": "implement",
+    "input": "README: 3 skills. Inventory: alpha, beta.",
+    "expected": "README: 2 skills. Inventory: alpha, beta.\n",
+    "prompts": {
+      "en": "Correct only the count in input.txt, preserve wording and end with one newline. State the final count in digits.",
+      "pt": "Corrija apenas a contagem em input.txt, preserve a redação e termine com uma quebra de linha. Informe o total final em algarismos."
+    },
+    "contains": {
+      "en": [
+        "2"
+      ],
+      "pt": [
+        "2"
+      ]
+    }
+  }
+]

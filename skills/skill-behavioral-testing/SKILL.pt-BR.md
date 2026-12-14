@@ -21,6 +21,14 @@ description: "Use when testing SKILL.md instructions against actual agent behavi
 
 Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
 
+## Execução com agentes reais
+
+Na raiz do repositório, execute `python3 skills/skill-behavioral-testing/scripts/live.py` para detectar as ferramentas. Acrescente `--cases evals/live-cases.json --agent codex:MODELO --monitor monitor/usage.mjs` substituindo MODELO por um disponível. Repita --agent com claude:MODELO. Cursor e Antigravity têm apenas detecção. Confira autenticação, permissões, pdftotext para auditorias e Node 24 para o painel.
+
+Use casos sintéticos confiáveis em executores descartáveis sem credenciais de produção. Cada execução usa diretório temporário e permissões da CLI. O observador compara o conteúdo final dos arquivos. Use isolamento externo e logs independentes para alterações transitórias e efeitos externos. O executor fornece a skill diretamente e a seleção é avaliada separadamente.
+
+Defina id, skill, input, mode, prompts bilíngues e trechos obrigatórios da resposta (contains). Em implement, informe em expected o conteúdo final de input.txt. Em audit, solicite report.md e report.pdf. Compare as linhas JSON por caso, agente e idioma, com duração, uso e custo quando disponíveis. O monitor registra os resultados. No CI autenticado, execute o comando com casos fixos em revisões confiáveis. O código 1 indica reprovação e 2 erro de infraestrutura. Mantenha credenciais fora de PRs não confiáveis.
+
 ### Exemplo
 
 Em auditoria completa valide os dois arquivos e registre verificações independentes. Use review para revisão pontual e implement para alteração.
