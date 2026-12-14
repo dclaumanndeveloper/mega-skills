@@ -1,6 +1,6 @@
 ---
 name: security-compliance-controls-and-evidence
-description: "Use when mapping security controls to a framework such as SOC 2, ISO 27001, or PCI DSS, assessing gaps, and collecting audit evidence. Use para mapear controles de segurança a frameworks como SOC 2, ISO 27001 ou PCI DSS, avaliar lacunas e reunir evidências de auditoria."
+description: "Use when mapping security controls to a framework such as SOC 2, ISO 27001, or PCI DSS, assessing gaps, collecting audit evidence, or automating access recertification campaigns (IGA). Use para mapear controles de segurança a frameworks como SOC 2, ISO 27001 ou PCI DSS, avaliar lacunas reunir evidências de auditoria ou automatizar campanhas de recertificação de acessos (IGA)."
 ---
 
 # Controles de conformidade e evidências
@@ -14,6 +14,12 @@ Esta skill trata de **demonstrar que controles existem e funcionam**. Direitos d
 3. Verifique cada controle com evidência real e atual, não com política escrita: configurações exportadas, tickets de mudança, revisões de acesso, resultados de varredura, logs e testes de restauração. Classifique como atendido, parcial, ausente ou não aplicável, com justificativa.
 4. Priorize as lacunas por risco e esforço, e identifique evidências que expiram ou que dependem de coleta manual recorrente.
 
+### Diagnóstico de acessos
+
+Para recertificação, defina a população, a data de corte e a política de acesso vigente. Cruze por identificadores estáveis os vínculos e mudanças de função do RH, o provedor de identidade e as permissões efetivas nas aplicações. Inclua contas locais, grupos aninhados e concessões diretas. Registre fontes ausentes ou desatualizadas.
+
+Liste por conta e recurso a origem da permissão, responsável, necessidade atual, último uso e validade. Sinalize contas órfãs ou inativas, privilégios excessivos, concessões vencidas e acessos herdados da função anterior. Separe contas técnicas e de emergência. A ausência de registros de uso, por si só, não justifica revogação.
+
 Em **modo somente leitura**, entregue a matriz e os achados, no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem alterar sistemas nem enviar dados a terceiros.
 
 ## Parte 2 — Implementação e validação
@@ -23,6 +29,14 @@ Em **modo somente leitura**, entregue a matriz e os achados, no formato `Severid
 3. Crie os processos que faltam com dono, frequência e registro: revisão periódica de acessos, resposta a incidentes testada, gestão de fornecedores e exceções com prazo.
 4. Faça uma verificação interna antes da auditoria: amostre controles, confirme que a evidência prova o que afirma e corrija o que estiver desatualizado.
 5. Registre decisões e exceções com responsável e validade, e mantenha a matriz atualizada quando sistemas ou o padrão mudarem.
+
+### Campanhas de recertificação de acessos (IGA)
+
+1. Agende campanhas por risco e abra revisões após mudanças de função. Registre a população inicial e atribua cada permissão a um responsável independente do titular. Exija decisão autenticada de manter, reduzir ou revogar, com justificativa, prazo e validade de exceções.
+2. Configure lembretes e escalone pendências ao substituto ou gestor no vencimento. Mantenha itens sem decisão em aberto, salvo regra explícita de expiração. Encaminhe contas críticas e conflitos de responsabilidade para revisão manual.
+3. Simule as alterações e confira o impacto. Automatize apenas revogações previstas em política aprovada, com dados atuais e completos. Revalide o vínculo e a concessão antes de agir. Se mudaram, reabra a decisão. Aplique a alteração na origem pelo provedor de identidade ou API da aplicação. Para SCIM, consulte [provisionamento corporativo](../enterprise-sso-and-user-provisioning/SKILL.md).
+4. Confira o acesso efetivo no destino após a sincronização, inclusive por grupos alternativos e sessões existentes. Registre divergências e falhas como pendentes. Repita operações de forma idempotente. Para recuperar um acesso removido por engano, exija nova autorização e restaure apenas a permissão necessária.
+5. Teste em ambiente isolado uma transferência de equipe, a falta de resposta, uma fonte incompleta, uma falha de sincronização, a revogação e a recuperação. Confirme que os acessos legítimos permanecem. Entregue totais por decisão, pendências e evidências datadas de antes e depois por concessão.
 
 ## Entrega
 
