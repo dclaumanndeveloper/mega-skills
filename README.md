@@ -192,7 +192,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Área | Skills |
 | --- | ---: |
 | Segurança | 51 |
-| Arquitetura | 36 |
+| Arquitetura | 38 |
 | Dados | 51 |
 | Desenvolvimento | 110 |
 | Entrega e CI/CD | 14 |
@@ -201,7 +201,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 31 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **381** |
+| **Total do repositório** | **383** |
 
 ### Segurança
 
@@ -280,6 +280,8 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`plugin-extension-architecture`](skills/plugin-extension-architecture/SKILL.md) | Define pontos de extensão, compatibilidade e ciclo de vida de plugins na aplicação. |
 | [`database-sharding-architecture`](skills/database-sharding-architecture/SKILL.md) | Define chaves de distribuição, roteamento e rebalanceamento de shards de banco de dados. |
 | [`distributed-service-configuration`](skills/distributed-service-configuration/SKILL.md) | Valida e distribui configurações de execução entre serviços com versões diferentes. |
+| [`distributed-coordination-and-leader-election`](skills/distributed-coordination-and-leader-election/SKILL.md) | Coordena réplicas com eleição de líder, concessões temporárias e rejeição de escritas de líderes antigos. |
+| [`service-mesh-architecture`](skills/service-mesh-architecture/SKILL.md) | Avalia e implanta malhas de serviços com mTLS, autorização, controle de tráfego e medição de custos. |
 | [`service-discovery-architecture`](skills/service-discovery-architecture/SKILL.md) | Resolve e atualiza destinos de serviços em execução e valida sua retirada e substituição. |
 | [`workload-failure-isolation`](skills/workload-failure-isolation/SKILL.md) | Isola recursos entre cargas e verifica se fluxos críticos resistem à saturação. |
 | [`multi-region-architecture`](skills/multi-region-architecture/SKILL.md) | Projeta e testa a arquitetura multirregião, com roteamento de tráfego, posicionamento de estado, consistência, residência de dados e failover regional. |
