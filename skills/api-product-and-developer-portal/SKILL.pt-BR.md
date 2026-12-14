@@ -1,6 +1,6 @@
 ---
 name: api-product-and-developer-portal
-description: "Use when offering an API as a product: developer portal, onboarding, API keys, plans and quotas, sandbox, versioning and deprecation policy, support, and usage analytics. Use ao oferecer uma API como produto: portal do desenvolvedor, onboarding, chaves de API, planos e cotas, ambiente de testes, política de versões e descontinuação, suporte e métricas de uso."
+description: "Use when offering an API as a product: developer portal, onboarding, customer API key security, rotation and revocation, plans and quotas, sandbox, versioning and deprecation policy, support, and usage analytics. Use ao oferecer uma API como produto: portal do desenvolvedor, onboarding, segurança, rotação e revogação de chaves de API, planos e cotas, ambiente de testes, política de versões e descontinuação, suporte e métricas de uso."
 ---
 
 # API como produto e portal do desenvolvedor
@@ -15,6 +15,8 @@ Esta skill trata da **experiência e da operação de uma API pública ou de par
 4. Defina os planos: gratuito, pago e sob contrato, com limites de taxa e de volume, comportamento ao exceder (erro claro, não bloqueio surpresa), cobrança por uso quando houver e o que cada plano inclui em suporte e nível de serviço.
 5. Defina o ciclo de vida: política de versões, prazo mínimo de aviso para descontinuar, canal de comunicação de mudanças e como migrar.
 
+Para revisar chaves emitidas a clientes, inventarie por identificador público o titular, a organização, o ambiente, os escopos, as origens permitidas, a validade e o último uso. Sinalize chaves sem prazo, sem responsável, inativas ou com privilégios excessivos. Rastreie armazenamento, exposição em logs e propagação de revogações até cada gateway e réplica sem coletar segredos.
+
 Em **modo somente leitura**, entregue os achados sobre a experiência da API existente no formato `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, sem alterar o projeto.
 
 ## Parte 2 — Implementação e validação
@@ -25,6 +27,13 @@ Em **modo somente leitura**, entregue os achados sobre a experiência da API exi
 4. Ofereça suporte proporcional: base de perguntas, canal de contato, tempo de resposta por plano e um modelo de relato de problemas com o identificador de correlação da requisição.
 5. Comunique mudanças com antecedência: aviso de descontinuação com data, cabeçalhos de aviso nas respostas, guia de migração e acompanhamento de quem ainda usa a versão antiga antes de desligá-la.
 6. Meça e melhore: tempo até a primeira chamada, taxa de erro por rota, rotas mais usadas, desistência no onboarding e satisfação dos desenvolvedores, e revise a jornada com base nesses dados.
+
+### Proteção de chaves de API de clientes
+
+1. Para chaves opacas usadas apenas para verificação, gere um identificador público e um segredo aleatório de alta entropia com gerador criptográfico. Exiba o segredo uma vez por TLS. Persista apenas o hash do segredo e compare em tempo constante. Use cabeçalho protegido e oculte o valor em logs e traces. Para segredos que precisam ser recuperados, como os de assinatura compartilhada, use [gestão de credenciais](../secrets-and-credential-management/SKILL.md).
+2. A cada chamada valide estado, validade, organização, ambiente, escopo da ação e acesso ao recurso. Para restrições de origem, use identidade mTLS ou endereço de rede verificado por proxy confiável. Não confie apenas no cabeçalho Origin.
+3. Em rotação planejada, emita a substituta com sobreposição limitada, confirme a migração pelo identificador e revogue a anterior no prazo. Em suspeita de exposição, revogue sem sobreposição. Invalide caches em todas as regiões, limite a validade das entradas pelo prazo de revogação e pela expiração da chave e negue acesso se não puder confirmar o estado dentro desse prazo.
+4. Alerte o responsável sobre desvios de volume, origens incomuns e picos de recusas por identificador. Use chaves fictícias para testar renovação sem interrupção, expiração, escopo insuficiente, origem negada, troca de organização e uso de chave de teste em produção simulada. Simule perda do evento de invalidação com cache preenchido. Entregue o tempo máximo observado até a rejeição em todas as réplicas, evidências dos alertas e riscos pendentes.
 
 ## Entrega
 

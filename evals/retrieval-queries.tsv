@@ -210,3 +210,5 @@ dual-control-and-approval-workflows	pt	test	exigir dupla aprovação de reembols
 dual-control-and-approval-workflows	en	test	add maker-checker approval thresholds so the requester cannot approve their own transfer
 security-compliance-controls-and-evidence	pt	test	criar campanhas de recertificação de acessos para revisar permissões após mudança de função
 security-compliance-controls-and-evidence	en	test	schedule access recertification campaigns and escalate overdue reviews to managers
+api-product-and-developer-portal	pt	test	rotacionar chaves de API dos clientes sem interrupção e validar a revogação em cache
+api-product-and-developer-portal	en	test	secure customer API keys in the developer portal and verify revocation across regions

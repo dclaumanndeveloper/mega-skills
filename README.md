@@ -446,7 +446,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`grpc-and-protobuf-development`](skills/grpc-and-protobuf-development/SKILL.md) | Desenvolve clientes e serviços gRPC com Protobuf, streaming, controle de fluxo, prazos e cancelamento. |
 | [`graphql-api-design-and-security`](skills/graphql-api-design-and-security/SKILL.md) | Projeta e protege APIs GraphQL com esquema, desempenho de resolvers, limites de custo, autorização por campo e persisted queries. |
 | [`rest-api-design`](skills/rest-api-design/SKILL.md) | Projeta e revisa APIs HTTP/REST: recursos, métodos, erros, paginação, filtros, idempotência e convenções. |
-| [`api-product-and-developer-portal`](skills/api-product-and-developer-portal/SKILL.md) | Oferece uma API como produto: portal do desenvolvedor, chaves, planos e cotas, versões e métricas de uso. |
+| [`api-product-and-developer-portal`](skills/api-product-and-developer-portal/SKILL.md) | Oferece uma API como produto: portal do desenvolvedor, segurança e rotação de chaves de API, planos e cotas, versões e métricas de uso. |
 | [`cli-design-and-development`](skills/cli-design-and-development/SKILL.md) | Cria e moderniza CLIs para pessoas e automações com saídas previsíveis e testes de instalação. |
 | [`reproducible-development-environments`](skills/reproducible-development-environments/SKILL.md) | Padroniza ambientes nativos e em contêineres e valida a instalação a partir de um clone limpo. |
 | [`technical-documentation-and-maintenance`](skills/technical-documentation-and-maintenance/SKILL.md) | Cria e revisa guias técnicos de instalação, contribuição e manutenção, inclusive governança de projetos abertos, com validação dos exemplos. |
