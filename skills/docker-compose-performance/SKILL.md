@@ -1,6 +1,6 @@
 ---
 name: docker-compose-performance
-description: "Use when measuring, monitoring, or improving Docker containers, Dockerfiles, or Docker Compose workloads in development or production (e.g. slow or memory-hungry containers, huge Docker images, Dockerfile optimization, multi-stage builds, slow image builds and build cache, Compose on WSL). Use também para auditar, medir e otimizar desempenho de Docker, Dockerfiles e Docker Compose (p. ex.: contêineres lentos ou que estouram a memória, imagem Docker enorme, otimizar Dockerfile, build multi-stage, build de imagem lento e cache de build, Compose no WSL)."
+description: "Use when measuring, monitoring, or improving Docker containers, Dockerfiles, or Docker Compose workloads in development or production (e.g. slow or memory-hungry containers, huge Docker images, Dockerfile optimization, multi-stage builds, slow image builds and build cache, Compose on WSL, multi-platform BuildKit cache invalidation). Use também para auditar, medir e otimizar desempenho de Docker, Dockerfiles e Docker Compose (p. ex.: contêineres lentos ou que estouram a memória, imagem Docker enorme, otimizar Dockerfile, build multi-stage, build de imagem lento e cache de build, Compose no WSL, invalidação de cache do BuildKit por arquitetura)."
 ---
 
 # Docker and Docker Compose performance
@@ -35,6 +35,13 @@ Diagnose bottlenecks under representative load, make the smallest change support
 - Keep the context small with `.dockerignore` (version control data, dependencies installed on the host, build output, local secrets). Never put secrets in build arguments, environment variables, or layers; use BuildKit secret mounts.
 - In CI, reuse the cache across runs with a registry or CI cache backend, and build for the target platform. Run the container as a non-root user in the runtime stage, following [container-runtime-hardening](../container-runtime-hardening/SKILL.md).
 - Verify the image still starts, passes its health check, and contains what the application needs (certificates, timezone data, shared libraries). Record before-and-after size and build time.
+
+### Container image optimization by platform
+
+- **Review.** Inventory build targets, Dockerfile stages, base digests, lockfiles, BuildKit version, cache sources and required platforms. Use existing build logs in read-only mode. Distinguish native from emulated runs and compressed layer sizes in each platform manifest from unpacked local size. Count shared blobs once when estimating transfer for a given registry or client.
+- **Trace cache invalidation.** In a disposable builder, compare a cold build, an unchanged rebuild, a source-only edit and a dependency change. Use BuildKit plain progress logs to locate the first unexpected miss. A fresh builder without imported caches also isolates cache mounts. Preserve shared builders and caches. Check that source edits reuse dependency installation and lockfile changes refresh it.
+- **Tune and verify.** Restrict each stage's inputs to the files it consumes. Scope external cache writes by target, platform and trust level. Keep untrusted jobs from replacing release caches. Check the output manifest and runtime dependencies for each target, especially native modules and shared libraries. Run the packaged image without development bind mounts and exercise a representative request and graceful shutdown.
+- **Prevent regressions.** Record the revision, platform, builder, cache state, transferred bytes, build duration and smoke-test outcome before and after. Compare repeated trials under equivalent conditions. Use agreed per-platform budgets in CI, report unavailable platforms explicitly and revert changes that break runtime behavior.
 
 ## 3. Monitor continuously
 
