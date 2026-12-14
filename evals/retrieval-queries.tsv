@@ -192,3 +192,7 @@ local-llm-inference	en	dev	run a local LLM offline with Ollama
 local-llm-inference	pt	dev	qual quantização GGUF cabe na VRAM do meu computador
 local-llm-inference	en	test	my vLLM server runs out of GPU memory with concurrent prompts
 local-llm-inference	pt	test	quero usar um modelo de linguagem no notebook sem internet com llama.cpp
+desktop-application-security	en	dev	secure native desktop IPC and privileged helpers
+desktop-application-security	pt	dev	proteger credenciais locais no app desktop
+desktop-application-security	en	test	audit per-user access to Windows credential storage in a native client
+desktop-application-security	pt	test	como separar contas no cofre de senhas do aplicativo Qt para Linux
