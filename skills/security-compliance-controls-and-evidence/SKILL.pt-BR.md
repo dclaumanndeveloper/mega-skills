@@ -28,6 +28,8 @@ Em **modo somente leitura**, entregue a matriz e os achados, no formato `Severid
 
 Entregue a matriz de controles, o estado por requisito, as lacunas priorizadas, as evidências coletadas (ou o procedimento de coleta) e o que depende de decisão humana ou de auditor externo.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para o requisito de revisão periódica de acessos privilegiados, exporte a lista atual de administradores, compare com o quadro de pessoas autorizadas, registre as remoções e guarde o relatório datado como evidência, com responsável e próxima data de revisão.

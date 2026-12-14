@@ -29,6 +29,8 @@ In **read-only mode**, deliver findings as `Severity | Origin | Evidence | Appli
 
 Deliver metric definitions, a trend dashboard or report, identified bottlenecks, improvement actions with owners and deadlines, and retrospective records.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If commit-to-production lead time is two weeks, map the waits. If review and manual approval account for ten days, automate approval for low-risk changes and track the effect on lead time.

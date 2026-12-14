@@ -19,6 +19,8 @@ description: "Use when routing LLM requests across models or adding fallback acr
 4. Registre rota escolhida, modelo efetivo, motivo da troca, tentativas, latência e uso. Teste roteamento entre modelos, fallback entre provedores, timeout, limite de requisições, incompatibilidade de resposta, restrições de dados e deduplicação de ações.
 5. Entregue a política, a configuração, os resultados por cenário e as limitações. Documente como desativar uma rota e restaurar a configuração anterior.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para reduzir custo, envie perguntas simples a um modelo menor, deixe as complexas para o maior e, se um provedor falhar, use um segundo provedor, comparando a qualidade em um conjunto de avaliação.

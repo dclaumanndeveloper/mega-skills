@@ -19,6 +19,8 @@ description: "Use when configuration combinations make exhaustive testing imprac
 4. Valide o gerador e o relatório com um modelo pequeno de combinações válidas conhecidas. Inclua um novo valor e confirme que a matriz anterior é sinalizada como incompleta. Use [property-based-testing](../property-based-testing/SKILL.md) para verificar invariantes com entradas geradas.
 5. Entregue o modelo, a matriz, os cenários obrigatórios, as evidências do CI e as lacunas de cobertura.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 No checkout, cubra pares válidos de plataforma, forma de pagamento e estado do cupom. Inclua um caso explícito de iOS com pagamento parcelado e cupom ativo quando essa interação entre três fatores tiver risco conhecido.

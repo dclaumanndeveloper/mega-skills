@@ -28,6 +28,8 @@ Deliver the versioned configuration, the budget, the compatibility matrix, the b
 
 See `../database-performance-optimization/SKILL.md` for query bottlenecks and `../workload-failure-isolation/SKILL.md` for isolation between workloads. In a partial installation, use the available metrics and the documentation for the engine, driver and proxy.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If the application waits for connections at peaks, calculate the per-instance limit from the database maximum and the number of replicas, measure the connection wait and validate the driver's behavior when returning connections to the pool.

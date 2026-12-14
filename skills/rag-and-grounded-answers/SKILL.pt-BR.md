@@ -21,6 +21,8 @@ Em **modo somente leitura**, entregue fontes, recuperação e riscos de resposta
 4. Gere respostas sustentadas pelos trechos recuperados e vincule cada afirmação relevante à fonte correspondente. Preserve links ou referências que o usuário autorizado possa abrir. Informe quando faltarem evidências ou houver fontes conflitantes.
 5. Teste recuperação e sustentação das respostas separadamente. Cubra citações precisas, ausência de evidência, documentos atualizados ou excluídos, revogação de acesso e isolamento entre usuários. Entregue as métricas, os exemplos reproduzíveis e as limitações por fonte.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um assistente que responde com base na documentação interna, indexe só as fontes autorizadas por perfil, responda com citação do trecho e da versão, recuse quando a evidência não existir e teste a recuperação e a fundamentação separadamente com perguntas ausentes, contraditórias e desatualizadas.

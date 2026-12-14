@@ -21,6 +21,8 @@ description: "Use when a hands-on lab needs automated grading or feedback for co
 
 Entregue o mapa entre critérios e verificações, a configuração do avaliador, os casos de teste e os resultados. Identifique integrações pendentes e os casos encaminhados para revisão humana.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um laboratório de SQL, avalie a saída das consultas com casos públicos e reservados, dê crédito parcial por critério da rubrica, execute em um ambiente isolado com limite de tempo, registre a versão do enunciado e do avaliador em cada tentativa e permita reavaliação manual de uma nota.

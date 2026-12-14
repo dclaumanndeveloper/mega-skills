@@ -32,6 +32,8 @@ Use o relatório de `orm-schema-validation`. Implemente as alterações de códi
 - Revise o diff e execute validações do ORM e os testes relevantes. Quando possível, teste a sequência desde um banco vazio e desde o estado anterior representativo. Confira o catálogo e o histórico resultantes com o procedimento de `orm-schema-validation`.
 - Resuma cada achado com a causa, a mudança, os arquivos e a evidência de verificação. Indique pré-condições, ordem de implantação, estratégia de recuperação e pendências por ambiente. Diferencie alterações preparadas no repositório de migrations efetivamente aplicadas.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Uma coluna ainda aceita nulos e a migration de `NOT NULL` está pendente. Reutilize a migration. Verifique a existência de nulos, confirme a regra de preenchimento e garanta que a aplicação deixe de gravar nulos durante a transição. Teste a sequência em banco isolado e registre o que falta verificar no ambiente alvo.

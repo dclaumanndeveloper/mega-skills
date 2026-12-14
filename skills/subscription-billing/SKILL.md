@@ -23,6 +23,8 @@ In **read-only mode**, deliver billing states, business rules, and incorrect bil
 - Reconcile line items, totals, credits, and payments against the source of truth. If a ledger exists, link confirmed movements as described in [financial-ledger-and-audit-trail](../financial-ledger-and-audit-trail/SKILL.md). Protect credentials and payment data.
 - In a sandbox, test renewal, prorated upgrades, cancellation, declined payments, duplicates, event ordering, tier boundaries, and usage arriving before and after close. Check amounts, balances, and access at every transition. Deliver code, configuration, verified examples, and open items. Real charges and production changes require authorization for the operation.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a monthly plan with additional usage charges, simulate a mid-cycle upgrade and a usage event delivered twice. Verify the prorated charge, usage tier, resulting invoice, and when access changes. Redeliver a webhook and confirm the result remains consistent.

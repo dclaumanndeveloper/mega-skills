@@ -26,6 +26,8 @@ In **read-only mode**, deliver `Surface | Sensitive data or action | Existing co
 
 Deliver the surface matrix, per-platform configuration, test evidence, and pin rotation and rollback plans. Record unverified versions, SDKs, and devices. Analyze third-party apps only when authorized.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For token-based login, confirm that iOS uses Keychain and Android uses Keystore and that system backups exclude tokens. Verify that malformed reset links and reuse of a token after logout are rejected.

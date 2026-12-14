@@ -30,6 +30,8 @@ In **read-only mode**, deliver the findings about the existing API's experience 
 
 Deliver the journey map with the friction points, the portal and the quickstart, the access and plan policy, the key flow, the versioning and deprecation policy, the metrics tracked and the support plan.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To open the API to partners, publish a quickstart that leads to the first call in 10 minutes, offer a sandbox and scoped keys, apply per-plan limits with consumption headers and announce the deprecation of a version 12 months ahead.

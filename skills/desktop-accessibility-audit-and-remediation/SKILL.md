@@ -30,6 +30,8 @@ description: "Use when auditing or fixing native desktop accessibility in Window
 
 Deliver prioritized findings, fixes, and a matrix with OS, toolkit, assistive technology, journey, test method, and result. Scope any conformance claim to the applicable requirements and evidence. In a partial installation, apply equivalent minimum checks and record pending work.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 In a packaged Qt settings editor, open a dialog with the keyboard, submit invalid input, and verify the screen reader announces the error while keeping the field reachable. Cancel and verify focus returns to the invoking control. Repeat with that control removed and confirm focus lands on the next logical control in the parent window.

@@ -20,6 +20,8 @@ description: "Use when facts have business validity periods and historical queri
 
 Deliver the model, write and query contracts, covered period, and evidence of retroactive correction and historical reproduction.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a price table, store when a price applies and when it was recorded. This answers “What price applied on March 10, based on what we knew on March 15?” and lets a retroactive correction create a new version while preserving the previous one.

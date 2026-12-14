@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue a linha de base e o plano no esquema `Seve
 
 Entregue as mudanças na configuração do compilador, as contagens de erros e de `any` antes e depois, a validação de fronteiras acrescentada, as supressões restantes com motivos e a regra de CI que mantém o código estrito.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para ligar `strict` em uma API Node com 200 arquivos, comece com `strict` nas pastas novas e migradas, tipe `req.body` como `unknown`, valide com um esquema, derive do esquema o tipo de entrada do handler, corrija os erros resultantes pasta a pasta e adicione uma verificação de CI que falhe em novos `any`.

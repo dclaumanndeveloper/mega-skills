@@ -19,6 +19,8 @@ description: "Use when inspecting or exporting vertical and horizontal videos fo
 4. Inspecione e reproduza cada arquivo exportado. Confira o início, o meio, o fim e os trechos com falhas anteriores. Para animações, verifique se o movimento previsto aparece nas cenas. Se houver uma prévia autorizada na plataforma, compare a reprodução após o processamento e registre as diferenças.
 5. Entregue os arquivos por destino, os parâmetros de exportação e o resultado das verificações. Registre defeitos da fonte e verificações que ficaram pendentes.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Antes de exportar um vídeo para redes sociais, confira o áudio, a legibilidade em tela pequena e as margens seguras, exporte nas proporções vertical e horizontal e verifique o arquivo final no aparelho.

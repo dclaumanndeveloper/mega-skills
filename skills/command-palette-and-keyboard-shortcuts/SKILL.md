@@ -13,6 +13,8 @@ Inventory commands, scopes, permissions, and existing browser, system, and appli
 
 Reuse action handlers and enforce permissions when executing them. Implement a searchable palette with an accessible dialog and result navigation. Open with a visible control as well as an optional shortcut, handle Escape and focus restoration, and avoid intercepting typing, IME composition, or native shortcuts. Use explicit priorities for conflicts and keep consequential confirmations. Test keyboard, screen reader announcements, permissions, conflicts, and actions during route changes. Deliver the implementation, shortcut map, and evidence.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Open a palette from a dashboard, search for an invoice by keyboard, and verify the shortcut does not interrupt text entry and Escape restores focus.

@@ -20,6 +20,8 @@ description: "Use when runtime configuration changes must propagate safely acros
 
 Deliver the schema, compatibility matrix, distribution and rollback policy, and test evidence.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 When changing a configuration limit shared by several services, first publish a version that accepts both formats, verify propagation across replicas, then retire the old format.

@@ -21,6 +21,8 @@ description: "Use when reducing the impact of phishing and social-engineering em
 5. Teste as defesas com mensagens inofensivas e autorizadas: confirme que o filtro, a reescrita de links, o botão de denúncia, a remoção em massa e a revogação de sessões funcionam de ponta a ponta e que a mensagem reportada chega à triagem com os cabeçalhos preservados.
 6. Entregue as configurações, o fluxo de denúncia e triagem, o roteiro de resposta, o plano dos exercícios, as métricas acompanhadas (denúncias, tempo de remoção, contas comprometidas) e as limitações verificadas.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se funcionários clicam em links de falsas faturas, imponha DMARC e a análise de links, instale um botão de denúncia que encaminha a mensagem à triagem, remova a mensagem de todas as caixas em minutos, revogue as sessões de quem clicou e meça nos exercícios o aumento das denúncias.

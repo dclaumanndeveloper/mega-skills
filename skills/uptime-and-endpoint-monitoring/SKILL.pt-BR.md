@@ -15,6 +15,8 @@ Inventarie endpoints autorizados, regiões, resposta esperada, certificados, res
 2. Classifique falhas de DNS, conexão, TLS ou resposta. Compare regiões independentes para distinguir indisponibilidade confirmada, falha localizada e falha da sonda. Trate checagens ausentes como desconhecidas e defina manutenção e recuperação.
 3. Teste falhas e recuperação controladas sem interromper produção. Verifique sinais regionais, cálculo de uptime, alertas de certificado e roteamento. Entregue configuração, procedimento operacional e evidências.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Monitore uma API pública de duas regiões e confirme que falha na sonda e falha da API geram alertas distintos.

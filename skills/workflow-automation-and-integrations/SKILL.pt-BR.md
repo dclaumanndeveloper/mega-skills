@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue os achados sobre fluxos de automação exi
 
 Entregue o desenho do fluxo com gatilho, mapeamento de dados e tratamento de falhas, a configuração versionada, o plano de credenciais, os testes com dados sintéticos, o monitoramento e alertas e o procedimento de reexecução e de desligamento.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para criar uma tarefa no rastreador a cada pedido pago, use um webhook com assinatura verificada, uma chave única por pedido para não duplicar, novas tentativas com espera crescente, uma fila de falhas com alerta e uma conferência diária entre pedidos e tarefas.

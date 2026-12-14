@@ -30,6 +30,8 @@ Implement a reproducible environment to validate a PR's commit. Use Docker Compo
 - Verify creation, commit update, tests, startup failure and cleanup. Test two concurrent PRs, or use simulation when the provider is not available.
 - Deliver the configurations, commands, evidence and state per environment. Include the validated SHA, test results, the URL when available, the expected access and the expiry deadline. Record the remote steps that remained pending. In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimal check and record what was left out of scope or pending instead of failing.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a PR that changes an API and a RabbitMQ worker, bring up the API, database, broker and worker in the CI Compose. Apply migrations with synthetic data and confirm that the published event is consumed. If there is a remote preview, tie the URL to the SHA that was tested and clean up its resources when the PR closes.

@@ -26,6 +26,8 @@ This skill covers **concurrent editing semantics**. See [realtime-updates-and-st
 
 Deliver the selected model and rationale, changes, convergence tests with reproducible seeds, measured document size and user limits, and the recovery procedure for a corrupted document.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a shared notes editor, use a CRDT library for text and keep cursors as ephemeral presence data. Limit undo to the current user's edits and test five simulated clients editing the same paragraph on an unstable network.

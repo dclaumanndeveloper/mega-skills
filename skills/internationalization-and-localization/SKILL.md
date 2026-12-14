@@ -27,6 +27,8 @@ description: "Use when adding or auditing internationalization and localization 
 3. Record each issue with locale, build, screen or message key, steps, expected meaning, current text, proposed wording, severity, and sanitized evidence. Prioritize wording that can mislead users about charges, obligations, or next actions.
 4. Retest corrections in context and check affected variants. Deliver a record by locale and journey with reviewer, outcome, pending issues, and unreviewed locales. Mark human review as pending when a qualified reviewer is unavailable.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To internationalize a screen, extract text into translation files, format dates, numbers, and currencies by locale, and test one language with longer strings and another with right-to-left writing.

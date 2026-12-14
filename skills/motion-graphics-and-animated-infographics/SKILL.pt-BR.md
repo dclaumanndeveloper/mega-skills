@@ -18,6 +18,8 @@ description: "Use when designing or producing animated typography, graphic eleme
 3. Sincronize os movimentos com falas, pausas e cortes. Revise transições e estados parados. Evite flashes rápidos e avalie uma alternativa com movimento reduzido quando a entrega for interativa.
 4. Reproduza a exportação nos tamanhos previstos, incluindo celular. Confira rótulos, valores e unidades contra a fonte e verifique legibilidade, duração, áreas seguras e sincronismo. Entregue a composição editável quando solicitada, a exportação e as evidências da revisão.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para animar um gráfico de barras em um vídeo, defina a ordem de entrada dos dados, o tempo de cada elemento, a legibilidade do texto em tela pequena e valide o resultado quadro a quadro.

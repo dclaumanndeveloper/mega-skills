@@ -31,6 +31,8 @@ Verify that the data meets the business rules. Deliver an on-demand diagnosis or
 
 Include the scope, rules, results, priorities and known owners, reporting violations in the minimal schema `Severity | Origin | Evidence | Applicability/State | Recommended action`. For continuous checks, state the frequency, the last confirmed run and the status of the alerts. Record data fixes as separate actions according to authorization. In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimal check and record what was left out of scope or pending instead of failing.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 After the orders load, check that each order points to a valid customer and that the total matches the items under the discount and rounding rules. Wait for the customer and item loads to complete before evaluating the partition. Test a broken reference and verify that the alert reports the affected partition and the owner without exposing customer data.

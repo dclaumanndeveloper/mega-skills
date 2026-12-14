@@ -21,6 +21,8 @@ description: "Use when designing or implementing transactional email, push notif
 5. Quando a aplicação também receber e-mails (respostas a notificações, criação de itens por e-mail), trate-os como entrada não confiável: valide a autenticidade do remetente e o roteamento por endereço único, limite tamanho e anexos com varredura, ignore o histórico citado, extraia o texto sem executar conteúdo ativo, deduplique pelo identificador da mensagem e responda por canal existente para evitar laços automáticos. Teste em sandbox ou com provedores simulados. Cubra confirmação, rejeição, timeout, reprocessamento, alteração de preferência antes do envio, token expirado, troca de conta e isolamento de leitura.
 6. Entregue as alterações, as evidências de teste e os procedimentos para diagnosticar falhas. Acompanhe atraso das filas, falhas por canal, rejeições definitivas e entregas com estado incerto.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para o e-mail de confirmação de pedido, envie por um provedor com o domínio autenticado, acompanhe rejeições e reclamações, evite duplicidades e ofereça uma notificação dentro do app como alternativa.

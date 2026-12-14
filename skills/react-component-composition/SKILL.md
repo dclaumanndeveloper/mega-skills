@@ -19,6 +19,8 @@ description: "Use when designing or refactoring reusable React component APIs wi
 4. Test through the public interface. Cover default and custom composition, variants, controlled and uncontrolled modes where offered, keyboard interaction, and focus return. For refactors, run representative existing consumer flows.
 5. Deliver usage examples, test results, migration instructions, and unverified variants and environments.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Refactor a `Card` with 14 boolean props into compound parts such as `Card.Header` and `Card.Body` and explicit variants. Preserve focus and accessible names, migrate uses in stages, and test real use cases.

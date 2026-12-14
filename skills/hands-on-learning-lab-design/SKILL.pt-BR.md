@@ -20,6 +20,8 @@ description: "Use when a course needs a hands-on lab with a reproducible starter
 
 Entregue as instruções do aluno, o ambiente ou arquivos iniciais, os dados de exemplo, os critérios de validação e os passos de reinicialização. Registre os testes realizados e os cenários ainda pendentes.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um laboratório de API REST, entregue um projeto inicial que sobe com um comando, um banco local com dados fictícios, o objetivo observável ("crie e liste um pedido"), o tempo estimado de 40 minutos, as instruções de reinício e um teste que a pessoa roda para verificar o próprio resultado.

@@ -33,6 +33,8 @@ Entregue a linha de base, os perfis relevantes (sem dados sensíveis), a causa c
 2. Ative a coleta em um canário. Verifique resolução de símbolos e rótulos de cardinalidade limitada para serviço, ambiente e versão. Confira a entrega dos perfis e compare CPU, memória e latência de cauda com um grupo sem instrumentação sob carga equivalente. Desative ou ajuste a coleta se exceder o limite acordado.
 3. Compare perfis de versões com cargas e janelas de amostragem equivalentes. Diferencie ausência de amostras de atividade zero e registre diferenças de volume ou perfil de requisições. Monitore a ingestão e documente evidências, sobrecarga medida, retenção e procedimento para desativar a coleta.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para uma rota com latência alta sob carga, colete um perfil de CPU em homologação, identifique que a serialização domina o tempo, troque a estratégia de serialização e confirme a queda do p95 em uma nova rodada com a mesma carga.

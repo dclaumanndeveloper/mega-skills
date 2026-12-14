@@ -28,6 +28,8 @@ Audite o comportamento atual e implemente a estratégia dentro do escopo solicit
 - Teste escritas concorrentes, atraso ou perda de invalidação e indisponibilidade do cache. Compare a mesma carga antes e depois, incluindo p95, taxa de acertos, carga na origem e tempo de propagação da invalidação.
 - Entregue diagnóstico, estratégia, mudanças, procedimento de reversão e pendências por ambiente, reportando os achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Execute purgas de produção dentro do escopo autorizado e registre os alvos.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Ao atualizar um preço, confirme a gravação e invalide o produto e as listagens afetadas. Verifique o preço exibido com o cache aquecido e teste a falha de uma invalidação. Quando o preço depender da conta, confira o isolamento entre contas e valide o valor definitivo no servidor antes de concluir o pedido.

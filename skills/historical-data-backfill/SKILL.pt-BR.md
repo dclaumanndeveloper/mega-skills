@@ -20,6 +20,8 @@ description: "Use when a data pipeline needs to fill historical gaps or recomput
 
 Entregue o manifesto de execução, a cobertura histórica, os resultados de reconciliação e os procedimentos de publicação, retomada e reversão.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para recalcular três meses de uma métrica enquanto a carga diária continua, processe por partições em lotes retomáveis, isole a escrita do backfill da produção e compare o resultado com a fonte antes de publicar.

@@ -15,6 +15,8 @@ Inventory the Datadog site, services, existing agents, runtimes, owners, tag con
 2. Verify Agent health and trace delivery from a test request. Correlate logs with traces, check service attribution and tag cardinality, and tune sampling and retention against budget.
 3. Version monitors where supported. Set routing, windows, missing-data handling and recovery thresholds. Test alert and recovery with a controlled event and confirm notification receipt. Deliver configuration, evidence and rollback steps.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Send a synthetic request through two services, find the correlated trace and logs, and validate a test monitor's recovery.

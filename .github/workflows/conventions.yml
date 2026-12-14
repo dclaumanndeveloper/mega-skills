@@ -11,6 +11,7 @@ on:
       - 'bundles/**'
       - '.claude-plugin/**'
       - 'scripts/retrieval-eval.py'
+      - 'scripts/retrieval-test.py'
       - 'evals/**'
   push:
     branches: [main]
@@ -23,6 +24,7 @@ on:
       - 'bundles/**'
       - '.claude-plugin/**'
       - 'scripts/retrieval-eval.py'
+      - 'scripts/retrieval-test.py'
       - 'evals/**'
 
 permissions:
@@ -43,3 +45,7 @@ jobs:
         run: python3 scripts/bundles.py
       - name: Verificar recuperação das skills por pedidos realistas
         run: python3 scripts/retrieval-eval.py --min-top3 0.90
+      - name: Verificar exemplos em inglês e português
+        run: python3 scripts/retrieval-test.py
+      - name: Verificar seleção por idioma em casos de teste
+        run: python3 scripts/retrieval-eval.py --split test --min-top3 0.90 --per-language

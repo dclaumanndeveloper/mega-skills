@@ -30,6 +30,8 @@ In **read-only mode**, deliver the assessment as `Severity | Source | Evidence |
 
 Deliver the pipeline and provider choice with rationale, the latency budget with measured results, turn-taking and barge-in rules, confirmation and fallback flows, consent and retention decisions, and the evaluation set with results.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a clinic scheduling phone bot, stream 8 kHz audio to speech-to-text with a vocabulary of doctor names, start synthesis on the first sentence, stop playback when the caller interrupts, read back the date and time before booking, and transfer to reception after two failed attempts. Measure p95 time to first audio on real calls before launch.

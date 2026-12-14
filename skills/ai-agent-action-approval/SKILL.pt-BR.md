@@ -20,6 +20,8 @@ description: "Use when AI agent actions require human approval before publicatio
 
 Entregue a matriz de ações e aprovações, a implementação ou configuração do fluxo, a trilha de auditoria e o resultado dos testes e os passos para investigar solicitações travadas. Use `llm-structured-outputs-and-tool-contracts` para contratos de ferramentas e `ai-incident-response` quando houver efeitos indevidos.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um agente que pode publicar páginas, exija aprovação humana com o resumo exato da ação, registre quem aprovou e quando, e teste que uma aprovação expirada ou de outra ação não autoriza a publicação.

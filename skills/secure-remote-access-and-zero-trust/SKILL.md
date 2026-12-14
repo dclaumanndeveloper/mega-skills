@@ -30,6 +30,8 @@ In **read-only mode**, deliver the inventory and findings as `Severity | Source 
 
 Deliver the inventory, access model, policies by group and resource, emergency procedure, allow and deny test results, logging and alerts, and exceptions with owners and review dates.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a team using a broad VPN to reach an admin console, put the console behind a proxy enforcing user and device policies. Require security keys, give administrators time-limited elevation, and verify denial for a laptop without disk encryption.

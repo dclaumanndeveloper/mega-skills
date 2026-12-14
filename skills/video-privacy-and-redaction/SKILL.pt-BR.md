@@ -20,6 +20,8 @@ Em **modo somente leitura**, entregue dados pessoais no vídeo, no áudio, nas l
 3. Gere um arquivo de entrega com as proteções incorporadas à imagem e ao áudio. Inspecione as trilhas, metadados e arquivos auxiliares exportados. Reproduza a versão final e revise os intervalos marcados e os quadros adjacentes para detectar reaparições breves.
 4. Confira separadamente as versões por canal, inclusive recortes e legendas alternativas. Entregue os arquivos tratados e o relatório de verificação sem reproduzir informações protegidas. Registre riscos de identificação que persistam pelo contexto.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Antes de compartilhar uma gravação de tela, localize dados de clientes na imagem, no áudio, nas legendas e nos metadados, borre ou remova-os e confira o arquivo final, inclusive as versões por canal.

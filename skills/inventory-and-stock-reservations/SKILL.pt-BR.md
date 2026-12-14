@@ -17,6 +17,8 @@ description: "Use when managing stock balances by location and implementing rese
 3. Registre movimentos auditáveis. Controle o saldo em trânsito até o recebimento, evite disponibilidade duplicada e concilie os saldos com os movimentos do depósito e as reservas abertas. Registre divergências e movimentos de ajuste autorizados.
 4. Teste concorrência pela última unidade, eventos repetidos, pagamento após expiração, cancelamento parcial e transferência interrompida. Confirme os saldos por local e valide a conciliação com dados representativos. Entregue a implementação, as regras de reserva, os mapas de movimentos e saldos e as evidências.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Execute dois checkouts para a última unidade de um depósito. Confirme que apenas uma reserva é criada e que sua expiração devolve exatamente uma unidade ao saldo disponível.

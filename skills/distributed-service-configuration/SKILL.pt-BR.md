@@ -20,6 +20,8 @@ description: "Use when runtime configuration changes must propagate safely acros
 
 Entregue o esquema, a matriz de compatibilidade, a política de distribuição e reversão e as evidências dos testes.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Ao alterar um limite de configuração usado por vários serviços, publique primeiro uma versão que aceite o formato antigo e o novo, valide a propagação entre réplicas e só depois remova o formato antigo.

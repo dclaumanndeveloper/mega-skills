@@ -20,6 +20,8 @@ description: "Use when assessment results call for actionable learner feedback, 
 
 Deliver the evidence-based assessment, feedback, practice plan, reassessment and criteria. Record completed checks and pending decisions about attempts or grades.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If 60% of a class misses SQL joins, distinguish conceptual and execution errors, give each learner feedback tied to the rubric, assign three progressively harder exercises for the gap, and assess the same competency with an equivalent task one week later.

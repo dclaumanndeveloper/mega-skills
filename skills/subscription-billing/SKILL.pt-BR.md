@@ -23,6 +23,8 @@ Em **modo somente leitura**, entregue estados de cobrança, regras comerciais e 
 - Reconcilie itens, totais, créditos e pagamentos com a fonte de verdade. Quando houver ledger, vincule movimentações confirmadas conforme [financial-ledger-and-audit-trail](../financial-ledger-and-audit-trail/SKILL.md). Preserve credenciais e dados de pagamento.
 - Em sandbox, teste renovação, upgrade proporcional, cancelamento, pagamento recusado, duplicatas, ordem de eventos, limites de faixas e consumo recebido antes e depois do fechamento. Confira valores, saldo e acesso em cada transição. Entregue código, configuração, exemplos verificados e pendências. Cobranças reais e mudanças de produção exigem autorização para a operação.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um plano com mensalidade e consumo adicional, simule um upgrade no meio do ciclo e um evento de uso entregue duas vezes. Confira o valor proporcional, a faixa de consumo, a fatura resultante e o momento em que o acesso muda. Reenvie um webhook e confirme que o resultado permanece consistente.

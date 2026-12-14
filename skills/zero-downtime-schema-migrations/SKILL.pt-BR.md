@@ -28,6 +28,8 @@ Planeje mudanças compatíveis com tráfego ativo e versões simultâneas. Confi
 - Registre a duração do DDL e do preenchimento, a pressão em banco e réplicas e o comportamento do fluxo principal. Em caso de resultado indeterminado, consulte catálogo, histórico de migrations e checkpoints antes de repetir.
 - Entregue código, migrations, passos de deploy, resultados e pendências, reportando riscos e achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Vincule os critérios à [revisão de release](../release-readiness-review/SKILL.md). Se houver execução autorizada em produção, confira a revisão e a saúde do serviço após cada etapa. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para adicionar uma coluna obrigatória, crie-a inicialmente anulável. Implante a escrita do novo campo e preencha os registros antigos em lotes sem sobrescrever valores gravados pela aplicação. Confira que todos os escritores ativos preenchem o campo e que não restam nulos antes de validar a restrição pelo mecanismo do banco.

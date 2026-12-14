@@ -17,6 +17,8 @@ description: "Use when versioning telemetry schemas or migrating metric names, u
 3. Test old-only, new-only and mixed deployments, including missing attributes and partial rollout. Validate dashboards and alert firing and recovery with representative inputs. Track adoption and retire old signals only after dependent consumers have migrated and the rollback window has passed.
 4. Deliver the versioned contract, compatibility tests, rollout evidence, rollback procedure and pending consumers.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Migrate a latency histogram from milliseconds to seconds under a new metric name. Scale thresholds and buckets consistently and verify the same alert outcome during mixed deployment without counting requests twice.

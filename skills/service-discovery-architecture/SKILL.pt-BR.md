@@ -20,6 +20,8 @@ description: "Use when service clients need to discover runtime destinations or 
 
 Entregue o mapa de resolução, as políticas de cache e atualização de conexões, o procedimento de retirada e os resultados dos testes.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para clientes que chamam um serviço escalado dinamicamente, registre as instâncias com verificação de saúde, atualize as rotas quando uma sai e teste o comportamento quando o resolvedor falha.

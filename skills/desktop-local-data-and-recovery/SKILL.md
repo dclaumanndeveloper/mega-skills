@@ -22,6 +22,8 @@ description: "Use when designing or repairing persistent data in installed deskt
 
 Deliver the storage inventory, compatibility rules, implemented safeguards, and evidence for each failure and recovery case. Use [Desktop release and distribution](../desktop-release-and-distribution/SKILL.md) for release promotion and [Backup and recovery](../backup-and-recovery/SKILL.md) for broader backup validation. In a partial installation, apply equivalent minimum checks and record pending work.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Take a verified snapshot of a SQLite store with committed rows in WAL mode. Terminate the test app during a migration, then restart with the same test profile. Verify that the prior schema and data remain consistent or that the committed migration is detected and skipped. Restore the snapshot into a separate profile and verify that the app can open the expected records.

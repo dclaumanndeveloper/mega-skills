@@ -39,6 +39,8 @@ Para capacidade indisponível no provider, documente a dependência ou use uma i
 - Aplique apenas dentro da autorização para aquele ambiente e mudança. Confirme explicitamente remoções ou substituições destrutivas. Verifique estado observado, saúde e conectividade dos recursos após aplicar. Se houver falha parcial, consulte estado e provedor e gere um novo plano antes de repetir.
 - Entregue código, instruções de execução, evidências do plano e estado da aplicação por ambiente, reportando desvios e riscos no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Para reversão, descreva mudanças compensatórias e a recuperação de dados quando necessária. Use [backup-and-recovery](../backup-and-recovery/SKILL.md) para restaurar dados. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para adotar um banco existente, confirme o ID e importe para o endereço de recurso correto. Revise o plano para descobrir atributos que causariam substituição. Ajuste a configuração até que a adoção preserve a instância e valide o plano seguinte antes de propor mudanças.

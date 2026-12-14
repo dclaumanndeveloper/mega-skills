@@ -20,6 +20,8 @@ description: "Use when designing graph data models or validating multi-hop queri
 
 Deliver the node and edge model, traversal contract, pilot or proposed queries, and functional and performance test results.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To recommend products bought by customers who bought the same item, model customers, products, and purchases as nodes and edges. Start from one customer, cap depth at two hops, account for highly connected nodes, and compare results with a known sample and the relational query.

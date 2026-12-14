@@ -31,6 +31,8 @@ Check websites through a browser or diagnose local tabs, extensions, and process
 
 Report what was checked, when, results, impact, and limits using `Severity | Source | Evidence | Applicability/Status | Recommended action`. For continuous monitoring, report frequency, last confirmed result, configuration state, and alert status.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If checkout returns HTTP 200 without showing the order summary, record the functional failure and inspect relevant errors. Use a test account and stop before charging unless the purchase is authorized. If local memory grows during repeated runs, compare the same load in a clean profile and identify the processes involved before assigning a cause.

@@ -20,6 +20,8 @@ description: "Use when a digital course, LMS assessment, PDF, or training video 
 
 Deliver the scope, findings, fixes, retest evidence, and pending checks. Limit conformance claims to criteria and journeys actually assessed.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a module with uncaptioned videos and an image-only scanned PDF, record each barrier, correct captions and alternative text, provide a PDF with selectable text, and verify it with a screen reader.

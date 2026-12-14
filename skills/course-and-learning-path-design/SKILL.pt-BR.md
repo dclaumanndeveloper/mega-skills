@@ -18,6 +18,8 @@ description: "Use when designing a new course or reorganizing existing lessons i
 3. Verifique se os pré-requisitos são apresentados antes de serem exigidos e se as aulas dão base para as atividades. Execute os passos de exemplos e exercícios em ambiente limpo quando houver dependência técnica. Confira acessibilidade, links e navegação dos materiais.
 4. Entregue a trilha, os planos de aula, as atividades, os critérios de avaliação e as evidências disponíveis. Registre quais módulos foram testados e quais dependem de revisão ou piloto com alunos.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para treinar a equipe de suporte em um novo produto, confirme primeiro, com dados de tickets, que a lacuna é de conhecimento e não de ferramenta, organize as habilidades na ordem de uso, relacione cada objetivo a uma atividade e a uma evidência e feche com um caso real avaliado por rubrica.

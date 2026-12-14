@@ -29,6 +29,8 @@ In **read-only mode**, deliver findings as `Severity | Source | Evidence | Appli
 
 Deliver the `pyproject.toml` and related changes, the build and install evidence from a clean environment, the supported Python matrix, the dependency policy (ranges or lock), and the release steps with rollback.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 A library imports fine in the repository but raises `ModuleNotFoundError` after `pip install`. Move the code to `src/`, declare the packages in `pyproject.toml`, build the wheel, list its contents, install it in a fresh virtual environment, and run the tests against that installation in CI.

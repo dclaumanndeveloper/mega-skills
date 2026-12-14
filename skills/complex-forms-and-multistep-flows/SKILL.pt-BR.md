@@ -15,6 +15,8 @@ Mapeie etapas, ramificações, propriedade dos campos, regras de validação e e
 2. Se houver rascunho, associe-o ao titular autorizado e à versão do esquema. Revalide na retomada, trate concorrência e versões anteriores e minimize dados sensíveis armazenados. Proteja o envio final contra efeitos duplicados e concilie respostas incertas antes de repetir.
 3. Teste retorno e avanço, recarga, linhas removidas, rascunho expirado, versão antiga, falha parcial e envio repetido. Entregue a implementação, as regras de rascunho e validação e as evidências.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Em um fluxo de cotação, troque entrega por retirada após preencher o endereço e confirme que os campos antigos não afetam a cotação enviada.

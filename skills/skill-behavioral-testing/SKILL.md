@@ -19,6 +19,8 @@ description: "Use when testing SKILL.md instructions against actual agent behavi
 3. Save observations as a JSON array using the example below. Run `python3 scripts/check.py --results observations.json` from this directory. PDF extraction requires pdftotext. Add `--monitor /path/to/monitor/usage.mjs` to log verdicts as behavior-test in the local dashboard.
 4. Gate CI on verified observations when a sandbox runner is available. Label synthetic checker tests separately. Deliver results by skill, language, version and mode, regressions against baseline and unexecuted cases. In a partial installation use equivalent checks and record missing dependencies.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a full audit verify both files and record independent checks. Use review for a scoped read-only task and implement for a change.

@@ -29,6 +29,8 @@ Avalie se os controles previstos protegem os ativos críticos e se a equipe cons
 
 Inclua escopo, cenários, ativos afetados, evidências sanitizadas e verificações pendentes. Reporte cada achado no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, indicando responsável quando conhecido e critério para revalidar (ex. revisão de configuração, teste defensivo ou exercício de mesa). Encaminhe correções de código e dependências para [cybersecurity-remediation](../cybersecurity-remediation/SKILL.md). Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Revise os testes de isolamento da API e simule um alerta de possível acesso entre tenants usando um evento fictício. Verifique se o alerta identifica o serviço e o responsável e se o procedimento prevê contenção e verificação do impacto. Registre separadamente a evidência do controle de acesso e a prontidão observada no exercício.

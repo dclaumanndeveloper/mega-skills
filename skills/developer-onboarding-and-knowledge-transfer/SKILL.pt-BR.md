@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue os achados sobre o onboarding e sobre os r
 
 Entregue o guia de início testado, o mapa do sistema, o plano de 30, 60 e 90 dias, o inventário de conhecimento e de acessos de uma transição, o registro das lacunas corrigidas e o resultado medido (tempo até o primeiro teste verde e até a primeira contribuição).
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Quando a única pessoa que conhece o módulo de faturamento vai sair, mapeie o que só ela sabe, grave sessões sobre os fluxos críticos, faça a substituta executar um deploy e um incidente simulado com a orientação dela e registre os procedimentos em um runbook.

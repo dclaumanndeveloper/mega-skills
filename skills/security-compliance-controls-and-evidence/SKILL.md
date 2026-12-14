@@ -28,6 +28,8 @@ In **read-only mode**, deliver the matrix and findings as `Severity | Source | E
 
 Deliver the control matrix, status by requirement, prioritized gaps, collected evidence or collection procedure, and items requiring human or external auditor decisions.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a periodic privileged access review, export the current administrator list, compare it with authorized personnel, record removals, and retain a dated report with the owner and next review date.

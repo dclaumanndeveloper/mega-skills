@@ -25,6 +25,8 @@ In **read-only mode**, deliver a matrix of `Function or trigger | Relevant limit
 
 Deliver the function-level design, limits and concurrency policy, retry and rollback strategy, cost model, and test evidence. Record triggers, platforms, and workloads still awaiting verification.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a function that processes uploads, make the handler idempotent by object key, cap concurrency to protect the database, configure a dead-letter queue, and test duplicate delivery of the same event.

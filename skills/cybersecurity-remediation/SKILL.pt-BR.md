@@ -32,6 +32,8 @@ Use o relatório de `cybersecurity-review` como entrada. Verifique cada achado n
 | Mitigado | Exposição reduzida e risco residual registrado |
 | Pendente | Evidência, correção ou verificação ainda necessária |
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se uma dependência transitiva afetada aparecer em duas cadeias, atualize as dependências diretas correspondentes conforme necessário. Confira no lockfile que cada resolução saiu da faixa afetada, rode os testes relevantes e registre as versões anterior e nova. Se uma cadeia continuar afetada, registre o achado como pendente e identifique a cadeia restante.

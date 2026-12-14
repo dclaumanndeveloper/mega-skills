@@ -20,6 +20,8 @@ description: "Use when analytics queries join independent data sources at read t
 
 Entregue o mapa de fontes, o contrato de consistência, a consulta piloto ou proposta, os limites operacionais e as evidências dos testes.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para cruzar vendas de um banco com dados de um serviço externo, limite o volume transferido, defina o que acontece se uma fonte estiver lenta ou desatualizada e valide o resultado contra uma cópia de referência.

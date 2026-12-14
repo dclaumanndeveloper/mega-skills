@@ -20,6 +20,8 @@ description: "Use when testing business invariants with generated inputs or mode
 4. Run the existing example tests and the new suite. Set CI limits on case count, runtime, and sequence length. Verify that known counterexamples remain reproducible and record out-of-scope cases.
 5. Deliver the properties covered, generators, test evidence, and instructions for reproducing and investigating failures.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For currency conversion, check that a round trip preserves the amount within tolerance and that reordering a list preserves its total. Generate boundary inputs, let the tool shrink failures, and save the resulting case as a regression test.

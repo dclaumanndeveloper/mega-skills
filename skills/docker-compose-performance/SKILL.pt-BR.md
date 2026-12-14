@@ -42,6 +42,8 @@ Diagnostique o gargalo sob carga representativa, aplique a menor mudança susten
 - Configure painéis e alertas com janela, gravidade e destino conforme a política existente. Baseie limiares nos objetivos do serviço ou na linha de base observada. Valide a entrega de alertas pelo fluxo de teste autorizado. Restrinja acesso a métricas e ao daemon Docker.
 - Entregue as mudanças, a comparação antes e depois, os critérios de alerta, os passos de reversão e as verificações pendentes por ambiente, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para uma API lenta sob carga com histórico de OOM, compare erros e latência com eventos de memória, throttling e capacidade do host antes de ajustar limites. Se um bind mount do Windows agravar a latência no WSL, meça a mudança no ambiente local e verifique separadamente o armazenamento usado em produção. Para uma imagem de 1,4 GB reconstruída do zero a cada commit, mova as ferramentas de build para um estágio de construção, copie os manifestos de dependências antes do código-fonte e compare tamanho e tempo de build antes e depois.

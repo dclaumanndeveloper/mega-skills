@@ -32,6 +32,8 @@ Consulte `../dns-and-domain-security/SKILL.md` para gestão de zonas e `../trans
 
 Em instalação parcial, use os controles equivalentes dos provedores.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um domínio que envia e-mails por dois provedores, liste os remetentes autorizados, configure SPF e DKIM para cada um e inicie o DMARC em modo de monitoramento antes de passar para quarentena.

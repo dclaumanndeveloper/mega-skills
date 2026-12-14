@@ -28,6 +28,8 @@ Entregue diagrama, configurações, política de leitura, alertas, procedimento 
 
 Consulte `../backup-and-recovery/SKILL.md` para restauração e `../service-resilience-testing/SKILL.md` para falhas que envolvam vários serviços. Em instalação parcial, use os procedimentos equivalentes do motor e do projeto.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para direcionar leituras a uma réplica, trate o atraso de replicação (leia do primário logo após escrever), ensaie uma troca planejada em ambiente de teste e meça o tempo de recuperação e a perda de dados.

@@ -27,6 +27,8 @@ Defina indicadores a partir de jornadas críticas e implemente verificações qu
 - Integre o resultado ao caminho real de publicação quando previsto em [release-readiness-review](../release-readiness-review/SKILL.md). Confirme ambiente, janela e atualidade da medição antes da decisão. Teste um candidato que passa e outro que deve pausar ou bloquear segundo a política.
 - Entregue configuração, evidências, decisões por ambiente e pendências de ativação, reportando desvios e riscos no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Registre quais verificações foram executadas e quais dependem de acesso ou integração. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para concluir 99,9% dos checkouts elegíveis em até dois segundos em uma janela móvel de 30 dias, conte como bom apenas o checkout confirmado dentro do prazo. Com 100 mil eventos elegíveis, o orçamento é de 100 falhas. Se houver 50 resultados ruins, metade do orçamento foi consumida. Use as janelas de alerta para distinguir um pico breve de uma degradação sustentada.

@@ -19,6 +19,8 @@ description: "Use when creating or modernizing command-line tools for people, sc
 4. Empacote e teste a instalação a partir de um ambiente limpo. Execute os testes invocando a CLI real e cubra ajuda, entradas inválidas, saída JSON, códigos de saída, interrupção e falhas parciais pertinentes. Em modernizações, repita comandos usados por consumidores existentes.
 5. Entregue a CLI, exemplos, instruções de migração quando aplicáveis e os resultados por plataforma. Registre as plataformas ou integrações que ficaram sem validação.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Ao criar uma CLI de deploy, defina comandos `deploy`, `status` e `rollback`, precedência entre flag, variável de ambiente e arquivo de configuração, saída legível por padrão e em JSON com `--json`, códigos de saída documentados, `--dry-run` para operações que alteram estado e testes de instalação em um ambiente limpo.

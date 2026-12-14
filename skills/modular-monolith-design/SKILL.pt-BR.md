@@ -21,6 +21,8 @@ description: "Use when designing a modular monolith or untangling in-process mod
 
 Entregue o mapa de módulos e dados, os contratos do fluxo, a estratégia de transação e os resultados dos testes.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se módulos acessam as tabelas uns dos outros, defina uma interface pública por módulo, mova o acesso a dados para dentro de cada um e verifique as fronteiras com um teste de arquitetura.

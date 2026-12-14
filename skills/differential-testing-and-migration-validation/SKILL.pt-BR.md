@@ -20,6 +20,8 @@ description: "Use when comparing implementations during refactoring, library rep
 4. Classifique divergências como mudança esperada, defeito da referência, regressão da candidata ou inconclusiva. Converta casos relevantes em testes de regressão e execute a comparação novamente após os ajustes.
 5. Entregue o relatório com amostra, cobertura, divergências e limitações. Para migrações, indique se os critérios de aceite foram atingidos e quais evidências ainda faltam antes da promoção.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Ao substituir uma biblioteca de datas, execute a implementação antiga e a nova sobre as mesmas entradas, compare os resultados e investigue cada divergência antes de remover a antiga.

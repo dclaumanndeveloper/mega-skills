@@ -30,6 +30,8 @@ Valide uma nova versão com tráfego limitado ou em um ambiente paralelo antes d
 - Teste em ambiente autorizado um avanço, uma pausa e uma reversão, conforme o suporte disponível. Verifique domínio, TLS, saúde, versão servida e estado dos gatilhos de deploy depois da troca.
 - Entregue configuração e relatório com versões, etapas, distribuição observada, métricas por janela, decisões, ações executadas e pendências. Se o provedor ou acesso impedir validação, identifique o mecanismo que ficou sem teste. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se o projeto autorizar um canário de 5%, confirme a fração observada e aguarde a amostra combinada. Se o erro subir acima do limite, pause e verifique se a versão estável pode receber todo o tráfego. Em blue-green, teste a versão nova pelo endpoint protegido antes da troca e mantenha a versão anterior disponível até concluir a verificação.

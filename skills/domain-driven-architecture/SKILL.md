@@ -21,6 +21,8 @@ description: "Use when a software system needs domain boundaries, bounded contex
 
 Deliver the glossary per context, the map of contexts and data, the contracts of the implemented flow and the test results.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 In a store where "customer" means different things in sales and in support, separate the two contexts, define who owns each piece of data, connect them through an event with a contract and extract first the context with the fewest dependencies, keeping the rest in the monolith.

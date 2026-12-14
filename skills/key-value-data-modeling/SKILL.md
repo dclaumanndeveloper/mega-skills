@@ -29,6 +29,8 @@ Deliver the access matrix, key and index specifications, guarantees by operation
 
 See `../document-database-modeling/SKILL.md` for document modeling and `../database-sharding-architecture/SKILL.md` for shard topology.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a customer orders table, use the customer as the partition key and the date plus identifier as the sort key. List recent orders with cursor pagination, use conditional writes to prevent duplicates, and check distribution with a customer who has millions of orders.

@@ -28,6 +28,8 @@ In **read-only mode**, deliver findings as `Severity | Source | Evidence | Appli
 
 Deliver findings, fixes, tests including invariants, deployment configuration free of secrets, and pending checks. Mainnet signing and handling real funds require explicit authorization.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a withdrawal contract, update the balance before the external call, add reentrancy protection, and test balance and transfer invariants with synthetic data.

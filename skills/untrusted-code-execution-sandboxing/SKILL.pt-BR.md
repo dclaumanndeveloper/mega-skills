@@ -27,6 +27,8 @@ Entregue configuração versionada, matriz de acessos, evidências dos testes e 
 
 Consulte `../agent-prompt-injection-defense/SKILL.md` para origem das instruções e `../container-runtime-hardening/SKILL.md` para controles de contêineres. Em instalação parcial, use as políticas equivalentes do executor.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para executar código enviado por usuários, rode em um ambiente isolado sem rede e sem segredos, com limites de CPU, memória e tempo, e teste que um código que tenta ler arquivos ou abrir conexões é bloqueado.

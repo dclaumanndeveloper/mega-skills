@@ -20,6 +20,8 @@ description: "Use when designing or running mobile end-to-end tests on Android a
 4. In CI, use compatible runners for each platform, including macOS with Xcode for iOS simulators. Pin tool and image versions, wait for the environments to boot, and isolate each job's state. Separate installation, test execution, and evidence collection.
 5. Capture logs, reports, and screenshots on failure while protecting sensitive data. Record infrastructure failures separately. Verify at least one critical journey per platform in the available environments and record any outstanding validation.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For an app's sign-in and purchase flow, write an end-to-end test for Android and iOS, run it in CI on an emulator or simulator with controlled data, and capture screenshots on failure.

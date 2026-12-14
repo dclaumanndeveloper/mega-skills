@@ -27,6 +27,8 @@ Em **modo somente leitura**, entregue a matriz `fronteira | erro | tratamento at
 
 Entregue a taxonomia, o formato de resposta, as regras de propagação e de retentativa, os testes dos caminhos de falha e as mudanças de registro. Registre fronteiras e integrações ainda não revisadas.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Em um endpoint que falha com uma exceção genérica, converta o erro do provedor de pagamento em um erro de dependência indisponível, responda com código estável e identificador de correlação, repita só a operação idempotente com recuo e registre a causa original apenas no log.

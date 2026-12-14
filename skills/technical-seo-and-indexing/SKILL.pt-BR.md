@@ -20,6 +20,8 @@ description: "Use when auditing technical SEO, implementing indexation controls,
 4. Valide em ambiente de teste URLs representativas de cada template, incluindo status HTTP, canônicas, diretivas, HTML renderizado, dados estruturados e ausência de ciclos ou cadeias de redirecionamento. Inclua verificações de regressão para as páginas críticas.
 5. Entregue as alterações, as evidências e as pendências. Após um deploy autorizado, valide os sinais publicados e registre quais estados de indexação ainda dependem de novo rastreamento pelo buscador.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Antes de migrar um site, mapeie as URLs antigas e novas, configure redirecionamentos permanentes, confira robots, sitemap e canônicas e acompanhe a indexação depois da virada.

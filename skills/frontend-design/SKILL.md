@@ -1,6 +1,6 @@
 ---
 name: frontend-design
-description: "Use when creating a frontend from scratch or refining an existing interface that feels generic, visually repetitive, or disconnected from its users, content, and brand (e.g. UI looks generic, build a distinctive interface, polished responsive design, redesign a dashboard or landing page). Use também para criar ou refinar interfaces frontend com identidade visual, acessibilidade e responsividade (p. ex.: interface com cara genérica, criar uma interface marcante, design responsivo e profissional, redesenhar painel ou landing page)."
+description: "Use when creating a frontend from scratch or refining an existing interface that feels generic, visually repetitive, or disconnected from its users, content, and brand (e.g. UI looks generic, build a distinctive interface, polished responsive design, redesign a dashboard or landing page). Use também para criar ou refinar interfaces frontend com identidade visual, acessibilidade e responsividade (p. ex.: interface com cara genérica, criar uma interface marcante, design responsivo e profissional, redesenhar painel ou landing page). Use para melhorar o design de um site sem personalidade visual."
 ---
 
 # Distinctive frontend design
@@ -36,6 +36,8 @@ Create or refine interfaces around the primary task, content, and product identi
 ## Deliverables
 
 Deliver the interface, composition and visual identity decisions, responsive and accessibility checks, and unverified items.
+
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
 
 ### Example
 

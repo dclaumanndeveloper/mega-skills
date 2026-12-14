@@ -17,6 +17,8 @@ description: "Use when versioning telemetry schemas or migrating metric names, u
 3. Teste versões antiga, nova e mista, incluindo atributos ausentes e implantação parcial. Valide painéis, disparo e recuperação de alertas com dados representativos. Acompanhe a adoção e retire os sinais antigos após a migração dos consumidores e o fim da janela de reversão.
 4. Entregue o contrato versionado, os testes de compatibilidade, as evidências da implantação, o procedimento de reversão e os consumidores pendentes.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Migre um histograma de latência de milissegundos para segundos com um novo nome. Converta faixas e limiares e confirme o mesmo resultado de alerta durante a implantação mista sem contar requisições duas vezes.

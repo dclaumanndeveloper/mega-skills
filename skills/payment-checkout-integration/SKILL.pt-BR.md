@@ -21,6 +21,8 @@ description: "Use when designing, implementing, or testing provider-backed check
 5. Teste no sandbox pagamentos aprovados, recusados, pendentes e expirados, checkouts abandonados, notificações repetidas ou fora de ordem, assinatura inicial e falha de renovação, além de estornos parciais e totais. Verifique isolamento entre contas e recuperação após timeout sem cobranças duplicadas.
 6. Entregue as alterações e as evidências de validação. Documente como acompanhar pagamentos pendentes, falhas de webhook e divergências de conciliação.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um checkout com provedor de pagamento, crie a sessão no servidor, confirme o pagamento pelo webhook assinado e não pela página de retorno, trate eventos duplicados e teste no ambiente de teste do provedor.

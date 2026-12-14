@@ -20,6 +20,8 @@ description: "Use when instrumenting or auditing LLM calls, agent runs, or RAG p
 4. Configure budget dashboards and alerts, with owners and a defined action. When there is a mandatory limit, consider concurrency, accounting delay and the behavior when the check is unavailable. Validate the flow's degradation with the adopted policy.
 5. Test success, retry, fallback, cancellation, missing usage metrics and data filtering. For agents and RAG, check the correlation across steps and that the cost adds up without duplication. Deliver the results, dashboards or configuration and observed limits.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To understand why the cost went up, record tokens, latency and errors per route, group by prompt version, identify the most expensive call and set a budget with an alert.

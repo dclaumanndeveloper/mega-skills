@@ -21,6 +21,8 @@ description: "Use when designing or implementing real-time application updates w
 5. Bound buffers and define how slow clients recover state after events are dropped or connections close. Test normal delivery, disconnects, resumption, duplicate or out-of-order events, expired cursors, instance changes, and access revocation.
 6. Deliver changes, test evidence, and metrics for active connections, reconnections, delivery lag, and dropped events.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For real-time notifications, choose SSE when updates flow only from the server. Reconnect using the last event ID, limit connections per user, and test network loss.

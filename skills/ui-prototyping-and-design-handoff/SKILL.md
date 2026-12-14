@@ -29,6 +29,8 @@ In **read-only mode**, deliver findings about existing design or handoff using `
 
 Deliver flows and states, prototypes and test results, final designs with named components and variables, behavior and responsive specifications, assets, and accepted decisions and deviations.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Design checkout states, test a clickable prototype with five people, correct the address field that confused four, hand off design-system components, and review the implementation on a physical phone.

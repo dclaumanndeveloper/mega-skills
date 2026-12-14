@@ -17,6 +17,8 @@ description: "Use when implementing order fulfillment, split shipments, carrier 
 3. Recalcule o estado do pedido pelos resultados dos pacotes e pelas quantidades restantes. Trate cancelamento antes da coleta e interceptação após a coleta conforme seus fluxos. Publique atualizações ao cliente de forma idempotente e restrinja endereços e detalhes de rastreio a acessos autorizados.
 4. Teste pedidos divididos, emissão repetida de etiqueta, timeout, eventos duplicados ou fora de ordem, exceções de entrega e pacotes cancelados. Confira estados exibidos ao cliente e quantidades com os registros do depósito e da transportadora. Entregue o fluxo, o mapeamento, o procedimento de conciliação e as evidências.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Divida um pedido em dois pacotes. Entregue um e processe um evento de trânsito antigo do outro. O pedido permanece parcialmente entregue até que todos os itens exigidos tenham entrega confirmada.

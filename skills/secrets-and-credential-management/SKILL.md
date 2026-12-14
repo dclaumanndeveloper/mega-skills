@@ -1,6 +1,6 @@
 ---
 name: secrets-and-credential-management
-description: "Use when auditing secret storage and access, configuring a secret manager, or planning and executing authorized credential and certificate rotation (e.g. leaked API key, store passwords and tokens safely, vault, rotate credentials and certificates). Use também para auditar segredos e permissões, configurar cofre de segredos e rotacionar credenciais ou certificados (p. ex.: chave de API vazada, guardar senhas e tokens com segurança, cofre de segredos, rotacionar credenciais)."
+description: "Use when auditing secret storage and access, configuring a secret manager, or planning and executing authorized credential and certificate rotation (e.g. leaked API key, store passwords and tokens safely, vault, rotate credentials and certificates). Use também para auditar segredos e permissões, configurar cofre de segredos e rotacionar credenciais ou certificados (p. ex.: chave de API vazada, guardar senhas e tokens com segurança, cofre de segredos, rotacionar credenciais). Use para auditar permissões de acesso a chaves, certificados e credenciais."
 ---
 
 # Secrets and credential management
@@ -32,6 +32,8 @@ Audit the use of secrets and implement authorized changes in the chosen environm
 ## 4. Deliver
 
 Include the scope, the sanitized inventory, the prioritized findings in the minimum schema `Severity | Origin | Evidence | Applicability/State | Recommended action`, the changes made, the checks per consumer and the pending items. State whether the previous credential is still active and why, where applicable. In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimum check and record what was left out of scope or pending instead of failing.
+
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
 
 ### Example
 

@@ -27,6 +27,8 @@ Audit the current retention or implement approved policies. Confirm with the own
 - Confirm the effect on replicas, caches, indexes and exports. For copies that expire by the provider's policy, record the residual window and the access restrictions. Avoid reintroducing deleted data when restoring backups. Test the process in isolation with [backup-and-recovery](../backup-and-recovery/SKILL.md).
 - Deliver the policy matrix, the prioritized findings, the simulation result, the approvals and the evidence per destination, reporting findings in the minimal schema `Severity | Origin | Evidence | Applicability/State | Recommended action`. For recurring routines, state the frequency, the alerts and the last confirmed run. Indicate what was prepared, what is awaiting approval and what is pending verification. In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimal check and record what was left out of scope or pending instead of failing.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For logs with an approved deadline, simulate the selection by the defined timestamp and exclude from the selection the records covered by preservation. Confirm the rule and the count with the owner before activating the routine. Verify expiry in the copies and test restoring a backup in an isolated environment.

@@ -21,6 +21,8 @@ description: "Use when standardizing native or containerized development environ
 5. Validate from a clean clone. Run setup twice, start the application, check service connections, and run basic tests. Check how setup behaves with occupied ports and missing dependencies. Record tested platforms and any still pending.
 6. Document the steps from cloning to the first run, how to update dependencies, and how to stop services. Explain which cleanup commands remove local data before suggesting them.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a project that only runs on one machine, pin versions in the lockfile and in `.tool-versions`. Define a development container with the database and migrations, document one command to set up, run, and test the project, and validate it on a clean system and in CI.

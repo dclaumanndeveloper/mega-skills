@@ -26,6 +26,8 @@ Deliver the effective access matrix, the policy diff, the test results and the r
 
 See `../secrets-and-credential-management/SKILL.md` for credentials and `../ci-cd-workflow-hardening/SKILL.md` for deploy identities. In a partial installation, use the provider's native controls and the practices already adopted in the project.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a role with administrative access used by a backup job, survey the actions actually used, create a policy restricted to them, apply it in a test environment and confirm that the backup keeps working.

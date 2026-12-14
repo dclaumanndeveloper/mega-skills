@@ -21,6 +21,8 @@ description: "Use when generating release SBOMs, signing artifacts, or producing
 5. Validate a correct artifact and, with disposable samples, confirm the rejection of altered artifacts, missing signatures, an identity outside the policy and an attestation bound to a different digest. Check that every published variant has the required documentation and evidence.
 6. Deliver the configuration, the trust policy and the test results, with verification commands and observed limitations.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For each release, generate the SBOM, sign the artifact, publish the build provenance and verify the signature and origin before promoting the artifact to production.

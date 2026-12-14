@@ -19,6 +19,8 @@ description: "Use when auditing or implementing role-based and attribute-based a
 4. Teste a matriz em ambiente isolado com organizações e contas fictícias. Cubra acessos permitidos e negados, alterações de papel, revogação, operações em lote e separação de resultados de cache, busca e exportação. Inclua testes dos fluxos administrativos autorizados.
 5. Entregue as alterações, os resultados de testes e as políticas adotadas. Documente exceções, prazo de revogação e o plano de migração para vínculos existentes.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para uma API em que o identificador do pedido vem na URL, verifique a organização do usuário no servidor para cada acesso e teste que um usuário de outra organização recebe negação ao pedir o mesmo identificador.

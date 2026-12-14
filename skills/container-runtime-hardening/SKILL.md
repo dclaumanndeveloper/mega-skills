@@ -27,6 +27,8 @@ Deliver the versioned configurations, the revised matrix, the test evidence and 
 
 See `../docker-compose-performance/SKILL.md` for performance and `../sbom-and-artifact-provenance/SKILL.md` for image origin and signing. In a partial installation, use the runtime's documentation and the project's equivalent controls.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a container that runs as root with the Docker socket mounted, run as an unprivileged user, remove the mount and the extra capabilities and confirm that the application starts and passes the tests.

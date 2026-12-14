@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue os achados no formato `Severidade | Origem
 
 Entregue os achados, as correções aplicadas, o resultado dos testes no pacote final, a configuração de assinatura e atualização (sem segredos) e as pendências por sistema ou loja.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Em um app Electron que carrega páginas remotas e expõe `ipcRenderer` inteiro à interface: ative o isolamento de contexto, exponha apenas dois canais validados pela ponte, restrinja a navegação a uma lista de origens e teste, no instalador assinado, que uma página não autorizada não consegue chamar o IPC.

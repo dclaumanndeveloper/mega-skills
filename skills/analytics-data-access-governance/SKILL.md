@@ -20,6 +20,8 @@ description: "Use when analytical datasets need consistent row, column, or aggre
 
 Deliver the access matrix, the enforcement points, the revocation procedure and the test evidence per consumption path.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If a dashboard shows all analysts data that the SQL query restricts, apply the same row and column rule in both layers and test with different profiles that exports respect the same limit.

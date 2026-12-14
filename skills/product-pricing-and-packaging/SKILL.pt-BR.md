@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue os achados sobre a estrutura de preços e 
 
 Entregue o objetivo e as restrições, a análise de valor e de custo, a métrica de valor, a estrutura de planos e preços com justificativa, a política de descontos, o plano de testes, o plano de migração e comunicação e as métricas de acompanhamento.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um produto cobrado por assento que gera custo alto de IA para poucos clientes, adote uma franquia mensal de uso no plano intermediário, teste com novos clientes por 60 dias, mantenha clientes atuais no preço anterior por 6 meses e acompanhe margem por plano.

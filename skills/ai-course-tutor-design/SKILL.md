@@ -20,6 +20,8 @@ description: "Use when designing or reviewing an AI tutor that answers questions
 
 Deliver the source map, help policy, tutor configuration or proposal, and test results. Use `learning-feedback-and-remediation` to plan further practice when there is sufficient evidence of difficulty.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a SQL course, limit retrieval to approved sources for the current module and keep answer keys out of learner indexes. Give progressively stronger hints instead of assessed answers and test ambiguous questions, out-of-scope questions, and answer-key requests.

@@ -27,6 +27,8 @@ Deliver the versioned configurations, the per-route matrix, evidence from the br
 
 See `../authentication-and-session-management/SKILL.md` for sessions and `../secure-redundant-apis/SKILL.md` for API controls. In a partial installation, use the project's equivalent policies and tests.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a site without CSP, start in report mode, watch the real violations, adjust the policy, enable enforcement in stages and confirm in the final response delivered by the CDN that the headers reach the browser.

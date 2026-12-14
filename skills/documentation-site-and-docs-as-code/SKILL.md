@@ -25,6 +25,8 @@ description: "Use when building or improving a documentation site kept next to t
 8. Validate in a clean environment. Build the site from scratch, follow the quickstart as a new reader, test common searches, open older versions and other languages, and confirm that a deliberately broken link fails CI.
 9. Deliver the structure, configuration, CI and publishing workflows, validation evidence, migration plan, and list of pending pages.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a library with documentation scattered through one large README, create a tutorial, how-to guides, reference generated from the code, and a concepts page. Publish documentation per release, validate links and examples in CI, generate previews for pull requests, and confirm that search returns the right pages for the ten most common questions.

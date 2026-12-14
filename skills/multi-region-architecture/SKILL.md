@@ -27,6 +27,8 @@ In **read-only mode**, deliver the matrix `component | model per region | consis
 
 Deliver the design per component, the consistency model, the failover and return plan, the cost estimate and the test evidence. Mark components, regions and scenarios not yet verified. Failover exercises in production require explicit authorization.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 In an API with a primary database in one region, define the authoritative region for writes, replicate reads to the secondary region, validate the database's health at the load balancer and test promoting the secondary, measuring the RPO.

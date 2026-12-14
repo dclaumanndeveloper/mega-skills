@@ -30,6 +30,8 @@ Control the admission of work to keep critical flows within measured capacity. P
 - In an authorized environment, test representative load, a burst from one client, multiple replicas, limiter recovery, a slow consumer and dependency saturation. Confirm that other clients keep the defined objectives and that the backlog returns to normal levels.
 - Measure latency per flow, rejections by reason, queue age, completed throughput and load on the origin. Deliver the policy, configuration, tests, before-and-after comparison, rollback conditions and open items, reporting findings in the minimal schema `Severity | Origin | Evidence | Applicability/State | Recommended action`. Enable production controls within the authorized scope. In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimal check and record what was left out of scope or pending instead of failing.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Apply a per-account limit on an API that creates orders and separately limit the workers' concurrent work. During a burst from a test account, verify 429 for that account, success for the others and stable database connections.

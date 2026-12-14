@@ -29,6 +29,8 @@ In **read-only mode**, deliver findings as `Severity | Origin | Evidence | Appli
 
 Deliver the problem statement, weighted requirements, options comparison, total-cost assumptions, proof-of-concept results, risk assessment, exit plan, and decision record with a review date.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To select an authentication service, compare an in-house build, two vendors, and an open-source option on weighted requirements and five-year total cost. Test real workflows in a proof of concept, verify user export, and record the decision.

@@ -20,6 +20,8 @@ description: "Use when diagnosing or improving performance in Expo or React Nati
 4. Compare the previous and candidate builds on the same devices under the same conditions, including cold and warm startup where relevant. Repeat measurements, report variability, and test scrolling, gestures, navigation, and error states in affected journeys.
 5. Deliver changes, results per device and platform, reproduction steps, and outstanding checks.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If scrolling a list stutters, profile it, switch to a virtualized list with memoized items, avoid unnecessary renders, and compare frame rates before and after on an entry-level device.

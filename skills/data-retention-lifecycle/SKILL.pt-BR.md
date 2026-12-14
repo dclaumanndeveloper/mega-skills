@@ -27,6 +27,8 @@ Audite a retenção atual ou implemente políticas aprovadas. Confirme com os re
 - Confirme o efeito em réplicas, caches, índices e exportações. Para cópias que expiram pela política do provedor, registre a janela residual e as restrições de acesso. Evite reintroduzir dados excluídos ao restaurar backups. Teste o processo em isolamento com [backup-and-recovery](../backup-and-recovery/SKILL.md).
 - Entregue a matriz de políticas, os achados priorizados, o resultado da simulação, as aprovações e as evidências por destino, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Para rotinas recorrentes, informe frequência, alertas e última execução confirmada. Indique o que ficou preparado, aguardando aprovação ou pendente de verificação. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para logs com prazo aprovado, simule a seleção pelo timestamp definido e exclua da seleção os registros cobertos por preservação. Confirme a regra e a contagem com o responsável antes de ativar a rotina. Verifique a expiração nas cópias e teste a restauração de um backup em ambiente isolado.

@@ -29,6 +29,8 @@ Prepare data that covers expected behavior and edge cases while preserving contr
 - Load into an authorized test destination and run relevant workflows, including reseeding or reimporting where supported. Confirm use of test credentials and destinations.
 - Deliver the generator or pipeline, fixtures or access reference, reproducible instructions, and a sanitized report with tests, limitations, and pending checks. In a partial installation, use equivalent minimum checks for unavailable related skills and document scope gaps.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To test order rounding, generate fictional customers, line items, and sandbox payments with discounts and boundary values. If an authorized copy is needed, replace identities consistently across tables and validate totals and references before release.

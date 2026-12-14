@@ -27,6 +27,8 @@ Em **modo somente leitura**, entregue a matriz `episódio ou feed | requisito | 
 
 Entregue o episódio finalizado, os metadados e os show notes, a transcrição, o feed validado, o registro de direitos e as métricas iniciais. Registre diretórios e aplicativos ainda não verificados. Publicar em nome de terceiros exige autorização.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Em um episódio com convidado, confirme a autorização de publicação, trate o áudio, gere capítulos e a transcrição revisada, publique no serviço de hospedagem com GUID novo, valide o feed e confira o aparecimento no diretório principal.

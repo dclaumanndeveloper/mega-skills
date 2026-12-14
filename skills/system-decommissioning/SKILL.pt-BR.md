@@ -21,6 +21,8 @@ description: "Use when retiring an entire application, service, or platform afte
 
 Entregue o inventário com o estado de cada recurso, as evidências de desligamento, o registro de retenção e recuperação e as pendências.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para desativar um sistema legado, confirme que ninguém mais o usa, migre ou arquive os dados pela política de retenção, avise as dependências, desligue em etapas reversíveis e remova os recursos por último.

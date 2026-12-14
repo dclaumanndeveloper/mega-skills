@@ -22,6 +22,8 @@ Use the first part to assess and plan. Use the second when the request includes 
 - **Webhooks:** Validate the signature, raw body, time window, and origin according to the provider contract before persistence. Return synchronous success after the local effect persists. When asynchronous processing is supported, return success after writing the durable receipt. Protect payloads and secrets.
 - In an authorized environment, test concurrent duplicates, rollback, a crash after commit before acknowledgment, replay of old events, conflicting IDs, and recovery after failure. Check effect counts, offsets or ACKs, and HTTP responses. Deliver code, configuration, evidence, metrics, and the recovery procedure.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For an incoming payment event, write the provider ID and local order update in one transaction. If the response or ACK is lost, the next delivery finds the completed record and returns the appropriate acknowledgment without repeating the update.

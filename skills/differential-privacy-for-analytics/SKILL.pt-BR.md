@@ -29,6 +29,8 @@ Entregue configuração versionada, testes, registro de orçamento, modelo de am
 
 Consulte `../analytics-data-access-governance/SKILL.md` para permissões e `../analytics-semantic-layer/SKILL.md` para definições das métricas. Em instalação parcial, use os controles e as definições do projeto.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para publicar contagens por região, limite a contribuição de cada pessoa, adicione ruído calibrado ao orçamento de privacidade compartilhado e registre o gasto de cada divulgação para não excedê-lo.

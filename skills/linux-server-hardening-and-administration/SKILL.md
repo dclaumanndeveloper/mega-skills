@@ -29,6 +29,8 @@ In **read-only mode**, deliver findings as `Severity | Source | Evidence | Appli
 
 Deliver the inventory, applied baseline and rationale for accepted deviations, changes as code, before-and-after results, emergency access and rollback procedures, and pending items.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a web server with password-based SSH and all ports open, enable key authentication. Verify alternate access before disabling password and direct `root` logins. Restrict the firewall to required ports such as 22, 80, and 443, configure automatic updates, and verify improvement against the baseline.

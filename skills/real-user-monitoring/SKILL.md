@@ -15,6 +15,8 @@ Identify affected journeys, navigation modes, browsers, consent requirements, re
 2. Verify events end to end with a test browser and compare with browser timing evidence. Check consent-denied sessions, retries, release attribution and sample coverage. Report missing metrics and low-sample cohorts explicitly and avoid inferring health from missing telemetry.
 3. Create dashboards and alerts by journey, device and version. Use matched cohorts and sufficient sample size to compare p75 and error rates. Pair with synthetic checks to diagnose traffic or collection gaps. Deliver instrumentation, privacy settings, dashboards and validation evidence.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Compare checkout interaction latency before and after a release for mobile users while checking sample size, release assignment, and synthetic uptime separately.

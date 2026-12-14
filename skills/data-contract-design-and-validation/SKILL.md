@@ -20,6 +20,8 @@ description: "Use when a published dataset needs producer and consumer guarantee
 
 Deliver the versioned contract, the consumer map, the compatibility results and the publication and retirement strategy.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For the orders table consumed by finance and marketing, publish the contract with types, nullability, the value unit in cents and a daily update by 6 a.m., validate each publication against it and treat the change from cents to whole currency units as breaking, with a coexistence period.

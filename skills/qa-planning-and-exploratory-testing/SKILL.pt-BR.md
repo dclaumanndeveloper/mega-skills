@@ -18,6 +18,8 @@ description: "Use when planning risk-based software QA, running manual explorato
 3. Revalide no build que contém a correção. Repita o cenário original e confira as jornadas vizinhas. Registre a evidência antes de encerrar ou reabrir o defeito. Encaminhe casos estáveis e repetíveis para [automated-regression-testing](../automated-regression-testing/SKILL.md).
 4. Entregue o plano de QA, a matriz de cobertura, as evidências das sessões, os defeitos priorizados, as revalidações e os riscos residuais. Envie as evidências e os bloqueios pendentes para [release-readiness-review](../release-readiness-review/SKILL.md).
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Ao alterar o checkout, explore interrupção de pagamento, retorno ao carrinho e nova tentativa após recusa com dados de teste. Se o carrinho perder o estado, registre o build e os passos de reprodução e confirme a correção no build atualizado.

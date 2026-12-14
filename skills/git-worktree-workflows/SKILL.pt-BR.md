@@ -22,6 +22,8 @@ description: "Use when developing features and fixes in parallel or reviewing an
 
 Entregue os worktrees criados e removidos, o estado das branches, o resultado dos testes em cada um e qualquer trabalho não integrado que ainda exista.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para revisar um PR sem interromper o trabalho atual, crie um worktree separado para a branch do PR, rode os testes lá e remova o worktree ao terminar, sem tocar na branch de trabalho.

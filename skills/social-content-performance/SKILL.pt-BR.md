@@ -33,6 +33,8 @@ Analise publicações existentes e transforme os resultados em hipóteses testá
 
 Inclua período, fontes, cobertura, métricas com definições, comparação, achados e testes priorizados. Em relatórios recorrentes, informe próxima execução quando confirmada e o estado de cada integração. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Compare Shorts da mesma conta nas primeiras 48 horas. Se vídeos com uma demonstração nos três primeiros segundos mantiverem mais espectadores nessa janela, proponha testar a abertura no próximo roteiro. Registre o tamanho da amostra e confira a mesma métrica após publicar.

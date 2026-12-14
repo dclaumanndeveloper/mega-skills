@@ -22,6 +22,8 @@ description: "Use when restructuring existing code without changing its behavior
 5. Run the full suite, type checks, and style checks, plus benchmarks or compatibility tests where performance or contracts are at risk. For high-risk changes, compare before-and-after inputs and outputs with [differential-testing-and-migration-validation](../differential-testing-and-migration-validation/SKILL.md).
 6. Deliver the restructured code, added tests, summary of steps and commits, evidence of unchanged behavior, and reasons for anything left out.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Before adding a rule to a 300-line function, characterize its main inputs with tests. Extract smaller functions one at a time, run tests after each step, and commit the refactoring separately before implementing the new rule.

@@ -27,6 +27,8 @@ Valide configuração, build e testes. Em destino autorizado, confira TLS, rota 
 
 Entregue o pipeline configurado, a evidência de que a versão publicada é a esperada, o caminho de reversão e as verificações que ficaram pendentes.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se o domínio usa um subdiretório que contém uploads, confirme o caminho e mantenha os uploads fora do conjunto de arquivos gerenciados. Se o teste pós-deploy falhar, restaure somente a release anterior sem sobrescrever dados recebidos desde o backup.

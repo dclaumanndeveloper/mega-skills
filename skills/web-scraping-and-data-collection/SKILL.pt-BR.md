@@ -28,6 +28,8 @@ Em **modo somente leitura**, entregue o plano e os achados, no formato `Severida
 
 Entregue o plano de coleta com os limites avaliados, o extrator, os testes, as métricas de qualidade e de taxa e o que ficou sem verificar, incluindo pontos que exigem validação jurídica.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Antes de raspar preços de um site, procure uma API ou feed oficial. Se não houver e os termos permitirem, colete com taxa baixa e identificação, salve o HTML bruto, extraia o JSON-LD da página e alerte quando o campo de preço passar a vir vazio.

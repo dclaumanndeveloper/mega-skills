@@ -20,6 +20,8 @@ description: "Use when publishing, importing, migrating, or validating a course 
 
 Deliver the migration map, package version or course ID, test results, and publication status. If no test instance is available, deliver the package or plan with platform checks marked pending.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To migrate from Google Drive to Moodle, inventory modules, quizzes, and completion rules. Import a sample module in a test instance, check weights and prerequisites as a learner, and publish the remainder only after validation and rollback planning.

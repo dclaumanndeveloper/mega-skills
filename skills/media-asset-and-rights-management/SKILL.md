@@ -18,6 +18,8 @@ description: "Use when organizing or versioning media assets or checking usage r
 3. Before publishing, check term, scope and attribution. Flag assets without enough evidence for replacement or review. Record the decisions and, after a replacement, verify the export and the manifest again.
 4. Test cases of an unregistered asset, an expired license, a channel change, required attribution and replacement. Check the exported content and where the attribution will be shown. Deliver the versioned inventory, the manifests and the open rights items per destination.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Before publishing a video with third-party music, check the asset's license for the destination and the term date, record the version used and replace whatever lacks usage rights.

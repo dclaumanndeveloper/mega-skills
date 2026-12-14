@@ -28,6 +28,8 @@ In **read-only mode**, use only read commands (`get`, `describe`, `logs`, `event
 
 Deliver the inventory, the prioritized findings, the validated changes (diff and dry run), the rollout result, the rollback plan and what remained unverified.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For pods restarting in production: `describe` shows `OOMKilled` and the memory `limit` is below the measured usage. Adjust `requests` and `limits` in staging, validate the rollout with a rollback criterion and confirm there are no new restarts and no drop in availability.

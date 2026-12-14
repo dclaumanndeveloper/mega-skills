@@ -20,6 +20,8 @@ description: "Use when maintaining lakehouse tables with small files, compaction
 
 Entregue o diagnóstico, a política de compactação e expiração, os resultados dos ensaios e as operações pendentes ou realizadas.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se uma tabela acumulou milhares de arquivos pequenos, agende a compactação fora do horário de pico e a expiração de snapshots respeitando a retenção, e confirme que leituras e o histórico necessário continuam íntegros.

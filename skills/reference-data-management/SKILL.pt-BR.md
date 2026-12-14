@@ -26,6 +26,8 @@ Entregue a fonte versionada, os mapeamentos, o histórico de alterações, a mat
 
 Consulte `../data-contract-design-and-validation/SKILL.md` para garantias entre sistemas e `../temporal-data-modeling/SKILL.md` para vigência e correções retroativas. Em instalação parcial, use os contratos e mecanismos históricos disponíveis no projeto.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Ao mudar a tabela de códigos de status, versione o mapeamento, preserve a interpretação dos registros históricos e coordene a publicação entre os sistemas que usam os códigos.

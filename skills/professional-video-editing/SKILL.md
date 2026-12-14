@@ -35,6 +35,8 @@ Deliver edited, verified videos from raw footage, an existing timeline or an alr
 
 Play each final render and check continuity, sync, intelligibility, framing, legibility, cuts at the start and end and adherence to the duration. Use technical inspection to confirm the specifications and record what could not be verified. Deliver the videos, the requested captions and review notes with timestamps where applicable. If publication is authorized, hand the approved files to [social-content-publishing](../social-content-publishing/SKILL.md). In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimal check and record what was left out of scope or pending instead of failing.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 In a multicamera interview, sync the angles and check alignment across the video. Build the horizontal cut, level the voices and review the captions. For the vertical version, follow the speaker shot by shot and use a split frame when both people's reactions are essential. Play both renders and confirm that text and faces stay visible.

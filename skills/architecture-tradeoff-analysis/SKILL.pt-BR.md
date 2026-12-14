@@ -21,6 +21,8 @@ description: "Use when a team must choose between software architecture options,
 
 Entregue a matriz de comparação, os resultados reproduzíveis, o ADR e as etapas de adoção ou revisão acordadas.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para decidir entre fila gerenciada e broker próprio, escreva cenários mensuráveis (pico de 5 mil mensagens por segundo, perda zero, recuperação em 10 minutos), pontue as duas opções contra cada cenário, valide a mais incerta com um protótipo medido e registre a decisão com o custo de reverter.

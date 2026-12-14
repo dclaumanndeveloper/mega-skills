@@ -22,6 +22,8 @@ description: "Use when designing or repairing persistent data in installed deskt
 
 Entregue inventário, regras de compatibilidade, proteções implementadas e evidências de cada falha e recuperação. Use [Distribuição de aplicativos desktop](../desktop-release-and-distribution/SKILL.md) para promover versões e [Backup e recuperação](../backup-and-recovery/SKILL.md) para a validação mais ampla de backups. Em uma instalação parcial, aplique verificações mínimas equivalentes e registre as pendências.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Crie um snapshot verificado de um banco SQLite em modo WAL com registros confirmados. Encerre o app de teste durante a migração e reabra com o mesmo perfil. Verifique se o esquema anterior e os dados seguem consistentes ou se o app detecta a migração já confirmada e evita repeti-la. Restaure o snapshot em um perfil separado e confirme que o app abre os registros esperados.

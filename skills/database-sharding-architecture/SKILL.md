@@ -20,6 +20,8 @@ description: "Use when selecting a database shard key, designing cross-shard rou
 
 Deliver the shard key rationale, map and routing contract, rebalancing strategy, and test results. Use `distributed-transactions-and-sagas` when business operations require coordination across independent boundaries.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 When selecting a shard key for orders, avoid concentrating traffic on one shard, define routing and cross-shard queries, and test rebalancing with example data.

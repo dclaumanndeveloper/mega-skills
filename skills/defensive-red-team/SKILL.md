@@ -29,6 +29,8 @@ Evaluate whether controls protect critical assets and whether the team can detec
 
 Include scope, scenarios, affected assets, sanitized evidence, and pending checks. Use `Severity | Source | Evidence | Applicability/Status | Recommended action` per finding. Include owners where known and revalidation criteria, such as a configuration review, defensive test, or tabletop exercise. Route code and dependency corrections to [cybersecurity-remediation](../cybersecurity-remediation/SKILL.md).
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Review API isolation tests and send a fictional alert about possible cross-tenant access. Verify whether the alert identifies the service and owner and whether procedures cover containment and impact assessment. Record evidence for access controls and observed exercise readiness.

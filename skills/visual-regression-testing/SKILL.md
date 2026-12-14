@@ -19,6 +19,8 @@ description: "Use when detecting visual regressions across full pages and user j
 4. Verify a clean run and a deliberate layout regression in an isolated test change. Confirm the diff identifies the affected region and the configured check fails. Revert the test change and verify the suite passes without refreshing references.
 5. Deliver covered journeys and states, capture and comparison configuration, CI evidence, baseline approval procedure, and known gaps.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Capture checkout before and after applying a test coupon at desktop and mobile widths. Verify that an overlapping purchase button triggers a diff and that an intentional redesign requires an approved reference update.

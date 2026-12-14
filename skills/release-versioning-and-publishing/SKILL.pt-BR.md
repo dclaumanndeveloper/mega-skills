@@ -21,6 +21,8 @@ description: "Use when automating application releases or publishing libraries a
 5. Teste incremento de versão, geração de notas, pré-lançamento, empacotamento, falha parcial e reexecução em modo de simulação ou ambiente autorizado. Faça a publicação externa somente com autorização e verifique versões, artefatos e canais em cada destino após publicar.
 6. Entregue as alterações, evidências dos testes e instruções para retomar um release, publicar uma versão corretiva ou reverter a promoção.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para publicar uma biblioteca, derive a versão semântica dos commits, gere o changelog, publique a partir da CI com credencial de curto prazo, verifique o pacote em um projeto limpo e tenha um procedimento para identificar e corrigir uma publicação parcial em um dos registros.

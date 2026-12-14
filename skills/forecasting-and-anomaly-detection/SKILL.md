@@ -29,6 +29,8 @@ In **read-only mode**, deliver findings about existing forecasts or detectors us
 
 Deliver the problem and supported decision, series analysis, baseline comparison, backtest results, intervals, alert thresholds, monitoring and retraining plans, and known limitations.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To forecast a store's daily demand, compare a seasonal model with an average from the corresponding prior-week period over 12 backtest windows. Deliver 90% intervals and alert when actual sales deviate from the forecast range for the hour.

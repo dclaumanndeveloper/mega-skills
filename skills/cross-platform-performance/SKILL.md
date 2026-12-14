@@ -37,6 +37,8 @@ Automatically identify the OS, measure a real workload, apply reversible adjustm
 
 Repeat under comparable conditions and compare performance and side effects. Record changes and rollback for each. Deliver environment details, confirmed causes or hypotheses, before-and-after measurements, prioritized upgrades, and pending work using `Severity | Source | Evidence | Applicability/Status | Recommended action`. In a partial installation, use equivalent minimum checks for unavailable related skills and record pending or out-of-scope work.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If a VM build saturates CPU and temperatures are unavailable, compare cold and warm builds at the same concurrency. Check CPU quotas, memory pressure, and paging. If additional RAM has no proven benefit, prioritize the adjustment that reduced elapsed time and record that thermal data was unavailable.

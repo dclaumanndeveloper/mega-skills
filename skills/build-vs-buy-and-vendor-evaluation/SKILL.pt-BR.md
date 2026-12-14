@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue os achados sobre uma decisão ou fornecedo
 
 Entregue o problema e os requisitos com pesos, a comparação das alternativas, o custo total estimado com hipóteses, o resultado da prova de conceito, a avaliação de riscos, o plano de saída e o registro da decisão com a revisão prevista.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para escolher um serviço de autenticação, defina os requisitos com pesos, compare construir com dois fornecedores e uma opção de código aberto em custo total de cinco anos, valide em uma prova de conceito com os fluxos reais, confira a exportação de usuários e registre a decisão.

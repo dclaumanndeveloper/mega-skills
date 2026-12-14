@@ -20,6 +20,8 @@ description: "Use when routinely updating analytics tables from changed records 
 
 Entregue a estratégia incremental, o contrato de checkpoint, os critérios de equivalência e os resultados comparados com a reconstrução completa.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para atualizar uma tabela diária só com os registros alterados, defina a chave e a marca de alteração, trate exclusões e compare periodicamente o resultado com uma reconstrução completa.

@@ -20,6 +20,8 @@ description: "Use when diagnosing or improving performance in Expo or React Nati
 4. Compare a versão anterior e a candidata com os mesmos dispositivos e condições, incluindo inicialização a frio e a quente quando pertinente. Repita medições, registre a variação e teste rolagem, gestos, navegação e estados de erro nas jornadas afetadas.
 5. Entregue as alterações, os resultados por dispositivo e plataforma, o procedimento de reprodução e o que ficou sem verificação.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se uma lista rola com travamentos, meça com o perfilador, troque por uma lista virtualizada com itens memorizados, evite renderizações desnecessárias e compare a taxa de quadros antes e depois em um aparelho de entrada.

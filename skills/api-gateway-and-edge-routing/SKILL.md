@@ -29,6 +29,8 @@ In **read-only mode**, deliver the route map, the findings in the format `Severi
 
 Deliver the route map, the findings, the validated changes, the evidence from the tests and the gradual rollout, the rollback plan and what remained unverified.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If a service trusts a user header that the client can also send, make the gateway strip the incoming header and rewrite it from the validated token, and test with a forged request that the service ignores the client's value.

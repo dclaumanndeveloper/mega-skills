@@ -21,6 +21,8 @@ description: "Use when designing or implementing real-time application updates w
 5. Limite buffers e defina como clientes lentos recuperam o estado após descarte ou encerramento. Teste entrega normal, desconexão, retomada, eventos repetidos ou fora de ordem, cursor expirado, troca de instância e revogação de acesso.
 6. Entregue as alterações, as evidências dos testes e as métricas de conexões ativas, reconexões, atraso de entrega e eventos descartados.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para notificações em tempo real, escolha SSE quando só o servidor envia, trate reconexão com o último identificador recebido, limite as conexões por usuário e teste a queda de rede.

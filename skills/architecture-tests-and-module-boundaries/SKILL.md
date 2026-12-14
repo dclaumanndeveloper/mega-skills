@@ -20,6 +20,8 @@ description: "Use when auditing or enforcing module boundaries in modular monoli
 4. Test one allowed example and one forbidden example for each priority rule. Check that the analysis resolves aliases and detects cycles and indirect dependencies within the defined scope. Combine static analysis with integration tests or operational evidence for rules that depend on the runtime.
 5. Run the checks locally and in CI when available. Deliver the configuration, the results, the recorded exceptions and the instructions to reproduce each failure.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 In a modular monolith, declare that the billing module may depend only on the orders public interface, write an architecture test that fails when internal classes are imported, record the current violations as a baseline and block only new ones in CI from then on.

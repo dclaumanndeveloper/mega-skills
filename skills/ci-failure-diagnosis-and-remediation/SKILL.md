@@ -19,6 +19,8 @@ description: "Use when diagnosing or fixing failed CI runs in GitHub Actions, Gi
 3. Run the applicable local checks and confirm the result in a CI run tied to the fixed commit, when access exists. Check the affected step and the dependent jobs. Avoid triggering publish or deploy steps outside the authorized scope.
 4. Deliver the diagnosis, the changes and the links to the evidence. Report the local result, the CI result and any validation still pending separately.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If a job fails only in CI, reproduce it with the same version and variables, compare the log with a green run, fix the cause (for example, an unpinned dependency) and confirm with a new full run.

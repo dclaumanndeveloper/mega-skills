@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue os achados sobre a comunicação atual no 
 
 Entregue o mapa de partes interessadas, o modelo de relatório com um exemplo preenchido, o pedido de decisão em uma página, o registro de decisões e de riscos e o plano de comunicação com frequência e canais.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Em um projeto atrasado, publique um relatório amarelo com o critério explícito, liste o bloqueio de uma dependência com dono e data, apresente duas opções de escopo com custo e prazo e peça a decisão até sexta-feira.

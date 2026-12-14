@@ -15,6 +15,8 @@ Inventory audio and video sources, supported browsers, caption, description and 
 2. Drive UI state from actual media events. Handle rejected playback, network interruptions, and unavailable tracks. Preserve playback position when changing compatible sources. Make captions and audio preferences discoverable and provide the project's transcript or description when available.
 3. Test with keyboard, touch, and assistive technology. Cover blocked autoplay, switching tracks, seeking, entering and leaving fullscreen, buffering, and recovery after a failed request. Deliver the implementation, tested browser and track matrix, and evidence.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Play a video by keyboard, turn captions on, switch audio tracks, and verify that playback can recover after a network interruption.

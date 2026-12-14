@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue os achados sobre consumo e emissões no fo
 
 Entregue o escopo e a metodologia, o consumo e as emissões estimadas por serviço, as ações priorizadas com economia esperada, as mudanças de região e agendamento, os resultados antes e depois e o relatório com premissas e incertezas.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um serviço com processamento noturno em lote, desligue os ambientes de teste fora do expediente, mova o lote para a janela do dia em que a rede elétrica é mais limpa com prazo máximo de seis horas e compare as emissões estimadas por transação no mês seguinte.

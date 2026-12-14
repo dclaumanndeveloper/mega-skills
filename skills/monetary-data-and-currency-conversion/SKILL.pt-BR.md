@@ -27,6 +27,8 @@ Entregue a matriz de políticas, os tipos e contratos atualizados, as mudanças 
 
 Consulte `../financial-ledger-and-audit-trail/SKILL.md` para lançamentos e `../cross-system-data-reconciliation/SKILL.md` para conciliação. Em instalação parcial, use os contratos e procedimentos equivalentes do projeto.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para somar valores em duas moedas, guarde o valor em unidades menores com a moeda, converta com uma taxa registrada com data, defina o arredondamento e teste um rateio que não perca centavos.

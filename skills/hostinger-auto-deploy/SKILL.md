@@ -27,6 +27,8 @@ Validate configuration, build, and tests. On an authorized target, verify TLS, a
 
 Deliver the configured pipeline, evidence of the expected deployed version, rollback instructions, and outstanding checks.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a domain whose subdirectory contains uploads, confirm the path and exclude uploads from managed files. If post-deployment validation fails, restore the previous release while preserving data received since the backup.

@@ -28,6 +28,8 @@ Identify the effects that must happen only once per business intent. Preserve th
 - Verify the number of effects, the final state, the response to repeats and the behavior when the key expires. Record the procedure to reconcile or route pending operations.
 - Deliver the diagnosis, implementation, tests and evidence, reporting findings in the minimal schema `Severity | Origin | Evidence | Applicability/State | Recommended action`. State the scope of the guarantees, the external dependencies and the pending checks. In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimal check and record what was left out of scope or pending instead of failing.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If a payment returns a timeout, keep the outcome open and query the provider by the original identifier. If the charge is already confirmed, record the confirmation locally. Resend only when the contract and the verified state allow it, keeping the operation's identity.

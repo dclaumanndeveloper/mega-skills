@@ -13,6 +13,8 @@ Inventory supported marks, blocks, and attachments. Define the authoritative doc
 
 Reuse a maintained editor and its transaction and history primitives. Keep toolbars accessible and preserve selection and IME composition. Parse pasted HTML as untrusted input, retain only supported nodes and safe URLs, and validate persisted content at the server boundary. Version the schema and verify older documents retain their meaning after load and save. Test paste, undo and redo, keyboard, IME, reload, and conflicts on save. Deliver the implementation and evidence.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Paste a formatted checklist, undo the paste, type with an IME, and reopen a saved document from the previous schema.

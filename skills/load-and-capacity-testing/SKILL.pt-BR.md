@@ -38,6 +38,8 @@ Implemente testes reproduzíveis para serviços autorizados. Use um teste curto 
 
 Inclua scripts, comandos, configuração de CI e relatório com revisão, dados, ambiente, carga oferecida e concluída, latência, erros e capacidade observada, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Registre quais testes e checks foram executados e quais dependem de acesso ou infraestrutura. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se a API aceitar requisições rapidamente, mas o atraso da fila crescer, meça o tempo até o processamento terminar. Informe a carga em que o serviço inteiro atende aos critérios. No CI, execute um cenário curto e verifique se a regressão no tempo de conclusão produz falha no check.

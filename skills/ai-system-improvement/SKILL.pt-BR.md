@@ -33,6 +33,8 @@ Diagnostique o comportamento atual, implemente mudanças sustentadas por evidên
 - Compare sucesso por tarefa, qualidade das fontes, erros, custos por tarefa concluída e latência, incluindo percentis quando disponíveis. Registre tamanhos de amostra, dispersão e regressões mesmo se a média subir.
 - Entregue as alterações e um relatório com causas, hipóteses testadas, comparação antes e depois, limitações e decisão por candidato, reportando os achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Promova apenas se atender aos critérios definidos. Para implantação autorizada, use amostragem de tráfego ou implantação gradual e monitore os limites de reversão. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se as citações do RAG piorarem e o custo subir, fixe o corpus e os casos de avaliação. Verifique se a fonte correta já estava entre os trechos recuperados. Quando estava presente, teste seleção de contexto e geração com os mesmos documentos. Quando estava ausente, teste recuperação. Compare a sustentação das citações, o custo e a latência antes de promover uma alteração.

@@ -29,6 +29,8 @@ In **read-only mode**, deliver the findings, in the format `Severity | Origin | 
 
 Deliver the dashboard or the recommendations, the metric definitions, the evidence of checking the numbers, the accessibility and performance results and what remained unverified.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 In a sales dashboard with a pie chart of ten regions and a truncated axis, replace it with sorted bars with an axis starting at zero, show the target as a reference line, add an alternative table and confirm that the total matches the source query.

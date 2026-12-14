@@ -21,6 +21,8 @@ description: "Use when a course needs certificates or verifiable learning creden
 
 Entregue a regra de elegibilidade, a configuração de emissão, o modelo de certificado, o fluxo de verificação e os resultados dos testes. Marque como pendentes os testes que dependam de um LMS ou provedor ainda indisponível.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Ao emitir certificados na conclusão do curso, gere um identificador verificável com QR, permita checar a autenticidade e defina o procedimento de correção, reemissão e revogação.

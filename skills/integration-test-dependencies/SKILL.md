@@ -22,6 +22,8 @@ description: "Use when isolating integration test dependencies with disposable s
 6. For services that integrate with each other, adopt consumer-driven contract testing, for example with Pact. Have consumers publish the interactions they depend on and providers verify them in their own suites. Block releases when the contract breaks. Use stubs, mocks, and fakes at component boundaries, exercise the behavior under test, and verify test doubles against the real contract.
 7. Deliver the changes, execution commands, verified scenarios, and observed differences between simulated and real services.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To test a service that uses a database and a queue, start disposable instances per test, simulate the external API with recorded responses, and verify that tests do not depend on shared services.

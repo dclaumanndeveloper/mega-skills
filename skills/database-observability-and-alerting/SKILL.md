@@ -17,6 +17,8 @@ description: "Use when setting up continuous database monitoring for connection 
 3. Set alerts against observed baselines and operational limits. Use sustained windows, explicit no-data and recovery behavior, and routing to an actionable runbook. Use [database-performance-optimization](../database-performance-optimization/SKILL.md) for targeted diagnosis.
 4. Exercise pool saturation, lock contention and interrupted collection in an isolated environment. Verify alert delivery and recovery, metric attribution, and overhead. Deliver configuration, dashboards, runbooks and validation evidence.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Saturate an application pool in staging. Verify that the alert reports pool wait and the dashboard shows whether the database still has spare connections.

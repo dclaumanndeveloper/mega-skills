@@ -19,6 +19,8 @@ description: "Use when planning animated shorts or longer explainers with a time
 4. Revise a prévia no formato de destino. Para vídeos curtos, confira a compreensão da abertura, a legibilidade em tela pequena e as áreas ocupadas pela interface. Para explicativos longos, confira clareza e ritmo por bloco, além da continuidade entre exemplos.
 5. Entregue roteiro, storyboard, tabela de planos com tempos e animatic conforme o escopo. Indique quais movimentos, sons e transições ainda precisam ser produzidos na animação final.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um Short de 45 segundos que explica o que é uma API, defina uma ideia central, abertura com a pergunta nos três primeiros segundos, três blocos com uma metáfora do restaurante, áreas seguras para legenda vertical e um animatic com a narração provisória para validar o ritmo antes de animar.

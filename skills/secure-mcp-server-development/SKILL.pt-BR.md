@@ -20,6 +20,8 @@ description: "Use when building an MCP server or auditing and hardening an exist
 5. Teste com clientes e dados fictícios. Cubra descoberta e chamada de ferramentas, entradas inválidas, acessos permitidos e negados, isolamento entre usuários, perda de autorização, confirmação e falha de dependências. Em servidores existentes, inclua regressões para os clientes já suportados.
 6. Entregue o inventário de ferramentas, a matriz de permissões, as mudanças, as evidências dos testes e as limitações dos clientes e transportes verificados.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Ao criar um servidor MCP que acessa arquivos, exija autenticação, limite cada ferramenta aos diretórios permitidos, valide as entradas e teste que um pedido fora do escopo é recusado.

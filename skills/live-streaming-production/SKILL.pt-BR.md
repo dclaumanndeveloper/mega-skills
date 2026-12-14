@@ -27,6 +27,8 @@ Em **modo somente leitura**, entregue a matriz `risco | impacto | controle | res
 
 Entregue o plano de produção, a configuração técnica, o plano de contingência, as regras de moderação, os resultados do ensaio e o relatório pós-transmissão. Registre cenários e plataformas ainda não testados. Transmitir em nome de terceiros ou com dados de pessoas exige autorização.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um webinar de uma hora, meça a banda de envio, configure o codificador com margem, ensaie em modo privado, mantenha uma segunda conexão para contingência, defina quem modera o bate-papo e gere as legendas da gravação depois do evento.

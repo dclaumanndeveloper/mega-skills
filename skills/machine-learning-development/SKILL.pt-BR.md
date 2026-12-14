@@ -33,6 +33,8 @@ Entregue um pipeline reproduzível de dados, treinamento, avaliação e inferên
 - Monitore falhas, latência, volumes, qualidade das entradas e mudanças na distribuição dos atributos ou das previsões. Trate drift como sinal para investigação. Quando os rótulos amadurecerem, associe-os às previsões versionadas e meça a qualidade real no período e por coorte.
 - Defina rotas de alerta e critérios de reavaliação ou retreinamento. Passe cada candidato pelo mesmo processo de avaliação antes da promoção.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para prever churn em 30 dias, gere atributos disponíveis até a data da previsão e use coortes cuja janela de 30 dias já terminou. Compare com a regra atual e o modelo implantado nas mesmas coortes. Enquanto os rótulos recentes estão pendentes, acompanhe falhas, latência e distribuição das previsões. Calcule o desempenho real assim que os resultados estiverem maduros.

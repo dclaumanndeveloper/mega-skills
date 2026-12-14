@@ -28,6 +28,8 @@ Identify the source of spending, propose measurable adjustments and preserve the
 - Compare absolute cost and unit cost over equivalent windows. Track billing lag and keep the savings as estimated until there is billed evidence. Record recurring savings and the net effect after transition costs, when measurable.
 - Deliver a prioritized report, sources, changes made, checks, estimated or observed savings and pending items, reporting findings in the minimal schema `Severity | Origin | Evidence | Applicability/State | Recommended action`. If requested, configure budgets and alerts at the authorized destination and validate delivery. In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimal check and record what was left out of scope or pending instead of failing.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If the database bill goes up, compare the volume of operations and the cost per order. If the database keeps spare capacity at peaks, test a smaller configuration while keeping the service's targets. Verify latency and errors after the change and confirm the savings when there is a comparable billing window.

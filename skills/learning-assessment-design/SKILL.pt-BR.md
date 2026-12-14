@@ -20,6 +20,8 @@ description: "Use when creating or reviewing quizzes, practical assessments, que
 
 Entregue a matriz de avaliação, a versão do aluno, o gabarito ou rubrica versionada, a regra de aprovação e os resultados dos testes. Se a avaliação decidir aprovação, mantenha a aplicação pendente enquanto houver divergências de aprovação sem resolução ou verificações de pontuação e acessibilidade incompletas. Entregue a versão preliminar com essas pendências registradas.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para uma prova de um módulo de segurança, monte uma matriz que liga cada objetivo à evidência e ao peso, use um cenário prático para o objetivo "diagnosticar" em vez de uma questão de memorização, defina antes a nota mínima e os critérios essenciais e teste a prova com duas pessoas antes de aplicá-la.

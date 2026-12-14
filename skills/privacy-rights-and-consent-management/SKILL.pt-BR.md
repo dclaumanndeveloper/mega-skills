@@ -25,6 +25,8 @@ Em **modo somente leitura**, entregue a matriz `direito ou finalidade | sistemas
 
 Entregue o fluxo de pedidos, a matriz de sistemas, o modelo de registro de consentimento, as evidências dos testes e o plano de implantação e reversão. Registre sistemas, processadores e fluxos ainda não verificados.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Em um pedido de eliminação, verifique a identidade, apague ou anonimize o titular no banco principal, no índice de busca e no analytics, solicite a eliminação ao processador de e-mail e registre a retenção de notas fiscais com o prazo. Teste que uma restauração de backup reaplica a eliminação antes de reabrir as consultas.

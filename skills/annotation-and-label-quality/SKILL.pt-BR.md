@@ -27,6 +27,8 @@ Em **modo somente leitura**, entregue o diagnóstico de qualidade e a matriz `cl
 
 Entregue o guia versionado, o conjunto de ouro, as métricas de concordância e de qualidade, o registro de mudanças de rótulos e o efeito medido no modelo. Registre classes, idiomas e subgrupos ainda sem cobertura.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Em um classificador de tickets, rode um piloto com 200 exemplos e dois anotadores, calcule a concordância por classe, reescreva a definição das classes confusas, rotule o restante com revisão por amostragem e corrija os erros de alta confiança antes do novo treino.

@@ -28,6 +28,8 @@ Em **modo somente leitura**, entregue os achados no formato `Severidade | Origem
 
 Entregue os achados, as correções, os testes (inclusive de invariantes), a configuração de implantação sem segredos e o que não foi verificado. Nunca assine transações na rede principal nem manipule fundos reais sem autorização explícita.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Em um contrato de saque, atualize o saldo antes da chamada externa, adicione proteção contra reentrância e teste as invariantes de saldo e de transferência com dados sintéticos.

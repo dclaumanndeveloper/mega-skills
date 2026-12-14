@@ -21,6 +21,8 @@ description: "Use when a course needs certificates or verifiable learning creden
 
 Deliver eligibility rules, issuance configuration, certificate template, verification workflow, and test results. Mark checks requiring unavailable LMS or provider access as pending.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For completion certificates, issue a verifiable ID and QR code, provide authenticity checks, and document correction, reissuance, and revocation.

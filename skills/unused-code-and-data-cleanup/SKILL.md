@@ -32,6 +32,8 @@ Inventory candidates, identify remaining consumers, and deliver a report. Remove
 
 Report each candidate as `Severity | Origin | Evidence | Applicability/Status | Recommended action`, including revision or environment, coverage, and decision. List changed files, tests, rollback plan, and data operations prepared or executed.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If a table has received no queries for a month, check quarterly jobs, dashboards, and retention before proposing archival. If a private function has no static or dynamic references and affected tests pass after removal, record the diff and regression evidence.

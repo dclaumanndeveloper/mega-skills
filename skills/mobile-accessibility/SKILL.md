@@ -29,6 +29,8 @@ In **read-only mode**, deliver findings using `Severity | Source | Evidence | Ap
 
 Deliver the screen and platform matrix, fixes, automated tests, manual evidence, and outstanding checks. Claim full conformance only after human verification.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For an icon-only button, add a descriptive label, meet the minimum touch target size, and verify that TalkBack announces “Add to cart, button” and that VoiceOver gives the same information on iOS.

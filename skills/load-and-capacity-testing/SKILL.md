@@ -38,6 +38,8 @@ Build reproducible tests for authorized services. Use short CI scenarios to catc
 
 Include scripts, commands, CI configuration, and a report covering revision, data, environment, offered and completed load, latency, errors, and observed capacity. Report findings using `Severity | Source | Evidence | Applicability/Status | Recommended action`. Record what ran and what still depends on access or infrastructure. In a partial installation, use equivalent minimum checks for unavailable related skills and record what is pending or out of scope.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If an API accepts requests quickly while queue delay grows, measure time to completion. Report the load at which the full service meets its criteria. In CI, run a short scenario and verify that a completion-time regression fails the check.

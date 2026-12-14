@@ -20,6 +20,8 @@ description: "Use when reports or tools need shared, versioned analytics metrics
 
 Entregue as definições versionadas, a origem dos dados, o registro dos consumidores e as evidências de consistência entre relatórios.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Quando dois relatórios divergem no valor da receita, defina a métrica uma vez na camada semântica, versione-a, aponte os dois relatórios para ela e compare os resultados com a consulta de referência.

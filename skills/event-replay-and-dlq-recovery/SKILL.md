@@ -26,6 +26,8 @@ Recover messages after checking the failure cause, consumer compatibility, and r
 - Test old events, duplicates, failure between publish and acknowledgment, invalid routing, and resumption. Reconcile counts for selected, routed, completed, duplicate, open, and quarantined messages. Verify the integrity of final effects.
 - Deliver the assessment, plan, scripts or configuration, evidence, and outstanding work. Report findings using `Severity | Source | Evidence | Applicability/Status | Recommended action`. Record the latest checkpoint and distinguish simulation, broker acceptance, and confirmed processing. In a partial installation, use equivalent minimum checks for unavailable related skills and record outstanding or out-of-scope work.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 After fixing the order consumer, select a pilot batch from the DLQ and verify the old schema is still accepted. Republish with the original IDs, confirm order processing, and expand in stages while the service stays within limits.

@@ -20,6 +20,8 @@ description: "Use when a control plane must provision and manage resources async
 
 Entregue o contrato de estado desejado e observado, o fluxo de reconciliação, as regras de concorrência e exclusão e as evidências dos testes.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Em um serviço que cria instâncias de banco sob demanda, grave o estado desejado, deixe um controlador reconciliar o estado real de forma idempotente e teste a recuperação após falha no meio da criação.

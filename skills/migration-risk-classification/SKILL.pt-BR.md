@@ -20,6 +20,8 @@ description: "Use when a database, application, infrastructure, or mixed migrati
 
 Entregue a matriz, o parecer de prontidão, a ordem das etapas, as evidências e os próximos testes. Use `release-readiness-review` para aplicar o parecer à decisão de release.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Em uma migração que remove uma coluna e preenche outra, classifique a remoção como irreversível enquanto houver leitores da versão antiga, o preenchimento como reversível, e a troca de tráfego como reversível por roteamento. Recomende expandir, migrar e só depois contrair, com ponto de decisão antes de cada fase.

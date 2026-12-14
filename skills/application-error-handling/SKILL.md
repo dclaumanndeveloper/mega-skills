@@ -27,6 +27,8 @@ In **read-only mode**, deliver a matrix using `Boundary | Error | Current handli
 
 Deliver the taxonomy, response format, propagation and retry rules, failure tests, logging changes, and outstanding boundaries and integrations.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Translate a payment provider failure at an endpoint into a dependency-unavailable error. Return a stable code and correlation ID, retry only idempotent work with backoff, and keep the original cause in internal logs.

@@ -29,6 +29,8 @@ In **read-only mode**, deliver the assessment and plan using `Severity | Source 
 
 Deliver the rationale, build configuration, comparative measurements, tests, security limits, and outstanding browser or runtime checks.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To resize large images in the browser, compile the Rust routine to Wasm, run it in a Worker, and transfer the buffer once. Verify that it runs faster than JavaScript and keeps package size within budget.

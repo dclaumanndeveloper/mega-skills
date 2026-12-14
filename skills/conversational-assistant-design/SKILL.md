@@ -26,6 +26,8 @@ This skill covers **the conversation experience and flow**. See [rag-and-grounde
 
 Deliver the scope and channels, conversation flows and handoff triggers, memory policy, test conversations and results, monitored metrics, and known limitations.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a WhatsApp order assistant, handle status requests and duplicate copies of order documents. Confirm before canceling and transfer to a human after two failures or for a billing dispute, with a concise history. Test 30 real conversations before expanding access.

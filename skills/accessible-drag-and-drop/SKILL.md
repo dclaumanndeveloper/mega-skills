@@ -15,6 +15,8 @@ Map movable items, allowed destinations, persistence, and who may move each item
 2. Persist moves using stable IDs and consistent ordering. Validate permissions and constraints on the server. If an optimistic move fails, restore or reload authoritative order and announce the outcome. Cancel interrupted interactions without committing unintended changes.
 3. Test mouse, touch, keyboard and assistive technology, including scrolling, invalid targets, cancellation, and concurrent updates. Deliver the implementation, interaction rules, and evidence.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Move a card between columns with a menu and a keyboard; verify focus and the announcement after a rejected update.

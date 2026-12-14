@@ -20,6 +20,8 @@ description: "Use when code stores, converts, displays or schedules dates and ti
 4. Keep the time zone database current and inject a clock in tests. Cover different zones, both daylight saving transitions, month and year boundaries, leap years, fractional offsets, and legacy data stored without a time zone.
 5. Deliver the changes, edge-case tests, rules for each value type, and a plan to correct existing records.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a weekly 9 a.m. meeting in São Paulo viewed by someone in Lisbon, store 09:00 with `America/Sao_Paulo`. Generate each occurrence in the source time zone and convert to Lisbon time for display. Test that the display follows the applicable daylight saving rules in both locations.

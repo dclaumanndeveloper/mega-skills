@@ -22,6 +22,8 @@ description: "Use when writing, auditing, or maintaining technical documentation
 7. Para artigos técnicos ou científicos, estruture o texto em problema, método, resultados e limitações, cite as fontes de forma verificável, forneça dados, código e versões para reprodução, separe o que foi medido do que é opinião e peça revisão a alguém que não participou do trabalho.
 8. Entregue os guias, o resumo das mudanças e as evidências por tarefa. Registre as limitações de verificação e onde atualizar instruções quando scripts ou versões mudarem.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Ao revisar o guia de instalação, execute cada comando em um clone limpo, corrija os passos obsoletos e as referências quebradas, centralize as instruções repetidas em uma fonte única, adicione os pré-requisitos que faltavam e valide o primeiro exemplo de ponta a ponta.

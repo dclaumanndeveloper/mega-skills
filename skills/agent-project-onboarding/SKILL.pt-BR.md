@@ -18,6 +18,8 @@ description: "Use when configuring or migrating repository instructions for codi
 3. Confira os arquivos, links e comandos. Quando o agente estiver disponível, faça uma sessão nova com uma tarefa representativa na raiz e, quando aplicável, em um módulo com regras próprias. Verifique quais instruções foram carregadas e se os comandos esperados foram usados. Registre separadamente as verificações estáticas e os testes observados por agente.
 4. Entregue os arquivos, o mapa de compatibilidade, as evidências e as pendências. Documente onde manter a fonte de verdade ao atualizar instruções comuns.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Em um repositório que só tem instruções para um agente, crie as instruções equivalentes para os demais com os mesmos comandos de build e teste, remova divergências e confirme que cada agente carrega o arquivo esperado.

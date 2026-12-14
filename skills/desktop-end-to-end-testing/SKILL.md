@@ -24,6 +24,8 @@ description: "Use when automating user journeys on an installed Windows, macOS, 
 
 Deliver tests, commands, the OS and artifact matrix, CI results, and coverage gaps. Use [Automated regression testing](../automated-regression-testing/SKILL.md) for merge checks. For changes to native UI behavior, use [Native desktop application development](../native-desktop-application-development/SKILL.md). In a partial installation, apply the equivalent minimum checks and record any pending work.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Launch a packaged Qt editor in a disposable profile. Use the Open shortcut, assert focus on the editor's native dialog, open a fixture, save a unique edit, exit, and relaunch. Check that the UI and file show the edit on each supported OS. If another window steals focus, capture the active window and accessibility tree before retrying for diagnosis.

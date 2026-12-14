@@ -20,6 +20,8 @@ description: "Use when documenting software architecture with C4 diagrams and ar
 4. Render the diagrams and check names, boundaries, relationship direction and references. Compare the views that describe the current state with the project's sources. Keep future views separate and record limitations, unverified environments and gaps in integrations.
 5. Deliver the diagram sources, the ADRs and the validation evidence. Document how to render and update the views along with relevant architecture changes.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a system with no documentation, produce a C4 context and container diagram from the code and manifests and record the decision to use a queue in an ADR, with context, alternatives and consequences.

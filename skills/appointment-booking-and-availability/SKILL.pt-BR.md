@@ -17,6 +17,8 @@ description: "Use when implementing appointment scheduling with staff or resourc
 3. Na remarcação, reserve o novo horário e libere o anterior na mesma transação quando possível. Nos demais casos, preserve a reserva original até garantir a nova e concilie transições parciais. Libere reservas canceladas ou expiradas uma única vez. Envie notificações após a confirmação das mudanças e deduplique entregas.
 4. Teste concorrência pelo mesmo horário, recursos compartilhados, agendamentos consecutivos, transições de fuso, novas tentativas, calendários externos desatualizados e remarcação sem sucesso. Entregue implementação, regras, evidências e limites de capacidade ou integração ainda pendentes.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Duas pessoas solicitam o mesmo técnico e a mesma sala às 10h. Confirme apenas uma reserva e valide que uma remarcação malsucedida preserva o horário original.

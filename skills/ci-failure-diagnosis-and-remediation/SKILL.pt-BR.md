@@ -19,6 +19,8 @@ description: "Use when diagnosing or fixing failed CI runs in GitHub Actions, Gi
 3. Execute as verificações locais aplicáveis e confirme o resultado em uma execução do CI associada ao commit corrigido, quando houver acesso. Confira a etapa afetada e os jobs dependentes. Evite disparar etapas de publicação ou deploy fora do escopo autorizado.
 4. Entregue o diagnóstico, as mudanças e os links das evidências. Informe separadamente o resultado local, o resultado do CI e qualquer validação que permaneça pendente.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se um job falha só no CI, reproduza com a mesma versão e variáveis, compare o log com uma execução verde, corrija a causa (por exemplo, uma dependência não fixada) e confirme com uma nova execução completa.

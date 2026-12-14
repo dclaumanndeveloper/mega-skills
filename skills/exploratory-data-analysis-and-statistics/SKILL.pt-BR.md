@@ -27,6 +27,8 @@ Esta skill trata de **responder perguntas com dados existentes**. Experimentos c
 
 Entregue a pergunta e a decisão apoiada, a descrição e a limpeza dos dados, as hipóteses e os métodos, os resultados com intervalos e tamanho de efeito, as limitações, o notebook ou script reprodutível e as próximas análises recomendadas.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para saber se um desconto aumenta a recompra, defina a janela de 90 dias, limpe duplicatas e pedidos cancelados registrando o impacto, compare os grupos com intervalo de confiança do efeito, verifique se clientes que receberam desconto já compravam mais antes e conclua com a ressalva de que só um experimento prova a causa.

@@ -27,6 +27,8 @@ Em **modo somente leitura**, entregue a matriz `avaliação | risco de integrida
 
 Entregue as regras de integridade comunicadas aos alunos, a configuração dos controles, o processo de revisão de suspeitas, o plano de renovação do banco de questões e as evidências dos testes. Registre avaliações e públicos ainda não cobertos. Decisões disciplinares cabem à instituição, não à ferramenta.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Em uma prova online de certificação, amplie o banco de questões, sorteie e embaralhe por aluno, limite a duração e as tentativas, trate alertas de similaridade como pedido de revisão humana e ofereça alternativa acessível para quem não puder usar a verificação por câmera.

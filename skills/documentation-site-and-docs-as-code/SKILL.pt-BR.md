@@ -25,6 +25,8 @@ description: "Use when building or improving a documentation site kept next to t
 8. Valide em um ambiente limpo: compile o site do zero, siga o início rápido como um novo leitor, procure as consultas mais comuns, abra páginas de versões antigas e de outros idiomas e confirme que um link quebrado de teste falha o CI.
 9. Entregue a estrutura, a configuração, os fluxos de CI e publicação, as evidências de validação, o plano de migração do conteúdo existente e as páginas que ficaram pendentes.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para uma biblioteca cuja documentação está espalhada em um README gigante, separe o conteúdo em tutorial, guias práticos, referência gerada do código e uma página de conceitos. Publique com versões por release, verifique links e exemplos no CI, gere uma pré-visualização por pull request e confirme que a busca devolve a página certa para as dez perguntas mais comuns.

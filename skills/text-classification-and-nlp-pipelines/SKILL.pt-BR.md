@@ -27,6 +27,8 @@ Esta skill trata de **extrair estrutura ou rótulos de texto livre em escala**. 
 
 Entregue o problema e as métricas, a comparação das abordagens com custo e latência, o modelo ou prompt versionado, os limiares, o fluxo de revisão humana, o monitoramento e as limitações conhecidas por idioma e por classe.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para rotear tickets de suporte em seis categorias, compare TF-IDF com regressão logística, embeddings com classificador e um LLM, escolha a opção mais barata que atinge o F1 exigido nas classes raras e envie à revisão os textos com confiança abaixo do limiar.

@@ -29,6 +29,8 @@ In **read-only mode**, deliver the assessment and findings using `Severity | Sou
 
 Deliver the topology and rationale, signaling design, STUN and TURN configuration, tested participant limits, quality metrics, security and privacy decisions, and browser or device limitations.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For an online consultation with up to four people, use a managed SFU, issue short-lived TURN credentials for the room, prioritize audio as bandwidth drops, and test the call on a mobile network with 10% packet loss before release.

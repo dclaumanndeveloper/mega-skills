@@ -34,6 +34,8 @@ In **read-only mode**, report topics, producers, consumers, and delivery risks u
 - In an authorized environment, test publishing, consumption, restart, rebalance, duplicates, and failure between an effect and the offset commit. For Streams, test window boundaries, out-of-order and late records, and state restoration. Use deterministic topology tests and a test broker for integration and recovery.
 - Deliver configuration, code, evidence of lag and consistency, the recovery procedure, and outstanding checks. Follow environment authorization when changing shared topics, offsets, or applications.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To update an order index, key events by order and reject updates older than the indexed version. To count orders per minute, use event-time windows, test late arrivals, and verify state restoration after restarting the application.

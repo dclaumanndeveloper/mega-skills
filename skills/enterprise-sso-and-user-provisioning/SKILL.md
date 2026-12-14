@@ -29,6 +29,8 @@ In **read-only mode**, deliver the findings, in the format `Severity | Origin | 
 
 Deliver the findings, the per-tenant configuration (without secrets), the fixes, the test evidence and the onboarding, offboarding and emergency procedure. Record providers and scenarios not yet tested.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 When the customer removes an employee from the identity provider, SCIM deactivates the account, sessions and tokens are revoked within minutes and local login is blocked. Test that this user's old assertion no longer grants access.

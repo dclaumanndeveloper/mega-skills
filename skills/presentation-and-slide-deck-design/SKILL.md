@@ -29,6 +29,8 @@ In **read-only mode**, deliver the findings on an existing presentation in the f
 
 Deliver the slides with speaker notes, the summary, the PDF version, the sources and image rights, the rehearsal script with timings and the list of anticipated questions with answers.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To present a quarterly result to the board in 15 minutes, define the decision requested, use 10 slides with titles that state the conclusion, one chart per idea, notes with the supporting numbers and a backup PDF.

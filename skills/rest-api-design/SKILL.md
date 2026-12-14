@@ -29,6 +29,8 @@ In **read-only mode**, deliver the findings in the format `Severity | Origin | E
 
 Deliver the OpenAPI contract, the conventions adopted, the changes, the contract tests and the compatibility and versioning decisions.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For an orders resource, use `POST /orders` with an idempotency key and a 201 response, `GET /orders` paginated by cursor with a maximum limit, `409` for an update with a stale version and standardized errors with a code and correlation identifier.

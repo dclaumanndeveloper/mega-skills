@@ -20,6 +20,8 @@ description: "Use when a SaaS platform needs to place tenants in shared pools, d
 
 Deliver the placement matrix, routing contract, capacity and residency criteria, migration plan, and test evidence. Use `autoscaling-and-capacity-management` to size replicas within a chosen environment.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a large tenant with isolation requirements, select shared pool, cell, or dedicated instance placement, configure routing, and test moving the tenant between placements.

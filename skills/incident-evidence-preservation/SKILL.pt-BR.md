@@ -27,6 +27,8 @@ Entregue inventário, manifesto de integridade, registro de custódia, referênc
 
 Consulte `../incident-response/SKILL.md` para contenção e recuperação e `../security-audit-logging/SKILL.md` para geração de eventos. Em instalação parcial, use os procedimentos de preservação aprovados no projeto.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Em um incidente de acesso indevido, copie os logs relevantes para armazenamento protegido, registre o hash e quem coletou, preserve a ordem de volatilidade e só então inicie a contenção que altera o ambiente.

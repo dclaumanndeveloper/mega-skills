@@ -30,6 +30,8 @@ Em **modo somente leitura**, entregue os achados sobre a experiência da API exi
 
 Entregue o mapa da jornada com os pontos de atrito, o portal e o início rápido, a política de acesso e de planos, o fluxo de chaves, a política de versões e de descontinuação, as métricas acompanhadas e o plano de suporte.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para abrir a API a parceiros, publique um início rápido que leva à primeira chamada em 10 minutos, ofereça sandbox e chaves com escopo, aplique limites por plano com cabeçalhos de consumo e avise a descontinuação de uma versão com 12 meses de antecedência.

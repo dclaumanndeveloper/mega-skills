@@ -16,6 +16,8 @@ description: "Use when evaluating RAG retrieval, answer grounding, citation accu
 2. Compare afirmações com os trechos recuperados e confirme que cada citação identifica o conteúdo que a sustenta. Teste com evidência esperada ausente ou material irrelevante. Meça separadamente abstenção correta e recusa indevida. Calibre julgamentos automáticos por amostra revisada por pessoas.
 3. Compare referência e candidata com o mesmo corpus, contexto de acesso, casos e métricas. Use trechos relevantes conhecidos como controle para distinguir falhas de recuperação e geração. Entregue casos versionados, resultados por etapa, critérios de regressão e lacunas.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Compare duas configurações de fragmentação nas mesmas perguntas e verifique se cada erro veio de evidência ausente ou de uma afirmação sem apoio nos trechos recuperados.

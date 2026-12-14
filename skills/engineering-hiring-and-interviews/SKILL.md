@@ -30,6 +30,8 @@ In **read-only mode**, deliver the review as `Severity | Source | Evidence | App
 
 Deliver the role definition, scorecard, stage plan with owners, question bank and rubric, exercise brief, debrief template, candidate communication templates, and the metrics to review the process.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To hire a backend engineer, set a scorecard with API design, debugging, collaboration, and ownership. Run a 45-minute paired debugging exercise and a 60-minute system design, have each interviewer submit scores in writing before the debrief, and decide against the rubric rather than a general impression.

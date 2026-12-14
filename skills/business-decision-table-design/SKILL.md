@@ -20,6 +20,8 @@ description: "Use when business outcomes such as discounts, eligibility, or ship
 
 Deliver the versioned table, evaluation contract, effective-date and precedence rules, and test results.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For discounts based on plan, volume, and date, define a table with precedence and effective periods. Version it and test overlapping conditions and date boundaries.

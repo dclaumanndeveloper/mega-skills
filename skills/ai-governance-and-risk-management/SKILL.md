@@ -28,6 +28,8 @@ In **read-only mode**, deliver the inventory and the findings in the format `Sev
 
 Deliver the inventory, the classification with its criterion, the cards, the controls required per level, the pending items with owners and the questions that need legal review.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For an assistant that pre-selects candidates for job openings, classify it as high risk, document the data and the metrics per group, require human review of every rejection, offer a channel for contesting and reassess on each model change.

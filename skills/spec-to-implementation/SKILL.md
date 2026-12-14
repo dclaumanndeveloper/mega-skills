@@ -19,6 +19,8 @@ description: "Use when turning a specification into an implementation for a new 
 3. Verify acceptance criteria against the final state. Cover success and failure cases that affect requirements. Check relevant consistency and compatibility for migrations, retries, and concurrent versions.
 4. Deliver changes, evidence by requirement, decisions, and pending checks. Record the commit, environment, or artifact used for validation when relevant.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Given a specification for an order filter, extract verifiable requirements, implement them in small steps with tests for each criterion, and confirm the final implementation meets them all.

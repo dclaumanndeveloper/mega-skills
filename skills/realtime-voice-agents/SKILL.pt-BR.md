@@ -30,6 +30,8 @@ Em **modo somente leitura**, entregue a avaliação no esquema `Severidade | Ori
 
 Entregue o pipeline e a escolha de provedor com justificativa, o orçamento de latência com resultados medidos, as regras de turno e interrupção, os fluxos de confirmação e contingência, as decisões de consentimento e retenção e o conjunto de avaliação com resultados.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um robô de agendamento de clínica por telefone, envie áudio de 8 kHz ao reconhecedor com o vocabulário dos nomes dos médicos, inicie a síntese na primeira frase, pare a reprodução quando o cliente interromper, repita data e hora antes de agendar e transfira para a recepção após duas tentativas sem sucesso. Meça o p95 do tempo até o primeiro áudio em chamadas reais antes do lançamento.

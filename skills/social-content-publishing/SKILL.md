@@ -38,6 +38,8 @@ Receive files and metadata that are already prepared. Validate the destinations,
 
 Report per network and account the state, time, identifier or link when available and the reason for pending items. Use states such as published, scheduled, processing, awaiting action, failed and indeterminate result, according to the evidence.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a finished video in a private repository, pin the commit and validate the files for each authorized network. If the upload times out on one platform, query the session or the post before retrying. If Kwai has no enabled integration, deliver the manual package and preserve the confirmed results of the other networks.

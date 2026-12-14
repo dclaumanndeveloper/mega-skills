@@ -15,6 +15,8 @@ Inventarie o site do Datadog, serviços, agentes existentes, runtimes, responsá
 2. Verifique a saúde do Agent e a entrega de traces de uma requisição de teste. Correlacione logs e traces, confira a atribuição por serviço e a cardinalidade e ajuste amostragem e retenção ao orçamento.
 3. Versione os monitores quando suportado. Configure roteamento, janelas, ausência de dados e recuperação. Teste abertura e resolução com evento controlado e confirme o recebimento. Entregue configuração, evidências e reversão.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Envie uma requisição sintética por dois serviços, encontre trace e logs correlacionados e valide a recuperação de um monitor de teste.

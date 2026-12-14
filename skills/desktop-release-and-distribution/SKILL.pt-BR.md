@@ -27,6 +27,8 @@ description: "Use when shipping native Windows, macOS, or Linux desktop installe
 4. Para publicações autorizadas, promova os artefatos validados a um público de teste ou limitado quando houver suporte. Baixe a versão pelo canal de destino e verifique versão, assinatura e seleção de artefato no cliente. Amplie a distribuição depois que os critérios definidos forem atendidos.
 5. Ensaie a interrupção da promoção, a retirada de uma atualização com falha quando possível e a recuperação de clientes que já atualizaram. Verifique os metadados conforme vistos pelos clientes após a renovação do cache. Entregue identificadores dos artefatos, evidências, estado da distribuição e pendências por alvo.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se o CI parar após enviar um instalador Windows assinado, localize o pacote pela versão e confirme o digest antes de retomar os outros alvos. Mantenha o canal estável na versão anterior até validar toda a matriz. Se o novo build modificar dados locais de forma incompatível, ensaie a recuperação com um build compatível ou uma restauração testada antes da promoção.

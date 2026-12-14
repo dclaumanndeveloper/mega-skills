@@ -20,6 +20,8 @@ description: "Use when finishing a development branch through a pull request or 
 4. Before removing branches or worktrees, check for pending changes and confirm the deliverable is recoverable from the destination or a preserved ref. For squash and rebase, compare patch equivalence because commit SHAs can change. Remove only authorized resources and preserve outstanding work.
 5. Deliver the PR or resulting commit, test results, publication status, and state of branches and worktrees.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 When finishing a feature, update the branch from the base, integrate through the PR, test the merged state, and verify cleanup of the feature branch and worktree.

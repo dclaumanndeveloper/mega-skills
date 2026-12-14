@@ -17,6 +17,8 @@ description: "Use when operating Grafana Loki and Tempo for log and trace ingest
 3. Track ingestion errors, limits, storage access failures, query latency and dropped signals. Test storage or ingestion interruption in staging, verify telemetry loss and recovery, and assess retention without deleting production data. Confirm isolation with test identities and data.
 4. Deliver configuration, query and correlation examples, retention and recovery procedures, and test evidence.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Generate a synthetic failure in staging, find the log in Loki, and open its trace in Tempo from Grafana. Confirm both signals are attributed to the right service and unavailable from an unrelated tenant.

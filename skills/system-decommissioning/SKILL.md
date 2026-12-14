@@ -21,6 +21,8 @@ description: "Use when retiring an entire application, service, or platform afte
 
 Deliver the inventory with each resource's status, shutdown evidence, retention and recovery records, and outstanding work.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To retire a legacy system, verify that consumers have moved, migrate or archive data according to retention policy, notify affected owners, shut down in reversible stages, and remove resources last.

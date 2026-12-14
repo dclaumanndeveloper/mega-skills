@@ -18,6 +18,8 @@ description: "Use when producing a repository-grounded threat model or implement
 2. Implemente os controles no escopo autorizado. Verifique os requisitos por testes de política e regressão com contas e dados fictícios. Cubra decisões permitidas e negadas, isolamento e falhas seguras nas integrações relevantes.
 3. Atualize o modelo com evidências de validação, controles pendentes e risco residual. Vincule decisões arquiteturais e indique quando revisar o modelo, como na abertura de uma interface pública ou mudança de fronteira de confiança.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um serviço de upload, desenhe o fluxo de dados e as fronteiras de confiança, liste as ameaças por categoria, priorize e verifique no código se os controles correspondentes existem.

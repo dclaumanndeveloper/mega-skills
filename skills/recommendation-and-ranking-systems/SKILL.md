@@ -29,6 +29,8 @@ In **read-only mode**, deliver findings about an existing recommender as `Severi
 
 Deliver objectives and metrics, comparisons against the baseline, offline and experiment results, cold-start and privacy handling, monitoring, and limitations.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For an online store, compare category popularity with embedding-based candidate retrieval and a ranker. Measure nDCG on the last month's data, run an experiment with 10% of traffic, and monitor diversity and returns as guardrails.

@@ -94,6 +94,10 @@ def main():
     if "--misses" in sys.argv:
         for pos, sk, lang, q, best in sorted(misses, reverse=True):
             print(f"  #{pos:<3} [{lang}] {sk}  <- {best}\n        {q}")
+    if min_top3 is not None and "--per-language" in sys.argv:
+        for language in ("pt", "en"):
+            if language not in stats or stats[language][2] / stats[language][0] < min_top3:
+                raise SystemExit(f"FALHA: top-3 em {language} abaixo de {min_top3:.0%}")
     if min_top3 is not None and stats["all"][2] / stats["all"][0] < min_top3:
         print(f"FALHA: top-3 abaixo de {min_top3:.0%}"); sys.exit(1)
 

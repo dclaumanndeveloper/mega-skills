@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue os achados sobre propriedade e consumo de 
 
 Entregue o inventário e a priorização de produtos de dados, a definição de cada produto (dono, esquema, nível de serviço), as publicações no catálogo, a política de versões, os padrões de governança automatizados e as métricas de uso e de qualidade.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para a tabela de pedidos usada por finanças, marketing e logística, nomeie uma equipe dona, publique o esquema e a promessa de atualização até as 6h, valide as promessas todo dia e avise os consumidores 30 dias antes de qualquer mudança incompatível.

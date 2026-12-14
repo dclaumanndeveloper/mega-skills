@@ -1,6 +1,6 @@
 ---
 name: feature-flag-management
-description: "Use when implementing and testing feature flags, managing authorized audience rollouts, or retiring flags and their old code paths (e.g. feature toggles, gradual rollout to a percentage of users, kill switch, clean up obsolete flags). Use também para implementar feature flags, gerenciar liberações por público e remover flags antigas (p. ex.: feature toggles, liberação gradual para parte dos usuários, chave de desligamento, limpar flags obsoletas)."
+description: "Use when implementing and testing feature flags, managing authorized audience rollouts, or retiring flags and their old code paths (e.g. feature toggles, gradual rollout to a percentage of users, kill switch, clean up obsolete flags). Use também para implementar feature flags, gerenciar liberações por público e remover flags antigas (p. ex.: feature toggles, liberação gradual para parte dos usuários, chave de desligamento, limpar flags obsoletas). Use para ligar ou desligar recursos em produção sem novo deploy."
 ---
 
 # Feature flags e liberação por público
@@ -25,6 +25,8 @@ Implemente controles para ativar funcionalidades por ambiente ou público. Teste
 
 - Quando a decisão de manter ou retirar a função estiver confirmada, verifique versões ainda em execução, consumidores e dependências. Remova o caminho obsoleto e o uso da flag com testes de regressão. Remova a configuração do provedor depois de confirmar que os clientes ativos deixaram de consultá-la.
 - Entregue alterações, testes, estado por ambiente, grupos liberados, métricas, procedimento de desativação e prazo de retirada. Informe as operações preparadas ou executadas e verificações pendentes. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
+
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
 
 ### Exemplo
 

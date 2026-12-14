@@ -30,7 +30,7 @@ security-testing-automation	pt	test	rodar fuzzing e varredura de vulnerabilidade
 secrets-and-credential-management	en	dev	we committed an API key by mistake, rotate it and move secrets to a vault
 secrets-and-credential-management	pt	dev	como guardar senhas e tokens do projeto de forma segura e trocá-los periodicamente
 secrets-and-credential-management	en	test	set up a secret manager and rotate database credentials without downtime
-secrets-and-credential-management	pt	test	auditar quem tem acesso às chaves e certificados da aplicação
+secrets-and-credential-management	pt	dev	auditar quem tem acesso às chaves e certificados da aplicação
 read-models-and-projections	en	dev	build a denormalized view of orders from events and rebuild it when the logic changes
 read-models-and-projections	pt	dev	criar uma visão de leitura materializada a partir dos eventos do pedido
 read-models-and-projections	en	test	our CQRS projection falls behind and shows stale data, how to test and rebuild it
@@ -62,7 +62,7 @@ infrastructure-as-code	pt	test	revisar o plano do OpenTofu antes de aplicar na A
 incident-monitoring-setup	en	dev	set up alerts so we find out when the API is down before customers complain
 incident-monitoring-setup	pt	dev	configurar alertas e notificações de falha no Slack para produção
 incident-monitoring-setup	en	test	our alerts are noisy and not actionable, redesign the alert rules and routing
-incident-monitoring-setup	pt	test	criar monitoramento que avise quando a fila atrasa ou o serviço cai
+incident-monitoring-setup	pt	dev	criar monitoramento que avise quando a fila atrasa ou o serviço cai
 idempotency-and-reconciliation	en	dev	customers got charged twice when the request timed out and retried
 idempotency-and-reconciliation	pt	dev	evitar que o webhook processado duas vezes duplique o pedido
 idempotency-and-reconciliation	en	test	make our payment API safe to retry without duplicate side effects
@@ -82,7 +82,7 @@ incident-evidence-preservation	pt	test	guardar logs e imagens do servidor compro
 frontend-design	en	dev	this UI looks generic, redesign the interface with a distinctive visual identity
 frontend-design	pt	dev	criar a interface do zero com um visual profissional e responsivo
 frontend-design	en	test	build a landing page and dashboard that don't look like every other template
-frontend-design	pt	test	melhorar o design do site, está feio e sem personalidade
+frontend-design	pt	dev	melhorar o design do site, está feio e sem personalidade
 federated-analytics-queries	en	dev	join data across two separate databases in one query without copying it
 federated-analytics-queries	pt	dev	consulta que cruza o banco de vendas com uma API externa
 federated-analytics-queries	en	test	limit the load and staleness when a query spans several independent data sources
@@ -106,7 +106,7 @@ differential-testing-and-migration-validation	pt	test	trocar uma biblioteca e co
 feature-flag-management	en	dev	roll out a new feature to 10% of users with a flag and a kill switch
 feature-flag-management	pt	dev	liberar funcionalidade para um grupo e remover a flag antiga depois
 feature-flag-management	en	test	we have dozens of stale feature toggles in code, clean them up
-feature-flag-management	pt	test	ligar e desligar recursos sem fazer deploy
+feature-flag-management	pt	dev	ligar e desligar recursos sem fazer deploy
 exploratory-data-analysis-and-statistics	en	dev	analyze this dataset, find patterns and test whether the difference is statistically significant
 exploratory-data-analysis-and-statistics	pt	dev	explorar os dados e verificar se o resultado é estatisticamente significativo
 exploratory-data-analysis-and-statistics	en	test	profile a messy CSV in a notebook and report findings with confidence intervals
@@ -121,11 +121,11 @@ cross-platform-performance	en	test	builds are slow inside a VM, measure resource
 cross-platform-performance	pt	test	vale a pena colocar mais memória ou trocar para SSD, medir o desempenho
 distributed-transactions-and-sagas	en	dev	order, payment and shipping are separate services and one step fails, how to roll back
 distributed-transactions-and-sagas	pt	dev	implementar saga com compensação entre serviços de pedido e pagamento
-distributed-transactions-and-sagas	en	test	consistency across microservices without a distributed lock or two-phase commit
+distributed-transactions-and-sagas	en	dev	consistency across microservices without a distributed lock or two-phase commit
 distributed-transactions-and-sagas	pt	test	transação de negócio que atravessa vários serviços e precisa desfazer em caso de falha
 data-lineage-catalog	en	dev	who uses this column? map upstream and downstream dependencies before I change it
 data-lineage-catalog	pt	dev	criar um catálogo de dados com a linhagem das tabelas e dashboards
-data-lineage-catalog	en	test	impact analysis of changing a field across pipelines and dashboards
+data-lineage-catalog	en	dev	impact analysis of changing a field across pipelines and dashboards
 data-lineage-catalog	pt	test	documentar de onde vêm os dados e quem consome cada tabela
 data-retention-lifecycle	en	dev	automatically delete or archive old customer data after the retention period
 data-retention-lifecycle	pt	dev	política de retenção e expurgo de dados pessoais com prazos
@@ -142,7 +142,7 @@ control-plane-reconciliation	pt	test	laço de reconciliação que corrige diverg
 data-pipeline-orchestration	en	dev	schedule and orchestrate our ETL jobs with dependencies and retries like Airflow
 data-pipeline-orchestration	pt	dev	orquestrar pipelines de dados com dependências, reexecução e alertas
 data-pipeline-orchestration	en	test	a DAG task failed halfway, make the pipeline rerunnable without duplicates
-data-pipeline-orchestration	pt	test	agendar e monitorar os fluxos de carga de dados todo dia
+data-pipeline-orchestration	pt	dev	agendar e monitorar os fluxos de carga de dados todo dia
 realtime-voice-agents	en	dev	I want users to talk to our assistant by voice and hear the answer back without a long pause
 realtime-voice-agents	pt	dev	o robô de telefone fala por cima do cliente e demora para responder, como melhorar
 realtime-voice-agents	en	test	stream microphone audio to speech recognition and play synthesized replies that stop when the caller interrupts
@@ -177,3 +177,10 @@ engineering-okrs-and-one-on-ones	en	test	set measurable key results for the plat
 engineering-okrs-and-one-on-ones	pt	test	montar a pauta do 1:1 e o plano de crescimento de cada pessoa do time
 docker-compose-performance	en	dev	our Docker image is 1.5 GB and every build reinstalls dependencies, use a multi-stage Dockerfile
 docker-compose-performance	pt	dev	a imagem Docker ficou enorme e o build não aproveita o cache
+feature-flag-management	pt	test	preciso desativar uma funcionalidade por flag se a versão der problema
+data-pipeline-orchestration	pt	test	quero coordenar tarefas ETL com dependências e tentar novamente só as etapas que falharam
+frontend-design	pt	test	redesenhar a interface com identidade visual própria e boa hierarquia
+incident-monitoring-setup	pt	test	configurar alertas de indisponibilidade para o time de plantão
+secrets-and-credential-management	pt	test	como controlar acesso aos segredos e rotacionar tokens de serviço
+data-lineage-catalog	en	test	trace which downstream reports depend on a renamed column in the warehouse
+distributed-transactions-and-sagas	en	test	coordinate compensating actions when one service fails during a saga

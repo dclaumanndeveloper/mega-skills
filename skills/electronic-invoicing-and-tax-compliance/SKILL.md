@@ -30,6 +30,8 @@ In **read-only mode**, deliver the rule map and findings as `Severity | Origin |
 
 Deliver the rule map with sources and effective dates, issuance and event workflows, tests using professionally validated reference cases, retention policy, rejection and expiry monitoring, and open tax questions.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a physical goods store, issue the invoice after confirming payment using a per-order idempotency key. Calculate taxes from versioned tables, cover invalid registration data in tests, and retain the authorized document for the legal period.

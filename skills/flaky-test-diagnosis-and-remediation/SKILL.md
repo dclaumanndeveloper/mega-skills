@@ -22,6 +22,8 @@ In **read-only mode**, deliver the flaky tests, likely causes and reproduction e
 4. Run the isolated scenario, the relevant suite and repetitions in serial and in parallel under the conditions in which the failure appeared. Compare the results with the baseline, stating the episodes observed and the number of runs. Record the conditions that went unvalidated.
 5. Deliver the changes, the before and after evidence and the reproduction commands. If a test is temporarily quarantined with authorization, record the owner, the deadline and the condition for returning it to the suite.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If an integration test fails once in ten, run it in a loop recording the seed and order, find the timing or shared-state dependency, fix the cause and confirm with many runs.

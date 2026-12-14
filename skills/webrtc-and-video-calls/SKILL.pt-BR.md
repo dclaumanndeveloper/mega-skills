@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue o diagnóstico e os achados no formato `Se
 
 Entregue a topologia escolhida com justificativa, o desenho da sinalização, a configuração de STUN e TURN, os limites de participantes testados, as métricas de qualidade acompanhadas, as decisões de segurança e privacidade e as limitações por navegador ou dispositivo.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para uma sala de consulta online com até quatro pessoas, use um SFU gerenciado, emita credenciais TURN temporárias por sala, priorize o áudio quando a banda cair e teste a chamada em rede móvel com perda de 10% antes de liberar.

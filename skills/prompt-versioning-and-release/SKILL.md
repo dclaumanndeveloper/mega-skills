@@ -19,6 +19,8 @@ description: "Use when versioning, validating, releasing, or rolling back prompt
 4. Validate gradual promotion in staging. Use the pinned version throughout each execution and keep the previous one available. Test reverting the reference and verify the handling of cache and sessions in progress. Promote to production when the task authorizes it.
 5. Deliver the versions, evaluation evidence and promotion and rollback instructions. Record the scenarios and environments that went unverified.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 When changing an assistant's prompt, version it with its parameters, validate it on an evaluation set, publish it to a share of traffic and keep the previous version for immediate rollback.

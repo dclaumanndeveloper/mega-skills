@@ -22,6 +22,8 @@ description: "Use when an AI agent needs to manage session history, restore task
 
 Deliver the storage map, access and retention rules, correction and deletion workflow, and isolation and restoration test results.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For an agent storing preferences across sessions, set scope and retention, allow users to correct and delete items, and verify that a deleted item does not reappear in a new session.

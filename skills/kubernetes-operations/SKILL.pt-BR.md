@@ -28,6 +28,8 @@ Em **modo somente leitura**, use apenas comandos de leitura (`get`, `describe`, 
 
 Entregue o inventário, os achados priorizados, as mudanças validadas (diff e dry-run), o resultado do rollout, o plano de reversão e o que ficou sem verificar.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para pods reiniciando em produção: `describe` mostra `OOMKilled` e o `limit` de memória está abaixo do uso medido. Ajuste `requests` e `limits` em homologação, valide o rollout com critério de reversão e confirme que não há novos reinícios nem queda de disponibilidade.

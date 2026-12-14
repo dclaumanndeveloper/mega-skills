@@ -19,6 +19,8 @@ description: "Use when designing, implementing, or testing structured JSON respo
 4. Test valid responses, missing or extra fields, wrong types, violations of business rules, refusal, interrupted streaming and supported versions. For tools, test invalid arguments and results, denied access and repetition without a duplicate effect.
 5. Deliver the schemas, examples, evidence and migration instructions for the affected consumers. Record the models, versions and scenarios that went unverified.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a tool that creates tickets, define the JSON schema with required fields and allowed values, validate the model's output before executing, handle refusal, truncation and invalid JSON with a bounded retry and require confirmation for the action that changes data.

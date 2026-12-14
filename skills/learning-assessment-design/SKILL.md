@@ -20,6 +20,8 @@ description: "Use when creating or reviewing quizzes, practical assessments, que
 
 Deliver the assessment matrix, learner version, versioned key or rubric, pass rules, and test results. For pass decisions, hold release while grading discrepancies remain unresolved or scoring and accessibility checks are incomplete. Deliver the draft with outstanding checks documented.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a security module assessment, map each objective to evidence and weight. Use a practical scenario for a diagnostic objective, define the minimum score and essential criteria in advance, and have two people test the assessment before delivery.

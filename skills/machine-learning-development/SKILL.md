@@ -33,6 +33,8 @@ Deliver a reproducible pipeline for data preparation, training, evaluation, and 
 - Monitor failures, latency, volume, input quality, and changes in feature or prediction distributions. Investigate drift. As labels mature, join them to versioned predictions and measure actual quality by period and cohort.
 - Define alert routing and reevaluation or retraining criteria. Put each candidate through the same evaluation before promotion.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To predict churn within 30 days, build features available as of prediction time and use cohorts whose 30-day window has closed. Compare the current rule and deployed model on the same cohorts. While recent labels are pending, track failures, latency, and prediction distributions. Measure actual performance once outcomes mature.

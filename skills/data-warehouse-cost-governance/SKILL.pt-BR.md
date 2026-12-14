@@ -20,6 +20,8 @@ description: "Use when attributing or controlling warehouse costs for queries, d
 
 Entregue a matriz de atribuição, a referência de custo e desempenho, os controles adotados, os resultados comparados e as pendências de faturamento.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se uma consulta de dashboard consome metade do orçamento, atribua o custo à equipe e ao painel, reduza o volume lido com partição e agregação e defina um limite com alerta por equipe.

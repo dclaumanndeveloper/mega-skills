@@ -20,6 +20,8 @@ description: "Use when domain write state must be reconstructed from an authorit
 
 Entregue os limites do agregado, o catálogo de eventos, o contrato de gravação, a estratégia de reconstrução e os resultados dos testes.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para uma conta com saldo, grave os eventos de depósito e saque como fonte de verdade, reconstrua o saldo a partir deles e teste a reprodução do histórico e a evolução do formato de um evento.

@@ -27,6 +27,8 @@ Em **modo somente leitura**, entregue a matriz `ponto do fluxo | risco | control
 
 Entregue a política versionada, os controles e seus pontos de aplicação, o conjunto de avaliação, as métricas de bloqueio e de recusa indevida e o plano de implantação e reversão. Registre categorias, idiomas e caminhos ainda não cobertos. Esta skill não substitui a decisão do responsável jurídico ou de conformidade sobre a política.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Em um assistente de atendimento, redija CPFs e e-mails antes de enviar o prompt ao provedor, verifique a resposta antes de exibi-la e use a mesma verificação nas respostas em cache. Compare, em um conjunto sintético, os bloqueios corretos e as recusas indevidas antes de ativar o bloqueio.

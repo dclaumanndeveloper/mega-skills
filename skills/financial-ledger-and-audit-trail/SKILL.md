@@ -22,6 +22,8 @@ Use Part 1 to diagnose and plan in read-only mode. Use Part 2 when the request i
 - Reconcile movements and balances against statements and internal records by account, currency, and period. Account for settlement delays, fees, and differences between gross and net amounts. Use [cross-system-data-reconciliation](../cross-system-data-reconciliation/SKILL.md) to investigate discrepancies and [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md) for safe retries.
 - In a test environment or sandbox, verify balancing, duplicates, concurrency, partial refunds, fees, transfers, balance reconstruction, and reconciliation. Deliver the design, code, migrations, evidence, and open items. Real movements and production adjustments require authorization for the environment and operation.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 After confirming a partial refund, post a new entry linked to the original capture. Redelivery should produce the same result without duplicating the movement. Verify the reconstructed balance and reconcile the refund against the provider statement.

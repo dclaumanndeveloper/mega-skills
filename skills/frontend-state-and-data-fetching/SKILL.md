@@ -29,6 +29,8 @@ In **read-only mode**, deliver findings using `Severity | Source | Evidence | Ap
 
 Deliver the state map by type and owner, changes, edge-case tests, and decisions on caching, invalidation, and storage.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If a task list copied into global state goes stale, move it into the query cache. Optimistically update a task on completion and roll back on failure. Keep the filter in the URL and clear the cache when switching accounts.

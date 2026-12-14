@@ -27,6 +27,8 @@ In **read-only mode**, deliver the matrix `point in the flow | risk | existing c
 
 Deliver the versioned policy, the controls and their points of application, the evaluation set, the metrics for blocking and improper refusal and the rollout and rollback plan. Record the categories, languages and paths not yet covered. This skill does not replace the decision of the legal or compliance owner about the policy.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 In a customer-support assistant, redact tax IDs and emails before sending the prompt to the provider, check the response before displaying it and use the same check on cached responses. Compare, on a synthetic set, the correct blocks and the improper refusals before enabling blocking.

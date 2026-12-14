@@ -20,6 +20,8 @@ description: "Use when a course needs a hands-on lab with a reproducible starter
 
 Deliver learner instructions, starter environment or files, sample data, validation criteria, reset steps, completed tests, and pending scenarios.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a REST API lab, provide a one-command starter project, a local database with fictional data, an observable task to create and list an order, a 40-minute estimate, reset instructions, and a self-check test.

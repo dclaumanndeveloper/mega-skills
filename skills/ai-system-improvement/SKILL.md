@@ -33,6 +33,8 @@ Diagnose current behavior, make evidence-based changes, and deliver a reproducib
 - Compare task success, source quality, errors, cost per completed task, and latency percentiles where available. Report sample sizes, dispersion, and regressions even when the mean improves.
 - Deliver the changes and a report covering causes, tested hypotheses, before-and-after results, limits, and decisions by candidate. Record findings using `Severity | Source | Evidence | Applicability/Status | Recommended action`. Promote only when defined criteria are met. For authorized deployment, sample traffic or roll out gradually and monitor rollback thresholds. In a partial installation, use equivalent minimum checks for unavailable related skills and record outstanding or out-of-scope work.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If RAG citations worsen and cost rises, fix the corpus and evaluation cases. Check whether retrieval already found the correct source. If it did, test context selection and generation using the same documents. Otherwise, test retrieval. Compare citation support, cost, and latency before promotion.

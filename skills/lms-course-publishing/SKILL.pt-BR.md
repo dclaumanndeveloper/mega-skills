@@ -21,6 +21,8 @@ description: "Use when publishing, importing, migrating, or validating a course 
 
 Entregue o mapa de migração, a versão do pacote ou identificação do curso, o resultado dos testes e o estado da publicação. Quando faltar uma instância de teste, entregue o pacote ou plano com as verificações de plataforma marcadas como pendentes.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Ao migrar um curso do Google Drive para o Moodle, inventarie módulos, quizzes e regras de conclusão, importe primeiro um módulo de amostra em um ambiente de teste, confira pesos e pré-requisitos com uma conta de aluno e só então publique o restante, com o plano de reversão definido.

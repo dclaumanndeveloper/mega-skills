@@ -21,6 +21,8 @@ In **read-only mode**, deliver the sources, retrieval and risks of ungrounded an
 4. Generate answers supported by the retrieved excerpts and tie each relevant claim to the corresponding source. Preserve links or references that the authorized user can open. Say so when evidence is missing or sources conflict.
 5. Test retrieval and the grounding of answers separately. Cover precise citations, absence of evidence, updated or deleted documents, access revocation and isolation between users. Deliver the metrics, reproducible examples and limitations per source.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For an assistant that answers from internal documentation, index only the sources authorized per profile, answer with a citation of the excerpt and version, refuse when the evidence doesn't exist and test retrieval and grounding separately with missing, contradictory and outdated questions.

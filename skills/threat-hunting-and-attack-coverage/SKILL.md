@@ -21,6 +21,8 @@ description: "Use when proactively looking for attacker activity that existing a
 5. Validate coverage with authorized synthetic events or a benign tabletop exercise in a test environment. Confirm the query or rule finds the expected signal.
 6. Deliver hypotheses, queries, results, false positives, new detections, before-and-after coverage, remaining gaps, and the next hunt plan.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To look for persistence on Linux servers, query 30 days of logs for scheduled jobs and SSH keys added outside approved changes. Account for known automation, turn the query into a tested detection, and record missing logs from ephemeral containers.

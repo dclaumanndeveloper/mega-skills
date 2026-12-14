@@ -25,6 +25,8 @@ Validate an interface or workflow with real users. See [requirements-discovery-a
 
 Deliver the plan and script, task-level measures, prioritized issues and evidence, implemented fixes, retest results, and study limitations such as small samples.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a signup flow with high drop-off, ask five people to create an account and confirm their email. If four cannot find the resend action, move it next to the code field and retest with five new participants to check whether errors decline.

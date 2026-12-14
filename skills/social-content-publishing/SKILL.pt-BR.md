@@ -38,6 +38,8 @@ Receba arquivos e metadados já preparados. Valide os destinos, execute apenas a
 
 Informe por rede e conta o estado, horário, identificador ou link quando disponível e motivo das pendências. Use estados como publicado, agendado, em processamento, aguarda ação, falhou e resultado indeterminado, conforme a evidência.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um vídeo pronto em um repositório privado, fixe o commit e valide os arquivos para cada rede autorizada. Se o upload der timeout em uma plataforma, consulte a sessão ou a publicação antes de repetir. Se o Kwai estiver sem integração habilitada, entregue o pacote manual e preserve os resultados confirmados das demais redes.

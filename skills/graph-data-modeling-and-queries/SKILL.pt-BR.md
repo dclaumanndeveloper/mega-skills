@@ -20,6 +20,8 @@ description: "Use when designing graph data models or validating multi-hop queri
 
 Entregue o modelo de nós e arestas, o contrato de travessia, as consultas piloto ou propostas e os resultados dos testes funcionais e de desempenho.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para recomendar produtos comprados por quem comprou o mesmo item, modele clientes, produtos e compras como nós e arestas, parta de um cliente específico, limite a profundidade a dois saltos, trate nós muito conectados e compare o resultado com uma amostra conhecida e com a consulta relacional.

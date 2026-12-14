@@ -20,6 +20,8 @@ description: "Use when a data pipeline needs to fill historical gaps or recomput
 
 Deliver the run manifest, historical coverage, reconciliation results, and publication, resumption, and rollback procedures.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To recompute three months of a metric while daily ingestion continues, process partitions in resumable batches, isolate backfill writes from production, and compare output with the source before publishing.

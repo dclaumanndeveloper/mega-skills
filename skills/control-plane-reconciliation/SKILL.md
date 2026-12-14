@@ -20,6 +20,8 @@ description: "Use when a control plane must provision and manage resources async
 
 Deliver the desired and observed state contract, reconciliation flow, concurrency and deletion rules, and test evidence.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a service that creates database instances on demand, persist desired state, have a controller reconcile actual state idempotently, and test recovery after failure during creation.

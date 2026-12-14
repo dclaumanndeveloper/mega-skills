@@ -15,6 +15,8 @@ Identifique contas no provedor, vínculos com vendedores, moedas, disponibilidad
 2. Calcule repasses elegíveis com saldos liquidados e reservas autorizadas. Crie uma operação por chave estável e impeça o consumo concorrente do mesmo saldo. Concilie requisições incertas e notificações duplicadas antes de repetir. Restrinja repasses reais a operações autorizadas.
 3. Concilie lotes com extratos do provedor e saldos dos vendedores. Lance estornos e disputas pós-repasse como ajustes explícitos conforme a política. Teste compras de vários vendedores, arredondamento, falhas, eventos repetidos e disputas após liquidação. Entregue regras, mapeamento contábil, resultados da conciliação e evidências.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Divida um pedido entre dois vendedores e concilie um estorno parcial de um deles após o repasse, preservando o saldo do outro.

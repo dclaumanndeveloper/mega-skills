@@ -1,6 +1,6 @@
 ---
 name: frontend-design
-description: "Use when creating a frontend from scratch or refining an existing interface that feels generic, visually repetitive, or disconnected from its users, content, and brand (e.g. UI looks generic, build a distinctive interface, polished responsive design, redesign a dashboard or landing page). Use também para criar ou refinar interfaces frontend com identidade visual, acessibilidade e responsividade (p. ex.: interface com cara genérica, criar uma interface marcante, design responsivo e profissional, redesenhar painel ou landing page)."
+description: "Use when creating a frontend from scratch or refining an existing interface that feels generic, visually repetitive, or disconnected from its users, content, and brand (e.g. UI looks generic, build a distinctive interface, polished responsive design, redesign a dashboard or landing page). Use também para criar ou refinar interfaces frontend com identidade visual, acessibilidade e responsividade (p. ex.: interface com cara genérica, criar uma interface marcante, design responsivo e profissional, redesenhar painel ou landing page). Use para melhorar o design de um site sem personalidade visual."
 ---
 
 # Design de frontend com identidade
@@ -36,6 +36,8 @@ Crie ou refine interfaces a partir da tarefa principal, do conteúdo e da identi
 ## Entrega
 
 Entregue a interface implementada, as decisões de composição e identidade visual, as verificações em tamanhos de tela e acessibilidade e o que não foi verificado.
+
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
 
 ### Exemplo
 

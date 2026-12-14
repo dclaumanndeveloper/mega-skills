@@ -28,6 +28,8 @@ Audit the current behavior and implement the strategy within the requested scope
 - Test concurrent writes, delay or loss of invalidation and cache unavailability. Compare the same load before and after, including p95, hit rate, load on the origin and the invalidation's propagation time.
 - Deliver the diagnosis, strategy, changes, rollback procedure and pending items per environment, reporting findings in the minimal schema `Severity | Origin | Evidence | Applicability/State | Recommended action`. Run production purges within the authorized scope and record the targets.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 When updating a price, confirm the write and invalidate the product and the affected listings. Verify the displayed price with a warm cache and test the failure of an invalidation. When the price depends on the account, check isolation between accounts and validate the final value on the server before completing the order.

@@ -27,6 +27,8 @@ Deliver the inventory, integrity manifest, custody log, item references, and tes
 
 See `../incident-response/SKILL.md` for containment and recovery and `../security-audit-logging/SKILL.md` for event generation. In a partial installation, use the project's approved preservation procedures.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 During an unauthorized access incident, prioritize volatile evidence, copy relevant logs to protected storage, and record their hashes and collector. Coordinate collection before containment steps that would alter those records.

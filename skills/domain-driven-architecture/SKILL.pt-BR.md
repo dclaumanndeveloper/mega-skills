@@ -21,6 +21,8 @@ description: "Use when a software system needs domain boundaries, bounded contex
 
 Entregue o glossário por contexto, o mapa de contextos e dados, os contratos do fluxo implementado e os resultados dos testes.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Em uma loja em que "cliente" significa coisas diferentes em vendas e em suporte, separe os dois contextos, defina quem é dono de cada dado, comunique-os por um evento com contrato e extraia primeiro o contexto com menos dependências, mantendo o restante no monólito.

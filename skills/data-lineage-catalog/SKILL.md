@@ -1,6 +1,6 @@
 ---
 name: data-lineage-catalog
-description: "Use when mapping data lineage, assessing upstream or downstream impact, or building and refreshing a data catalog from project metadata (e.g. who uses this column or table, upstream and downstream impact, data catalog, document where data comes from). Use também para mapear linhagem de dados, analisar impacto e auditar ou atualizar catálogos de dados (p. ex.: quem usa esta coluna ou tabela, impacto a montante e a jusante, catálogo de dados, documentar a origem dos dados)."
+description: "Use when mapping data lineage, assessing upstream or downstream impact, or building and refreshing a data catalog from project metadata (e.g. who uses this column or table, upstream and downstream impact, data catalog, document where data comes from). Use também para mapear linhagem de dados, analisar impacto e auditar ou atualizar catálogos de dados (p. ex.: quem usa esta coluna ou tabela, impacto a montante e a jusante, catálogo de dados, documentar a origem dos dados). Use for field-level impact analysis across pipelines and dashboards."
 ---
 
 # Data lineage and catalog
@@ -30,6 +30,8 @@ Generate maps on demand and keep inventories up to date according to the scope. 
 ## 4. Deliver
 
 Include the map, inventory or impact report, environment, sources, revision, verified dependencies and gaps, reporting risks and inconsistencies in the minimal schema `Severity | Origin | Evidence | Applicability/State | Recommended action`. For the continuous catalog, state the frequency, the state of the last run and which sources were verified. In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimal check and record what was left out of scope or pending instead of failing.
+
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
 
 ### Example
 

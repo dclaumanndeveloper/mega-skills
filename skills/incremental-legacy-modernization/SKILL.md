@@ -23,6 +23,8 @@ Run characterization tests through the real entry point. For internal modulariza
 
 Deliver the dependency map, the migration plan, the data ownership control, the test results and the conditions for the next step.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To extract the billing module from a monolith, define the contract and data ownership, run the new service in parallel, migrate traffic in stages and keep the rollback path.

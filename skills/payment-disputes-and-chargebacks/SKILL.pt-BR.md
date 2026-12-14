@@ -17,6 +17,8 @@ description: "Use when processing payment disputes and chargebacks with deadline
 3. Use [financial-ledger-and-audit-trail](../financial-ledger-and-audit-trail/SKILL.md) para registrar débitos, taxas e reversões uma única vez. Concilie com a liquidação, incluindo disputas parciais, estornos anteriores e decisões tardias. Preserve os registros existentes e lance ajustes explícitos.
 4. Teste eventos duplicados e fora de ordem, prazos expirados, estornos parciais anteriores à disputa, timeout no envio e decisões favoráveis e desfavoráveis. Entregue o fluxo, os mapas de casos e lançamentos, os resultados da conciliação e as verificações pendentes.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Receba duas vezes a mesma notificação de chargeback, confirme um único débito e depois concilie a reversão quando o provedor decidir a favor do comerciante.

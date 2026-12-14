@@ -19,6 +19,8 @@ description: "Use when configuration combinations make exhaustive testing imprac
 4. Validate the generator and coverage report with a small model whose valid combinations are known. Add a factor level and verify that the old matrix is flagged as incomplete. Use [property-based-testing](../property-based-testing/SKILL.md) when the goal is to validate invariants across generated inputs.
 5. Deliver the model, matrix, required scenarios, CI evidence, and coverage gaps.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For checkout, cover valid pairs across platform, payment method, and coupon status. Add an explicit iOS installment-payment case with an active coupon when that three-way interaction carries known risk.

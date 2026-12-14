@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue os achados, no formato `Severidade | Orige
 
 Entregue o modelo, o gerador, os testes (incluindo os casos extremos), as medidas de desempenho, os controles de segurança e acessibilidade e o que não foi verificado em visualizadores ou impressoras específicos.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um relatório mensal com tabelas longas, renderize o HTML em um navegador headless sem acesso de rede, repita o cabeçalho da tabela em cada página, gere em uma fila, entregue por link autenticado com expiração e teste com 5 mil linhas e nomes com acentos.

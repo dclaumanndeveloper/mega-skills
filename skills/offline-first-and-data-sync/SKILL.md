@@ -21,6 +21,8 @@ description: "Use when adding offline reads, offline edits, or data synchronizat
 5. Test the first visit offline, reads after an online visit, offline edits, closing and reopening, connection loss during submission, replay without duplicate effects, concurrent edits, remote deletion, account switching, and app updates with pending operations.
 6. Deliver changes, test results, and observed browser limitations. Document how to identify pending operations and restore synchronization.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For an offline notes app, save edits locally and synchronize them when connectivity returns. Define the conflict rule and test simultaneous edits to the same note on two devices.

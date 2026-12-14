@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue os achados sobre a página e o funil atuai
 
 Entregue o diagnóstico do funil com os pontos de desistência, a página ou as mudanças propostas com hipóteses, a especificação de eventos e metas, o plano de testes e o registro dos resultados e aprendizados.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se 70% dos visitantes de uma página de inscrição desistem no formulário de oito campos, reduza para três, explique o uso dos dados, teste a nova versão contra a antiga por duas semanas e avalie também quantos inscritos ativam a conta.

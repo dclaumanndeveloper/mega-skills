@@ -30,6 +30,8 @@ Verifique como a aplicação degrada e se recupera quando uma dependência fica 
 - Entregue plano, scripts ou testes, comandos de execução e relatório. Inclua ambiente, revisão, carga, duração, impacto, tempo até recuperação, integridade dos dados, evidências, correções priorizadas e etapas pendentes. Diferencie cenários preparados, simulados e executados.
 - Após uma correção autorizada, repita o cenário nas mesmas condições e compare os resultados. Use [automated-regression-testing](../automated-regression-testing/SKILL.md) para manter verificações determinísticas em ambientes isolados. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Em homologação isolada, interrompa temporariamente o broker de teste. Confira se pedidos aceitos foram persistidos e se a API respeitou o timeout esperado. Restaure o broker, observe a drenagem da fila e confirme que reentregas não duplicaram efeitos.

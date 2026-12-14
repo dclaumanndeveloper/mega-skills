@@ -15,6 +15,8 @@ Identify the record key, query contract, available totals, required columns, and
 2. Show whether bulk selection covers explicit IDs or all records matching a filter. Freeze or invalidate the selection when filters change. Confirm consequential actions with an explicit scope and enforce permissions on the server. Track per-row outcomes, retry only unresolved work after reconciliation, and retain user edits on conflict.
 3. Validate keyboard and assistive navigation, narrow layouts, cross-page selection, out-of-order responses, concurrent edits, and partial bulk failures. Measure large datasets before adding virtualization and verify focus when rows are recycled. Deliver the implementation, interaction rules, and test evidence.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Select all unpaid invoices matching a filter and verify that changing the filter cannot silently change the recipient set of a bulk action.

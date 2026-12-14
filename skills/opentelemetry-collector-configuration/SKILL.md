@@ -21,6 +21,8 @@ Map signals, OTLP transports, deployment topology, Collector distribution and ba
 2. Verify arrival at the backend using a probe independent of the monitored Collector. Alert on missing or late signals and monitor the probe itself through an independent channel. Distinguish idle applications, failed emission, pipeline lag, and failed backend verification.
 3. In staging, simulate disconnected ingestion, blocked export, and an interrupted probe. Verify lag, alerting, recovery and signal loss. Deliver configuration, evidence, and response steps per scenario.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Stop a test exporter temporarily and verify the Collector queues data within its limits and drains after recovery.

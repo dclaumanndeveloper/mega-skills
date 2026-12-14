@@ -34,6 +34,8 @@ Measure resource usage, find the bottleneck, and make reversible changes that su
 
 Repeat the workload under comparable conditions. Check the target metric, user-observed completion time, and effects on other resources. Roll back if performance worsens and reversal is safe. Report confirmed causes or open hypotheses, before-and-after values, changes, rollback, and pending work using `Severity | Source | Evidence | Applicability/Status | Recommended action`. In a partial installation, apply equivalent minimum checks for unavailable related skills and record pending or out-of-scope work.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If disk activity and `vmmemWSL` spike together, determine whether the disk activity comes from host paging, Linux swap, or process I/O. If build concurrency is the measured cause, tune the build first. Measure completion time, disk latency, and memory pressure again before considering a global WSL limit.

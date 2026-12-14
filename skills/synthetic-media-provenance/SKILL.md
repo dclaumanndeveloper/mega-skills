@@ -19,6 +19,8 @@ description: "Use when recording or verifying provenance for AI-generated or edi
 4. After converting or exporting, verify the credential again. For authorized publications, check the statement and the availability of the metadata in the version the platform delivers. If the platform strips the credentials, record the limitation and confirm the disclosure on the destination channel.
 5. Deliver the manifest, the verification result and the disclosure text per channel. Identify the versions and checks still pending.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 When publishing an AI-generated image, record the tool, the prompt and the edits, include the provenance metadata and the public disclosure and verify that the information survives export.

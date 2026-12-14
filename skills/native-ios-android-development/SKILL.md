@@ -30,6 +30,8 @@ In **read-only mode**, deliver findings using `Severity | Source | Evidence | Ap
 
 Deliver changes, tests, measurements, platform-specific findings, and any device or version combinations still unverified.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If rotating an Android device clears a form, move its state into a `ViewModel` with saved state. Test rotation and process death, then verify on a physical device that the form data is restored.

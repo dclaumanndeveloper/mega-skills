@@ -20,6 +20,8 @@ description: "Use when web or mobile needs a Backend for Frontend or request-tim
 
 Deliver the call map, the per-channel contract, the failure matrix, the implementation or proposal and the results compared with the baseline.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For the app's home screen, which today makes five sequential calls, create a BFF that calls profile, orders and recommendations in parallel with an 800 ms budget, returns the screen without the recommendations if that service fails and marks the field as unavailable instead of omitting it.

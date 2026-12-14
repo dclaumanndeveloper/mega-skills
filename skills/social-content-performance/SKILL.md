@@ -33,6 +33,8 @@ Analyze existing publications and turn the results into testable hypotheses for 
 
 Include the period, sources, coverage, metrics with definitions, comparison, findings and prioritized tests. In recurring reports, state the next run when confirmed and the state of each integration. In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimal check and record what was left out of scope or pending instead of failing.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Compare Shorts from the same account in the first 48 hours. If videos with a demonstration in the first three seconds keep more viewers in that window, propose testing the opening in the next script. Record the sample size and check the same metric after publishing.

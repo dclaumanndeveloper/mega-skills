@@ -21,6 +21,8 @@ description: "Use when documenting HTTP APIs, validating OpenAPI examples, or ge
 5. Document compatible API and SDK versions, breaking changes and migration steps. Verify installing the generated package in a clean project and publish only when publication is authorized.
 6. Deliver the specification, the reference, the examples and the SDKs within scope, with validation evidence and instructions to regenerate the clients.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 When documenting the orders API, generate the reference from the OpenAPI contract, run every example against the test environment in CI, publish a TypeScript SDK generated from the same contract and accompany a breaking change with a migration note and a new major version.

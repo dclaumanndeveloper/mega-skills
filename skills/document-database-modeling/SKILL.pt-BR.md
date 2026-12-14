@@ -20,6 +20,8 @@ description: "Use when designing document database schemas, choosing embedded da
 
 Entregue o desenho das coleções, as decisões de incorporação e referência, as fronteiras de consistência, a estratégia para versões antigas e os resultados dos testes.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para pedidos com itens, decida entre embutir os itens (leitura em um acesso) e referenciá-los (itens ilimitados), confirme o limite de tamanho do documento e as atualizações atômicas necessárias.

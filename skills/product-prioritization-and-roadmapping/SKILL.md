@@ -20,6 +20,8 @@ description: "Use when deciding what to build and in what order: scoring opportu
 4. Communicate what was excluded, why, what would change the priority, and when the next review will occur. Record the applied criterion for requests that are deferred.
 5. Deliver the ranked list with scores and rationale, roadmap, assumptions to test, and decision record. Use related skills for pricing or packaging, experiments, and estimation.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For ten feature requests and one team, score each request with RICE using usage data. Separate the contractual request with a deadline, test the ranking with pessimistic effort estimates, and publish a roadmap with three horizons, expected measures, and the next review date.

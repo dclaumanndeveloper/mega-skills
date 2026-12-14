@@ -20,6 +20,8 @@ description: "Use when auditing or improving React and Next.js performance, incl
 4. Compare old and candidate builds under the same conditions with enough runs to observe variation. Verify initial load, navigation, interactions, errors, loading states, and data isolation after cache changes.
 5. Deliver changes, route-level results, reproduction commands, and unverified conditions. Define regression checks when CI integration is requested.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If a Next.js page loads slowly, measure LCP and JavaScript size, move suitable fetching to the server, lazy-load heavy components, and verify improvement.

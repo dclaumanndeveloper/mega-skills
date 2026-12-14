@@ -20,6 +20,8 @@ description: "Use when rolling out changes to AI models, prompts, retrieval, or 
 
 Reutilize `prompt-versioning-and-release`, `agent-evaluation-and-regression`, `llm-observability-and-cost-control` e `release-readiness-review` conforme o escopo. Entregue o plano de exposição, as comparações, o resultado do ensaio de reversão e o estado atual da implantação.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Ao trocar o modelo de um assistente, libere para uma pequena parcela dos usuários, compare qualidade, custo e erros com a versão atual e defina o critério de reversão antes de ampliar.

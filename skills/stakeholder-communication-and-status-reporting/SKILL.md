@@ -29,6 +29,8 @@ In **read-only mode**, deliver findings as `Severity | Origin | Evidence | Appli
 
 Deliver the stakeholder map, a report template with a filled example, a one-page decision brief, decision and risk logs, and a communication plan with cadence and channels.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a delayed project, report amber using the agreed criteria, name the owner and date of a dependency blocker, present two scope options with cost and timing, and ask for a decision by Friday.

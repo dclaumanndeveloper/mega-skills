@@ -30,6 +30,8 @@ Implemente o motor no projeto alvo. Cubra dois modos com o mesmo ciclo de execu�
 
 Implemente um ponto de entrada e um fluxo executável que demonstre os dois modos. Documente como iniciar, consultar, cancelar e retomar a execução. Use agentes simulados para testar ordenação, junção de ramos, entrega duplicada, falha transitória, reinício, limite de revisão e decisões humanas expiradas ou repetidas. Registre o que foi executado e as integrações que ficaram pendentes.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Dois agentes resumem documentos em paralelo. O coordenador espera os dois resultados, consolida e envia a versão para revisão. Se o revisor pedir mudanças, o coordenador devolve o artefato e consome uma rodada. Ao esgotar as rodadas, o motor pausa e solicita uma decisão humana sobre a revisão atual. Uma segunda entrega da mesma decisão recupera o resultado já registrado.

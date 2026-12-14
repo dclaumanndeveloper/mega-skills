@@ -27,6 +27,8 @@ In **read-only mode**, deliver the matrix `risk | technique | tool and trigger |
 
 Deliver the versioned tool configuration, the baseline, the blocking and suppression policy, the evidence from the detection tests and the plan for gradual rollout and rollback. Record languages, services and triggers still without coverage.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 In a repository with no static analysis, enable the tool in informational mode for two weeks, record the existing findings as a baseline and start blocking only new high-severity findings. Prove detection with a test insecure pattern on a disposable branch.

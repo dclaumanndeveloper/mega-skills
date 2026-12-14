@@ -31,6 +31,8 @@ See `../analytics-data-access-governance/SKILL.md` for analytical authorization 
 
 - [privacy-impact-assessment-and-privacy-by-design](../privacy-impact-assessment-and-privacy-by-design/SKILL.md) for the privacy impact assessment of new data uses.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For report exports, classify columns with national ID numbers and email as restricted, allow a full export only for the finance profile, mask for the others, block sending to external recipients and measure false positives for two weeks in alert mode before blocking.

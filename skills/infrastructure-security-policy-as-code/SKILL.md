@@ -27,6 +27,8 @@ Deliver the rules, test cases, CI integration, exception register and evidence o
 
 See `../infrastructure-as-code/SKILL.md` for the plan and apply flow and `../ci-cd-workflow-hardening/SKILL.md` for pipeline permissions. In a partial installation, use the project's equivalent mechanisms.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To prevent public buckets, write a policy that evaluates the Terraform plan, test it with a plan that violates the rule and one that meets it and block the apply when the policy fails.

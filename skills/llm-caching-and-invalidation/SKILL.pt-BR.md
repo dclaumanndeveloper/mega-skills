@@ -19,6 +19,8 @@ description: "Use when implementing or auditing provider prompt-prefix caching o
 4. Teste acertos e ausências de cache, expiração, troca de versão, atualização e exclusão de documentos e revogação de acesso. Exercite requisições concorrentes quando a implementação consolidar chamadas. Compare latência, custo e qualidade com as mesmas entradas, distinguindo acertos no provedor dos acertos na aplicação.
 5. Entregue a política, as evidências e as limitações por fluxo. Documente como invalidar ou desativar o cache.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um assistente com um prompt longo e fixo, organize o prefixo estável no início para aproveitar o cache do provedor e invalide o cache de respostas quando o prompt ou a base de conhecimento mudar.

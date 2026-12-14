@@ -33,6 +33,8 @@ Measure representative user journeys, fix confirmed bottlenecks, and configure r
 - Report application failures, unavailable runners, and insufficient samples separately. Verify a passing scenario and a scenario expected to fail before requiring the check. Connect it to [release review](../release-readiness-review/SKILL.md) where the project calls for it.
 - Deliver prioritized findings, changes, before-and-after results, and CI configuration. Use `Severity | Source | Evidence | Applicability/Status | Recommended action` for findings. Report tests run and pending field or CI checks. In a partial installation, apply the equivalent minimum check for unavailable related skills and record any pending or out-of-scope work.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If the main image is the LCP element and appears late in the network waterfall, check when the browser discovers it. Adjust image delivery and repeat measurements. Check CLS, transfer size, and narrow-screen rendering before enforcing a CI limit.

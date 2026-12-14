@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue os achados sobre o ciclo de vida dos model
 
 Entregue o inventário de modelos, o registro com ficha por modelo, o processo de promoção com critérios e aprovações, o plano de implantação e reversão, a política de retreino, os alertas de monitoramento e o procedimento de aposentadoria.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um modelo de previsão de churn retreinado todo mês, registre cada versão com seus dados de origem, só promova se superar a versão atual em um conjunto fixo e nos segmentos relevantes, implante em modo sombra por uma semana e mantenha a versão anterior pronta para reversão.

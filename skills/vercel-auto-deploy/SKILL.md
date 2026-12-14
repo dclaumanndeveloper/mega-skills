@@ -24,6 +24,8 @@ Configure a dedicated Vercel deployment workflow. Verify the team, project, repo
 - Retain a valid production deployment for rollback. Check domains, automatic assignment after rollback, and compatibility with data changes. Enable triggers, promote, or roll back production within authorization.
 - Deliver configuration, triggers, verified project and environment, available URLs, and rollback instructions. Record whether the pipeline was prepared or verified on the target.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a Git-integrated monorepo with `apps/web`, retain one publisher for the production branch. Run CI tests and keep deployment credentials out of fork runs.

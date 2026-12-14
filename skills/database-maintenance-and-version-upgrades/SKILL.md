@@ -29,6 +29,8 @@ In **read-only mode**, report maintenance status, upgrade risks, and findings us
 
 Deliver the maintenance assessment, automated routines and alerts, upgrade plan and rehearsal results, rollback criteria, before-and-after metrics, and outstanding work.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a PostgreSQL version approaching end of support, rehearse the upgrade on a restored backup, update drivers and extensions, compare the plans for the ten heaviest queries, upgrade during a maintenance window with a replica ready for rollback, and refresh statistics afterward.

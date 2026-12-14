@@ -27,6 +27,8 @@ In **read-only mode**, deliver a matrix using `Assessment | Integrity risk | Exi
 
 Deliver communicated rules, configured controls, case review procedure, question-bank renewal plan, test evidence, and uncovered assessments or audiences. Leave disciplinary decisions to the institution.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For an online certification exam, enlarge the item bank, select and shuffle per learner, limit duration and attempts, send similarity flags to human review, and offer an accessible alternative to camera checks.

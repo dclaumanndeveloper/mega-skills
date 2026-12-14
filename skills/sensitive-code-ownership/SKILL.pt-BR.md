@@ -18,6 +18,8 @@ description: "Use when auditing responsibility for security-sensitive code or up
 3. Valide o encaminhamento com uma análise dos caminhos alterados ou um PR de teste autorizado. Registre quais revisores a plataforma solicita, se a aprovação é exigida e quais verificações ficaram pendentes.
 4. Entregue as mudanças, a matriz de cobertura antes e depois e os casos que ainda dependem de confirmação. Vincule o catálogo de serviços se ele fornecer a fonte de verdade das equipes.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se o código de autenticação não tem revisor designado, mapeie os arquivos sensíveis, atualize o CODEOWNERS com as pessoas responsáveis e confirme que um PR nessa pasta exige a aprovação delas.

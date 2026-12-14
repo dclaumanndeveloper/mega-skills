@@ -20,6 +20,8 @@ description: "Use when workloads contend for shared resources and a critical flo
 
 Deliver the contention map, isolated resources, per-class and global budgets, test results, and rollback strategy.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To protect checkout from a reporting job, assign each workload a separate connection pool and queue. Cap reporting concurrency, allow deferral or rejection once the cap is reached, and load test to verify checkout latency holds.

@@ -31,6 +31,8 @@ Use um fluxo para verificar sites pelo navegador e outro para diagnosticar abas,
 
 Informe o que foi verificado, quando, resultados, impacto e limitações, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Para monitor contínuo, informe frequência, último resultado confirmado e estado da configuração e dos alertas.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se o checkout responde HTTP 200 mas o resumo do pedido nunca aparece, registre a falha funcional nessa etapa e confira erros relevantes. Use uma conta de teste e encerre o fluxo antes da cobrança se a compra não estiver autorizada. Se a memória local cresce ao repetir o fluxo, compare a mesma carga em um perfil de teste e registre os processos envolvidos antes de atribuir a causa.

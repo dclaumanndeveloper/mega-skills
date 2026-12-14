@@ -24,6 +24,8 @@ description: Use when designing, implementing, or testing continuous database ch
 - Em um ambiente autorizado, teste inserções, atualizações e exclusões durante e após a cópia, reinício, falha entre gravação e checkpoint, duplicatas, alteração de esquema e recuperação de histórico expirado. Inclua failover quando pertinente.
 - Compare origem e destino no mesmo ponto lógico usando contagens, chaves e invariantes. Registre tempo de recuperação, atraso e impacto na origem. Entregue desenho, configuração, testes, evidências e passos de retomada, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Identifique etapas que dependem de acesso ou autorização para ativação. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para alimentar um índice a partir do PostgreSQL, obtenha um snapshot ligado à posição de captura. Aplique mudanças posteriores usando a chave e a versão do documento. Teste exclusões e reinícios e compare o estado do índice e do banco no mesmo ponto lógico.

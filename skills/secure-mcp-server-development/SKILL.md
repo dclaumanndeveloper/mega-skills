@@ -20,6 +20,8 @@ description: "Use when building an MCP server or auditing and hardening an exist
 5. Test with test clients and synthetic data. Cover tool discovery and invocation, invalid inputs, permitted and denied access, isolation between users, revocation, confirmation, and dependency failure. Include regression tests for existing supported clients.
 6. Deliver the tool inventory, permission matrix, changes, test evidence, and limitations of verified clients and transports.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For an MCP server that accesses files, require authentication, restrict each tool to approved directories, validate inputs, and verify that out-of-scope requests are denied.

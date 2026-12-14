@@ -19,6 +19,8 @@ description: "Use when implementing or auditing provider prompt-prefix caching o
 4. Test hits, misses, expiration, version changes, document updates and deletions, and access revocation. Exercise concurrent requests when the implementation deduplicates in-flight calls. Compare latency, cost, and quality on the same inputs and track provider hits separately from application hits.
 5. Deliver the policy, evidence, and limitations by workflow. Document how to invalidate or disable caching.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For an assistant with a long fixed prompt, put the stable prefix first to benefit from provider caching. Invalidate cached responses when the prompt or knowledge base changes.

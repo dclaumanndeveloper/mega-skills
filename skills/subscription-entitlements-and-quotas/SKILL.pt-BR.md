@@ -21,6 +21,8 @@ description: "Use when designing or implementing plan-based feature access, seat
 5. Teste funcionalidades permitidas e bloqueadas, isolamento entre contas, última unidade disponível, consumo concorrente, repetição de evento, renovação, upgrade, downgrade e fim da tolerância. Inclua falhas durante a operação e indisponibilidade da fonte de regras.
 6. Entregue as alterações com evidências dos testes. Registre decisões sobre contas legadas e documente métricas de bloqueio, atraso na aplicação de mudanças de plano e divergência de consumo.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um plano com limite de cinco usuários, aplique o limite no servidor, trate o rebaixamento de plano com usuários acima do limite e teste a contagem de uso em chamadas concorrentes.

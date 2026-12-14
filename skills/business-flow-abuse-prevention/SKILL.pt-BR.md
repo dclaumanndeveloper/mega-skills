@@ -29,6 +29,8 @@ Consulte `../idempotency-and-reconciliation/SKILL.md` para repetição segura e 
 
 - [ddos-waf-and-bot-protection](../ddos-waf-and-bot-protection/SKILL.md) para o abuso de tráfego e bots antes das regras de negócio.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um cupom de primeira compra, garanta no servidor que cada conta resgata uma vez, mesmo com duas requisições simultâneas, que o cancelamento do pedido não libera o cupom para reuso indevido e que a regra vale também para o painel administrativo e para o worker de reembolso.

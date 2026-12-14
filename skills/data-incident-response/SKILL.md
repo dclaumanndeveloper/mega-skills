@@ -20,6 +20,8 @@ description: "Use when published datasets contain incorrect, incomplete, duplica
 
 Deliver the timeline, the impact map, the corrected versions, the evidence at the destination and the state of reports and consumers still pending.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If a published table started having duplicate rows, notify the consumers, stop the publication, fix the load, republish from a trusted point and compare counts and sums with the source before returning to normal.

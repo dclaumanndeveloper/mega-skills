@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue os achados sobre uma apresentação existe
 
 Entregue os slides com as notas do apresentador, o resumo, a versão em PDF, as fontes e os direitos das imagens, o roteiro de ensaio com tempos e a lista de perguntas previstas com respostas.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para apresentar um resultado trimestral à diretoria em 15 minutos, defina a decisão pedida, use 10 slides com títulos que afirmam a conclusão, um gráfico por ideia, notas com os números de apoio e um PDF de reserva.

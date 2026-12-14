@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue os achados sobre o planejamento atual no f
 
 Entregue o backlog refinado com critérios de aceite, a priorização com o critério usado, a previsão com faixas e hipóteses, o roadmap por horizontes e as decisões e riscos em aberto com responsáveis.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para uma equipe que atrasa toda entrega, meça o tempo de ciclo das últimas 12 semanas, fatie o épico em fatias verticais de até três dias, preveja a entrega com faixa de probabilidade e atualize o roadmap por horizonte.

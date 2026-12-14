@@ -19,6 +19,8 @@ description: "Use when reviewing a pull request or implementing and validating r
 3. Prepare respostas curtas por comentário com a mudança, evidência ou justificativa. Publique respostas, resolva conversas ou envie commits ao PR somente conforme a autorização. Antes de resolver uma conversa, verifique se o comentário está tratado no commit relevante.
 4. Entregue um resumo por ponto, com estado, arquivos, testes e pendências. Quando houver uma revisão posterior, confirme seu estado antes de declarar o PR aprovado ou pronto para merge.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Ao revisar um PR, leia a descrição e o diff, classifique cada comentário por severidade, aponte a evidência no código e, ao receber feedback, aplique cada pedido, rode os testes e responda com o resultado.

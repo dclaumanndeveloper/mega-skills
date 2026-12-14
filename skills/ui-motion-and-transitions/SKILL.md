@@ -15,6 +15,8 @@ Identify which transitions communicate changes in state, location, or feedback. 
 2. Respect prefers-reduced-motion and keep the meaning available through text or an immediate state change. Preserve keyboard focus and interaction during rapid input, opening, and closing. Hidden or exiting content must not leave unreachable or unintended focus targets.
 3. Test reduced motion, fast repeated interactions, reversal midway, keyboard dismissal, and constrained device performance. Deliver transitions, reduced-motion behavior, measurements, and evidence.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Open and close a drawer rapidly and verify that Escape restores focus and reduced-motion users get the same usable final state.

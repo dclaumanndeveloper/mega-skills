@@ -20,6 +20,8 @@ description: "Use when reports or tools need shared, versioned analytics metrics
 
 Deliver the versioned definitions, the data origin, the consumer registry and the evidence of consistency between reports.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 When two reports diverge on the value of revenue, define the metric once in the semantic layer, version it, point both reports to it and compare the results with the reference query.

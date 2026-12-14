@@ -27,6 +27,8 @@ description: "Use when adding or auditing internationalization and localization 
 3. Registre cada problema com localidade, build, tela ou chave da mensagem, passos, significado esperado, texto atual, proposta, severidade e evidência sanitizada. Priorize textos que possam induzir o usuário a erro sobre cobranças, obrigações ou próximas ações.
 4. Revalide as correções em contexto e confira as variantes afetadas. Entregue o resultado por localidade e jornada, com responsável pela revisão, pendências e localidades ainda não avaliadas. Registre a revisão humana como pendente quando não houver uma pessoa qualificada disponível.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para internacionalizar uma tela, extraia os textos para arquivos de tradução, use formatação de datas, números e moedas por localidade e teste um idioma com textos mais longos e outro com escrita da direita para a esquerda.

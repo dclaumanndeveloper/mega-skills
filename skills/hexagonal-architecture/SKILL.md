@@ -20,6 +20,8 @@ description: "Use when application rules are tightly coupled to frameworks, data
 
 Deliver the dependency map, the flow's ports and adapters, the impact on contracts and the test results. Identify checks that depend on unavailable infrastructure.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If a business rule calls the ORM and an external API directly, define ports for those accesses, move the rule into an independent use case and test it with fake adapters.

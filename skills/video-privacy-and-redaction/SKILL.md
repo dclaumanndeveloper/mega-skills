@@ -20,6 +20,8 @@ In **read-only mode**, deliver personal data in the video, audio, captions and m
 3. Generate a delivery file with the protections baked into picture and audio. Inspect the exported tracks, metadata and auxiliary files. Play the final version and review the marked intervals and the adjacent frames to detect brief reappearances.
 4. Check the per-channel versions separately, including crops and alternate captions. Deliver the treated files and the verification report without reproducing protected information. Record identification risks that persist through context.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Before sharing a screen recording, locate customer data in the picture, audio, captions and metadata, blur or remove it and check the final file, including the per-channel versions.

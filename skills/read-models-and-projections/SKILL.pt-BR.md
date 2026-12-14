@@ -28,6 +28,8 @@ Projete o modelo de leitura a partir de uma consulta real. Mantenha a fonte de v
 - Antes de trocar o destino de leitura, confirme compatibilidade, paridade, atraso aceitável e autorização. Preserve a projeção anterior durante a janela acordada. Planeje como mantê-la atualizada ou sincronizá-la antes de uma reversão.
 - Entregue desenho, implementação, testes, métricas, limites e procedimentos de reconstrução e troca, reportando achados e divergências no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Registre quais etapas foram ensaiadas e quais ocorreram no ambiente de destino. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Uma visão de pedidos agrega pagamento, estoque e entrega. Teste reentregas e garanta que um status antigo não sobrescreva um novo. Reconstrua outra versão da visão, acompanhe as alterações durante o processo e compare com a fonte antes de trocar a consulta.

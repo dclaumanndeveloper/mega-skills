@@ -29,6 +29,8 @@ In **read-only mode**, deliver findings as `Severity | Origin | Evidence | Appli
 
 Deliver a refined backlog with acceptance criteria, prioritization rationale, forecast ranges and assumptions, a horizon-based roadmap, and open decisions and risks with owners.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a team that regularly misses deadlines, measure cycle time over the last 12 weeks, split the epic into vertical slices of up to three days, forecast delivery with probabilities, and update the roadmap by horizon.

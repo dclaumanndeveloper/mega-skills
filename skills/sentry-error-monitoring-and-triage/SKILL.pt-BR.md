@@ -20,6 +20,8 @@ description: "Use when instrumenting or triaging Sentry errors for web, API, or 
 4. Restrinja credenciais de upload ao CI e aplique filtragem de dados antes do envio. Defina alertas por impacto, ambiente e volume, respeitando canais e permissões autorizados.
 5. Em homologação autorizada, gere um erro sintético por plataforma disponível. Confira ambiente, release, agrupamento, pilha resolvida e ausência de dados sensíveis. Registre alterações, evidências e plataformas sem validação.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um app web, configure a captura de erros com a versão do release e os mapas de fonte, remova dados pessoais dos eventos e triagem os erros por frequência e impacto nos usuários.

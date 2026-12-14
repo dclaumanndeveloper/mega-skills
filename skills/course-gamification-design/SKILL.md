@@ -29,6 +29,8 @@ In **read-only mode**, deliver findings and recommendations using `Severity | So
 
 Deliver mechanics mapped to objectives, published rules, accessibility, privacy, and equity safeguards, pilot measures, and remaining learner tests.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 In a programming course with low completion, replace time-online points with badges for passing exercises, offer personal weekly goals and an optional leaderboard, and use a pilot to check whether completion rises without lower grades.

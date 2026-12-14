@@ -29,6 +29,8 @@ In **read-only mode**, deliver the findings about the existing edge protection i
 
 Deliver the surface and reference traffic map, the WAF and bot rules with each one's mode, the origin protection, the authentication defenses, the attack runbook with simulations, the metrics and the false positives handled.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a shop suffering credential stuffing on login, put the WAF in monitor mode for a week, enable per-account and per-source limits and progressive challenge, lock down the origin that is open to the internet and simulate a peak to validate the runbook without affecting shoppers.

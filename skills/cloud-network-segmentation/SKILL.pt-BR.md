@@ -31,6 +31,8 @@ Consulte `../infrastructure-as-code/SKILL.md` para versionamento e implantação
 
 Em instalação parcial, use os controles e analisadores equivalentes da plataforma.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se um ambiente de homologação alcança o banco de produção, restrinja as rotas e os grupos de segurança entre as redes, teste que a conexão é negada e que os fluxos legítimos continuam funcionando.

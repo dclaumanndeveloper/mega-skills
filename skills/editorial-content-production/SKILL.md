@@ -29,6 +29,8 @@ In **read-only mode**, deliver the findings of an editorial review in the format
 
 Deliver the briefing, the final revised text, the source list with the verification of each fact, the publication metadata, the metrics plan and the log of revisions and corrections.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For an article about a database migration, define the reader and the question, gather official sources, write with a practical example, check every number against its source, revise in three layers and track reading completion.

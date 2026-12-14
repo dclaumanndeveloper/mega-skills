@@ -20,6 +20,8 @@ description: "Use when auditing or improving React and Next.js performance, incl
 4. Compare a versão anterior e a candidata nas mesmas condições, com repetições suficientes para observar variação. Verifique carregamento inicial e navegação, interações, erros, estados de carregamento e isolamento de dados quando mudar o cache.
 5. Entregue as alterações, os resultados por rota, os comandos de reprodução e as condições não verificadas. Defina verificações de regressão quando a tarefa incluir integração ao CI.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se uma página do Next.js carrega lenta, meça o LCP e o tamanho do JavaScript, mova a busca de dados para o servidor, carregue sob demanda os componentes pesados e confirme a melhora nas métricas.

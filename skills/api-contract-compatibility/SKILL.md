@@ -36,6 +36,8 @@ Compare the candidate with the published contracts that still have consumers. As
 
 Present the baselines compared, the result per contract, the migration strategy and the CI state, reporting findings in the minimal schema `Severity | Origin | Evidence | Applicability/State | Recommended action`. Use [rabbitmq-implementation](../rabbitmq-implementation/SKILL.md) to apply topology or messaging changes. In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimal check and record what was left out of scope or pending instead of failing.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If a producer starts requiring a new field in an event's schema, test the new consumer with an old message. If it fails, plan a step in which the consumer accepts both versions before making the field required.

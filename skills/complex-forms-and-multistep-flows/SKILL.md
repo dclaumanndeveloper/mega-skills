@@ -15,6 +15,8 @@ Map the steps, conditional branches, field ownership, validation rules, and fina
 2. If drafts are required, scope them to the authorized owner and schema revision. Revalidate on resume, handle concurrent drafts and old schemas, and minimize stored sensitive data. Guard final submission against duplicate effects and reconcile uncertain responses before retrying.
 3. Test back and forward navigation, reload, removed rows, expired drafts, stale versions, partial failure, and repeated submission. Deliver the implementation, draft and validation rules, and test evidence.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 In a quote wizard, change delivery to pickup after filling an address and verify that obsolete shipping fields do not affect the submitted quote.

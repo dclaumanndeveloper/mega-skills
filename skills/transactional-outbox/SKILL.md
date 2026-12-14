@@ -35,6 +35,8 @@ In **read-only mode**, deliver the publication points and the risks of loss or d
 - In an authorized environment, test rollback, a crash after commit and before sending, a failure after acknowledgment and before marking or advancing the checkpoint, concurrency, no route and broker unavailability according to the path. Confirm eventual publication, uniqueness of effects, the necessary order and resumption. Use test data.
 - Deliver migrations, code or configuration, metrics, the tests run and the recovery procedure. Record which paths and brokers were verified and the pending items per environment.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Write the order and the event in the same transaction. Simulate a crash right after the commit. After restarting the worker or connector, confirm that the order reaches the consumer. Simulate another crash before the local acknowledgment is recorded and verify that a possible redelivery preserves the identifier and does not duplicate the effect.

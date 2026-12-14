@@ -27,6 +27,8 @@ In **read-only mode**, deliver the inventory by language and a matrix using `Mat
 
 Deliver localized materials, glossary and style guide, sync history by language, LMS validation evidence, and maintenance plan. Report languages, materials, and audiences still awaiting review.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a Spanish course, translate using the glossary, replace examples tied to local law, preserve assessment difficulty, localize video captions, and verify the complete course in the LMS with a test account.

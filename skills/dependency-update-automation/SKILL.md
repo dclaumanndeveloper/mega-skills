@@ -20,6 +20,8 @@ description: "Use when automating routine dependency updates or planning major-v
 4. Respect branch protections and CI checks. Configure auto-merge only for classes authorized by the policy, with the required checks passing. Restrict the bot's permissions and keep registry credentials out of PRs and logs.
 5. Test the configuration in dry-run mode when available. Validate the grouping, the separate opening of breaking changes and the behavior when CI fails. Deliver the changes, the evidence and the updates that remained pending.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To update a library with a breaking change, group the low-risk updates, migrate the major one in a separate PR with the necessary fixes and run the full suite before merging.

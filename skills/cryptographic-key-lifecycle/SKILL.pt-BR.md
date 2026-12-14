@@ -27,6 +27,8 @@ Entregue configurações versionadas, evidências de leitura, escrita e restaura
 
 Consulte `../secrets-and-credential-management/SKILL.md` para credenciais e `../backup-and-recovery/SKILL.md` para fluxos de restauração. Em instalação parcial, use os procedimentos do provedor e os ensaios equivalentes do projeto.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Ao rotacionar a chave de criptografia de um banco, mantenha a chave antiga para ler dados e backups já existentes, grave os novos dados com a chave nova e teste a leitura de um backup antigo antes de aposentar a anterior.

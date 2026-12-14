@@ -29,6 +29,8 @@ Crie um clone ou gere áudio com uma voz já cadastrada. Use a voz do solicitant
 
 Entregue os arquivos finais e um resumo com idioma, formato, provedor e verificações realizadas. Preserve a privacidade da pessoa e restrinja o acesso a amostras e identificadores. Em caso de vencimento ou revogação, interrompa novas gerações, revise acessos e siga a política autorizada de retenção ou exclusão das amostras e do clone.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se uma pessoa autorizou clonar sua voz para um curso em português, use essa autorização para a narração do curso. Se surgir um pedido de anúncio em outro idioma, confirme a autorização para a finalidade publicitária e o novo idioma antes de gerar o áudio.

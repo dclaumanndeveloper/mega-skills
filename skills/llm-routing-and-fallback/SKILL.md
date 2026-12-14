@@ -19,6 +19,8 @@ description: "Use when routing LLM requests across models or adding fallback acr
 4. Record the route chosen, the model actually used, the reason for the switch, attempts, latency and usage. Test routing between models, fallback between providers, timeout, rate limit, response incompatibility, data restrictions and deduplication of actions.
 5. Deliver the policy, the configuration, the results per scenario and the limitations. Document how to disable a route and restore the previous configuration.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To reduce cost, send simple questions to a smaller model, leave complex ones to the larger one and, if one provider fails, use a second provider, comparing quality on an evaluation set.

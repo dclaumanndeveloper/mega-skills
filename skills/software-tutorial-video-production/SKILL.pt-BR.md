@@ -18,6 +18,8 @@ description: "Use when producing reproducible software tutorials for web and mob
 3. Monte o vídeo mantendo a ordem e as dependências. Sinalize cortes que removem esperas ou tarefas repetitivas. Confira narração, legendas, comandos e permissões de acesso ao material de demonstração.
 4. Repita os passos a partir de um ambiente limpo e compare o resultado com o vídeo. Confira a exportação no tamanho de destino, com atenção à leitura de texto, à sincronia da narração e a exposições de dados. Entregue o vídeo, os materiais de apoio no escopo e as condições que ficaram sem validação.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um tutorial de instalação de uma CLI, execute todos os comandos em um ambiente limpo antes de gravar, escreva o roteiro por etapa com a saída esperada, use contas e dados fictícios, mostre os pré-requisitos e um erro comum e confira que os comandos da tela batem com a documentação.

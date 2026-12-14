@@ -21,6 +21,8 @@ Mapeie sinais, transportes OTLP, topologia, distribuição do Collector e limite
 2. Verifique a chegada no destino com uma sonda independente do Collector monitorado. Alerte por sinais ausentes ou atrasados e monitore a própria execução da sonda por um canal independente. Diferencie ambiente sem tráfego, falha na emissão, atraso no pipeline e falha na verificação do destino.
 3. Em homologação, simule perda de conectividade, bloqueio de exportação e interrupção da sonda. Confira atraso, alerta, recuperação e sinais descartados. Entregue configuração, evidências e ação esperada por cenário.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Interrompa temporariamente um exportador de teste e verifique que o Collector enfileira sinais dentro dos limites e esvazia a fila após a recuperação.

@@ -20,6 +20,8 @@ description: "Use when a SaaS platform needs to place tenants in shared pools, d
 
 Entregue a matriz de alocação, o contrato de roteamento, os critérios de capacidade e residência, o plano de transferência e as evidências dos testes. Para dimensionar réplicas dentro do ambiente escolhido, use `autoscaling-and-capacity-management`.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um cliente grande com exigência de isolamento, defina em que modelo ele fica (pool compartilhado, célula ou instância dedicada), configure o roteamento e teste a migração de um tenant entre alocações.

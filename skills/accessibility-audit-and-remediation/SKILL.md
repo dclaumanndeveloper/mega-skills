@@ -31,6 +31,8 @@ Use WCAG 2.2 levels A and AA unless the project specifies another standard. Audi
 
 Deliver the prioritized report, implemented changes, test results, evidence, and pending work. Use `Severity | Source | Evidence | Applicability/Status | Recommended action` for findings and state how each fix was verified. In a partial installation, apply an equivalent minimum check for any unavailable related skill and record what is pending or out of scope.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 In a checkout, submit a form containing an error using only the keyboard. Verify that the user can find and correct the field, that its error is associated with it, and that the screen reader announces the information where applicable. Fix the component and also test order confirmation.

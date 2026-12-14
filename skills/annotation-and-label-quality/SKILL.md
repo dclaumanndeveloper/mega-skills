@@ -27,6 +27,8 @@ In **read-only mode**, deliver the quality assessment and a matrix using `Class 
 
 Deliver the versioned guide, gold set, agreement and quality metrics, label change log, and measured effect on the model. Record classes, languages, and subgroups that still lack coverage.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a ticket classifier, pilot 200 examples with two annotators. Measure agreement by class, rewrite definitions for confusing classes, label the remainder with sampled review, and investigate and correct high-confidence errors before retraining.

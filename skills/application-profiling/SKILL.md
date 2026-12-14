@@ -33,6 +33,8 @@ Deliver the baseline, the relevant profiles (without sensitive data), the confir
 2. Enable collection on a canary. Verify symbol resolution and bounded labels for service, environment and version. Check profile delivery, then compare CPU, memory and tail latency with an uninstrumented cohort under comparable load. Disable or tune collection when it exceeds the agreed budget.
 3. Compare profiles from equivalent workloads and sampling windows across releases. Distinguish missing samples from zero activity and document differences in request volume or composition. Monitor ingestion health and record evidence, measured overhead, retention, and the procedure for turning collection off.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a route with high latency under load, collect a CPU profile in staging, identify that serialization dominates the time, change the serialization strategy and confirm the drop in p95 in a new round with the same load.

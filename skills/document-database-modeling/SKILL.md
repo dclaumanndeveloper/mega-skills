@@ -20,6 +20,8 @@ description: "Use when designing document database schemas, choosing embedded da
 
 Deliver the collection design, embedding and referencing decisions, consistency boundaries, legacy version strategy, and test results.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For orders with line items, evaluate embedding for single-read retrieval and references for unbounded item counts. Confirm document size limits and required atomic updates.

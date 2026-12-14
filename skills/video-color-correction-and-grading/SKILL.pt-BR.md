@@ -19,6 +19,8 @@ description: "Use when correcting exposure and color continuity across video sho
 4. Exporte com os parâmetros de cor e metadados exigidos pelo destino. Reabra o arquivo exportado e confira cortes, sombras, altas luzes, tons de pele e consistência com a linha do tempo. Se houver versões SDR e HDR no escopo, valide cada uma no ambiente de reprodução apropriado.
 5. Entregue a versão final, os parâmetros de cor do projeto e da exportação e as evidências de revisão. Registre limitações de fonte, monitor ou reprodução.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para uma entrevista gravada em duas câmeras, corrija exposição e balanço de branco para igualar os planos, aplique o estilo visual escolhido e confira o resultado nos monitores de forma de onda.

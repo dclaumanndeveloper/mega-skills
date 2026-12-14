@@ -20,6 +20,8 @@ description: "Use when a database, application, infrastructure, or mixed migrati
 
 Deliver the matrix, readiness assessment, step order, evidence, and next tests. Use `release-readiness-review` to apply the assessment to a release decision.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a migration that removes one column and backfills another, classify removal as irreversible while old readers are active, backfill as reversible, and traffic cutover as reversible through routing. Recommend expanding, migrating, and then contracting, with a decision before each phase.

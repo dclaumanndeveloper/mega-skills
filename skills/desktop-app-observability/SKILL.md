@@ -19,6 +19,8 @@ description: "Use when diagnosing slow launches, unresponsive windows, or native
 4. In a test channel, validate the packaged build with a controlled crash, a recoverable UI stall, and an injected startup delay. Check the matching symbols, the alert for slow opening with steady crash rates, and offline delivery without duplicates. Record which OS and architecture combinations were exercised.
 5. Define minimum sample counts and thresholds for release comparisons. Route confirmed regressions to the release owner and use [Native desktop release and distribution](../desktop-release-and-distribution/SKILL.md) for rollout and recovery. Deliver dashboards, alert criteria, test evidence, unresolved symbol coverage, and collection limits.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 A packaged Qt release opens more slowly on Windows ARM64 but its crash rate is stable. Compare cold start-to-ready percentiles with the previous release on the same OS and architecture, accounting for starts without a ready marker. Verify that a test alert fires and that a crash report captured offline resolves to the matching build after upload.

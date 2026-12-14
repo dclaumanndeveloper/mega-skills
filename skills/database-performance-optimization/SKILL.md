@@ -42,6 +42,8 @@ For engines outside the table, confirm the data model and consult the official d
 
 Repeat the load under comparable conditions. Record the environment, cause or hypothesis, changes proposed or applied, before and after metrics, side effects and rollback, reporting findings in the minimal schema `Severity | Origin | Evidence | Applicability/State | Recommended action`. Identify measurements and validations pending per environment. In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimal check and record what was left out of scope or pending instead of failing.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If a query does many reads to return few records, validate the filters, sorting and cardinality before proposing an index. Test the same query with representative data and compare latency and I/O. Also check the cost on writes and how to revert the change.

@@ -20,6 +20,8 @@ description: "Use when designing or improving the first-use experience of a prod
 4. Instrument each step and milestone with consistent event names. Set guardrail metrics such as complaints, cancellations, and support tickets. Run an experiment when traffic permits. Otherwise, compare cohorts cautiously and document limitations.
 5. Deliver the changes, milestone and metrics, test results, and monitoring plan. Record deferred work and hypotheses still lacking evidence.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If half of signups never create their first project, define project creation as activation, offer a sample project in the empty state, remind only those who have not completed the step after two days, and compare activation with a control group.

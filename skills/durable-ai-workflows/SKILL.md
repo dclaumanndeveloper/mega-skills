@@ -19,6 +19,8 @@ description: "Use when implementing or auditing resumable AI batch pipelines and
 4. Use idempotency keys for effects, guard concurrent ownership with conditional transitions, and reconcile uncertain outcomes before retrying. Retry only recoverable failures and honor the overall deadline. Apply cancellation between stages and record committed effects.
 5. Test failure before and after persisting progress, including after an external write, and verify recovery without duplicates. Cover concurrency, cancellation, expiration, partial batch failures, and version changes during a run. Deliver the state model, evidence, and recovery instructions.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a batch that processes thousands of documents with a model, checkpoint progress per item, make calls idempotent, and test that resuming after a failure skips completed items.

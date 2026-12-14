@@ -17,6 +17,8 @@ description: "Use when processing payment disputes and chargebacks with deadline
 3. Use [financial-ledger-and-audit-trail](../financial-ledger-and-audit-trail/SKILL.md) to record debits, fees, and reversals exactly once. Reconcile to settlement records, including partial disputes, prior refunds, and late decisions. Preserve existing entries and post explicit correcting entries.
 4. Test duplicate and out-of-order events, missed deadlines, partial refunds before disputes, submission timeouts, and decisions in both directions. Deliver the workflow, case and ledger mappings, reconciliation results, and pending checks.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Receive the same chargeback notification twice, verify a single debit, then reconcile a reversal when the provider resolves the dispute in the merchant's favor.

@@ -32,6 +32,8 @@ Use the `orm-schema-validation` report. Implement code and migration changes sup
 - Review the diff and run ORM validation and relevant tests. Where possible, test migrations from both an empty database and a representative prior state. Verify resulting catalog and history using the `orm-schema-validation` procedure.
 - Summarize each finding with its cause, change, files, and validation evidence. Record prerequisites, rollout order, recovery strategy, and pending checks per environment. Distinguish repository changes from migrations actually applied.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 A column still accepts nulls and its `NOT NULL` migration is pending. Reuse the migration. Check for nulls, confirm the backfill rule, and ensure the app stops writing nulls during the transition. Test the sequence in an isolated database and document remaining checks for the target environment.

@@ -20,6 +20,8 @@ description: "Use when assessment results call for actionable learner feedback, 
 
 Entregue o diagnóstico com evidências, o feedback, o plano de prática, a atividade de reavaliação e seus critérios. Registre as verificações realizadas e as decisões pendentes sobre tentativas ou notas.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Depois de uma avaliação em que 60% da turma errou joins, classifique os erros em conceito ou execução, dê a cada pessoa um feedback ligado ao critério da rubrica, proponha três exercícios graduados sobre a lacuna e aplique uma avaliação equivalente da mesma competência uma semana depois.

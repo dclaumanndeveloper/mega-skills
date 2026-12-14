@@ -19,6 +19,8 @@ description: "Use when creating reusable video templates or batch-rendering vide
 4. Test long text, a missing image, audio with unexpected duration, invalid records, partial failure and resume without overwriting valid outputs. Play samples of each format and check framing, legibility and sync.
 5. Deliver the template, the data contract, examples, commands and the per-item report with the generated files and pending failures.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To generate 300 offer videos from a CSV, define the schema with price, image and text, limit the text length with a wrapping rule, render a small batch and check legibility and sync, identify each item and rerun only the ones that failed.

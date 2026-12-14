@@ -20,6 +20,8 @@ description: "Use when comparing implementations during refactoring, library rep
 4. Classify each discrepancy as an intended change, baseline defect, candidate regression, or inconclusive. Turn relevant cases into regression tests and rerun comparisons after corrections.
 5. Deliver the report with sample, coverage, discrepancies, and limitations. For migrations, state whether acceptance criteria were met and what evidence is still needed before promotion.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 When replacing a date library, run both implementations on the same inputs, compare results, and investigate every discrepancy before removing the old library.

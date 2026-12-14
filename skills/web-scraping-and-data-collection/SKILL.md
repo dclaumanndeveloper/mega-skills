@@ -28,6 +28,8 @@ In **read-only mode**, deliver the plan and findings as `Severity | Source | Evi
 
 Deliver the collection plan and assessed limits, extractor, tests, data quality and rate metrics, and remaining checks, including items requiring legal review.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Before scraping prices, look for an official API or feed. If unavailable and the terms allow collection, identify the crawler and use a low request rate. Save raw HTML, extract JSON-LD, and alert when the price field is empty.

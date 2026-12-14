@@ -33,6 +33,8 @@ Detecte os ORMs e valide o esquema de cada serviço ou módulo. Entregue um rela
 
 Comece com a revisão do código, os ORMs detectados, o escopo por serviço e as fontes verificadas. Reporte cada divergência no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, detalhando serviço, ambiente, schema, objeto, valor esperado e observado. Informe as verificações executadas e o que ficou pendente, sem alterar modelos ou gerar migrations.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Um serviço Prisma tem dois schemas e o dump homologado mostra uma coluna ausente. Verifique qual arquivo e histórico correspondem ao schema da coluna. Se a migration que adiciona a coluna está pendente, registre a diferença como migration pendente. Se o histórico indica que ela foi aplicada e o catálogo continua sem a coluna, registre a divergência física e cite as duas evidências. Sem evidência do ambiente de produção, registre a comparação apenas para homologação.

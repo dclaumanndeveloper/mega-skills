@@ -28,6 +28,8 @@ Deliver the diagram, configuration, read policy, alerts, promotion and rejoin pr
 
 See `../backup-and-recovery/SKILL.md` for restoration and `../service-resilience-testing/SKILL.md` for failures spanning services. In a partial installation, use equivalent engine and project procedures.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 When routing reads to a replica, accommodate lag by reading from the primary immediately after a write. Rehearse a planned switchover in a test environment and measure recovery time and data loss.

@@ -20,6 +20,8 @@ description: "Use when evaluating or regression-testing coding, customer support
 4. Compare referência e candidata com os mesmos casos e condições. Repita execuções, mostre variação e resultados por cenário e trate separadamente falhas de infraestrutura. No CI, use um conjunto estável para PRs e reserve avaliações mais amplas para execuções periódicas quando necessário.
 5. Entregue cenários, configuração, resultados e exemplos reproduzíveis de regressão. Indique quais critérios foram atendidos e quais condições ficaram sem verificação.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um agente de atendimento que passou a escalar tickets demais depois de uma troca de prompt, monte 40 conversas reais anonimizadas, rode a versão antiga e a nova três vezes cada, compare resolução correta, uso de ferramentas e custo por cenário e bloqueie o merge se a taxa de escalonamento indevido subir acima do limite definido.

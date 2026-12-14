@@ -23,6 +23,8 @@ description: "Use when an AI agent needs to manage session history, restore task
 
 Entregue o mapa de armazenamento, as regras de acesso e retenção, o fluxo de correção e exclusão e os resultados dos testes de isolamento e restauração.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se um agente guarda preferências do usuário entre sessões, defina o escopo e o prazo de retenção, permita corrigir e apagar itens e teste que um item apagado não reaparece em uma nova sessão.

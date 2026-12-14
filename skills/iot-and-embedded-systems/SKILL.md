@@ -29,6 +29,8 @@ In **read-only mode**, deliver findings using `Severity | Source | Evidence | Ap
 
 Deliver the architecture, firmware or findings, simulation and hardware test results, power and memory measurements, fleet update and security plans, and outstanding checks.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If a battery-powered sensor reboots when MQTT disconnects, add reconnection with backoff, buffer recent readings locally, and enable a watchdog. On the hardware, verify automatic rollback after power loss during an OTA update.

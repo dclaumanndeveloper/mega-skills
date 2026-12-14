@@ -25,6 +25,8 @@ Em **modo somente leitura**, entregue a matriz `entrada | destino sensível | co
 
 Entregue a matriz de entradas e destinos, os controles aplicados, os testes de regressão e as evidências de bloqueio e de fluxo legítimo. Marque destinos, rotas e integrações ainda não verificados.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Em um endpoint que baixa uma imagem a partir de uma URL informada, resolva o nome, recuse IPs privados e de metadados, conecte-se ao IP validado e revalide cada redirecionamento. Teste com um nome que resolve para loopback e com um redirecionamento para um endereço interno, e confirme que a imagem legítima continua sendo baixada.

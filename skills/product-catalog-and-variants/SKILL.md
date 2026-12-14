@@ -15,6 +15,8 @@ Inventory product families, sellable SKUs, attributes, bundle components, and ex
 2. Separate draft, active, and retired sellable items and track publication per channel. Validate channel fields, reconcile mapping and delivery by version, and prevent stale publications from bringing back retired SKUs. Preserve read access to historical records for authorized consumers.
 3. Test duplicate variant combinations, changing a bundle, partial publication failure, out-of-order delivery, and retirement of a SKU referenced by older orders. Deliver schema, publication flow, migration or compatibility decisions, and test evidence.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Retire a size variant from two storefronts and verify that new orders cannot use it while old order lines remain readable.

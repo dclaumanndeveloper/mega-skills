@@ -29,6 +29,8 @@ Deliver the reviewed matrix, the pipeline changes, the validation evidence and a
 
 See `../secrets-and-credential-management/SKILL.md` for rotation and `../sbom-and-artifact-provenance/SKILL.md` for signing and attestations. In a partial installation, use the project's equivalent controls and the platform documentation.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If a workflow runs code from a fork PR with access to secrets, separate secret-free validation from publishing, limit the token's permissions to the minimum and pin third-party actions to an immutable version.

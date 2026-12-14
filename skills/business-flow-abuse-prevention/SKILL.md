@@ -31,6 +31,8 @@ See `../idempotency-and-reconciliation/SKILL.md` for safe retries and `../rate-l
 
 - [ddos-waf-and-bot-protection](../ddos-waf-and-bot-protection/SKILL.md) for traffic and bot abuse before business rules apply.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a first-purchase coupon, enforce one redemption per account on the server even under concurrent requests. Ensure order cancellation cannot release the coupon for improper reuse and enforce the same rule in the admin console and refund worker.

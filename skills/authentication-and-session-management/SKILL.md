@@ -22,6 +22,8 @@ In **read-only mode**, deliver the reviewed login, MFA, recovery and session flo
 5. In an isolated environment, test login, MFA or passkeys, recovery, expiry, renewal, logout and revocation. Verify that expired or revoked sessions lose access within the defined time and that a provider outage does not grant access. Validate existing clients and a migration plan when the flow is in production.
 6. Deliver the changes, the controls by account type, the test evidence and the provider's limitations. Document how to revoke sessions and recover administrative access.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If password recovery sends a link that never expires, set a short lifetime and single use, invalidate sessions when the password changes, and test the expired link, a reused link and a link for another account.

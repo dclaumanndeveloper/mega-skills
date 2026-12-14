@@ -19,6 +19,8 @@ description: "Use when detecting visual regressions across full pages and user j
 4. Valide uma execução estável e introduza uma regressão de layout em uma alteração isolada de teste. Confirme que a diferença mostra a região afetada e que o check falha. Reverta a alteração de teste e confirme que a suíte passa sem atualizar as referências.
 5. Entregue as jornadas e estados cobertos, a configuração de captura e comparação, as evidências do CI, o procedimento de aprovação de referências e as lacunas conhecidas.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Capture o checkout antes e depois de aplicar um cupom de teste em larguras de desktop e celular. Confirme que um botão de compra coberto gera uma diferença e que um redesenho intencional exige aprovação da referência atualizada.

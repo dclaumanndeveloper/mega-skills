@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue o estado, os riscos do upgrade e os achado
 
 Entregue o diagnóstico de manutenção, as rotinas automatizadas com alertas, o plano de upgrade com resultado do ensaio, os critérios de reversão, as métricas antes e depois e as pendências.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um PostgreSQL próximo do fim de suporte, ensaie o upgrade de versão em uma cópia restaurada do backup, atualize drivers e extensões, compare os planos das dez consultas mais pesadas, execute em janela com réplica pronta para reversão e atualize as estatísticas ao final.

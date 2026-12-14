@@ -39,6 +39,8 @@ For capability unavailable in the provider, document the dependency or use a sep
 - Apply only within the authorization for that environment and change. Explicitly confirm destructive removals or replacements. Verify the observed state, health and connectivity of the resources after applying. If there is a partial failure, check the state and the provider and generate a new plan before repeating.
 - Deliver the code, run instructions, plan evidence and the state of the apply per environment, reporting deviations and risks in the minimal schema `Severity | Origin | Evidence | Applicability/State | Recommended action`. For rollback, describe the compensating changes and the data recovery when needed. Use [backup-and-recovery](../backup-and-recovery/SKILL.md) to restore data. In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimal check and record what was left out of scope or pending instead of failing.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To adopt an existing database, confirm the ID and import it into the correct resource address. Review the plan to find attributes that would cause a replacement. Adjust the configuration until the adoption preserves the instance and validate the following plan before proposing changes.

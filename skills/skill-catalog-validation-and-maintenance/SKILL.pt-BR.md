@@ -21,6 +21,8 @@ description: "Use when validating or maintaining an Agent Skills repository, its
 4. Se a skill usar material externo, escreva o fluxo em linguagem própria, registre a referência e verifique a licença antes de reutilizar conteúdo ou código. Preserve as atribuições exigidas.
 5. Após uma publicação autorizada, confirme a branch, releia o README e compare novamente o inventário remoto com o catálogo. Entregue as alterações, as contagens, as verificações executadas e o que ficou pendente.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Antes de aceitar um PR que adiciona uma skill, confira que a pasta e o `name` coincidem, que a descrição diz quando usar, que os links relativos existem, que a linha do catálogo e as contagens batem com os arquivos e que a skill não duplica o escopo de outra já existente.

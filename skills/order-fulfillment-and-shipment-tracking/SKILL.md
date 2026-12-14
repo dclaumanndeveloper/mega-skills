@@ -17,6 +17,8 @@ description: "Use when implementing order fulfillment, split shipments, carrier 
 3. Recompute the order status from package outcomes and remaining quantities. Handle cancellation before dispatch separately from carrier intercepts after handoff. Publish customer status updates idempotently and keep addresses and tracking details within authorized views.
 4. Test split orders, duplicate label requests, timeouts, duplicate or out-of-order events, delivery exceptions, and canceled packages. Verify customer-visible status and quantities against the carrier and warehouse records. Deliver the workflow, mapping, reconciliation procedure, and test evidence.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Split an order into two packages. Deliver one and process an older transit event for the other. The order stays partially delivered until all required items are confirmed delivered.

@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue os achados, no formato `Severidade | Orige
 
 Entregue a arquitetura, o firmware ou os achados, os testes (em simulação e no hardware), as medições de energia e memória, o plano de atualização e segurança da frota e o que não foi verificado.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Em um sensor a bateria que reinicia ao perder a conexão MQTT, adicione reconexão com espera progressiva, buffer local dos últimos valores, watchdog e teste, no hardware, uma queda de energia durante uma atualização OTA com reversão automática.

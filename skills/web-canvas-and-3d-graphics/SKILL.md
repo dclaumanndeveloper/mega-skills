@@ -29,6 +29,8 @@ In **read-only mode**, deliver findings using `Severity | Source | Evidence | Ap
 
 Deliver the technology choice and rationale, changes, before-and-after measurements by device, resource and context handling, accessibility fallback, and compatibility limitations.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If a 3D product viewer stutters on entry-level phones, measure frame times, reduce texture sizes and draw calls through instancing, cap resolution on dense screens, dispose of resources when leaving the page, and offer a static image where rendering is unsupported.

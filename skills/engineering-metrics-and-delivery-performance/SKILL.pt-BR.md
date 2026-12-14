@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue os achados sobre as métricas atuais no fo
 
 Entregue as definições das métricas, o painel ou relatório com a tendência, os gargalos identificados, as ações de melhoria com dono e prazo e o registro das retrospectivas.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se o prazo entre o commit e a produção é de duas semanas, mapeie onde o trabalho espera, descubra que a revisão e a aprovação manual somam dez dias, automatize a aprovação de mudanças de baixo risco e acompanhe a queda do prazo.

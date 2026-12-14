@@ -30,6 +30,8 @@ Em **modo somente leitura**, entregue os achados no esquema `Severidade | Origem
 
 Entregue o fluxo de cobrança e webhook, a máquina de estados, os identificadores guardados, as regras de devolução e expiração, o relatório de conciliação com responsáveis, a evidência de testes e a lista de verificações de produção pendentes.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Uma loja libera o pedido somente quando o webhook do Pix confirma o valor exato da cobrança. Se o webhook se perder, uma rotina consulta as cobranças pendentes a cada poucos minutos e a conciliação noturna compara o extrato bancário com os pedidos pagos e lista qualquer diferença para o financeiro.

@@ -16,6 +16,8 @@ description: "Use when diagnosing service-to-service connectivity from workload 
 2. Record success, failure category and latency separately for DNS, connection, TLS negotiation, and application response. Use bounded source and destination labels, distinguish connection reuse from fresh handshakes, and treat absent probes as unknown health. Correlate results with errors and latency from the actual service client.
 3. Configure actionable alerts and compare affected and healthy source locations. In staging, reproduce controlled DNS failure for a test dependency while an external endpoint stays reachable. Validate signal classification, routing and recovery. Deliver probe configuration, evidence, and diagnostic steps.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Workers in one cluster fail to resolve a dependency while the public API remains reachable. Verify the internal probe reports DNS failure from the affected cluster and leaves unattempted TCP and TLS stages unevaluated.

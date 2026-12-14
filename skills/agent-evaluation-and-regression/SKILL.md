@@ -20,6 +20,8 @@ description: "Use when evaluating or regression-testing coding, customer support
 4. Compare the baseline and the candidate on the same cases and under the same conditions. Repeat runs, show variation and results per scenario and treat infrastructure failures separately. In CI, use a stable set for PRs and reserve broader evaluations for periodic runs when needed.
 5. Deliver the scenarios, configuration, results and reproducible regression examples. State which criteria were met and which conditions went unverified.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a customer-support agent that started escalating too many tickets after a prompt change, assemble 40 anonymized real conversations, run the old and new versions three times each, compare correct resolution, tool use and cost per scenario and block the merge if the rate of improper escalation rises above the defined limit.

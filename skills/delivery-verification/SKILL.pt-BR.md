@@ -19,6 +19,8 @@ description: "Use when verifying code changes, pull requests, deployments, or pu
 4. Leia as saídas e associe cada resultado ao requisito. Se houver falha recuperável dentro do escopo autorizado, corrija e repita as verificações afetadas. Se uma checagem depender de acesso indisponível, registre o bloqueio e a evidência alternativa obtida.
 5. Entregue os resultados por requisito, com comandos ou links, identidade do commit ou artefato e ambiente. Declare concluídos apenas os resultados sustentados pelas evidências e indique falhas e verificações pendentes.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Antes de dizer que um deploy terminou, confirme que a versão publicada é a esperada, rode a verificação de saúde e um fluxo principal e registre o que foi verificado e o que ficou sem verificar.

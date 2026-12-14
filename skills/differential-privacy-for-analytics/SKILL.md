@@ -29,6 +29,8 @@ Deliver versioned configuration, tests, the budget ledger, threat model, and uti
 
 See `../analytics-data-access-governance/SKILL.md` for permissions and `../analytics-semantic-layer/SKILL.md` for metric definitions. In a partial installation, use project controls and definitions.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To publish counts by region, bound each person's contribution, add noise calibrated to the shared privacy budget, and record each release's spend to stay within the limit.

@@ -29,6 +29,8 @@ In **read-only mode**, deliver findings as `Severity | Origin | Evidence | Appli
 
 Deliver the goal and constraints, value and cost analysis, value metric, tier and price rationale, discount policy, experiment plan, migration and communications plan, and tracking metrics.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a per-seat product where a few customers generate high AI costs, add a monthly usage allowance to the middle tier. Test with new customers for 60 days, honor existing prices for six months, and monitor margin by plan.

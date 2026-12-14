@@ -25,6 +25,8 @@ Esta skill valida **uma interface ou fluxo com pessoas reais**. O levantamento d
 
 Entregue o plano e o roteiro usados, o resumo por tarefa com as medidas, a lista priorizada de problemas com evidência, as correções feitas, o resultado do reteste e os limites do estudo, como amostra pequena.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Em um fluxo de cadastro com abandono alto, teste cinco pessoas na tarefa "crie uma conta e confirme o e-mail", registre que quatro não encontram o reenvio do código, mova a ação para junto do campo, e reteste com outras cinco para confirmar a queda de erros.

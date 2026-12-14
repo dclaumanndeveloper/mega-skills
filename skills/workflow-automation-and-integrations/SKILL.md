@@ -29,6 +29,8 @@ In **read-only mode**, deliver findings using `Severity | Source | Evidence | Ap
 
 Deliver the flow design with trigger, data mapping, and failure handling, versioned configuration, credential plan, synthetic-data tests, monitoring and alerts, and the replay and shutdown procedures.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To create a tracker task for every paid order, verify webhook signatures and use one stable key per order. Add retries with backoff, a failure queue with alerts, and a daily reconciliation of orders and tasks.

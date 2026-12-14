@@ -33,6 +33,8 @@ Detect the ORMs and validate the schema of each service or module. Deliver a rep
 
 Start with the code revision, the ORMs detected, the scope per service and the sources verified. Report each divergence in the minimal schema `Severity | Origin | Evidence | Applicability/State | Recommended action`, detailing the service, environment, schema, object, expected value and observed value. State the checks run and what remained pending, without changing models or generating migrations.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 A Prisma service has two schemas and the staging dump shows a missing column. Verify which file and history correspond to the column's schema. If the migration that adds the column is pending, record the difference as a pending migration. If the history indicates it was applied and the catalog still lacks the column, record the physical divergence and cite both pieces of evidence. Without evidence from the production environment, record the comparison for staging only.
