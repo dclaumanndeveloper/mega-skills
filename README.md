@@ -191,7 +191,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 
 | Área | Skills |
 | --- | ---: |
-| Segurança | 47 |
+| Segurança | 48 |
 | Arquitetura | 36 |
 | Dados | 51 |
 | Desenvolvimento | 109 |
@@ -201,7 +201,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 31 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **376** |
+| **Total do repositório** | **377** |
 
 ### Segurança
 
@@ -252,6 +252,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`cloud-network-segmentation`](skills/cloud-network-segmentation/SKILL.md) | Restringe e valida fluxos entre redes, ambientes e contas ou projetos de nuvem. |
 | [`secure-remote-access-and-zero-trust`](skills/secure-remote-access-and-zero-trust/SKILL.md) | Protege o acesso remoto de pessoas e dispositivos com zero trust, acesso condicional e acesso privilegiado sob demanda. |
 | [`browser-security-headers`](skills/browser-security-headers/SKILL.md) | Configura e valida CSP, restrições de incorporação, HSTS e CORS na resposta final ao navegador. |
+| [`desktop-application-security`](skills/desktop-application-security/SKILL.md) | Protege credenciais locais, permissões e comunicação entre processos em aplicativos desktop nativos. |
 | [`mobile-app-security`](skills/mobile-app-security/SKILL.md) | Audita e reforça apps Android e iOS quanto a armazenamento local, confiança na rede, deep links, integridade e proteção do binário. |
 | [`dependency-license-compliance`](skills/dependency-license-compliance/SKILL.md) | Audita licenças de dependências, gera avisos de terceiros e aplica verificações no CI e nos releases. |
 
@@ -648,7 +649,7 @@ Para projetos com múltiplas camadas, use [`project-review-router`](skills/proje
 | **Pré-PR** | `cybersecurity-review` -> `api-contract-compatibility` -> `orm-schema-validation` -> `automated-regression-testing` |
 | **Pré-release** | `cybersecurity-review` -> `secrets-and-credential-management` -> `ci-cd-workflow-hardening` -> `sbom-and-artifact-provenance` -> `vulnerability-status-and-vex` -> `dependency-license-compliance` -> `zero-downtime-schema-migrations` -> `api-contract-compatibility` -> `release-readiness-review` |
 | **Auditoria de segurança e dados** | `cybersecurity-review` -> `injection-and-ssrf-prevention` -> `defensive-red-team` -> `secrets-and-credential-management` -> `orm-schema-validation` -> `data-retention-lifecycle` -> `privacy-rights-and-consent-management` (se houver dados pessoais) -> `security-testing-automation` |
-| **Monorepo híbrido** | Perfil da fase em todos os ecossistemas + skills dos componentes ativos (`idempotency-and-reconciliation`, `rate-limiting-and-backpressure`, `docker-compose-performance`, `accessibility-audit-and-remediation`, `frontend-performance-optimization`, `database-performance-optimization`, `cache-strategy-and-invalidation`, `web-end-to-end-testing`, `graphql-api-design-and-security`, `mobile-app-security`, `serverless-architecture`, `multi-region-architecture`, `application-error-handling`, `application-profiling`, `host-and-runtime-patch-management`, `kubernetes-operations`, `api-gateway-and-edge-routing`, `desktop-and-browser-extension-development`, `native-desktop-application-development`, `concurrency-and-race-condition-diagnosis`, `cloud-migration-planning`, `enterprise-sso-and-user-provisioning`, `security-compliance-controls-and-evidence`, `ai-system-improvement`, `llm-output-safety-guardrails`, `vector-search-and-embedding-indexes`, `annotation-and-label-quality`). |
+| **Monorepo híbrido** | Perfil da fase em todos os ecossistemas + skills dos componentes ativos (`idempotency-and-reconciliation`, `rate-limiting-and-backpressure`, `docker-compose-performance`, `accessibility-audit-and-remediation`, `frontend-performance-optimization`, `database-performance-optimization`, `cache-strategy-and-invalidation`, `web-end-to-end-testing`, `graphql-api-design-and-security`, `mobile-app-security`, `serverless-architecture`, `multi-region-architecture`, `application-error-handling`, `application-profiling`, `host-and-runtime-patch-management`, `kubernetes-operations`, `api-gateway-and-edge-routing`, `desktop-and-browser-extension-development`, `native-desktop-application-development`, `desktop-application-security`, `concurrency-and-race-condition-diagnosis`, `cloud-migration-planning`, `enterprise-sso-and-user-provisioning`, `security-compliance-controls-and-evidence`, `ai-system-improvement`, `llm-output-safety-guardrails`, `vector-search-and-embedding-indexes`, `annotation-and-label-quality`). |
 
 ## Adicionar uma skill
 
