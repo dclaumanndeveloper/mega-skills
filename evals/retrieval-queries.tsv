@@ -232,3 +232,5 @@ long-running-operation-architecture	pt	test	migrar fluxos em execução durante 
 long-running-operation-architecture	en	test	plan workflow versioning and migrate in-flight runs without repeating completed steps
 business-continuity-and-disaster-recovery-planning	pt	test	planejar a recuperação coordenada de bancos e filas após um desastre sem duplicar pagamentos
 business-continuity-and-disaster-recovery-planning	en	test	rehearse coordinated disaster recovery across distributed services and queues and measure RTO and RPO
+workload-failure-isolation	pt	test	implementar degradação controlada do checkout e recuperação gradual após falhas parciais
+workload-failure-isolation	en	test	design graceful degradation and read-only fallback to preserve critical flows during dependency failures
