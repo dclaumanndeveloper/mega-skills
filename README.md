@@ -232,7 +232,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`untrusted-code-execution-sandboxing`](skills/untrusted-code-execution-sandboxing/SKILL.md) | Isola a execução de código e valida limites de recursos, acessos e entrega de artefatos. |
 | [`post-quantum-api-security`](skills/post-quantum-api-security/SKILL.md) | Cria ou reforça APIs e avalia criptografia pós-quântica por componente. |
 | [`post-quantum-microservices`](skills/post-quantum-microservices/SKILL.md) | Cria ou extrai microserviços e verifica a proteção do tráfego entre eles. |
-| [`secure-redundant-apis`](skills/secure-redundant-apis/SKILL.md) | Implementa segurança e redundância na API, no banco e nas filas. |
+| [`secure-redundant-apis`](skills/secure-redundant-apis/SKILL.md) | Implementa segurança e redundância na API, no banco e nas filas e limita retentativas para evitar falhas em cascata. |
 | [`business-flow-abuse-prevention`](skills/business-flow-abuse-prevention/SKILL.md) | Protege regras de negócio em cupons, indicações, reservas e créditos com validação e testes. |
 | [`ddos-waf-and-bot-protection`](skills/ddos-waf-and-bot-protection/SKILL.md) | Protege a borda contra DDoS, bots e explorações web: WAF em camadas, desafios a bots, credential stuffing e resposta a ataques. |
 | [`injection-and-ssrf-prevention`](skills/injection-and-ssrf-prevention/SKILL.md) | Protege entradas contra injeções, XSS, path traversal, desserialização insegura e SSRF e valida os controles com testes de regressão. |
