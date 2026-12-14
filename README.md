@@ -194,14 +194,14 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Segurança | 48 |
 | Arquitetura | 36 |
 | Dados | 51 |
-| Desenvolvimento | 109 |
+| Desenvolvimento | 110 |
 | Entrega e CI/CD | 14 |
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 31 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **377** |
+| **Total do repositório** | **378** |
 
 ### Segurança
 
@@ -441,6 +441,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`unused-code-and-data-cleanup`](skills/unused-code-and-data-cleanup/SKILL.md) | Identifica código e dados sem uso, verifica remoções de código e prepara operações de dados para aprovação. |
 | [`api-contract-compatibility`](skills/api-contract-compatibility/SKILL.md) | Verifica compatibilidade de APIs HTTP, eventos RabbitMQ e gRPC e integra a revisão ao CI. |
 | [`api-documentation-and-sdks`](skills/api-documentation-and-sdks/SKILL.md) | Documenta APIs HTTP com OpenAPI e exemplos executáveis e gera e valida SDKs de integração. |
+| [`grpc-and-protobuf-development`](skills/grpc-and-protobuf-development/SKILL.md) | Desenvolve clientes e serviços gRPC com Protobuf, streaming, controle de fluxo, prazos e cancelamento. |
 | [`graphql-api-design-and-security`](skills/graphql-api-design-and-security/SKILL.md) | Projeta e protege APIs GraphQL com esquema, desempenho de resolvers, limites de custo, autorização por campo e persisted queries. |
 | [`rest-api-design`](skills/rest-api-design/SKILL.md) | Projeta e revisa APIs HTTP/REST: recursos, métodos, erros, paginação, filtros, idempotência e convenções. |
 | [`api-product-and-developer-portal`](skills/api-product-and-developer-portal/SKILL.md) | Oferece uma API como produto: portal do desenvolvedor, chaves, planos e cotas, versões e métricas de uso. |
@@ -649,7 +650,7 @@ Para projetos com múltiplas camadas, use [`project-review-router`](skills/proje
 | **Pré-PR** | `cybersecurity-review` -> `api-contract-compatibility` -> `orm-schema-validation` -> `automated-regression-testing` |
 | **Pré-release** | `cybersecurity-review` -> `secrets-and-credential-management` -> `ci-cd-workflow-hardening` -> `sbom-and-artifact-provenance` -> `vulnerability-status-and-vex` -> `dependency-license-compliance` -> `zero-downtime-schema-migrations` -> `api-contract-compatibility` -> `release-readiness-review` |
 | **Auditoria de segurança e dados** | `cybersecurity-review` -> `injection-and-ssrf-prevention` -> `defensive-red-team` -> `secrets-and-credential-management` -> `orm-schema-validation` -> `data-retention-lifecycle` -> `privacy-rights-and-consent-management` (se houver dados pessoais) -> `security-testing-automation` |
-| **Monorepo híbrido** | Perfil da fase em todos os ecossistemas + skills dos componentes ativos (`idempotency-and-reconciliation`, `rate-limiting-and-backpressure`, `docker-compose-performance`, `accessibility-audit-and-remediation`, `frontend-performance-optimization`, `database-performance-optimization`, `cache-strategy-and-invalidation`, `web-end-to-end-testing`, `graphql-api-design-and-security`, `mobile-app-security`, `serverless-architecture`, `multi-region-architecture`, `application-error-handling`, `application-profiling`, `host-and-runtime-patch-management`, `kubernetes-operations`, `api-gateway-and-edge-routing`, `desktop-and-browser-extension-development`, `native-desktop-application-development`, `desktop-application-security`, `concurrency-and-race-condition-diagnosis`, `cloud-migration-planning`, `enterprise-sso-and-user-provisioning`, `security-compliance-controls-and-evidence`, `ai-system-improvement`, `llm-output-safety-guardrails`, `vector-search-and-embedding-indexes`, `annotation-and-label-quality`). |
+| **Monorepo híbrido** | Perfil da fase em todos os ecossistemas + skills dos componentes ativos (`idempotency-and-reconciliation`, `rate-limiting-and-backpressure`, `docker-compose-performance`, `accessibility-audit-and-remediation`, `frontend-performance-optimization`, `database-performance-optimization`, `cache-strategy-and-invalidation`, `web-end-to-end-testing`, `graphql-api-design-and-security`, `grpc-and-protobuf-development`, `mobile-app-security`, `serverless-architecture`, `multi-region-architecture`, `application-error-handling`, `application-profiling`, `host-and-runtime-patch-management`, `kubernetes-operations`, `api-gateway-and-edge-routing`, `desktop-and-browser-extension-development`, `native-desktop-application-development`, `desktop-application-security`, `concurrency-and-race-condition-diagnosis`, `cloud-migration-planning`, `enterprise-sso-and-user-provisioning`, `security-compliance-controls-and-evidence`, `ai-system-improvement`, `llm-output-safety-guardrails`, `vector-search-and-embedding-indexes`, `annotation-and-label-quality`). |
 
 ## Adicionar uma skill
 

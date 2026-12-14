@@ -196,3 +196,7 @@ desktop-application-security	en	dev	secure native desktop IPC and privileged hel
 desktop-application-security	pt	dev	proteger credenciais locais no app desktop
 desktop-application-security	en	test	audit per-user access to Windows credential storage in a native client
 desktop-application-security	pt	test	como separar contas no cofre de senhas do aplicativo Qt para Linux
+grpc-and-protobuf-development	en	dev	generate gRPC stubs from my proto files
+grpc-and-protobuf-development	pt	dev	desenvolver um serviço gRPC com protobuf
+grpc-and-protobuf-development	en	test	propagate deadlines and cancellation across bidirectional RPC streams
+grpc-and-protobuf-development	pt	test	criar cliente e servidor de microsserviços com streaming bidirecional em gRPC
