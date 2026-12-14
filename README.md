@@ -242,7 +242,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`ci-cd-workflow-hardening`](skills/ci-cd-workflow-hardening/SKILL.md) | Reforça permissões, isolamento de runners e identidades de deploy e valida a separação entre PRs e releases. |
 | [`infrastructure-security-policy-as-code`](skills/infrastructure-security-policy-as-code/SKILL.md) | Versiona controles de segurança e valida planos de infraestrutura e exceções antes da aplicação. |
 | [`security-audit-logging`](skills/security-audit-logging/SKILL.md) | Registra ações sensíveis e valida integridade, acesso e entrega das evidências de auditoria. |
-| [`security-compliance-controls-and-evidence`](skills/security-compliance-controls-and-evidence/SKILL.md) | Mapeia controles a SOC 2, ISO 27001 ou PCI DSS, avalia lacunas e reúne evidências de auditoria. |
+| [`security-compliance-controls-and-evidence`](skills/security-compliance-controls-and-evidence/SKILL.md) | Mapeia controles a SOC 2, ISO 27001 ou PCI DSS, avalia lacunas, reúne evidências de auditoria e automatiza a recertificação de acessos. |
 | [`incident-evidence-preservation`](skills/incident-evidence-preservation/SKILL.md) | Preserva evidências digitais e valida integridade, proveniência e cadeia de custódia. |
 | [`data-loss-prevention`](skills/data-loss-prevention/SKILL.md) | Classifica conteúdo e aplica políticas de saída por canal e destino em exportações e compartilhamentos. |
 | [`privacy-rights-and-consent-management`](skills/privacy-rights-and-consent-management/SKILL.md) | Atende pedidos de acesso, correção, portabilidade e eliminação de titulares e registra e propaga consentimentos e revogações. |

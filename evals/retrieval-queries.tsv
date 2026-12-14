@@ -208,3 +208,5 @@ secure-support-impersonation	pt	test	quero que o suporte veja a conta como o cli
 secure-support-impersonation	en	test	let a support agent view a customer account as the user until the ticket closes
 dual-control-and-approval-workflows	pt	test	exigir dupla aprovação de reembolsos por alçada de valor e impedir que o solicitante aprove
 dual-control-and-approval-workflows	en	test	add maker-checker approval thresholds so the requester cannot approve their own transfer
+security-compliance-controls-and-evidence	pt	test	criar campanhas de recertificação de acessos para revisar permissões após mudança de função
+security-compliance-controls-and-evidence	en	test	schedule access recertification campaigns and escalate overdue reviews to managers
