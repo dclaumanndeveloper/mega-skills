@@ -1,6 +1,6 @@
 # mega-skills
 
-> **English first, Português abaixo.** A curated collection of **365 skills** for AI coding agents across security, architecture, data, development, delivery, operations, AI, education, content production and engineering management. Each skill is a `SKILL.md` that says when to use it, how to run the workflow and what to verify before delivering.
+> **English first, Português abaixo.** A curated collection of **374 skills** for AI coding agents across security, architecture, data, development, delivery, operations, AI, education, content production and engineering management. Each skill is a `SKILL.md` that says when to use it, how to run the workflow and what to verify before delivering.
 
 ## Overview
 
@@ -197,11 +197,11 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Desenvolvimento | 109 |
 | Entrega e CI/CD | 14 |
 | Operação e desempenho | 31 |
-| IA e agentes | 28 |
+| IA e agentes | 29 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 31 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **373** |
+| **Total do repositório** | **374** |
 
 ### Segurança
 
@@ -535,6 +535,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`annotation-and-label-quality`](skills/annotation-and-label-quality/SKILL.md) | Cria e audita conjuntos rotulados com guias de anotação, concordância entre anotadores, amostragem de qualidade e correção de ruído. |
 | [`computer-vision-pipelines`](skills/computer-vision-pipelines/SKILL.md) | Constrói pipelines de visão computacional: dados, rotulagem, avaliação por condição, implantação e privacidade. |
 | [`ai-system-improvement`](skills/ai-system-improvement/SKILL.md) | Diagnostica e melhora sistemas com LLMs, RAG, agentes ou ML tradicional. |
+| [`skill-behavioral-testing`](skills/skill-behavioral-testing/SKILL.md) | Testa o comportamento de skills, efeitos permitidos e entregas entre idiomas. |
 | [`agent-evaluation-and-regression`](skills/agent-evaluation-and-regression/SKILL.md) | Avalia agentes de programação, atendimento e automação com cenários reproduzíveis e testes de regressão. |
 | [`rag-and-grounded-answers`](skills/rag-and-grounded-answers/SKILL.md) | Implementa busca em Git, Notion e Google Drive com respostas citadas e controle de acesso. |
 | [`rag-retrieval-and-grounding-evaluation`](skills/rag-retrieval-and-grounding-evaluation/SKILL.md) | Avalia recuperação de evidências, fundamentação, citações e abstenção em RAG. |
