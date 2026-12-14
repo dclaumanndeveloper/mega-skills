@@ -29,6 +29,8 @@ Para decidir entre fila gerenciada e broker próprio, escreva cenários mensurá
 
 ## Skills relacionadas
 
+- [service-mesh-architecture](../service-mesh-architecture/SKILL.md) Arquitetura de service mesh.
+- [distributed-coordination-and-leader-election](../distributed-coordination-and-leader-election/SKILL.md) Coordenação distribuída e eleição de líder.
 - [build-vs-buy-and-vendor-evaluation](../build-vs-buy-and-vendor-evaluation/SKILL.md) para decidir entre construir e comprar.
 - [stakeholder-communication-and-status-reporting](../stakeholder-communication-and-status-reporting/SKILL.md) para levar a decisão técnica às partes interessadas.
 

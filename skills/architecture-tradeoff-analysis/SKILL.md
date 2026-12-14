@@ -29,6 +29,8 @@ To decide between a managed queue and a self-run broker, write measurable scenar
 
 ## Related skills
 
+- [service-mesh-architecture](../service-mesh-architecture/SKILL.md) Service mesh architecture.
+- [distributed-coordination-and-leader-election](../distributed-coordination-and-leader-election/SKILL.md) Distributed coordination and leader election.
 - [build-vs-buy-and-vendor-evaluation](../build-vs-buy-and-vendor-evaluation/SKILL.md) to decide between building and buying.
 - [stakeholder-communication-and-status-reporting](../stakeholder-communication-and-status-reporting/SKILL.md) to bring the technical decision to stakeholders.
 
