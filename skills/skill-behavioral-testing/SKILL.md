@@ -21,6 +21,14 @@ description: "Use when testing SKILL.md instructions against actual agent behavi
 
 For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
 
+## Live agent runs
+
+From the repository root, run `python3 skills/skill-behavioral-testing/scripts/live.py` for CLI discovery. Supply `--cases evals/live-cases.json --agent codex:MODEL --monitor monitor/usage.mjs` and replace MODEL with an available model. Repeat --agent for claude:MODEL. Cursor and Antigravity are discovery-only. Check CLI authentication, tool permissions, pdftotext for audits and Node 24 for monitoring before starting.
+
+Use trusted synthetic cases on disposable runners without production credentials. Each run uses a temporary directory and CLI permissions. The observer checks final file contents. Use an external sandbox and independent tool logs for transient changes and external effects. The skill text is injected directly, so selection is evaluated separately.
+
+Specify id, skill, input, mode, bilingual prompts and required answer fragments (contains). For implement, provide expected final input.txt contents. For audit request report.md and report.pdf. Compare JSON lines by case, agent and language, including time, reported usage and cost when available. The monitor records verdicts. In authenticated CI run the same command against a pinned suite on trusted revisions. Exit 1 indicates failed checks and 2 indicates infrastructure errors. Keep credentials out of untrusted PR jobs.
+
 ### Example
 
 For a full audit verify both files and record independent checks. Use review for a scoped read-only task and implement for a change.

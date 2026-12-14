@@ -37,6 +37,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: Validar cenários e contratos comportamentais sintéticos
         run: python3 evals/test_behavior.py
+      - name: Testar adaptadores de execução em ambiente simulado
+        run: python3 evals/test_live.py
       - name: Verificar convenções das skills e do README
         run: python3 scripts/check-conventions.py
       - name: Verificar sobreposição entre descrições
