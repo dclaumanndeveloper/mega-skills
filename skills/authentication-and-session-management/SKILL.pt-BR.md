@@ -1,11 +1,13 @@
 ---
 name: authentication-and-session-management
-description: "Use when auditing or implementing application login, account recovery, SSO, MFA, passwordless login with WebAuthn/FIDO2 passkeys, or session lifecycle controls. Use ao diagnosticar ou implementar autenticação sem senha com passkeys, chaves de segurança FIDO2 e gestão de sessões."
+description: "Use when auditing or implementing application login, account linking and unlinking, account recovery, SSO, MFA, passwordless login with WebAuthn/FIDO2 passkeys, or session lifecycle controls. Use ao diagnosticar ou implementar autenticação sem senha com passkeys, chaves de segurança FIDO2, vinculação e desvinculação de contas e gestão de sessões."
 ---
 
 # Autenticação e gestão de sessões
 
 ## Parte 1 — Leitura e diagnóstico
+
+Mapeie como cada provedor externo identifica o titular e como a aplicação vincula, desvincula e recupera contas. Verifique colisões de e-mail, vínculos existentes e contas sem outra forma de entrada.
 
 Para login sem senha, mapeie o identificador da parte confiável (RP ID), origens HTTPS permitidas por ambiente, navegadores, passkeys sincronizadas e chaves físicas FIDO2 vinculadas ao dispositivo. Defina requisitos de verificação do usuário e recuperação antes do cadastro.
 
@@ -23,6 +25,13 @@ Em **modo somente leitura**, entregue fluxos de login, MFA, recuperação e sess
 4. Se houver renovação por tokens, use o mecanismo de rotação do provedor e documente o intervalo até a revogação efetiva. Proteja recuperação com verificadores de uso único e validade curta, respostas que preservem a privacidade da conta e limites de tentativas. Registre eventos relevantes sem guardar credenciais, códigos ou tokens.
 5. Teste em ambiente isolado login, MFA ou passkeys, recuperação, expiração, renovação, logout e revogação. Verifique que sessões expiradas ou revogadas perdem acesso dentro do prazo definido e que indisponibilidade do provedor não concede acesso. Valide clientes existentes e um plano de migração quando o fluxo estiver em produção.
 6. Entregue as alterações, os controles por tipo de conta, as evidências dos testes e as limitações do provedor. Documente como revogar sessões e recuperar acesso administrativo.
+
+### Vinculação e desvinculação de contas
+
+- Exija reautenticação recente na conta local e confirmação explícita. Vincule a transação à sessão, ao provedor e à ação. Para OpenID Connect, valide a resposta com a biblioteca do provedor, incluindo state, nonce, emissor e audiência. Comprove o controle da identidade externa antes de associá-la.
+- Garanta unicidade do par emissor e sujeito (iss, sub) no domínio de identidade com restrição transacional. Nunca una contas apenas pelo e-mail. Se a identidade já estiver vinculada a outra conta, preserve ambas e encaminhe para recuperação verificada sem revelar o outro titular.
+- Antes de desvincular, comprove outra forma de entrada permitida pela política e proteja a última credencial contra remoções simultâneas. Revogue os tokens da integração, encerre as sessões dependentes, notifique o titular e registre a ação sem segredos.
+- Teste com provedores simulados o vínculo válido, e-mails iguais com sujeitos diferentes, disputa pela mesma identidade, remoção do último método e recuperação pelo método restante.
 
 Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
 

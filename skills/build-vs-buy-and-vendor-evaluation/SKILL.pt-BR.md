@@ -39,6 +39,7 @@ Para escolher um serviço de autenticação, defina os requisitos com pesos, com
 
 - [architecture-tradeoff-analysis](../architecture-tradeoff-analysis/SKILL.md) para a comparação técnica das alternativas.
 - [dependency-license-compliance](../dependency-license-compliance/SKILL.md) para a licença de componentes de código aberto.
+- [third-party-risk-management](../third-party-risk-management/SKILL.md) para acompanhamento após a contratação.
 - [security-compliance-controls-and-evidence](../security-compliance-controls-and-evidence/SKILL.md) para exigências de segurança e conformidade do fornecedor.
 - [business-case-and-proposal-writing](../business-case-and-proposal-writing/SKILL.md) para transformar a decisão em caso de negócio.
 

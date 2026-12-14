@@ -39,6 +39,7 @@ To select an authentication service, compare an in-house build, two vendors, and
 
 - [architecture-tradeoff-analysis](../architecture-tradeoff-analysis/SKILL.md) for technical comparisons.
 - [dependency-license-compliance](../dependency-license-compliance/SKILL.md) for open-source licensing.
+- [third-party-risk-management](../third-party-risk-management/SKILL.md) for ongoing monitoring after selection.
 - [security-compliance-controls-and-evidence](../security-compliance-controls-and-evidence/SKILL.md) for vendor security and compliance requirements.
 - [business-case-and-proposal-writing](../business-case-and-proposal-writing/SKILL.md) for turning the decision into a business case.
 

@@ -1,11 +1,13 @@
 ---
 name: authentication-and-session-management
-description: "Use when auditing or implementing application login, account recovery, SSO, MFA, passwordless login with WebAuthn/FIDO2 passkeys, or session lifecycle controls. Use ao diagnosticar ou implementar autenticação sem senha com passkeys, chaves de segurança FIDO2 e gestão de sessões."
+description: "Use when auditing or implementing application login, account linking and unlinking, account recovery, SSO, MFA, passwordless login with WebAuthn/FIDO2 passkeys, or session lifecycle controls. Use ao diagnosticar ou implementar autenticação sem senha com passkeys, chaves de segurança FIDO2, vinculação e desvinculação de contas e gestão de sessões."
 ---
 
 # Authentication and session management
 
 ## Part 1 — Reading and diagnosis
+
+Map how each external provider identifies the holder and how the application links, unlinks and recovers accounts. Check email collisions, existing links and accounts with no alternative sign-in method.
 
 For passwordless login, map the relying party ID (RP ID), trusted HTTPS origins per environment, supported browsers, synced passkeys and device-bound FIDO2 security keys. Define user verification and recovery requirements before enrollment.
 
@@ -23,6 +25,13 @@ In **read-only mode**, deliver the reviewed login, MFA, recovery and session flo
 4. If tokens are refreshed, use the provider's rotation mechanism and document the time until revocation takes effect. Protect recovery with single-use, short-lived verifiers, responses that preserve account privacy and attempt limits. Log relevant events without storing credentials, codes or tokens.
 5. In an isolated environment, test login, MFA or passkeys, recovery, expiry, renewal, logout and revocation. Verify that expired or revoked sessions lose access within the defined time and that a provider outage does not grant access. Validate existing clients and a migration plan when the flow is in production.
 6. Deliver the changes, the controls by account type, the test evidence and the provider's limitations. Document how to revoke sessions and recover administrative access.
+
+### Account linking and unlinking
+
+- Require recent local account reauthentication and explicit confirmation. Bind the transaction to the session, provider and action. For OpenID Connect validate the response with the provider library, including state, nonce, issuer and audience. Verify control of the external identity before linking.
+- Enforce uniqueness of the issuer and subject pair (iss, sub) within the identity domain with a transactional constraint. Never merge accounts on email alone. If another account holds the identity, preserve both and route to verified recovery without disclosing the other holder.
+- Before unlinking, verify another policy-approved sign-in method and protect the last credential against concurrent removals. Revoke integration tokens, end dependent sessions, notify the holder and log the action without secrets.
+- Use simulated providers to test successful linking, matching emails with distinct subjects, competing claims to one identity, removal of the last method and recovery through the remaining method.
 
 For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
 
