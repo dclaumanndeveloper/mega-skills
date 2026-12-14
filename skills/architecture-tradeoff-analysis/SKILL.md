@@ -29,6 +29,8 @@ To decide between a managed queue and a self-run broker, write measurable scenar
 
 ## Related skills
 
+- [long-running-operation-architecture](../long-running-operation-architecture/SKILL.md) Long-running asynchronous operations.
+- [distributed-consistency-architecture](../distributed-consistency-architecture/SKILL.md) Distributed consistency.
 - [service-mesh-architecture](../service-mesh-architecture/SKILL.md) Service mesh architecture.
 - [distributed-coordination-and-leader-election](../distributed-coordination-and-leader-election/SKILL.md) Distributed coordination and leader election.
 - [build-vs-buy-and-vendor-evaluation](../build-vs-buy-and-vendor-evaluation/SKILL.md) to decide between building and buying.
