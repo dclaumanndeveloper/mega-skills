@@ -511,7 +511,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`incident-monitoring-setup`](skills/incident-monitoring-setup/SKILL.md) | Versiona regras de alerta e testa disparo, entrega e resolução. |
 | [`status-page-and-incident-communications`](skills/status-page-and-incident-communications/SKILL.md) | Opera páginas de status, assinaturas e atualizações autorizadas de incidentes e manutenção. |
 | [`on-call-and-operational-readiness`](skills/on-call-and-operational-readiness/SKILL.md) | Estrutura plantão, escalonamento, qualidade dos alertas e revisões de prontidão operacional antes de assumir um serviço. |
-| [`business-continuity-and-disaster-recovery-planning`](skills/business-continuity-and-disaster-recovery-planning/SKILL.md) | Planeja continuidade e recuperação de desastres: impacto, RTO e RPO por serviço, planos, governança e exercícios. |
+| [`business-continuity-and-disaster-recovery-planning`](skills/business-continuity-and-disaster-recovery-planning/SKILL.md) | Planeja continuidade e recuperação de desastres: impacto, RTO e RPO, governança e exercícios de recuperação coordenada de bancos, filas e serviços. |
 | [`sentry-error-monitoring-and-triage`](skills/sentry-error-monitoring-and-triage/SKILL.md) | Configura captura e triagem de erros no Sentry para web, APIs e aplicativos móveis. |
 | [`mobile-app-observability`](skills/mobile-app-observability/SKILL.md) | Monitora abertura, travamentos e jornadas móveis por versão e faixa de aparelho. |
 | [`desktop-app-observability`](skills/desktop-app-observability/SKILL.md) | Monitora abertura, travamentos e falhas nativas de apps desktop por build, sistema e arquitetura. |
