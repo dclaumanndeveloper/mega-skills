@@ -511,7 +511,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`incident-response`](skills/incident-response/SKILL.md) | Investiga incidentes, executa mitigações autorizadas, verifica a recuperação e conduz a revisão pós-incidente com runbooks. |
 | [`browser-monitoring`](skills/browser-monitoring/SKILL.md) | Monitora jornadas de sites e diagnostica consumo de recursos do navegador local. |
 | [`real-user-monitoring`](skills/real-user-monitoring/SKILL.md) | Instrumenta RUM e mede regressões por jornada, dispositivo e versão com privacidade. |
-| [`docker-compose-performance`](skills/docker-compose-performance/SKILL.md) | Mede, melhora e monitora o desempenho de Docker e Docker Compose, incluindo build de imagem multi-stage, cache e tamanho. |
+| [`docker-compose-performance`](skills/docker-compose-performance/SKILL.md) | Mede, melhora e monitora o desempenho de Docker e Docker Compose, incluindo build multi-stage, cache do BuildKit e tamanho da imagem por plataforma. |
 | [`windows-resource-management`](skills/windows-resource-management/SKILL.md) | Mede gargalos no Windows e aplica ajustes reversíveis. |
 | [`cross-platform-performance`](skills/cross-platform-performance/SKILL.md) | Diagnostica desempenho em diferentes sistemas e avalia upgrades de hardware. |
 | [`home-and-office-network-optimization`](skills/home-and-office-network-optimization/SKILL.md) | Diagnostica e melhora a internet doméstica ou de escritório: Wi-Fi, roteador, latência, DNS e QoS. |

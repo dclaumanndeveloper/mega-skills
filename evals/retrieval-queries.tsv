@@ -200,3 +200,5 @@ grpc-and-protobuf-development	en	dev	generate gRPC stubs from my proto files
 grpc-and-protobuf-development	pt	dev	desenvolver um serviço gRPC com protobuf
 grpc-and-protobuf-development	en	test	propagate deadlines and cancellation across bidirectional RPC streams
 grpc-and-protobuf-development	pt	test	criar cliente e servidor de microsserviços com streaming bidirecional em gRPC
+docker-compose-performance	en	test	why does BuildKit reinstall packages after a source edit on my Docker image for arm64
+docker-compose-performance	pt	test	comparar tamanho das camadas e tempo de build Docker em amd64 e arm64
