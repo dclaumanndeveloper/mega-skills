@@ -33,6 +33,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Validar cenários e contratos comportamentais sintéticos
+        run: python3 evals/test_behavior.py
       - name: Verificar convenções das skills e do README
         run: python3 scripts/check-conventions.py
       - name: Verificar sobreposição entre descrições

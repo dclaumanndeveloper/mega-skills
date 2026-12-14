@@ -27,6 +27,7 @@ For a customer-support agent that started escalating too many tickets after a pr
 ## Reference and related skills
 
 - [Anthropic Skills — Skill Creator](https://github.com/anthropics/skills/tree/main/skills/skill-creator) for the cycle of creating cases, evaluating and refining.
+- [skill-behavioral-testing](../skill-behavioral-testing/SKILL.md)
 - [ai-system-improvement](../ai-system-improvement/SKILL.md) to apply improvements based on the results.
 - [agent-project-onboarding](../agent-project-onboarding/SKILL.md) to prepare repositories used by programming agents.
 - [prompt-versioning-and-release](../prompt-versioning-and-release/SKILL.md) to version and publish prompts.
