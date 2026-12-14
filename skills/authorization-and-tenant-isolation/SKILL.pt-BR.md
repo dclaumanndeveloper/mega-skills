@@ -27,6 +27,7 @@ Para uma API em que o identificador do pedido vem na URL, verifique a organizaç
 
 ## Skills relacionadas
 
+- [secure-support-impersonation](../secure-support-impersonation/SKILL.md) para sessões de suporte em contas de clientes.
 - [authentication-and-session-management](../authentication-and-session-management/SKILL.md) para identidade, login e sessões.
 - [subscription-entitlements-and-quotas](../subscription-entitlements-and-quotas/SKILL.md) para recursos e limites por plano.
 

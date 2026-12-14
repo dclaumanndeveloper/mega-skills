@@ -204,3 +204,5 @@ docker-compose-performance	en	test	why does BuildKit reinstall packages after a 
 docker-compose-performance	pt	test	comparar tamanho das camadas e tempo de build Docker em amd64 e arm64
 authentication-and-session-management	en	test	add passwordless sign-in with WebAuthn and a spare FIDO2 security key
 authentication-and-session-management	pt	test	cadastrar uma passkey para entrar sem senha e recuperar a conta após perder o dispositivo
+secure-support-impersonation	pt	test	quero que o suporte veja a conta como o cliente só durante o chamado e sem pedir a senha
+secure-support-impersonation	en	test	let a support agent view a customer account as the user until the ticket closes
