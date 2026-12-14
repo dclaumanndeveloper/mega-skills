@@ -285,7 +285,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`distributed-consistency-architecture`](skills/distributed-consistency-architecture/SKILL.md) | Define e testa garantias de leitura entre serviços, caches e réplicas após escritas e durante falhas. |
 | [`long-running-operation-architecture`](skills/long-running-operation-architecture/SKILL.md) | Projeta operações de longa duração com HTTP 202, consulta de progresso, cancelamento, retomada por checkpoints e migração entre versões. |
 | [`service-discovery-architecture`](skills/service-discovery-architecture/SKILL.md) | Resolve e atualiza destinos de serviços em execução e valida sua retirada e substituição. |
-| [`workload-failure-isolation`](skills/workload-failure-isolation/SKILL.md) | Isola recursos entre cargas e verifica se fluxos críticos resistem à saturação. |
+| [`workload-failure-isolation`](skills/workload-failure-isolation/SKILL.md) | Isola recursos entre cargas e testa a degradação controlada e a recuperação gradual de fluxos críticos. |
 | [`multi-region-architecture`](skills/multi-region-architecture/SKILL.md) | Projeta e testa a arquitetura multirregião, com roteamento de tráfego, posicionamento de estado, consistência, residência de dados e failover regional. |
 | [`cloud-migration-planning`](skills/cloud-migration-planning/SKILL.md) | Planeja e executa a migração de cargas para a nuvem: inventário, estratégia, ondas, virada e reversão. |
 | [`control-plane-reconciliation`](skills/control-plane-reconciliation/SKILL.md) | Provisiona recursos por estado desejado e valida a reconciliação do ciclo de vida. |
