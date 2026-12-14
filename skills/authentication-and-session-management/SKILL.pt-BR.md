@@ -1,11 +1,13 @@
 ---
 name: authentication-and-session-management
-description: "Use when auditing or implementing application login, account recovery, SSO, MFA, passkeys, or session lifecycle controls. Use ao diagnosticar ou implementar autenticação e gestão de sessões."
+description: "Use when auditing or implementing application login, account recovery, SSO, MFA, passwordless login with WebAuthn/FIDO2 passkeys, or session lifecycle controls. Use ao diagnosticar ou implementar autenticação sem senha com passkeys, chaves de segurança FIDO2 e gestão de sessões."
 ---
 
 # Autenticação e gestão de sessões
 
 ## Parte 1 — Leitura e diagnóstico
+
+Para login sem senha, mapeie o identificador da parte confiável (RP ID), origens HTTPS permitidas por ambiente, navegadores, passkeys sincronizadas e chaves físicas FIDO2 vinculadas ao dispositivo. Defina requisitos de verificação do usuário e recuperação antes do cadastro.
 
 1. Leia os pontos de entrada, provedores de identidade, middlewares e armazenamento de sessões. Mapeie login, registro, vinculação de contas, MFA, recuperação, renovação e logout por tipo de cliente e privilégio.
 2. Identifique quais controles valem para usuários comuns, administradores e contas de emergência. Confira expiração por inatividade e duração máxima, revogação, armazenamento de tokens e comportamento em troca de senha, perda de fator ou desativação de conta.
@@ -23,6 +25,13 @@ Em **modo somente leitura**, entregue fluxos de login, MFA, recuperação e sess
 6. Entregue as alterações, os controles por tipo de conta, as evidências dos testes e as limitações do provedor. Documente como revogar sessões e recuperar acesso administrativo.
 
 Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
+### Autenticação sem senha com passkeys
+
+- **Cadastro.** Use uma biblioteca WebAuthn mantida. Vincule o cadastro à criação verificada da conta ou à reautenticação recente. Use um identificador de usuário estável e opaco e solicite credenciais detectáveis para login sem digitar o nome de usuário. Armazene o ID único da credencial por RP, a chave pública, o vínculo com a conta e os metadados necessários à biblioteca. Mantenha chaves privadas e biometria no autenticador.
+- **Verificação.** No cadastro e no login, gere no servidor um desafio aleatório novo, vincule-o à sessão e à finalidade, defina expiração curta e consuma-o atomicamente em caso de sucesso. Valide tipo de operação, desafio, origem exata permitida, hash do RP ID, presença do usuário e verificação de identidade exigida. No login, valide a assinatura com a chave registrada, confira a titularidade e o identificador de usuário retornado quando presente e renove o identificador da sessão após a validação.
+- **Ciclo de vida.** Permita várias credenciais, nomes e revogação individual. Exija nova verificação para alterações, avise o titular e garanta uma forma de recuperação antes de remover o último fator. Preserve o nível de segurança exigido pela conta durante a recuperação e revise sessões existentes após perda do dispositivo. Trate cancelamento e indisponibilidade do autenticador sem reduzir silenciosamente a proteção.
+- **Validação.** Use contas de teste isoladas e autenticadores virtuais para cadastro, login sem senha, desafios expirados ou reutilizados, origem incorreta, conta divergente e credenciais revogadas. Confirme que apenas um envio concorrente do mesmo desafio tem sucesso. Teste perda de dispositivo com uma segunda credencial e registre os navegadores, plataformas e chaves físicas verificados.
 
 ### Exemplo
 

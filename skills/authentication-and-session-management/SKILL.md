@@ -1,11 +1,13 @@
 ---
 name: authentication-and-session-management
-description: "Use when auditing or implementing application login, account recovery, SSO, MFA, passkeys, or session lifecycle controls. Use ao diagnosticar ou implementar autenticação e gestão de sessões."
+description: "Use when auditing or implementing application login, account recovery, SSO, MFA, passwordless login with WebAuthn/FIDO2 passkeys, or session lifecycle controls. Use ao diagnosticar ou implementar autenticação sem senha com passkeys, chaves de segurança FIDO2 e gestão de sessões."
 ---
 
 # Authentication and session management
 
 ## Part 1 — Reading and diagnosis
+
+For passwordless login, map the relying party ID (RP ID), trusted HTTPS origins per environment, supported browsers, synced passkeys and device-bound FIDO2 security keys. Define user verification and recovery requirements before enrollment.
 
 1. Read the entry points, identity providers, middleware and session storage. Map login, registration, account linking, MFA, recovery, renewal and logout by client type and privilege.
 2. Identify which controls apply to regular users, administrators and emergency accounts. Check idle expiry and maximum lifetime, revocation, token storage and behavior on password change, lost factor or account deactivation.
@@ -23,6 +25,13 @@ In **read-only mode**, deliver the reviewed login, MFA, recovery and session flo
 6. Deliver the changes, the controls by account type, the test evidence and the provider's limitations. Document how to revoke sessions and recover administrative access.
 
 For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
+### Passwordless authentication with passkeys
+
+- **Registration.** Use a maintained WebAuthn library. Bind enrollment to a verified signup or recently reauthenticated account. Use a stable opaque user handle and request discoverable credentials for username-free login. Store the credential ID uniquely per RP, public key, account mapping and authenticator metadata needed by the library. Keep private keys and biometrics on the authenticator.
+- **Verification.** For both ceremonies, generate a fresh random server challenge, bind it to the session and purpose, set a short expiry and consume it atomically on success. Verify ceremony type, challenge, exact allowed origin, RP ID hash, user presence and required user verification. For login, verify the assertion signature using the registered key, check credential ownership and any returned user handle, and rotate the session only after successful verification.
+- **Lifecycle.** Support multiple credentials, labels and individual revocation. Require fresh verification for changes, notify the account owner and ensure a recovery path before removing the last factor. Apply the account's assurance requirements to recovery and review existing sessions after device loss. Handle cancellation and unavailable authenticators without silently weakening authentication.
+- **Validation.** Use isolated test accounts and virtual authenticators for registration, passwordless sign-in, expired or reused challenges, wrong origin, account mismatch and revoked credentials. Verify that only one concurrent submission succeeds. Test loss of one device with a second credential and record actual browser, platform and physical key coverage.
 
 ### Example
 
