@@ -27,6 +27,7 @@ For an API where the order identifier comes in the URL, check the user's organiz
 
 ## Related skills
 
+- [dual-control-and-approval-workflows](../dual-control-and-approval-workflows/SKILL.md) for business approval thresholds and separation of duties.
 - [secure-support-impersonation](../secure-support-impersonation/SKILL.md) for support sessions in customer accounts.
 - [authentication-and-session-management](../authentication-and-session-management/SKILL.md) for identity, login and sessions.
 - [subscription-entitlements-and-quotas](../subscription-entitlements-and-quotas/SKILL.md) for plan-based features and limits.

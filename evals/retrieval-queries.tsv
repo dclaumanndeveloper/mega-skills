@@ -206,3 +206,5 @@ authentication-and-session-management	en	test	add passwordless sign-in with WebA
 authentication-and-session-management	pt	test	cadastrar uma passkey para entrar sem senha e recuperar a conta após perder o dispositivo
 secure-support-impersonation	pt	test	quero que o suporte veja a conta como o cliente só durante o chamado e sem pedir a senha
 secure-support-impersonation	en	test	let a support agent view a customer account as the user until the ticket closes
+dual-control-and-approval-workflows	pt	test	exigir dupla aprovação de reembolsos por alçada de valor e impedir que o solicitante aprove
+dual-control-and-approval-workflows	en	test	add maker-checker approval thresholds so the requester cannot approve their own transfer
