@@ -1,6 +1,6 @@
 ---
 name: api-product-and-developer-portal
-description: "Use when offering an API as a product: developer portal, onboarding, API keys, plans and quotas, sandbox, versioning and deprecation policy, support, and usage analytics. Use ao oferecer uma API como produto: portal do desenvolvedor, onboarding, chaves de API, planos e cotas, ambiente de testes, política de versões e descontinuação, suporte e métricas de uso."
+description: "Use when offering an API as a product: developer portal, onboarding, customer API key security, rotation and revocation, plans and quotas, sandbox, versioning and deprecation policy, support, and usage analytics. Use ao oferecer uma API como produto: portal do desenvolvedor, onboarding, segurança, rotação e revogação de chaves de API, planos e cotas, ambiente de testes, política de versões e descontinuação, suporte e métricas de uso."
 ---
 
 # API as a product and the developer portal
@@ -15,6 +15,8 @@ This skill covers the **experience and operation of a public or partner API**. T
 4. Define the plans: free, paid and by contract, with rate and volume limits, behavior on exceeding (a clear error, not a surprise block), usage-based billing when there is any and what each plan includes in support and service level.
 5. Define the lifecycle: version policy, minimum notice period to deprecate, channel for communicating changes and how to migrate.
 
+For reviews of API keys issued to customers, inventory the owner, tenant, environment, scopes, allowed sources, expiry and last use by public identifier. Flag keys with no expiry or owner, inactivity or excessive privileges. Trace storage, log exposure and revocation propagation to each gateway and replica without collecting secrets.
+
 In **read-only mode**, deliver the findings about the existing API's experience in the format `Severity | Origin | Evidence | Applicability/State | Recommended action`, without changing the project.
 
 ## Part 2 — Implementation and validation
@@ -25,6 +27,13 @@ In **read-only mode**, deliver the findings about the existing API's experience 
 4. Offer proportional support: a question base, a contact channel, response time per plan and an issue-report template with the request's correlation identifier.
 5. Communicate changes in advance: a deprecation notice with a date, warning headers in responses, a migration guide and tracking of who still uses the old version before turning it off.
 6. Measure and improve: time to first call, error rate per route, most used routes, onboarding drop-off and developer satisfaction, and review the journey based on these data.
+
+### Customer API key security
+
+1. For verification-only opaque keys, generate a public identifier and a high-entropy secret using a cryptographic random generator. Display the secret once over TLS. Store only its hash and compare in constant time. Send keys in a protected header and redact values from logs and traces. For recoverable secrets such as shared signing keys, use [credential management](../secrets-and-credential-management/SKILL.md).
+2. On each request check status, expiry, tenant, environment, action scope and resource access. Enforce source restrictions using mTLS identity or a network address verified by a trusted proxy. Never rely on the Origin header alone.
+3. For planned rotation, issue a replacement with bounded overlap, confirm migration by identifier and revoke the old key by the deadline. On suspected exposure revoke without overlap. Invalidate caches across regions, cap entry lifetimes by both the revocation deadline and key expiry, and deny access if status cannot be confirmed within that window.
+4. Alert owners to volume deviations, unusual sources and spikes in denials by identifier. Use synthetic keys to test uninterrupted rotation, expiry, insufficient scope, denied sources, tenant switching and sandbox keys in simulated production. Simulate a lost invalidation event with a warm cache. Deliver the maximum observed time to rejection across replicas, alert evidence and outstanding risks.
 
 ## Delivery
 
