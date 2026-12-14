@@ -28,6 +28,7 @@ Para reduzir custo, envie perguntas simples a um modelo menor, deixe as complexa
 ## Referência e skills relacionadas
 
 - [Vercel AI Gateway](https://vercel.com/docs/ai-gateway) para roteamento e fallback de modelos.
+- [local-llm-inference](../local-llm-inference/SKILL.md) para dimensionar e testar a inferência local.
 - [llm-observability-and-cost-control](../llm-observability-and-cost-control/SKILL.md) para métricas e contabilização de tentativas.
 - [agent-evaluation-and-regression](../agent-evaluation-and-regression/SKILL.md) para validar qualidade e compatibilidade.
 

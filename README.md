@@ -197,11 +197,11 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Desenvolvimento | 109 |
 | Entrega e CI/CD | 14 |
 | Operação e desempenho | 31 |
-| IA e agentes | 30 |
+| IA e agentes | 31 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 31 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **375** |
+| **Total do repositório** | **376** |
 
 ### Segurança
 
@@ -541,6 +541,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`rag-and-grounded-answers`](skills/rag-and-grounded-answers/SKILL.md) | Implementa busca em Git, Notion e Google Drive com respostas citadas e controle de acesso. |
 | [`rag-retrieval-and-grounding-evaluation`](skills/rag-retrieval-and-grounding-evaluation/SKILL.md) | Avalia recuperação de evidências, fundamentação, citações e abstenção em RAG. |
 | [`llm-observability-and-cost-control`](skills/llm-observability-and-cost-control/SKILL.md) | Instrumenta chamadas a modelos, agentes e pipelines RAG com métricas, rastreamento e controle de custos. |
+| [`local-llm-inference`](skills/local-llm-inference/SKILL.md) | Dimensiona e valida inferência local com Ollama, llama.cpp ou vLLM, incluindo memória, latência e qualidade. |
 | [`llm-routing-and-fallback`](skills/llm-routing-and-fallback/SKILL.md) | Configura seleção de modelos e fallback entre provedores com testes de compatibilidade e falhas. |
 | [`prompt-versioning-and-release`](skills/prompt-versioning-and-release/SKILL.md) | Versiona, avalia, publica e reverte prompts de aplicações, agentes e pipelines RAG. |
 | [`ai-progressive-delivery`](skills/ai-progressive-delivery/SKILL.md) | Implanta mudanças de IA em etapas, compara versões e testa a reversão. |

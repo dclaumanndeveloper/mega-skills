@@ -188,3 +188,7 @@ ai-context-engineering	en	dev	select code excerpts for a coding agent with a lim
 ai-context-engineering	pt	dev	quais arquivos devo enviar ao agente para reduzir tokens no monorepo
 ai-context-engineering	en	test	my coding assistant loses important callers when a large repo exceeds its context window
 ai-context-engineering	pt	test	o contexto do agente ficou grande demais e perdeu os testes do código compartilhado
+local-llm-inference	en	dev	run a local LLM offline with Ollama
+local-llm-inference	pt	dev	qual quantização GGUF cabe na VRAM do meu computador
+local-llm-inference	en	test	my vLLM server runs out of GPU memory with concurrent prompts
+local-llm-inference	pt	test	quero usar um modelo de linguagem no notebook sem internet com llama.cpp
