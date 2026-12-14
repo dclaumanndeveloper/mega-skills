@@ -222,3 +222,7 @@ distributed-coordination-and-leader-election	pt	test	implementar eleição de l�
 distributed-coordination-and-leader-election	en	test	use distributed locks and fencing tokens to reject stale writes after leader failover
 service-mesh-architecture	pt	test	comparar Istio e Linkerd para implantar uma malha de serviços com mTLS entre microsserviços
 service-mesh-architecture	en	test	evaluate service mesh overhead and enforce workload authorization for east-west traffic
+distributed-consistency-architecture	pt	test	garantir leituras monotônicas e visibilidade após escrita entre réplicas e caches
+distributed-consistency-architecture	en	test	prevent stale reads across caches and replicas with read-your-writes consistency
+long-running-operation-architecture	pt	test	acompanhar o progresso de uma operação assíncrona de longa duração com HTTP 202 e permitir cancelamento
+long-running-operation-architecture	en	test	design a long-running operation with status polling and checkpoint recovery after restart
