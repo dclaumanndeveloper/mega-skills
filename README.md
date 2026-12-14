@@ -220,7 +220,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`email-domain-authentication`](skills/email-domain-authentication/SKILL.md) | Configura SPF, DKIM e DMARC e valida o alinhamento e a entrega dos remetentes autorizados. |
 | [`cloud-iam-least-privilege`](skills/cloud-iam-least-privilege/SKILL.md) | Revisa o acesso efetivo na nuvem e reduz permissões com testes e reversão. |
 | [`oauth-app-consent-governance`](skills/oauth-app-consent-governance/SKILL.md) | Revisa consentimentos OAuth de terceiros e valida redução, aprovação e revogação de acessos. |
-| [`authentication-and-session-management`](skills/authentication-and-session-management/SKILL.md) | Audita e implementa login, SSO, MFA, passkeys, recuperação de conta e revogação de sessões. |
+| [`authentication-and-session-management`](skills/authentication-and-session-management/SKILL.md) | Audita e implementa login, SSO, MFA, passkeys com WebAuthn/FIDO2, recuperação de conta e revogação de sessões. |
 | [`enterprise-sso-and-user-provisioning`](skills/enterprise-sso-and-user-provisioning/SKILL.md) | Implementa e revisa SSO corporativo (SAML, OIDC) e provisionamento com SCIM e desligamento de usuários. |
 | [`authorization-and-tenant-isolation`](skills/authorization-and-tenant-isolation/SKILL.md) | Implementa RBAC, ABAC e isolamento de dados e operações entre organizações. |
 | [`security-threat-modeling`](skills/security-threat-modeling/SKILL.md) | Modela ameaças com evidências do projeto e orienta a implementação e validação de controles defensivos. |

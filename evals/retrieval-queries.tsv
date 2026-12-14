@@ -202,3 +202,5 @@ grpc-and-protobuf-development	en	test	propagate deadlines and cancellation acros
 grpc-and-protobuf-development	pt	test	criar cliente e servidor de microsserviços com streaming bidirecional em gRPC
 docker-compose-performance	en	test	why does BuildKit reinstall packages after a source edit on my Docker image for arm64
 docker-compose-performance	pt	test	comparar tamanho das camadas e tempo de build Docker em amd64 e arm64
+authentication-and-session-management	en	test	add passwordless sign-in with WebAuthn and a spare FIDO2 security key
+authentication-and-session-management	pt	test	cadastrar uma passkey para entrar sem senha e recuperar a conta após perder o dispositivo
