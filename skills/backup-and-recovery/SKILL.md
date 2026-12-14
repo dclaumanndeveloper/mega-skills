@@ -37,6 +37,8 @@ Detect the data that must be protected, automate copies, test recovery and use t
 
 Deliver the protected inventory, the retention policy, the configured automation, the restore test result with measured times and the gaps that remain open.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If a migration affects the database and the uploads are on a Docker volume, first restore into an isolated database and volume from a coherent point. Validate a record together with its associated file. Redirect traffic only after validating the restored state and confirming authorization for the switch.

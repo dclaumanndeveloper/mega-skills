@@ -21,6 +21,8 @@ description: "Use when a service publishes events to subscriber-managed HTTP end
 
 Deliver the subscription and delivery contract, the table of attempts and states, the registration and revocation controls and the test results. Use `transactional-inbox` when the scope includes the receiver.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To send events to customer endpoints, sign each delivery, record the result per recipient, resend with progressive backoff and disable endpoints that fail for too long, notifying the owner.

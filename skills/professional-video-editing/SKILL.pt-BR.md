@@ -35,6 +35,8 @@ Entregue vídeos editados e verificados a partir de material bruto, de uma timel
 
 Reproduza cada render final e confira continuidade, sincronismo, inteligibilidade, enquadramento, legibilidade, cortes no início e no fim e aderência à duração. Use inspeção técnica para confirmar as especificações e registre o que não pôde ser verificado. Entregue vídeos, legendas solicitadas e notas de revisão com timestamps quando aplicável. Se houver publicação autorizada, encaminhe os arquivos aprovados para [social-content-publishing](../social-content-publishing/SKILL.md). Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Em uma entrevista multicâmera, sincronize os planos e confira o alinhamento ao longo do vídeo. Monte o corte horizontal, nivele as vozes e revise as legendas. Para o vertical, acompanhe o falante por plano e use quadro dividido quando as reações dos dois forem essenciais. Reproduza os dois renders e confirme que textos e rostos ficam visíveis.

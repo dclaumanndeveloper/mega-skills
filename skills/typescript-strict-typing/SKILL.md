@@ -29,6 +29,8 @@ In **read-only mode**, deliver the baseline and plan as `Severity | Source | Evi
 
 Deliver the compiler configuration changes, before-and-after error and `any` counts, the boundary validation added, remaining suppressions with reasons, and the CI rule that keeps the codebase strict.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To turn on `strict` in a 200-file Node API, start with `strict` for new and migrated folders, type `req.body` as `unknown`, validate it with a schema, derive the handler's input type from that schema, fix the resulting errors per folder, and add a CI check that fails on new `any`.

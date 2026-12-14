@@ -21,6 +21,8 @@ description: "Use when building or reviewing bulk CSV and XLSX data import and e
 5. Test small and large files, invalid formats, concurrent duplicates, partial failure, resume, permission revocation and isolation between accounts. Check the totals of rows read, accepted, rejected and exported, plus the fields and filters of samples.
 6. Deliver the changes, sample files, test evidence and diagnostic instructions for interrupted or rejected tasks.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To import customers by CSV, show a preview with the invalid rows and the reason, handle duplicates by business key updating only the allowed fields, process in per-row atomic batches and generate an error report the person downloads and fixes without resending the correct rows.

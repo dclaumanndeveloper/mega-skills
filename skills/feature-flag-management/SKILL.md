@@ -1,6 +1,6 @@
 ---
 name: feature-flag-management
-description: "Use when implementing and testing feature flags, managing authorized audience rollouts, or retiring flags and their old code paths (e.g. feature toggles, gradual rollout to a percentage of users, kill switch, clean up obsolete flags). Use também para implementar feature flags, gerenciar liberações por público e remover flags antigas (p. ex.: feature toggles, liberação gradual para parte dos usuários, chave de desligamento, limpar flags obsoletas)."
+description: "Use when implementing and testing feature flags, managing authorized audience rollouts, or retiring flags and their old code paths (e.g. feature toggles, gradual rollout to a percentage of users, kill switch, clean up obsolete flags). Use também para implementar feature flags, gerenciar liberações por público e remover flags antigas (p. ex.: feature toggles, liberação gradual para parte dos usuários, chave de desligamento, limpar flags obsoletas). Use para ligar ou desligar recursos em produção sem novo deploy."
 ---
 
 # Feature flags and audience rollout
@@ -25,6 +25,8 @@ Implement controls that turn features on by environment or audience. Test both p
 
 - Once the decision to keep or retire the feature is confirmed, check for versions still running, consumers and dependencies. Remove the obsolete path and the flag usage with regression tests. Remove the configuration from the provider after confirming that active clients no longer query it.
 - Deliver the changes, tests, state per environment, groups released, metrics, the turn-off procedure and the retirement deadline. Report the operations prepared or executed and the pending checks. In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimal check and record what was left out of scope or pending instead of failing.
+
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
 
 ### Example
 

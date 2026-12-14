@@ -27,6 +27,8 @@ In **read-only mode**, deliver the matrix `episode or feed | requirement | state
 
 Deliver the finished episode, the metadata and show notes, the transcript, the validated feed, the rights record and the initial metrics. Record directories and apps not yet verified. Publishing on behalf of third parties requires authorization.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For an episode with a guest, confirm the publication authorization, treat the audio, generate chapters and the reviewed transcript, publish on the hosting service with a new GUID, validate the feed and check that it appears in the main directory.

@@ -27,6 +27,8 @@ description: "Use when designing or implementing recurring schedules and asynchr
 2. Concilie ocorrências esperadas com registros persistidos de início e de resultado final. Diferencie disparo ausente, execução atrasada em andamento, falha definitiva e evidência indisponível. Agrupe retentativas na ocorrência original e registre conclusões tardias sem apagar o atraso.
 3. Monitore o verificador por um sinal periódico e uma rota de alerta independentes. Em homologação, interrompa o agendador antes de uma ocorrência e confira o alerta de disparo ausente mesmo sem logs do job. Teste também worker travado, falha definitiva, pausa autorizada e recuperação. Registre roteamento, prazos e evidências.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um job que envia um relatório toda manhã, defina o fuso e o tratamento de janelas perdidas, impeça execuções duplicadas entre réplicas e teste a queda do worker no meio do processamento.

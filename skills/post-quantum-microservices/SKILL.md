@@ -36,6 +36,8 @@ Implement a runnable service and its integrations. Use [post-quantum-api-securit
 - Verify the negotiated profile per hop in a test environment. Test incompatible peers, credential rotation, and latency impact. Record measured hops and dependencies on target infrastructure.
 - Deliver runnable code, contracts, and configuration. Summarize data ownership, integrations, post-quantum coverage, and pending work. Include migration and rollback order for extractions.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 When extracting orders, keep a single writer during initial copy and synchronization. Verify parity before transferring authority and routing traffic. Use an outbox to publish changes and handle repeat deliveries in consumers. If the broker lacks the hybrid profile, document producer and consumer gaps separately and validate the upgrade before requiring the profile on those hops.

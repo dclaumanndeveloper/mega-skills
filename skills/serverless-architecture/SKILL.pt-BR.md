@@ -25,6 +25,8 @@ Em **modo somente leitura**, entregue a matriz `função ou gatilho | limite rel
 
 Entregue o desenho por função, os limites e a política de concorrência, a estratégia de nova tentativa e de reversão, o modelo de custo e as evidências dos testes. Registre gatilhos, plataformas e cargas ainda não verificados.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Em uma função que processa uploads, torne o handler idempotente pela chave do objeto, limite a concorrência para não saturar o banco, configure fila de mensagens mortas e teste a entrega duplicada do mesmo evento.

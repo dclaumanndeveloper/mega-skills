@@ -39,6 +39,8 @@ ML-KEM é um mecanismo de encapsulamento de chaves. ML-DSA e SLH-DSA são algori
 - Se precisar manter compatibilidade legada, delimite os clientes autorizados, meça uso e falhas de negociação, defina prazo e critérios para encerrar a exceção e registre a estratégia de reversão. Se o perfil for obrigatório, trate negociação incompatível como falha.
 - Entregue as mudanças e um resumo com controles implementados, cobertura pós-quântica por trecho ou componente, testes executados e pendências, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Registre dependências de infraestrutura quando uma mudança no código da API não alcançar o ponto de terminação TLS.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para planejar a migração, inventarie onde há TLS, assinaturas e chaves de longa duração, priorize os dados que precisam permanecer confidenciais por anos e teste o suporte a algoritmos híbridos no ambiente de homologação.

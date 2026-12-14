@@ -20,6 +20,8 @@ description: "Use when implementing or tuning application search with database f
 4. For autocomplete, use prefix indexing or engine suggesters. Debounce and cancel stale requests, limit suggestions, enforce permissions, and rank by popularity and relevance without exposing sensitive terms. Handle empty, short, and misspelled input and measure keystroke-to-result latency. Tune analyzers, weights, synonyms, and typo tolerance against reference queries. Compare relevance before and after and test pagination, updates, deletion, reprocessing, outages, and account isolation.
 5. Deliver changes, relevance and latency results, and operational procedures. Track no-result queries, errors, and index lag with minimal retention of personal search data.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For irrelevant product results, begin with database full-text search, create a query set with expected results, tune weights and synonyms, and measure relevance before and after.

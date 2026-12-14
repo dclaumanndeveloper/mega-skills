@@ -20,6 +20,8 @@ description: "Use when designing analytics facts, dimensions, or a star schema a
 
 Deliver the star schema, the granularity statement, the matrix of dimensions and metrics, the load strategy and the reconciliation results.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For sales by product and customer, define the fact table's grain, create the dimensions and test that summing across different dimensions doesn't count the same value twice.

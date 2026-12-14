@@ -31,6 +31,8 @@ Planeje, ensaie e verifique a transferência de dados. Preserve a origem e trate
 
 Inclua mapeamento, comandos ou configuração, resultados do ensaio, evidências de paridade, divergências aceitas, checkpoints, tempo medido e plano de troca e recuperação. Informe quais etapas foram ensaiadas ou executadas e o estado de cada ambiente. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para mover MySQL para PostgreSQL, teste a conversão de timestamps e tipos numéricos antes da carga completa. Valide a cópia e aplique as alterações acumuladas. Antes de redirecionar as escritas, confirme a paridade no checkpoint final e o procedimento para reconciliar dados que chegarem após a troca.

@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue o inventário, a classificação, as ondas
 
 Entregue o inventário, a classificação por estratégia, o plano de ondas, os resultados dos ensaios, a virada e a reversão de cada carga, a comparação de custo e o que permaneceu sem verificar.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para uma aplicação web com banco e um job agendado em um servidor próprio, classifique como replatform, mapeie as dependências observadas no tráfego, ensaie a onda com uma cópia dos dados, reduza o TTL do DNS e faça a virada com o servidor antigo mantido para reversão.

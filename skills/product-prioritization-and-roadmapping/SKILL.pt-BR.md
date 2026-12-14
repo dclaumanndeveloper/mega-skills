@@ -20,6 +20,8 @@ description: "Use when deciding what to build and in what order: scoring opportu
 4. Comunique a decisão com os itens que ficaram de fora e o motivo, o que mudaria a prioridade e quando haverá nova revisão. Para pedidos que não entram, registre o critério aplicado em vez de apenas recusar.
 5. Entregue a lista priorizada com notas e justificativas, o roadmap, as premissas a validar e o registro da decisão. Em decisões de preço ou pacote, de experimento ou de estimativa, use as skills relacionadas.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para dez pedidos de funcionalidade e um time, pontue cada um com RICE usando os dados de uso, separe o pedido contratual que tem data, teste o ranking com esforço pessimista e publique um roadmap de três horizontes com a métrica esperada e a data da próxima revisão.

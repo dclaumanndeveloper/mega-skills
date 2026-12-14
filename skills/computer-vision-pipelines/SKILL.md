@@ -29,6 +29,8 @@ In **read-only mode**, deliver findings about the existing pipeline using `Sever
 
 Deliver the task and metrics, data and capture conditions, evaluation by class and condition, versioned model and preprocessing, thresholds and review flow, privacy and monitoring plans, and limitations.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To detect missing hard hats on construction sites, fine-tune a detector with images from multiple sites and time periods. Split by site, measure recall in low light, blur faces unrelated to detection, and route low-confidence cases for human review.

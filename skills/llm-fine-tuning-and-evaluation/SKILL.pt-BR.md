@@ -30,6 +30,8 @@ Em **modo somente leitura**, entregue a avaliação no esquema `Severidade | Ori
 
 Entregue a decisão de fazer fine-tuning com as alternativas testadas, a descrição e a auditoria do dataset, a configuração de treino, as tabelas de avaliação antes e depois, os resultados de regressão, a comparação de custo e latência e o plano de liberação e reversão.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um assistente de suporte responder em um formato JSON fixo, teste primeiro saídas estruturadas com o modelo base. Se 8% das respostas ainda falharem, treine um adaptador LoRA com 2.000 exemplos revisados, separe 300 para avaliação e promova o modelo somente se a taxa de JSON válido e a qualidade das respostas superarem a linha de base sem regressão no conjunto de habilidades gerais.

@@ -21,6 +21,8 @@ description: "Use when an application needs host-managed plugin extension points
 
 Deliver the extension contract, manifest, compatibility matrix, reference plugin or implementation plan, and test results.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Define extension points and a manifest with a contract version. Implement the lifecycle for installation, activation, upgrades, and deactivation, and verify that an incompatible plugin is rejected.

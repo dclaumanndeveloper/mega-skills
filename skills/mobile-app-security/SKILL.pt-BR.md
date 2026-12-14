@@ -26,6 +26,8 @@ Em **modo somente leitura**, entregue a matriz `superfície | dado ou ação sen
 
 Entregue a matriz de superfícies, as configurações por plataforma, as evidências dos testes e o plano de rotação de pinning e de reversão. Registre versões, SDKs e dispositivos ainda não verificados. Analise apps de terceiros somente com autorização.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Em um app com login por token, confirme que o token fica no Keychain e no Keystore e que o backup do sistema não o inclui. Teste um deep link de redefinição com parâmetros adulterados e verifique que o servidor recusa o token depois do logout.

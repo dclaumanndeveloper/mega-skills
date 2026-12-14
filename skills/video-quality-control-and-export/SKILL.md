@@ -19,6 +19,8 @@ description: "Use when inspecting or exporting vertical and horizontal videos fo
 4. Inspect and play each exported file. Check the start, middle, end and the passages with earlier failures. For animations, verify that the intended motion appears in the scenes. If an authorized preview exists on the platform, compare playback after processing and record the differences.
 5. Deliver the files per destination, the export parameters and the result of the checks. Record source defects and checks that remained pending.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Before exporting a video for social networks, check the audio, legibility on a small screen and the safe margins, export in vertical and horizontal ratios and verify the final file on the device.

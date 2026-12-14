@@ -15,6 +15,8 @@ Inventory user tasks and the interface text that guides decisions. Map each mess
 2. Integrate copy into existing message catalogs with complete sentences, placeholders and context for translation. Associate errors with inputs and announce status changes through appropriate accessibility semantics. Preserve legal or financial wording that requires approval until its owner reviews changes.
 3. Verify the copy in context, including narrow screens, long translations, keyboard and assistive technology, as well as error, retry and confirmation flows. Deliver the message inventory, changes, and validation evidence.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For canceling a subscription, specify the effective date, retain the user's option to go back, and show completion only after the server confirms it.

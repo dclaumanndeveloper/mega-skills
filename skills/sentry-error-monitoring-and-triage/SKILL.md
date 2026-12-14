@@ -20,6 +20,8 @@ description: "Use when instrumenting or triaging Sentry errors for web, API, or 
 4. Limit upload credentials to CI and filter data before sending. Set alerts based on impact, environment, and volume, using authorized channels and permissions.
 5. Generate a synthetic error per available platform in authorized staging. Check environment, release, grouping, resolved stack, and that sensitive data is absent. Record changes, evidence, and platforms awaiting validation.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a web app, configure release-aware error capture and source maps, remove personal data from events, and triage issues by frequency and user impact.

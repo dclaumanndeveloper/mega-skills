@@ -29,6 +29,8 @@ In **read-only mode**, deliver findings about the existing proposal or business 
 
 Deliver the one-page summary and request, evidence of the problem, comparison of options, costs and benefits with assumptions, risks, recommendation, and phased plan. For an RFP, include a compliance matrix covering each requirement.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To propose replacing a monitoring system, compare keeping it, migrating, and buying. Estimate three-year total costs with ranges, describe migration risk, and request approval for a two-month pilot with clear criteria for proceeding or stopping.

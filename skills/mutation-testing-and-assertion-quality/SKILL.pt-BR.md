@@ -20,6 +20,8 @@ description: "Use when diagnosing weak assertions, running mutation tests, or in
 4. Publique o relatório como artefato do CI. Se houver um limite obrigatório aprovado para a métrica, baseie-o na referência inicial e defina como tratar falhas de infraestrutura, relatórios incompletos e mudanças no escopo.
 5. Entregue os testes ajustados, a configuração do CI, a comparação antes e depois e os comandos de reprodução. Identifique módulos e condições que ficaram fora da validação.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se uma função tem cobertura alta mas poucos testes falham ao alterá-la, rode a análise de mutação, identifique os mutantes sobreviventes, reforce as asserções e integre a verificação ao CI.

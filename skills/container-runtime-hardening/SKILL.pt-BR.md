@@ -27,6 +27,8 @@ Entregue as configurações versionadas, a matriz revisada, as evidências dos t
 
 Consulte `../docker-compose-performance/SKILL.md` para desempenho e `../sbom-and-artifact-provenance/SKILL.md` para origem e assinatura da imagem. Em instalação parcial, use a documentação do runtime e os controles equivalentes do projeto.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um contêiner que roda como root com o socket do Docker montado, rode como usuário sem privilégios, remova a montagem e as capacidades extras e confirme que a aplicação inicia e passa nos testes.

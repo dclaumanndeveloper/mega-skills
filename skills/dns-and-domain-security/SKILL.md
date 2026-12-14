@@ -27,6 +27,8 @@ Deliver the inventory, the zone and delegation diff, evidence of resolution and 
 
 See `../tls-certificate-and-pki-management/SKILL.md` for certificates and `../system-decommissioning/SKILL.md` for decommissioning. In a partial installation, use the equivalent procedures of the registrar and the DNS provider.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Before migrating the DNS zone to another provider, inventory all the records, replicate them at the new provider, confirm resolution before switching the delegation and enable the domain's transfer lock.

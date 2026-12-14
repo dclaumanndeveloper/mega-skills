@@ -23,6 +23,8 @@ description: "Use when designing, auditing or automating spreadsheets in Excel o
 6. Test known scenarios by hand, change each main input, and verify outputs. Insert and remove rows, test boundary, blank, and invalid values, and verify that automation is idempotent and handles partial failures. Reconcile final results with the source.
 7. Deliver the restructured spreadsheet, documentation of purpose, inputs, assumptions and refresh steps, embedded checks, scripts, test evidence, and accepted residual risks.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a budget model that breaks when rows are inserted, move assumptions to an input sheet, convert data to a structured table with named ranges, replace constants in formulas with references, reconcile totals to the ledger, and protect formula cells.

@@ -27,6 +27,8 @@ Em **modo somente leitura**, entregue a matriz `risco | técnica | ferramenta e 
 
 Entregue a configuração versionada das ferramentas, a linha de base, a política de bloqueio e de supressão, as evidências dos testes de detecção e o plano de implantação gradual e reversão. Registre linguagens, serviços e gatilhos ainda sem cobertura.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Em um repositório sem análise estática, ative a ferramenta em modo informativo por duas semanas, registre os achados existentes como linha de base e passe a bloquear apenas achados novos de severidade alta. Prove a detecção com um padrão inseguro de teste em uma branch descartável.

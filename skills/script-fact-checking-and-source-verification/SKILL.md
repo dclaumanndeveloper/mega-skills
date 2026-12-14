@@ -18,6 +18,8 @@ description: "Use when fact-checking video scripts or auditing and correcting pr
 2. In produced videos, preserve the master and map the corrections by segment and track. Adjust and check voice, on-screen text, charts, captions and their references. For published videos, prepare the correction note or the replacement version as appropriate. Update the publication when authorized.
 3. Review the final script or replay the export. Compare the corrected passages with the sources and verify the consistency of dates, numbers, units and quotes across tracks. Deliver the revised version, the change log and the questions still inconclusive.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 In a script with statistics, verify each claim against a primary source, record the link and date, fix whatever is wrong or unsourced and review the finished video for the same problem.

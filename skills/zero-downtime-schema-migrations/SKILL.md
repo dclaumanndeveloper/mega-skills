@@ -28,6 +28,8 @@ Plan changes that are compatible with live traffic and simultaneous versions. Co
 - Record the duration of the DDL and the backfill, the pressure on the database and replicas and the behavior of the main flow. In case of an indeterminate result, check the catalog, the migration history and the checkpoints before repeating.
 - Deliver code, migrations, deploy steps, results and pending items, reporting risks and findings in the minimal schema `Severity | Origin | Evidence | Applicability/State | Recommended action`. Tie the criteria to the [release review](../release-readiness-review/SKILL.md). If there is an authorized production run, check the revision and the service's health after each step. In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimal check and record what was left out of scope or pending instead of failing.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To add a required column, first create it as nullable. Deploy the write of the new field and backfill the old records in batches without overwriting values written by the application. Check that all active writers fill the field and that no nulls remain before validating the constraint through the database's mechanism.

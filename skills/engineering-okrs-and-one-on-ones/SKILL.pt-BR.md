@@ -30,6 +30,8 @@ Em **modo somente leitura**, entregue os achados no esquema `Severidade | Origem
 
 Entregue o documento de OKRs com linhas de base, metas, responsáveis e método de pontuação, o acompanhamento e a cadência de revisão, o formato dos 1:1 com modelo de pauta e regras para as anotações e a revisão de fim de período com as lições aprendidas.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um time de plataforma, troque "migrar o CI para o novo runner" pelo objetivo "Builds rápidos e confiáveis" com os resultados-chave "tempo mediano de CI de 18 para 8 minutos" e "falhas por testes instáveis de 12% para menos de 3% das execuções". Revise-os a cada duas semanas e use o 1:1 semanal para remover os bloqueios de cada pessoa.

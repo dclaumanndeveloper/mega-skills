@@ -20,6 +20,8 @@ description: "Use when storing or querying points, polygons, distances, or servi
 
 Deliver the schema and coordinate conventions, the pilot or proposed query, boundary rules, and functional and performance results.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To find stores within 5 km, store coordinates using a geographic type with a spatial index, confirm GeoJSON longitude-latitude order, compute distance in meters, and test a point on the boundary and a store outside the search area.

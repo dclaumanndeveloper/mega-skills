@@ -18,6 +18,8 @@ description: "Use when selecting timestamped excerpts or editing and exporting s
 3. Sync captions to the edited timeline. Review names, numbers, volume and audio cuts. Export according to each channel's current specifications and play the exported files.
 4. Check that each clip works on its own and preserves the meaning of the original. Validate framing, duration, sharpness and sync. Deliver the clips, the captions when requested and the list linking each file to the intervals of the source video.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 From an hour-long talk, select passages with clear beginnings and ends, cut each one with captions in vertical ratio, validate the audio and export with title and description.

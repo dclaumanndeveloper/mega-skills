@@ -20,6 +20,8 @@ description: "Use when designing or improving the first-use experience of a prod
 4. Instrumente as etapas e o marco com eventos nomeados e consistentes e defina as métricas de proteção, como reclamações, cancelamentos e tickets de suporte. Valide a mudança com um experimento quando houver tráfego suficiente e, caso contrário, compare coortes com cautela e registre as limitações.
 5. Entregue as alterações, o marco e as métricas definidas, o resultado do teste e o plano de acompanhamento. Registre o que foi adiado e as hipóteses ainda sem evidência.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se metade dos cadastros não cria o primeiro projeto, defina esse evento como ativação, ofereça um projeto de exemplo no estado vazio, envie um lembrete só a quem não concluiu a etapa em dois dias e compare a taxa de ativação com um grupo de controle.

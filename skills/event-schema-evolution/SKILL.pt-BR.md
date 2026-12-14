@@ -22,6 +22,8 @@ Em **modo somente leitura**, entregue contratos de eventos e riscos de compatibi
 - Para CDC, confirme o comportamento do conector diante do DDL e a sequência com [change-data-capture](../change-data-capture/SKILL.md). Em ambiente autorizado, verifique publicação, leitura, replay e métricas de adoção. Preserve leitores necessários pelo prazo de retenção ou documente o mecanismo que converte o histórico antes de remover a versão antiga.
 - Entregue alterações, matriz de compatibilidade verificada, testes, ordem de implantação e procedimento de reversão. Informe quais etapas foram executadas e quais ainda dependem de acesso ou autorização.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para trocar um identificador numérico por texto, preserve o campo existente durante a transição e introduza um campo de texto compatível com o formato. Teste consumidores novos com eventos antigos e consumidores antigos com eventos novos antes de liberar. Só retire o caminho antigo após confirmar a adoção e o tratamento dos eventos retidos.

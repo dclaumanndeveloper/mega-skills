@@ -31,6 +31,8 @@ Audite a medição atual e implemente eventos, coleta e painéis de acordo com a
 
 Inclua inventário, plano de eventos, alterações na coleta, consultas ou painéis, evidências de reconciliação e pendências por ambiente, reportando lacunas e divergências no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Registre divergências em investigação e links dos painéis quando verificados. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para checkout, registre a abertura no cliente e a conclusão após a confirmação do pedido no servidor. Use um identificador estável da conclusão para deduplicar retries. Compare o funil com os pedidos confirmados no mesmo período e na mesma população antes de usar a métrica em um teste A/B.

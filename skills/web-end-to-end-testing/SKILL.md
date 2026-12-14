@@ -27,6 +27,8 @@ In **read-only mode**, deliver a matrix using `Journey | Current coverage | Pref
 
 Deliver the suite, CI configuration, data and isolation policy, measured flakiness rate, and runtime. Record uncovered browsers, journeys, and integrations.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For checkout, create a product and account through an API, simulate the payment provider, drive the interface using role-based selectors, and confirm the order completes. Run the suite ten times in CI before making it a required check.

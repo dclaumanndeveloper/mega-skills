@@ -22,6 +22,8 @@ Em **modo somente leitura**, entregue testes intermitentes, causas prováveis e 
 4. Execute o cenário isolado, a suíte relevante e repetições em série e em paralelo nas condições em que a falha aparecia. Compare os resultados com a referência, indicando episódios observados e número de execuções. Registre condições que ficaram sem validação.
 5. Entregue as alterações, a evidência anterior e posterior e os comandos de reprodução. Se houver isolamento temporário autorizado de um teste, registre responsável, prazo e condição de retorno à suíte.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se um teste de integração falha uma vez em dez, rode-o em repetição registrando semente e ordem, encontre a dependência de tempo ou de estado compartilhado, corrija a causa e confirme com várias execuções.

@@ -28,6 +28,8 @@ In **read-only mode**, deliver a feature-by-environment matrix and findings usin
 
 Deliver the support policy, feature-by-environment matrix, fixes and rationale, test results by environment, and accepted limitations.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If checkout breaks in an in-app browser that lacks a payment API, detect the missing feature, offer a conventional form, test in that environment, and record support as “functional with degraded features.”

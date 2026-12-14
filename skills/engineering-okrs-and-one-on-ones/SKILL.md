@@ -30,6 +30,8 @@ In **read-only mode**, deliver findings as `Severity | Source | Evidence | Appli
 
 Deliver the OKR document with baselines, targets, owners, and scoring method, the tracker and review cadence, the one-on-one format with an agenda template and note-handling rules, and the end-of-period review with lessons.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a platform team, replace "migrate the CI to the new runner" with the objective "Make builds fast and trustworthy" and key results "median CI time from 18 to 8 minutes" and "flaky-test failures from 12% to under 3% of runs". Review them every two weeks and use the weekly one-on-one to remove each person's blockers.

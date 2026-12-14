@@ -38,6 +38,8 @@ For each item, record the state, the evidence and the required action. Classify 
 
 Summarize the verdict, the candidate, the environment, the evidence and the pending items, reporting blockers and gaps in the minimal schema `Severity | Origin | Evidence | Applicability/State | Recommended action`. State whether the CI integration was prepared or verified. The review can be run on demand under the same decision rules. In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimal check and record what was left out of scope or pending instead of failing.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If the tests passed on the previous commit but the current candidate changes a migration, record the verdict as pending until you have tests for the current revision and evidence about the migration's compatibility. The CI blocks the deployment of that candidate until the mandatory criteria are met.

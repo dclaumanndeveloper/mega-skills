@@ -20,6 +20,8 @@ description: "Use when finishing a development branch through a pull request or 
 4. Antes de limpar branches ou worktrees, verifique alterações pendentes e confirme que a entrega pode ser recuperada na branch de destino ou por uma referência preservada. Em squash ou rebase, confira a equivalência das mudanças, pois os SHAs podem mudar. Remova apenas recursos autorizados e preserve os que ainda contêm trabalho pendente.
 5. Entregue a referência do PR ou o commit resultante, os resultados dos testes, o estado da publicação e a situação das branches e worktrees.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Ao terminar uma feature, integre pelo PR depois de atualizar a branch com a base, rode os testes no resultado da integração e confirme que a branch e o worktree de trabalho foram limpos.

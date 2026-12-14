@@ -25,6 +25,8 @@ In **read-only mode**, deliver the matrix `input | sensitive sink | existing con
 
 Deliver the matrix of inputs and sinks, the controls applied, the regression tests and the evidence of blocking and of the legitimate flow. Mark sinks, routes and integrations not yet verified.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 In an endpoint that downloads an image from a supplied URL, resolve the name, refuse private and metadata IPs, connect to the validated IP and revalidate every redirect. Test with a name that resolves to loopback and with a redirect to an internal address, and confirm that the legitimate image is still downloaded.

@@ -41,6 +41,8 @@ Revise o código, verifique as dependências e investigue os alertas de CVE ness
 
 Resuma o escopo, a cobertura por ecossistema e as três etapas na ordem executada. Reporte cada achado no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, informando impacto e, para alertas externos, identificadores, links oficiais e data de consulta. Priorize correções por exposição observada, impacto e exploração conhecida, registrando limitações, verificações pendentes e o que revalidar após corrigir.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo de triagem
 
 O aviso oficial lista a versão resolvida no lockfile como afetada. A faixa da NVD diverge, então registre ambas e use a faixa do mantenedor para esse pacote. A aplicabilidade à versão está confirmada e a exposição em produção permanece indeterminada até verificar a configuração. Recomende a versão corrigida informada pelo mantenedor e confirme a nova resolução no lockfile após a atualização.

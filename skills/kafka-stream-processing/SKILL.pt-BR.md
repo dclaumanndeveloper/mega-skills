@@ -34,6 +34,8 @@ Em **modo somente leitura**, entregue tópicos, produtores, consumidores e risco
 - Em ambiente autorizado, teste publicação, consumo, reinício, rebalanceamento, duplicatas e falha entre o efeito e o commit do offset. Para Streams, teste limites da janela, eventos fora de ordem, atraso além da tolerância e restauração de estado. Use testes determinísticos da topologia e um broker de teste para verificar integração e recuperação.
 - Entregue configuração, código, evidências de atraso e consistência, procedimento de retomada e verificações pendentes. Execute mudanças em tópicos, offsets ou aplicações compartilhadas conforme a autorização para aquele ambiente.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para atualizar um índice de pedidos, use a chave do pedido e rejeite atualizações mais antigas que a versão indexada. Para contar pedidos por minuto, use uma janela baseada no horário do evento, teste chegadas tardias e confirme que o estado é restaurado após reiniciar a aplicação.

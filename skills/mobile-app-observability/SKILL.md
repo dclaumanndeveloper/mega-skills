@@ -16,6 +16,8 @@ description: "Use when monitoring mobile app startup, hangs, network transitions
 2. Attach bounded metadata for build, device tier, OS and network state. Use bounded local buffering and retries within consent and retention rules. Verify deduplication when reconnecting and remove sensitive URLs or payloads before collection. Account for late and missing reports.
 3. Compare equivalent cohorts across rollout stages and monitor startup percentiles, hangs and journey failures alongside crashes. Set minimum samples and escalation criteria. Test with representative physical devices and controlled offline and network-switch scenarios. Deliver instrumentation, dashboards, collection limits and validation evidence.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Roll out to a test cohort and verify that a launch-time regression on entry-level devices is visible even when crash rates remain stable.

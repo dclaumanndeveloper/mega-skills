@@ -21,6 +21,8 @@ description: "Use when a hands-on lab needs automated grading or feedback for co
 
 Deliver the criteria-to-check mapping, grader configuration, test cases and results, pending integrations, and referrals for human review.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a SQL lab, grade query results with public and hidden cases, award partial credit by rubric criterion, run in isolation with a time limit, record assignment and grader versions for each attempt, and allow authorized manual regrading.

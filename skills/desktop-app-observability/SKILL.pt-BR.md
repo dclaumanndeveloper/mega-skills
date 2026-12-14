@@ -19,6 +19,8 @@ description: "Use when diagnosing slow launches, unresponsive windows, or native
 4. Em um canal de teste, valide o build empacotado com um encerramento controlado, um travamento recuperável da interface e um atraso de abertura induzido. Confira a correspondência dos símbolos, o alerta de abertura lenta com taxa de encerramentos estável e a entrega offline sem duplicação. Registre as combinações de sistema e arquitetura testadas.
 5. Defina volumes mínimos de amostra e limites para comparar releases. Encaminhe regressões confirmadas ao responsável pela versão e use [Distribuição de aplicativos desktop nativos](../desktop-release-and-distribution/SKILL.md) para promoção e recuperação. Entregue painéis, critérios de alerta, evidências, cobertura de símbolos pendente e limites de coleta.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Uma versão empacotada em Qt abre mais devagar no Windows ARM64, enquanto a taxa de encerramentos inesperados permanece estável. Compare os percentis de abertura a frio com os da versão anterior no mesmo sistema e arquitetura, considerando também as tentativas sem sinal de prontidão. Confirme que o alerta de teste dispara e que um relatório capturado offline aponta para o build correto após o envio.

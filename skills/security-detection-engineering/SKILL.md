@@ -27,6 +27,8 @@ Deliver rules, synthetic fixtures, test results, observed metrics, coverage, and
 
 See `../security-audit-logging/SKILL.md` for producing evidence and `../incident-monitoring-setup/SKILL.md` for routing. Use `../threat-hunting-and-attack-coverage/SKILL.md` to investigate activity existing rules may miss.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To detect an administrative grant without a linked approved change, map actor and target fields, correlate with change requests, validate with observed and synthetic events, measure false positives for two weeks, and document triage.

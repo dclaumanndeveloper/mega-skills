@@ -21,6 +21,8 @@ description: "Use when building or reviewing bulk CSV and XLSX data import and e
 5. Teste arquivos pequenos e grandes, formatos inválidos, duplicatas concorrentes, falha parcial, retomada, revogação de permissões e isolamento entre contas. Confira os totais de linhas lidas, aceitas, rejeitadas e exportadas, além dos campos e filtros de amostras.
 6. Entregue as alterações, exemplos de arquivos, evidências de teste e instruções de diagnóstico para tarefas interrompidas ou rejeitadas.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para importar clientes por CSV, mostre uma prévia com as linhas inválidas e o motivo, trate duplicatas pela chave de negócio atualizando só os campos permitidos, processe em lotes atômicos por linha e gere um relatório de erros que a pessoa baixa e corrige sem reenviar as linhas corretas.

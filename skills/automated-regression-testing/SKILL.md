@@ -27,6 +27,8 @@ Inspect manifests, lockfiles, commands, suites, and CI. Reuse project frameworks
 
 Deliver scenarios, commands, revisions, and per-suite results. Record flaky failures, limitations, and the state of merge protection.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If a PR changes a shared library, test the library and its consumers. For an out-of-scope documentation-only PR, still emit the final check and record that tests were unnecessary.

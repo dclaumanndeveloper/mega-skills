@@ -29,6 +29,8 @@ In **read-only mode**, deliver the findings on on-call and operational readiness
 
 Deliver the alert diagnosis (actionable, noise, without an owner), the proposed rotation and escalation, the missing runbooks, the handoff template, the readiness checklist with blocking items, the on-call health metrics and the prioritized actions.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If the on-call receives 40 alerts a week and 30 don't require action, downgrade the 30 to the dashboard, link each remaining alert to a tested runbook, set a 15-minute escalation and track the number of night pages over the next four weeks.

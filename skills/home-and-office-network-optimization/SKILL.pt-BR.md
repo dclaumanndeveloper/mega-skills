@@ -28,6 +28,8 @@ Em **modo somente leitura**, entregue o diagnóstico e o plano de ajustes, no fo
 
 Entregue a linha de base, a camada do problema, as mudanças aplicadas ou recomendadas, as medições antes e depois, como reverter e o que ficou sem medir.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um Wi-Fi lento na sala de estar: o teste por cabo atinge o plano, o 5 GHz fica fraco por causa de uma parede e o canal 2,4 GHz está saturado pelos vizinhos. Mova o roteador para um ponto central, mude o canal, confirme o ganho de velocidade e de latência na sala e registre a configuração anterior para reversão.

@@ -20,6 +20,8 @@ description: "Use when diagnosing weak assertions, running mutation tests, or in
 4. Publish the report as a CI artifact. If an approved threshold is required, base it on the initial results and specify how to handle infrastructure failures, incomplete reports, and scope changes.
 5. Deliver the updated tests, CI configuration, before-and-after comparison, and reproduction commands. Identify modules and conditions outside the validation scope.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If a function has high coverage but few tests fail when its behavior changes, run mutation testing, inspect the surviving mutants, strengthen the assertions, and add the check to CI.

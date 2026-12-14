@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue os achados sobre a proposta ou o caso de n
 
 Entregue o resumo de uma página com o pedido, o problema com evidências, as alternativas comparadas, custos e benefícios com premissas, os riscos, a recomendação e o plano em fases, e, para RFP, a matriz de conformidade com cada requisito.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para propor a troca do sistema de monitoramento, compare manter, migrar e comprar, estime o custo total em três anos com faixas, mostre o risco de migração e peça aprovação de uma fase piloto de dois meses com critérios claros para seguir ou parar.

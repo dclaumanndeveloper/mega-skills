@@ -22,6 +22,8 @@ Use a primeira parte para diagnosticar e planejar. Use a segunda quando o pedido
 - **Webhooks:** valide assinatura, corpo original, janela e origem conforme o contrato do provedor antes de persistir. Na resposta síncrona, devolva sucesso após o efeito local persistir. Se o provedor aceitar processamento assíncrono, devolva sucesso após gravar a recepção durável. Proteja payloads e segredos.
 - Em ambiente autorizado, teste duplicatas simultâneas, rollback, queda após commit e antes da confirmação, reprocessamento de eventos antigos, IDs conflitantes e retomada após falha. Confira contagem dos efeitos, offsets ou ACKs e resposta HTTP. Entregue código, configuração, evidências, métricas e procedimento de recuperação.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Ao receber um evento de pagamento, grave o ID do provedor e a atualização local do pedido na mesma transação. Se a resposta ou o ACK se perder, a próxima entrega encontra o registro concluído e retorna a confirmação apropriada sem atualizar o pedido novamente.

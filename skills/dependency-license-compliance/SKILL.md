@@ -20,6 +20,8 @@ description: "Use when auditing dependency licenses, generating third-party noti
 4. Test allowed, blocked, unknown, and dual licenses, expired exceptions, transitive dependencies, and bundled components. Verify generated notices are present in final artifacts.
 5. Deliver the implemented policy, report, notices, test evidence, and decisions still outstanding.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a library with terms incompatible with product distribution, generate an inventory, identify the dependency path, replace the library or obtain authorization, and add the check to CI.

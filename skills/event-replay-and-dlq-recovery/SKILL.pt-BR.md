@@ -26,6 +26,8 @@ Recupere mensagens após verificar a causa da falha, a compatibilidade dos consu
 - Teste evento antigo, mensagens duplicadas, falha entre publicação e confirmação, roteamento inválido e retomada. Compare quantidades selecionadas, encaminhadas, concluídas, duplicadas, em aberto e em quarentena. Verifique a integridade dos efeitos finais.
 - Entregue diagnóstico, plano, scripts ou configuração, evidências e pendências, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Registre o último checkpoint e distinga simulação, aceite pelo broker e processamento confirmado. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Após corrigir o consumidor de pedidos, selecione um lote piloto da DLQ e verifique se o schema antigo ainda é aceito. Republique com os identificadores originais, confirme que os pedidos foram processados e amplie em etapas enquanto o serviço permanecer dentro dos limites.

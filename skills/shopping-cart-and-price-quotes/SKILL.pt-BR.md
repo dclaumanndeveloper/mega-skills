@@ -17,6 +17,8 @@ description: "Use when implementing shopping carts, guest cart merges, price quo
 3. Quando as condições mudarem, devolva uma cotação atualizada e apresente as diferenças relevantes. Exija aceite do novo total antes de passar a cotação para [payment-checkout-integration](../payment-checkout-integration/SKILL.md). Vincule a sessão de pagamento à revisão aceita e impeça duplicatas em novas tentativas.
 4. Teste mesclagem repetida, atualização concorrente, mudança de preço ou estoque, cotação expirada, moedas incompatíveis e novas tentativas de checkout. Entregue os contratos de carrinho e cotação, a implementação e as evidências.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Altere um preço enquanto o carrinho de visitante está aberto. Após o login, mescle os itens compatíveis sem duplicação, mostre o novo total e exija confirmação antes de criar a sessão de pagamento.

@@ -19,6 +19,8 @@ description: "Use when measuring test coverage for executable lines and branches
 4. Validate using sample diffs and reports or a test PR. Cover an uncovered changed line, a missed branch, a renamed file, missing data, and a documentation-only change. Confirm that the expected failure clears after the relevant test runs.
 5. Deliver the report, configuration, test evidence, accepted exceptions, and remaining measurement gaps.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If a refund PR adds a rejection branch, verify that the changed-code report flags it until a test executes that branch, even when repository-wide coverage is high.

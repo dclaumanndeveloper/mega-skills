@@ -28,6 +28,8 @@ Use this skill for bulk marketing messages and newsletters. See [transactional-n
 
 Deliver the campaign plan, segments and legal bases, email rendering results, unsubscribe and authentication configuration, results by segment, and list hygiene actions.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a reactivation campaign, select contacts with valid consent who have not purchased in six months. Send to a 5% sample, check that complaints stay below the threshold, offer one-click unsubscribe, and compare revenue against a control group.

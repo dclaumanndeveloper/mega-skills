@@ -18,6 +18,8 @@ description: "Use when selecting timestamped excerpts or editing and exporting s
 3. Sincronize as legendas com a linha do tempo editada. Revise nomes, números, volume e cortes de áudio. Exporte conforme as especificações atuais de cada canal e reproduza os arquivos exportados.
 4. Confira se cada clipe funciona sozinho e se preserva o sentido do original. Valide enquadramento, duração, nitidez e sincronismo. Entregue os clipes, as legendas quando solicitadas e a lista que vincula cada arquivo aos intervalos do vídeo fonte.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 De uma palestra de uma hora, selecione trechos com começo e fim claros, corte cada um com legendas e proporção vertical, valide o áudio e exporte com título e descrição.

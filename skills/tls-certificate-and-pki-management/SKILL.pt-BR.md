@@ -27,6 +27,8 @@ Entregue inventário, configuração de emissão e alertas, versões dos pacotes
 
 Consulte `../cryptographic-key-lifecycle/SKILL.md` para chaves gerenciadas e `../incident-response/SKILL.md` para contenção. Em instalação parcial, use os procedimentos equivalentes do provedor e do projeto.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para evitar a expiração de certificados, inventarie-os com as datas, automatize a renovação com alerta antecipado e ensaie a troca de uma autoridade certificadora privada em homologação, com mTLS entre os serviços.

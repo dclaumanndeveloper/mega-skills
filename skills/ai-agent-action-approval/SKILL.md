@@ -20,6 +20,8 @@ description: "Use when AI agent actions require human approval before publicatio
 
 Deliver the matrix of actions and approvals, the implementation or configuration of the flow, the audit trail and the test results and the steps to investigate stuck requests. Use `llm-structured-outputs-and-tool-contracts` for tool contracts and `ai-incident-response` when there are improper effects.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For an agent that can publish pages, require human approval with the exact summary of the action, record who approved and when, and test that an expired approval, or one for another action, does not authorize the publication.

@@ -19,6 +19,8 @@ description: "Use when versioning, validating, releasing, or rolling back prompt
 4. Valide a promoção gradual em homologação. Use a versão fixa ao longo de cada execução e mantenha a anterior disponível. Teste a reversão da referência e verifique o tratamento de cache e sessões em andamento. Promova em produção quando a tarefa autorizar.
 5. Entregue versões, evidências de avaliação e instruções de promoção e reversão. Registre os cenários e ambientes que ficaram sem verificação.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Ao alterar o prompt de um assistente, versione-o com os parâmetros, valide em um conjunto de avaliação, publique para uma parcela e mantenha a versão anterior para reversão imediata.

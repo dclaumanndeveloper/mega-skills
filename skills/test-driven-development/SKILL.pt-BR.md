@@ -18,6 +18,8 @@ description: "Use when developing a new feature or changing legacy code with a r
 3. **Refatoração.** Com os testes verdes, simplifique código e testes preservando as asserções de comportamento. Reexecute as verificações afetadas. Em código legado difícil de isolar, introduza um ponto de substituição pequeno e confirme que o fluxo original continua funcionando.
 4. Valide o fluxo final e a suíte relevante. Entregue os testes, a implementação e os comandos e resultados que demonstram a falha inicial e a aprovação após a mudança. Declare as verificações que ficaram pendentes.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para uma regra de desconto, escreva um teste que falha, implemente o mínimo para passar, refatore com os testes verdes e repita para o próximo caso, começando pelos de borda.

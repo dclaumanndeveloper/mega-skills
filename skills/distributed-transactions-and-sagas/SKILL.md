@@ -1,6 +1,6 @@
 ---
 name: distributed-transactions-and-sagas
-description: "Use when designing, reviewing, implementing, or testing sagas for multi-service business transactions and compensating actions (e.g. saga pattern, compensating actions, one step fails across services). Use também para desenhar, revisar, implementar ou testar sagas, transações distribuídas e ações de compensação (p. ex.: padrão saga, ações de compensação, falha em uma etapa entre serviços)."
+description: "Use when designing, reviewing, implementing, or testing sagas for multi-service business transactions and compensating actions (e.g. saga pattern, compensating actions, one step fails across services). Use também para desenhar, revisar, implementar ou testar sagas, transações distribuídas e ações de compensação (p. ex.: padrão saga, ações de compensação, falha em uma etapa entre serviços). Use for consistency across microservices without two-phase commit."
 ---
 
 # Distributed transactions and compensation
@@ -26,6 +26,8 @@ Coordinate local transactions across services with their own storage. Define how
 - Use an authorized environment with synthetic data and isolated dependencies. Test success, failure at each relevant step, a crash after writing and before publishing or confirming, duplicate or out-of-order messages, a timeout with an uncertain outcome and failure of the compensation itself.
 - Confirm the final state in all services, the number of persisted effects and the ability to resume or reconcile safely. Use [service-resilience-testing](../service-resilience-testing/SKILL.md) for controlled failures and [automated-regression-testing](../automated-regression-testing/SKILL.md) for regressions.
 - Deliver the design review, states and transitions, changes, failure matrix, results and the procedure for pending sagas, reporting risks and findings in the minimal schema `Severity | Origin | Evidence | Applicability/State | Recommended action`. State what was simulated, what was executed and what still depends on validation. In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimal check and record what was left out of scope or pending instead of failing.
+
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
 
 ### Example
 

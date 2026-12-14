@@ -29,6 +29,8 @@ In **read-only mode**, deliver findings as `Severity | Source | Evidence | Appli
 
 Deliver the changes with the build and test output, the settings enabled (nullable, analyzers, warnings as errors), a list of risks and suppressions that remain, and notes on required SDK or runtime versions.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 An ASP.NET Core service throws `NullReferenceException` under load and sometimes hangs. Enable nullable annotations to surface the unchecked paths, replace `.Result` calls with `await` and a cancellation token, move a per-request `new HttpClient()` to `IHttpClientFactory`, and add an integration test that reproduces the failing request.

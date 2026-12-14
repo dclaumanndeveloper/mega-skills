@@ -20,6 +20,8 @@ description: "Use when storing timestamped measurements or rolling up time serie
 
 Deliver the schema, aggregation and lateness rules, retention by resolution, and evidence of accuracy and performance.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For sensor measurements, store both event and arrival timestamps, accept late data, aggregate by time window, and retain older history at a coarser resolution.

@@ -20,6 +20,8 @@ description: "Use when a data audit or validation requires a reproducible sample
 
 Deliver the design, reproducible manifest, coverage, weights, estimates, and limitations.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To audit two million transactions, define the population and period, draw a stratified sample using a recorded seed, include rare groups by stratum, calculate a confidence interval for the error rate, and save the selected IDs so someone else can reproduce the sample.

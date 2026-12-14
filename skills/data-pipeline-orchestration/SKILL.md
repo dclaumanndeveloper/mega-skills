@@ -1,6 +1,6 @@
 ---
 name: data-pipeline-orchestration
-description: "Use when an analytics pipeline must run and publish based on the readiness of versioned dataset partitions (e.g. orchestrate ETL jobs, DAGs with dependencies and retries, Airflow-style scheduling, rerun without duplicates). Use ao orquestrar pipelines por dependências de dados e critérios de prontidão (p. ex.: orquestrar jobs de ETL, DAGs com dependências e novas tentativas, agendamento estilo Airflow, reexecutar sem duplicar)."
+description: "Use when an analytics pipeline must run and publish based on the readiness of versioned dataset partitions (e.g. orchestrate ETL jobs, DAGs with dependencies and retries, Airflow-style scheduling, rerun without duplicates). Use ao orquestrar pipelines por dependências de dados e critérios de prontidão (p. ex.: orquestrar jobs de ETL, DAGs com dependências e novas tentativas, agendamento estilo Airflow, reexecutar sem duplicar). Use para agendar cargas de dados recorrentes e monitorar fluxos de ETL."
 ---
 
 # Pipeline orchestration by data availability
@@ -19,6 +19,8 @@ description: "Use when an analytics pipeline must run and publish based on the r
 4. Test the pipeline with two sources for the same period, one of them late, duplicate notifications, an error after a partial write, an input corrected during a retry and a selective rerun. Verify that consumers read only outputs authorized for the slice. Use `data-contract-design-and-validation` for the inputs' guarantees and `historical-data-backfill` for authorized historical recomputation.
 
 Deliver the graph, the readiness policy, the execution manifest, the publication contract and the test results.
+
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
 
 ### Example
 

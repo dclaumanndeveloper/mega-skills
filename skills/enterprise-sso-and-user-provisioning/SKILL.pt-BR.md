@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue os achados, no formato `Severidade | Orige
 
 Entregue os achados, a configuração por tenant (sem segredos), as correções, as evidências dos testes e o procedimento de onboarding, desligamento e emergência. Registre provedores e cenários ainda não testados.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Quando o cliente remove um funcionário do provedor de identidade, o SCIM desativa a conta, as sessões e os tokens são revogados em minutos e o login local fica bloqueado. Teste que a asserção antiga desse usuário já não dá acesso.

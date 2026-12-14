@@ -26,6 +26,8 @@ Esta skill desenha a **experiência e o fluxo da conversa**. A busca com respost
 
 Entregue o escopo e os canais, os fluxos com os gatilhos de repasse, a política de memória, o conjunto de conversas de teste com resultados, as métricas acompanhadas e os limites conhecidos.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um assistente de pedidos no WhatsApp, resolva consulta de status e segunda via, confirme antes de cancelar, repasse a um atendente após duas falhas ou em disputa de cobrança com o histórico resumido e teste 30 conversas reais antes de ampliar o público.

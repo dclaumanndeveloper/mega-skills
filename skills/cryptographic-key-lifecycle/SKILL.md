@@ -27,6 +27,8 @@ Deliver versioned configurations, evidence of reads, writes and restoration, a r
 
 See `../secrets-and-credential-management/SKILL.md` for credentials and `../backup-and-recovery/SKILL.md` for restore flows. In a partial installation, use the provider's procedures and the project's equivalent rehearsals.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 When rotating a database's encryption key, keep the old key to read existing data and backups, write new data with the new key and test reading an old backup before retiring the previous one.

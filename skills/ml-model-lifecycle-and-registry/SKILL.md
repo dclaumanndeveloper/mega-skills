@@ -29,6 +29,8 @@ In **read-only mode**, deliver lifecycle findings using `Severity | Source | Evi
 
 Deliver the inventory, registry with model cards, promotion criteria and approvals, deployment and rollback plan, retraining policy, monitoring alerts, and retirement procedure.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a churn model retrained monthly, register every version with its source data. Promote only if it outperforms the current model on a fixed set and relevant segments. Run it in shadow mode for one week and keep the previous version available for rollback.

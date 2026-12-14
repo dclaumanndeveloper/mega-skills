@@ -21,6 +21,8 @@ description: "Use when creating a Git-based service catalog or integrating servi
 5. Valide um conjunto representativo, incluindo serviço novo, transferência de responsabilidade, dependência removida e entidade retirada. Confira se as atualizações do Git aparecem no Backstage quando integrado.
 6. Entregue os descritores, a configuração e as evidências. Documente como adicionar um serviço, corrigir metadados e acompanhar pendências de responsabilidade.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para inventariar os serviços, crie um arquivo de catálogo por serviço no Git com o responsável e as dependências, valide o formato no CI e confirme que cada serviço tem um dono.

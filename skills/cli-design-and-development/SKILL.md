@@ -19,6 +19,8 @@ description: "Use when creating or modernizing command-line tools for people, sc
 4. Package and test installation in a clean environment. Invoke the real CLI and cover help, invalid input, JSON output, exit codes, interruption, and relevant partial failures. For existing CLIs, rerun commands used by current consumers.
 5. Deliver the CLI, examples, migration instructions where applicable, and results by platform. Report unverified platforms and integrations.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a deployment CLI, define `deploy`, `status`, and `rollback`; set precedence among flags, environment variables, and configuration files; provide readable defaults and `--json`; document exit codes; provide `--dry-run` for state changes; and test installation in a clean environment.

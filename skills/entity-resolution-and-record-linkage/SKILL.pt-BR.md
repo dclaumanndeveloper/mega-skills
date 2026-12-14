@@ -20,6 +20,8 @@ description: "Use when records across data sources lack a common reliable identi
 
 Entregue o contrato de identidade, as regras e limites, o mapa versionado ou proposto, os casos pendentes de revisão e as métricas da validação.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para unir cadastros de dois sistemas sem identificador comum, compare nome, data e endereço normalizados, classifique os pares como certos, prováveis ou ambíguos e envie os ambíguos para revisão manual.

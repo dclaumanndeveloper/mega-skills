@@ -22,6 +22,8 @@ description: "Use when building or reviewing a bot or app for a chat or messagin
 6. Use a test workspace or number to verify installation, commands, interactive messages, invalid signatures, duplicate deliveries, rate limits, token revocation, and uninstall. Verify that logs exclude sensitive content and that delivery failures and lag are monitored.
 7. Deliver code, manifest, scopes, URLs, test evidence, platform installation and review steps, and known limitations.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For Slack's `/escala` command, verify the request signature, acknowledge within three seconds, and process the lookup in the background. Post the result with `response_url`, deduplicate retries, and request only the command and channel-reading scopes needed.

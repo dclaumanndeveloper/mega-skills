@@ -26,6 +26,8 @@ Entregue a matriz de acesso efetivo, o diff das políticas, os resultados dos te
 
 Consulte `../secrets-and-credential-management/SKILL.md` para credenciais e `../ci-cd-workflow-hardening/SKILL.md` para identidades de deploy. Em instalação parcial, use os controles nativos do provedor e as práticas já adotadas no projeto.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um papel com acesso administrativo usado por um job de backup, levante as ações realmente usadas, crie uma política restrita a elas, aplique em um ambiente de teste e confirme que o backup continua funcionando.

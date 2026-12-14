@@ -19,6 +19,8 @@ description: "Use when transcribing audio or video, validating searchable transc
 4. Para vídeo, gere SRT ou WebVTT conforme o player de destino. Confira ordem, intervalos, duração, quebras e legibilidade. Reproduza trechos do início, meio e fim, incluindo cortes e falas sobrepostas, para detectar atraso ou deriva.
 5. Teste com amostras ruidosas, múltiplos falantes e mudanças de idioma quando estiverem no escopo. Entregue os arquivos solicitados, resultados da revisão e intervalos que exigem conferência humana.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Ao transcrever uma entrevista, gere o texto, corrija nomes e termos técnicos a partir de um glossário, exporte as legendas em SRT e WebVTT e confirme a sincronia nos pontos de início, meio e fim.

@@ -20,6 +20,8 @@ description: "Use when maintaining lakehouse tables with small files, compaction
 
 Deliver the diagnosis, compaction and expiration policy, drill results, and pending or completed operations.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 When a table accumulates thousands of small files, schedule compaction outside peak hours and expire snapshots within retention rules. Verify that reads and required history remain intact.

@@ -17,6 +17,8 @@ description: "Use when serving machine-learning features in batch or online with
 3. Use [point-in-time-training-data](../point-in-time-training-data/SKILL.md) para a reconstrução temporal. Compare atributos servidos e transformações de treino nas mesmas chaves, versões e cortes de disponibilidade. Registre divergências, tolerâncias, amostragem e observações ausentes.
 4. Teste atualizações atrasadas e duplicadas, valores antigos e ausentes, falha do armazenamento online, coexistência de versões, promoção e reversão. Meça latência de cauda e atualidade. Entregue os contratos, a configuração de disponibilização, os resultados de paridade e os limites operacionais.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Sirva a contagem de atividade dos últimos sete dias de um recomendador, online e em lote. Compare o mesmo usuário e corte e confirme que o modelo online usa o fallback validado quando os dados ultrapassam o limite de atualização.

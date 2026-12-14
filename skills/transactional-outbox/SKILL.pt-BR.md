@@ -35,6 +35,8 @@ Em **modo somente leitura**, entregue pontos de publicação e riscos de perda o
 - Em ambiente autorizado, teste rollback, queda após commit e antes do envio, falha após confirmação e antes de marcar ou avançar o checkpoint, concorrência, ausência de rota e indisponibilidade do broker conforme o caminho. Confirme publicação eventual, unicidade dos efeitos, ordem necessária e retomada. Use dados de teste.
 - Entregue migrations, código ou configuração, métricas, testes executados e procedimento de recuperação. Registre quais caminhos e brokers foram verificados e as pendências por ambiente.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Grave o pedido e o evento na mesma transação. Simule uma queda logo após o commit. Após reiniciar o worker ou conector, confirme que o pedido chega ao consumidor. Simule nova queda antes de registrar a confirmação local e verifique que uma eventual reentrega preserva o identificador e não duplica o efeito.

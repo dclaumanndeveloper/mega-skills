@@ -37,6 +37,8 @@ Detecte os dados que precisam ser protegidos, automatize cópias, teste a recupe
 
 Entregue o inventário protegido, a política de retenção, a automação configurada, o resultado do teste de restauração com tempos medidos e as lacunas que permanecem abertas.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se uma migration afetar o banco e os uploads estiverem em um volume Docker, restaure primeiro em um banco e volume isolados de um ponto coerente. Valide um registro com seu arquivo associado. Só redirecione o tráfego após validar o estado restaurado e confirmar a autorização para a troca.

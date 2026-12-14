@@ -24,6 +24,8 @@ Measure the effect of a change with a controlled comparison. Use existing experi
 - Report group sizes, absolute and relative effects, a confidence interval or equivalent uncertainty measure, measurement quality, and guardrail results. Preserve the randomization unit. Assess practical significance and mark the result inconclusive when evidence is insufficient.
 - Deliver code or configuration, completed checks, the report, and the proposed decision. Distinguish prepared, started, paused, and completed experiments. Advance or end rollout as authorized and record the final state.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a new checkout, assign each account to a stable variant and measure the proportion of eligible accounts that complete an order within the defined window. Track payment errors and latency. Investigate instrumentation before interpreting an imbalance or collection failure.

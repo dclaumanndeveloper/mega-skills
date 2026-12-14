@@ -20,6 +20,8 @@ description: "Use when code stores, converts, displays or schedules dates and ti
 4. Mantenha a base de dados de fusos atualizada e injete um relógio nos testes em vez de depender do relógio do sistema. Cubra fusos diferentes, as duas transições de horário de verão, virada de mês e de ano, ano bissexto, deslocamento fracionário e dados antigos gravados sem fuso.
 5. Entregue as alterações, os testes com os casos de borda, a regra adotada para cada tipo de valor e o plano de correção dos dados já gravados.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para uma reunião semanal às 9h em São Paulo vista por um usuário em Lisboa, grave 09:00 com `America/Sao_Paulo`, gere cada ocorrência no fuso de origem e converta para Lisboa só na exibição, confirmando nos testes que a hora mostrada acompanha as mudanças de horário de verão dos dois lugares.

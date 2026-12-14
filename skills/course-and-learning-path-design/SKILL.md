@@ -18,6 +18,8 @@ description: "Use when designing a new course or reorganizing existing lessons i
 3. Check that prerequisites come before their use and that lessons prepare learners for the activities. Run technical examples and exercises in a clean environment. Verify accessibility, links, and navigation.
 4. Deliver the path, lesson plans, activities, assessment criteria, and available evidence. Report tested modules and those still awaiting review or a learner pilot.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Before training a support team on a new product, use ticket data to confirm that training can address the gap. Sequence skills by use, map each objective to an activity and evidence, and finish with a real case scored against a rubric.

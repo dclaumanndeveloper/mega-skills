@@ -17,6 +17,8 @@ description: "Use when managing stock balances by location and implementing rese
 3. Record auditable movements. Track stock in transit separately until receipt, prevent double availability, and reconcile balances with warehouse movements and open reservations. Record discrepancies and approved corrective movements.
 4. Verify concurrent requests for the last unit, repeated events, payment after expiry, partial cancellation, and interrupted transfers. Confirm each location's balances and validate reconciliation with representative data. Deliver the implementation, reservation rules, movement and balance mappings, and test evidence.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Run two checkouts for the last unit at one warehouse. Verify that one hold succeeds and that expiring it restores exactly one available unit.

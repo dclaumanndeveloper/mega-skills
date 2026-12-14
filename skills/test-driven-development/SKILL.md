@@ -18,6 +18,8 @@ description: "Use when developing a new feature or changing legacy code with a r
 3. **Refactor.** With the tests passing, simplify the code and tests while preserving behavioral assertions. Rerun the affected checks. If legacy code is hard to isolate, introduce a small point where a dependency can be substituted and confirm that the original flow still works.
 4. Validate the final flow and the relevant suite. Deliver the tests, implementation, and commands and results that show the initial failure and the passing test after the change. Report any checks still pending.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a discount rule, write a failing test, implement the minimum needed to pass, refactor while the tests are green, and repeat for the next case, starting with boundary cases.

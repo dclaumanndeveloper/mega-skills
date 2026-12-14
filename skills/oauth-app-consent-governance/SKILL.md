@@ -27,6 +27,8 @@ Deliver the inventory, decisions, changes, sanitized evidence, and rollback or r
 
 See `../authentication-and-session-management/SKILL.md` for application sessions and `../cloud-iam-least-privilege/SKILL.md` for cloud resource access. In a partial installation, use native service controls and the project's approval process.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 When reviewing a tenant's third-party apps, list grants and scopes, confirm dependencies with owners, and revoke unused or excessive permissions.

@@ -18,6 +18,8 @@ description: "Use when designing original animated characters or standardizing e
 3. Review clips in sequence and compare first, middle and last frames with the sheet. Check face, silhouette, proportion, scale, hands, accessories and changes across the movement. Consider which differences are explained by perspective, lighting or planned action.
 4. Fix the shots that show deviations and check the neighboring cuts again. Validate versions, actions and representative expressions at delivery resolution. Deliver the sheet, the per-shot references and the result of the continuity review.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a series with a mascot, create a sheet with proportions, palette and expressions, apply it to all shots and review the frames side by side to find color or shape changes between scenes.

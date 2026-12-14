@@ -19,6 +19,8 @@ description: "Use when implementing or auditing resumable AI batch pipelines and
 4. Use chaves idempotentes para efeitos, trate posse concorrente com transições condicionais e reconcilie resultados incertos antes de repetir. Limite retentativas a falhas recuperáveis e respeite o prazo global. Aplique cancelamento entre etapas e registre efeitos já confirmados.
 5. Teste queda antes e depois da persistência de progresso, inclusive após uma gravação externa, com retomada sem duplicação. Cubra concorrência, cancelamento, expiração, falhas parciais de lote e mudança de versão durante uma execução. Entregue os estados, evidências e instruções de recuperação.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Em um lote que processa milhares de documentos com um modelo, grave o progresso de cada item, torne as chamadas idempotentes e teste a retomada após uma falha no meio sem reprocessar o que já terminou.

@@ -20,6 +20,8 @@ description: "Use when web or mobile needs a Backend for Frontend or request-tim
 
 Entregue o mapa de chamadas, o contrato por canal, a matriz de falhas, a implementação ou proposta e os resultados comparados com a referência.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para a tela inicial do aplicativo, que hoje faz cinco chamadas em sequência, crie um BFF que chama perfil, pedidos e recomendações em paralelo com orçamento de 800 ms, devolve a tela sem as recomendações se esse serviço falhar e marca o campo como indisponível em vez de omiti-lo.

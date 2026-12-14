@@ -19,6 +19,8 @@ description: "Use when measuring test coverage for executable lines and branches
 4. Valide com exemplos de diffs e relatórios ou com um PR de teste. Cubra linha alterada sem execução, ramificação não exercitada, arquivo renomeado, dados ausentes e mudança só de documentação. Confirme que a falha esperada desaparece após a execução do teste relevante.
 5. Entregue o relatório, a configuração, as evidências, as exceções aceitas e as lacunas de medição.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se um PR acrescenta uma ramificação de recusa de reembolso, confirme que o relatório aponta a lacuna até que um teste execute essa ramificação, mesmo com cobertura global alta.

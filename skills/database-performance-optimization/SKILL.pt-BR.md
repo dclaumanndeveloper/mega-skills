@@ -42,6 +42,8 @@ Para motores fora da tabela, confirme o modelo de dados e consulte documentaçã
 
 Repita a carga em condições comparáveis. Registre o ambiente, causa ou hipótese, alterações propostas ou aplicadas, métricas antes e depois, efeitos colaterais e reversão, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Identifique medições e validações pendentes por ambiente. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se uma consulta fizer muitas leituras para retornar poucos registros, valide filtros, ordenação e cardinalidade antes de propor um índice. Teste a mesma consulta com dados representativos e compare latência e I/O. Confira também o custo nas gravações e a forma de reverter a mudança.

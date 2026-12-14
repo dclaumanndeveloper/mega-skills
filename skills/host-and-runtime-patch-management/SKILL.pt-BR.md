@@ -27,6 +27,8 @@ Em **modo somente leitura**, entregue o inventário, a matriz `ativo | versão |
 
 Entregue o inventário, a política, o plano por etapas com janelas, as evidências de validação e o plano de reversão. Marque ativos sem dono, exceções vencidas e itens ainda não atualizados. Aplicar mudanças em produção exige autorização e janela aprovada.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Em uma imagem base de runtime com fim de suporte em dois meses, reconstrua a imagem na versão mantida, rode os testes em homologação, implante em uma réplica em produção, confirme a saúde e só então atualize as demais, mantendo a imagem anterior para reversão.

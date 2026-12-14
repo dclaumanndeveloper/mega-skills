@@ -28,6 +28,8 @@ Em **modo somente leitura**, entregue os achados sobre o plano de continuidade e
 
 Entregue a análise de impacto, os objetivos por camada de serviço, o mapa de dependências, a estratégia e o plano de continuidade e de recuperação, a governança do evento, o calendário e os resultados dos exercícios e a lista de lacunas com responsáveis e prazos.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um sistema de pedidos classificado como crítico, com RTO de 1 hora e RPO de 5 minutos, escreva o plano de failover para a região secundária, faça um exercício de mesa com a diretoria, execute a restauração em ambiente isolado, meça 95 minutos e priorize a automação do passo mais lento.

@@ -20,6 +20,8 @@ description: "Use when instrumenting or auditing LLM calls, agent runs, or RAG p
 4. Configure painéis e alertas de orçamento, com responsáveis e ação definida. Quando houver limite obrigatório, considere concorrência, atraso da contabilização e comportamento quando a verificação estiver indisponível. Valide a degradação do fluxo com a política adotada.
 5. Teste sucesso, retentativa, fallback, cancelamento, métricas de uso ausentes e filtragem de dados. Para agentes e RAG, confira a correlação entre etapas e a soma do custo sem duplicidade. Entregue resultados, painéis ou configuração e limites observados.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para entender por que o custo subiu, registre tokens, latência e erros por rota, agrupe por versão de prompt, identifique a chamada mais cara e defina um orçamento com alerta.

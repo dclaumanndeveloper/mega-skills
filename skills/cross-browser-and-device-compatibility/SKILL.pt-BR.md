@@ -28,6 +28,8 @@ Em **modo somente leitura**, entregue a matriz de recurso por ambiente e os acha
 
 Entregue a política de suporte, a matriz de recursos por ambiente, as correções e decisões com justificativa, os resultados dos testes por ambiente e as limitações aceitas.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se o checkout quebra em um navegador embutido de aplicativo que não suporta uma API de pagamento, detecte a ausência do recurso, ofereça o formulário tradicional como alternativa, teste nesse ambiente e registre o suporte como "funcional com degradação".

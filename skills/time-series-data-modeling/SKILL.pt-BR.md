@@ -20,6 +20,8 @@ description: "Use when storing timestamped measurements or rolling up time serie
 
 Entregue o esquema, as regras de agregação e atraso, a retenção por resolução e as evidências de exatidão e desempenho.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para medições de sensores, grave o instante do evento e o da chegada, aceite dados atrasados, agregue por janelas de tempo e mantenha uma resolução menor para o histórico antigo.

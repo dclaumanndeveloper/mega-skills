@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue os achados de uma revisão editorial no fo
 
 Entregue o briefing, o texto final revisado, a lista de fontes com a verificação de cada fato, os metadados de publicação, o plano de métricas e o registro de revisões e de correções.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um artigo sobre migração de banco de dados, defina o leitor e a pergunta, reúna fontes oficiais, escreva com um exemplo prático, confira cada número na fonte, revise em três camadas e acompanhe a conclusão da leitura.

@@ -27,6 +27,8 @@ In **read-only mode**, deliver the inventory, the matrix `asset | version | supp
 
 Deliver the inventory, the policy, the staged plan with windows, the validation evidence and the rollback plan. Flag assets without an owner, expired exceptions and items not yet updated. Applying changes in production requires authorization and an approved window.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a runtime base image whose support ends in two months, rebuild the image on the maintained version, run the tests in staging, deploy to one replica in production, confirm health and only then update the others, keeping the previous image for rollback.

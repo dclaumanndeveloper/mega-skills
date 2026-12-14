@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue os achados no formato `Severidade | Origem
 
 Entregue o mapa de estado por tipo e dono, as alterações, os testes dos estados de borda e as decisões sobre cache, invalidação e armazenamento.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Em uma lista de tarefas com dados copiados para um estado global que ficam desatualizados, mova a lista para o cache de consultas, atualize otimistamente ao concluir uma tarefa com reversão em caso de erro, mantenha o filtro na URL e limpe o cache ao trocar de conta.

@@ -15,6 +15,8 @@ Inventarie navegadores alvo, caminhos de instalação, escopo do service worker,
 2. Versione ativos em cache e mantenha compatibilidade entre versões do worker e da aplicação durante a publicação. Detecte atualização em espera e ative em momento seguro, coordenando abas abertas e preservando trabalho não salvo. Evite cache de respostas personalizadas sem isolamento e regras explícitas do projeto. Documente como recuperar um release em cache com falha.
 3. Teste primeira abertura, abertura pelo ícone instalado, várias abas, trabalho não salvo, atualização a partir de versão anterior e recuperação nos navegadores suportados. Entregue mudanças de manifesto e worker, procedimentos de atualização e recuperação e evidências.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Instale um painel, abra duas janelas e confirme que o novo release é ativado sem perder um rascunho.

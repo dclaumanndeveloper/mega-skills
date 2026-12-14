@@ -27,6 +27,8 @@ In **read-only mode**, deliver the baseline measurements and the matrix `require
 
 Deliver the index configuration, the reference set and the before and after metrics, the filter and isolation policy, the reindexing and rollback plan and the monitoring. Record the volumes, filters and languages not yet measured.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 When changing how documents are split into chunks, build a parallel index, compare recall on reference queries with and without a tenant filter, shift traffic gradually and keep the previous index until the quality is confirmed.

@@ -20,6 +20,8 @@ description: "Use when building a design system, consolidating existing interfac
 4. Test real component entry points for focus, keyboard, error and disabled states, responsive behavior, themes, and long content. Configure visual regression with stable fonts, viewport, and data. Review differences before accepting new baselines.
 5. Deliver components, tokens, adoption examples, test results, and migration instructions. For distributed libraries, document versioning and breaking changes.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To consolidate three button implementations, define semantic color and spacing tokens, create one component with focus, disabled, and loading states, migrate one screen at a time, and verify keyboard and visual regression before removing old buttons.

@@ -13,6 +13,8 @@ Mapeie marcas, blocos e anexos permitidos. Defina o formato oficial, a compatibi
 
 Reutilize um editor mantido e seus mecanismos de transação e histórico. Mantenha a barra de ferramentas acessível e preserve seleção e composição por IME. Trate HTML colado como entrada não confiável, retenha apenas nós permitidos e URLs seguras e valide o conteúdo persistido no servidor. Versione o esquema e verifique se documentos antigos preservam seu significado após abrir e salvar. Teste colagem, desfazer e refazer, teclado, IME, recarga e conflitos ao salvar. Entregue a implementação e as evidências.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Cole uma lista formatada, desfaça a colagem, digite via IME e reabra um documento salvo com o esquema anterior.

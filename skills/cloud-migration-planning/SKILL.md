@@ -29,6 +29,8 @@ In **read-only mode**, deliver the inventory, classification, waves, and risks w
 
 Deliver the inventory, strategy classification, wave plan, rehearsal results, cutover and rollback procedures per workload, cost comparison, and pending checks.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a web application with a database and a scheduled job on an on-premises server, choose replatforming, map dependencies observed in traffic, rehearse the wave with a data copy, lower DNS TTL, and cut over with the old server available for rollback.

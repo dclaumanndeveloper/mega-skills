@@ -31,6 +31,8 @@ Audit the current measurement and implement events, collection and dashboards ac
 
 Include the inventory, event plan, changes to collection, queries or dashboards, reconciliation evidence and pending items per environment, reporting gaps and divergences in the minimal schema `Severity | Origin | Evidence | Applicability/State | Recommended action`. Record divergences under investigation and dashboard links when verified. In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimal check and record what was left out of scope or pending instead of failing.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For checkout, record the opening on the client and the completion after the order's confirmation on the server. Use a stable completion identifier to deduplicate retries. Compare the funnel with the orders confirmed in the same period and the same population before using the metric in an A/B test.

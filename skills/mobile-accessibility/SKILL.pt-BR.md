@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue os achados, no formato `Severidade | Orige
 
 Entregue a matriz por tela e plataforma, as correções, os testes automatizados, as evidências das verificações manuais e as pendências, sem declarar conformidade total sem verificação humana.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Em um botão de ícone sem texto, adicione um rótulo descritivo, garanta o alvo de toque mínimo, teste que o TalkBack anuncia "Adicionar ao carrinho, botão" e que o VoiceOver faz o mesmo no iOS.

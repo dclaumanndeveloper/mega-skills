@@ -30,6 +30,8 @@ In **read-only mode**, deliver the assessment as `Severity | Source | Evidence |
 
 Deliver the decision to fine-tune with the alternatives tried, dataset description and audit, training configuration, before-and-after evaluation tables, regression results, cost and latency comparison, and the rollout and rollback plan.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To make a support assistant answer in a fixed JSON format, first test structured outputs with the base model. If 8% of replies still fail, fine-tune a LoRA adapter on 2,000 reviewed examples, hold out 300 for evaluation, and promote only if valid-JSON rate and answer quality beat the baseline without regressions on the general-ability set.

@@ -21,6 +21,8 @@ description: "Use when designing, implementing, or testing provider-backed check
 5. In a sandbox, test approved, declined, pending, and expired payments, abandoned checkout, duplicate and out-of-order notifications, initial subscriptions, renewal failures, and partial and full refunds. Verify account isolation and timeout recovery without duplicate charges.
 6. Deliver the changes and validation evidence. Document how to track pending payments, webhook failures, and reconciliation discrepancies.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Create the checkout session on the server. Use the signed webhook as payment confirmation and the browser return page to display progress. Handle duplicate events and test in the provider's sandbox.

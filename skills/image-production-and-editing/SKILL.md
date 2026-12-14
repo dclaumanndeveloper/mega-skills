@@ -27,6 +27,8 @@ This skill covers **still images**. Video lives in [professional-video-editing](
 
 Deliver the exported files per destination, the editable source file, the alt text, the record of origin, license and edits and the known limitations, such as unproofed colors in print.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a campaign banner, start from the licensed original, remove the background, compose in three aspect ratios with legible text, export as WebP with a JPEG fallback under 150 KB, write the alt text and record the license.

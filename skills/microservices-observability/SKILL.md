@@ -52,6 +52,8 @@ Implement observability for the critical flows, from the initial request to the 
 2. Identify waits on the critical path. Count sequential waits and the branch that gates each parallel join without summing overlapping spans. Track retry time and attempt errors separately from the final outcome. Distinguish a dependency failure masked by fallback from user-visible failure, and measure fallback latency and degraded results.
 3. Compare affected and healthy cohorts under similar load. Correlate trace findings with journey latency, error rates and fallback metrics. Treat temporal association as a hypothesis until supported by evidence. In staging, delay a test dependency with fallback enabled and disabled in separate runs. Verify which calls delay completion, how the user outcome changes, and how incomplete traces affect confidence. Document evidence, impact and unverified paths.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 An API accepts orders, publishes to a queue and returns success, but the worker is behind. Propagate the context through the message and link the processing attempts to the original event. Show the queue's age, the completion rate and the worker's errors on the dashboard. Fire the lag alert even when the API is available and validate the flow with synthetic data.

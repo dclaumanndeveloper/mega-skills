@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue os achados sobre a proteção de borda exi
 
 Entregue o mapa da superfície e do tráfego de referência, as regras de WAF e de bots com o modo de cada uma, a proteção da origem, as defesas da autenticação, o runbook de ataque com simulações, as métricas e os falsos positivos tratados.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para uma loja que sofre credential stuffing no login, coloque o WAF em modo de monitoramento por uma semana, ative limites por conta e por origem e desafio progressivo, bloqueie a origem aberta para a internet e simule um pico para validar o runbook sem afetar compradores.

@@ -35,6 +35,8 @@ If conversion fails, retain the distribution and backup. Diagnose the cause. Whe
 
 Verify the distribution starts with the expected version and user. Check in-scope Git, Docker, and VS Code functionality and run a project development command when available. Report the distribution, version, verified tools, and pending restart, permissions, or policy issues. Use `Severity | Source | Evidence | Applicability/Status | Recommended action` for findings.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a Windows development environment, install WSL 2 with a distribution, keep projects in the Linux filesystem, configure Git, Docker, and VS Code, and verify that the project builds there.

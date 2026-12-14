@@ -18,6 +18,8 @@ description: "Use when creating or reviewing YouTube titles and thumbnails or co
 3. Confira contraste, leitura no celular, áreas cobertas pela interface, fidelidade ao conteúdo e limites de exportação. Entregue as imagens ou marcações dos quadros e os textos por plataforma.
 4. Quando houver teste nativo e a execução estiver autorizada, use variantes verificáveis e registre a métrica, o período e o contexto. Relate a incerteza quando a amostra for insuficiente. Registre quais formatos foram conferidos no destino.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um vídeo de tutorial, crie um título claro com a promessa real do conteúdo, uma miniatura legível em tamanho pequeno e teste variações, sem prometer o que o vídeo não entrega.

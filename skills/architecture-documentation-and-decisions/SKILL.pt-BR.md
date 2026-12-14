@@ -20,6 +20,8 @@ description: "Use when documenting software architecture with C4 diagrams and ar
 4. Renderize os diagramas e confira nomes, fronteiras, direção das relações e referências. Compare as vistas que descrevem o estado atual com as fontes do projeto. Separe vistas futuras e registre limitações, ambientes não verificados e lacunas em integrações.
 5. Entregue as fontes dos diagramas, os ADRs e as evidências de validação. Documente como renderizar e atualizar as vistas junto com mudanças relevantes de arquitetura.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um sistema sem documentação, produza um diagrama de contexto e de contêineres C4 a partir do código e dos manifestos e registre em um ADR a decisão de usar uma fila, com contexto, alternativas e consequências.

@@ -20,6 +20,8 @@ description: "Use when designing frontend composition with independently deploye
 
 Entregue o mapa de composição, os contratos e a matriz de compatibilidade, a rota piloto ou proposta e as evidências de publicação, falha e reversão.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para dividir uma interface em módulos de equipes diferentes, defina a composição por rota, as dependências compartilhadas e o contrato entre módulos, e teste a publicação independente de um deles.

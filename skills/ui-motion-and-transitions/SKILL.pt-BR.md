@@ -15,6 +15,8 @@ Identifique transições que comuniquem mudança de estado, localização ou fee
 2. Respeite prefers-reduced-motion e preserve o significado por texto ou mudança imediata de estado. Preserve foco e interação por teclado durante eventos rápidos, abertura e fechamento. Conteúdo oculto ou em saída não deve criar destinos de foco indevidos.
 3. Teste movimento reduzido, interações repetidas, inversão no meio da transição, fechamento por teclado e desempenho em dispositivo limitado. Entregue as transições, o comportamento reduzido, as medições e as evidências.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Abra e feche um painel rapidamente e confirme que Escape restaura o foco e que o modo de movimento reduzido chega ao mesmo estado utilizável.

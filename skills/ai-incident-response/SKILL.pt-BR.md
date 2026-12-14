@@ -20,6 +20,8 @@ description: "Use when an AI application in production has unsafe or incorrect o
 
 Entregue a linha do tempo, o alcance confirmado e estimado, as ações tomadas, as evidências de recuperação e as pendências com responsáveis.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Quando um assistente passa a expor trechos de documentos de outro cliente, contenha desativando a fonte afetada, preserve os registros, identifique a causa na camada de recuperação e confirme a correção com consultas de teste antes de reabrir.

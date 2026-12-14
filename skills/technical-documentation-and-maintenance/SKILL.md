@@ -22,6 +22,8 @@ description: "Use when writing, auditing, or maintaining technical documentation
 7. For technical or scientific articles, cover the problem, method, results, and limitations. Cite verifiable sources and provide data, code, and versions for reproduction. Distinguish measurements from opinions and ask someone outside the work to review it.
 8. Deliver the guides, a summary of changes, and evidence for each task. Record verification limits and where to update instructions when scripts or versions change.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 When reviewing an installation guide, run every command from a clean clone, fix outdated steps and broken references, consolidate repeated instructions into one source, add missing prerequisites, and verify the first example end to end.

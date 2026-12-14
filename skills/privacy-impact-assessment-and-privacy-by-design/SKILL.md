@@ -29,6 +29,8 @@ In **read-only mode**, deliver findings as `Severity | Source | Evidence | Appli
 
 Deliver the processing description, data map, lawful bases, risk ratings, safeguards and residual risk, documented decision and owner, launch conditions, and reassessment schedule.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For recommendations based on usage history, document the fields used, replace direct identifiers with pseudonyms, limit retention to 90 days, offer one-tap personalization opt-out, and record the residual risk accepted by the owner before launch.

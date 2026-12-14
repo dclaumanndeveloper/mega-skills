@@ -20,6 +20,8 @@ description: "Use when service clients need to discover runtime destinations or 
 
 Deliver the resolution map, caching and connection refresh policies, instance removal procedure, and test results.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For clients calling a dynamically scaled service, register instances with health checks, refresh routes when an instance leaves, and test behavior when the resolver fails.

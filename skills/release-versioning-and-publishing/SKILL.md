@@ -21,6 +21,8 @@ description: "Use when automating application releases or publishing libraries a
 5. Test version increment, notes generation, pre-release, packaging, partial failure and re-run in dry-run mode or an authorized environment. Do the external publishing only with authorization and verify versions, artifacts and channels at each destination after publishing.
 6. Deliver the changes, the test evidence and the instructions to resume a release, publish a corrective version or roll back the promotion.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To publish a library, derive the semantic version from the commits, generate the changelog, publish from CI with a short-lived credential, verify the package in a clean project and have a procedure to identify and fix a partial publication in one of the registries.

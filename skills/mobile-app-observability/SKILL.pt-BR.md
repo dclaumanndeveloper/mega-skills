@@ -16,6 +16,8 @@ description: "Use when monitoring mobile app startup, hangs, network transitions
 2. Anexe metadados limitados de build, faixa de aparelho, sistema e estado da rede. Limite a fila local e as retentativas conforme consentimento e retenção. Verifique deduplicação na reconexão e remova URLs sensíveis ou payloads antes da coleta. Considere eventos atrasados e ausentes.
 3. Compare grupos equivalentes nas etapas de distribuição e acompanhe percentis de abertura, travamentos e falhas de jornada junto às taxas de crashes. Defina amostra mínima e critérios de escalonamento. Teste em aparelhos físicos representativos e simule perda e troca de conexão. Entregue instrumentação, painéis, limites de coleta e evidências.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Distribua uma versão a um grupo de teste e confirme que o painel mostra a piora na abertura em aparelhos de entrada mesmo com a taxa de crashes estável.

@@ -18,6 +18,8 @@ description: "Use when creating or reviewing YouTube titles and thumbnails or co
 3. Check contrast, legibility on a phone, areas covered by the interface, fidelity to the content and export limits. Deliver the images or frame markings and the texts per platform.
 4. When a native test exists and running it is authorized, use verifiable variants and record the metric, the period and the context. Report the uncertainty when the sample is insufficient. Record which formats were checked at the destination.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a tutorial video, create a clear title with the real promise of the content, a thumbnail legible at small size and test variations, without promising what the video does not deliver.

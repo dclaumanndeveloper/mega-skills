@@ -19,6 +19,8 @@ description: "Use when planning, signing, building, or distributing Android and 
 4. Monitor store processing and confirm availability in the selected group or track. Record upload, processing, review, and distribution separately. Verify installation and a basic user journey with a test account when available.
 5. Deliver configuration, commands, build identifiers, and evidence for each platform. Record pending checks and how to stop distribution of a test build if needed.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To deliver a release to testers, generate a signed build for each platform, distribute it through a Google Play testing track or TestFlight, and confirm installation on a physical device.

@@ -17,6 +17,8 @@ description: "Use when operating Grafana Loki and Tempo for log and trace ingest
 3. Monitore erros de ingestão, limites, falhas de acesso ao armazenamento, latência de consulta e descarte de sinais. Ensaie interrupção de armazenamento ou ingestão em homologação, confira perda e recuperação e valide retenção sem apagar dados de produção. Confira isolamento com contas e dados de teste.
 4. Entregue configuração, exemplos de consulta e correlação, procedimentos de retenção e recuperação e evidências.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Gere uma falha sintética em homologação, encontre o log no Loki e abra o trace no Tempo pelo Grafana. Confirme a atribuição ao serviço correto e que outro locatário não consegue consultar os sinais.

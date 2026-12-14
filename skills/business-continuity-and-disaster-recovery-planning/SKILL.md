@@ -28,6 +28,8 @@ In **read-only mode**, deliver the findings on the existing continuity plan in t
 
 Deliver the impact analysis, the objectives per service tier, the dependency map, the continuity and recovery strategy and plan, the event governance, the schedule and results of the exercises and the list of gaps with owners and deadlines.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For an order system classified as critical, with an RTO of 1 hour and an RPO of 5 minutes, write the failover plan to the secondary region, hold a tabletop exercise with the leadership, run the restoration in an isolated environment, measure 95 minutes and prioritize automating the slowest step.

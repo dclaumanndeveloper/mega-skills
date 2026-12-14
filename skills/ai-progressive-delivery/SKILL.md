@@ -20,6 +20,8 @@ description: "Use when rolling out changes to AI models, prompts, retrieval, or 
 
 Reuse `prompt-versioning-and-release`, `agent-evaluation-and-regression`, `llm-observability-and-cost-control`, and `release-readiness-review` as appropriate. Deliver the exposure plan, comparisons, rollback rehearsal results, and current deployment status.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 When replacing an assistant's model, release it to a small cohort, compare quality, cost, and errors with the stable version, and define rollback criteria before expanding.

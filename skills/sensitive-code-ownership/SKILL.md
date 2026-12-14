@@ -18,6 +18,8 @@ description: "Use when auditing responsibility for security-sensitive code or up
 3. Verify routing by analyzing changed paths or using an authorized test PR. Record which reviewers the platform requests, whether approval is required, and pending checks.
 4. Deliver the changes, before-and-after coverage matrix, and cases still awaiting confirmation. Link the service catalog when it is the authoritative source of team ownership.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If authentication code has no designated reviewer, map sensitive files, update CODEOWNERS with confirmed owners, and verify that a PR modifying those paths requires their approval.

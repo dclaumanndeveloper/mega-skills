@@ -30,6 +30,8 @@ In **read-only mode**, deliver findings using `Severity | Source | Evidence | Ap
 
 Deliver the architecture, playable slice or fixes, device performance measurements, test results, playtest findings, and outstanding platform checks.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If a mobile game drops to 30 frames per second in a battle, profile on an entry-level device, identify allocations on each shot, introduce a projectile pool, and verify stable frame rates without garbage collection spikes.

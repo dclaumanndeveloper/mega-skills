@@ -26,6 +26,8 @@ Esta skill trata da **semântica da edição simultânea**. O transporte por Web
 
 Entregue o modelo escolhido com justificativa, as alterações, os testes de convergência com sementes reproduzíveis, os limites medidos de tamanho e de usuários e o procedimento de recuperação de um documento corrompido.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um editor de notas compartilhado, use uma biblioteca CRDT para o texto, mantenha cursores como presença efêmera, faça o desfazer valer só para as edições da própria pessoa e teste com cinco clientes simulados editando o mesmo parágrafo com rede instável.

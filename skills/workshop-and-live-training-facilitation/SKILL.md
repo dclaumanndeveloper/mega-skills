@@ -29,6 +29,8 @@ In **read-only mode**, deliver findings using `Severity | Source | Evidence | Ap
 
 Deliver the timed agenda, materials and activities with completion criteria, environment and contingency plan, evaluation instrument, and proposed changes for the next session.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a half-day automated testing workshop, have each pair finish with a CI test. Alternate ten minutes of demonstration with 25 minutes of practice, provide a working example for those who get stuck, and count passing tests.

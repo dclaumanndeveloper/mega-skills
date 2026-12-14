@@ -31,6 +31,8 @@ Use WCAG 2.2 níveis A e AA como referência, salvo quando o projeto definir out
 
 Inclua relatório priorizado, alterações implementadas, testes executados, evidências e pendências. Reporte os achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada` e, para cada correção, indique a verificação usada. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Em um checkout, envie o formulário com um erro usando apenas teclado. Verifique se o usuário consegue localizar e corrigir o campo, se a mensagem está associada a ele e se o leitor de tela anuncia a informação quando aplicável. Corrija o componente e teste também a confirmação do pedido.

@@ -23,6 +23,8 @@ description: "Use when preparing for or responding to ransomware: reducing the a
 7. **Verify and learn.** Look for remaining persistence using [threat-hunting-and-attack-coverage](../threat-hunting-and-attack-coverage/SKILL.md). Conduct a post-incident review and assign actions for discovered gaps.
 8. Deliver the plan or report, measured restoration times, containment and recovery evidence, decisions and decision-makers, and open gaps.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If a file server is encrypted, isolate it without powering it down if possible, verify immutable backups, and use logs to estimate when the compromise began. Reset credentials, restore from before that date, and verify data integrity before reopening access.

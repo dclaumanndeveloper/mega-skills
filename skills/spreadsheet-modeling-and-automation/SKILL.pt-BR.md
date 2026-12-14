@@ -23,6 +23,8 @@ description: "Use when designing, auditing or automating spreadsheets in Excel o
 6. Teste com casos conhecidos: calcule um cenário à mão, altere cada entrada principal e confira a saída, insira e remova linhas, teste valores extremos, em branco e inválidos, e confirme que a automação é idempotente e trata falhas parciais. Compare o resultado final com a fonte original.
 7. Entregue a planilha reestruturada, a documentação (propósito, entradas, premissas, como atualizar), as verificações embutidas, os scripts, as evidências dos testes e o que permanece como risco aceito.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um modelo de orçamento que quebra ao inserir linhas, mova as premissas para uma aba de entradas, converta os dados em uma tabela estruturada com intervalos nomeados, substitua constantes dentro das fórmulas por referências, adicione uma verificação de que os totais batem com o razão e proteja as células de fórmulas.

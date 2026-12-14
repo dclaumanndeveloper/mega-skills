@@ -21,6 +21,8 @@ description: "Use when designing or implementing backend uploads, presigned dire
 5. Recheck permission before signed download URLs or backend delivery. Use short-lived links and attachment disposition when appropriate. Document retention, deletion, and incomplete-session cleanup.
 6. Test in-scope flows for invalid and oversized files, interruption and resumption, expiry, duplicate finalization, tenant isolation, and attempted downloads before validation. Deliver changes and test evidence.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Issue an expiring signed image upload URL with supported type and size limits, validate the stored file, and serve downloads only to authorized users.

@@ -18,6 +18,8 @@ description: "Use when producing reproducible software tutorials for web and mob
 3. Assemble the video keeping order and dependencies. Flag cuts that remove waits or repetitive tasks. Check narration, captions, commands and access permissions for the demo material.
 4. Repeat the steps from a clean environment and compare the result with the video. Check the export at the destination size, paying attention to text legibility, narration sync and data exposure. Deliver the video, the supporting materials in scope and the conditions that remained unvalidated.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a CLI installation tutorial, run every command in a clean environment before recording, write the script per step with the expected output, use fictitious accounts and data, show the prerequisites and a common error and check that the commands on screen match the documentation.

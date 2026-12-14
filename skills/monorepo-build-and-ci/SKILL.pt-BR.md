@@ -21,6 +21,8 @@ description: "Use when organizing JavaScript, TypeScript, or polyglot monorepos 
 5. Valide em checkout limpo e compare execução completa e seletiva em mudanças representativas. Teste alterações em bibliotecas compartilhadas, contratos gerados, lockfiles e configurações globais. Compare tempos com cache frio e quente e verifique se restaurar artefatos produz o mesmo resultado esperado.
 6. Entregue os comandos de desenvolvimento e CI, o mapa de tarefas e os resultados medidos. Documente diagnóstico de cache e o caminho para executar todas as verificações.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Em um monorepo cujo CI roda tudo a cada commit, monte o grafo de dependências, execute só os pacotes afetados, use cache de build e compare o tempo e a cobertura com a execução completa.

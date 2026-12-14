@@ -18,6 +18,8 @@ description: "Use when producing a repository-grounded threat model or implement
 2. Implement the controls within the authorized scope. Verify the requirements with policy and regression tests using fictitious accounts and data. Cover allowed and denied decisions, isolation and safe failure in the relevant integrations.
 3. Update the model with validation evidence, pending controls and residual risk. Link architectural decisions and state when to review the model, such as when a public interface is opened or a trust boundary changes.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For an upload service, draw the data flow and trust boundaries, list the threats by category, prioritize them and check in the code that the matching controls exist.

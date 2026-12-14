@@ -22,6 +22,8 @@ description: "Use when developing features and fixes in parallel or reviewing an
 
 Deliver worktrees created or removed, branch status, test results in each checkout, and any unintegrated work.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Review a PR in a separate worktree at its revision, run tests there, and remove the worktree after review while keeping the active development checkout intact.

@@ -21,6 +21,8 @@ description: "Use when organizing JavaScript, TypeScript, or polyglot monorepos 
 5. Validate on a clean checkout and compare full and selective runs on representative changes. Test changes to shared libraries, generated contracts, lockfiles and global configuration. Compare times with cold and warm caches and verify that restoring artifacts produces the same expected result.
 6. Deliver the development and CI commands, the task map and the measured results. Document cache diagnosis and the path to run all the checks.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 In a monorepo whose CI runs everything on every commit, build the dependency graph, run only the affected packages, use a build cache and compare time and coverage against the full run.

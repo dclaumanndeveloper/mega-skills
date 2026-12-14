@@ -29,6 +29,8 @@ In **read-only mode**, deliver the matrix `operation or field | risk | existing 
 
 Deliver the revised schema, the limits policy, the authorization rules, the performance measurements and the tests. Record operations, clients and subscriptions not yet verified, and the deprecation strategy for existing clients.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 In an orders query with items and products, measure the database queries, apply a loader per entity and confirm that the same query, made by a user from another tenant, returns an authorization error on the nested fields. Test a query nested beyond the limit and confirm it is refused.

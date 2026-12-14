@@ -20,6 +20,8 @@ description: "Use when a business entity needs explicit lifecycle states, guarde
 
 Entregue a tabela ou diagrama de estados, as invariantes, o fluxo piloto ou plano, os resultados dos testes e as pendências de compatibilidade.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para pedidos, liste os estados (criado, pago, enviado, entregue, cancelado), a tabela de transições com condição e ator, trate um segundo comando de pagar como idempotente, proíba cancelar um pedido entregue e proteja a transição contra dois comandos concorrentes com uma atualização condicional.

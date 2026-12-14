@@ -29,6 +29,8 @@ In **read-only mode**, deliver findings using `Severity | Source | Evidence | Ap
 
 Deliver the corrected script, analysis results, test results by platform, known limitations, and outstanding checks.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a cleanup script, require a nonempty target directory, quote it, and verify that it is within the approved root before removing files. Offer `--dry-run` and test with a directory name containing spaces.

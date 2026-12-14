@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue os achados no esquema `Severidade | Origem
 
 Entregue o `pyproject.toml` e as mudanças relacionadas, a evidência de build e instalação em ambiente limpo, a matriz de versões de Python suportadas, a política de dependências (intervalos ou lock) e os passos de publicação com reversão.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Uma biblioteca importa normalmente no repositório, mas gera `ModuleNotFoundError` após `pip install`. Mova o código para `src/`, declare os pacotes no `pyproject.toml`, construa o wheel, liste o conteúdo, instale-o em um ambiente virtual novo e rode os testes contra essa instalação no CI.

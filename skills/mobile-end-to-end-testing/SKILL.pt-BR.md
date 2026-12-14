@@ -20,6 +20,8 @@ description: "Use when designing or running mobile end-to-end tests on Android a
 4. No CI, use runners compatíveis com cada plataforma, incluindo macOS com Xcode para simuladores iOS. Fixe versões de ferramentas e imagens, aguarde a inicialização dos ambientes e isole o estado de cada job. Separe instalação, execução e coleta de evidências.
 5. Capture logs, relatórios e screenshots nas falhas, protegendo dados sensíveis. Registre falhas de infraestrutura separadamente. Verifique pelo menos uma jornada crítica por plataforma nos ambientes disponíveis e registre o que ficou sem validação.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para o fluxo de login e compra de um app, escreva um teste de ponta a ponta para Android e iOS, rode em emuladores no CI com dados controlados e colete capturas de tela nas falhas.

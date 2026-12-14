@@ -41,6 +41,8 @@ If the URL is absent or uses a generic scheme, consult the project's adapter and
 - For a new model, include creation SQL when the dialect is defined. Create referenced tables before the FKs, or add the FKs in a later step. If the dialect is still open, deliver the model and state the information needed to generate the SQL. For an existing database, treat the documented DDL and the proposed SQL as distinct artifacts.
 - If there is a proposal for an existing database, describe the preconditions and the order of the migration. For constraint changes, identify incompatible records, propose handling for approval and state how to verify the data before applying the constraint. Deliver the SQL as an artifact. Running it on a database requires authorization for that environment.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 The DDL shows that `item.pedido_id` is a nullable FK and allows duplicates. ITEM's primary key is independent. In the current diagram, use `PEDIDO |o..o{ ITEM : agrupa`. Each item can have zero or one order and each order can have zero or more items. If only migrations and the ORM are available, state which sources support the diagram and that the deployed structure remains unverified.

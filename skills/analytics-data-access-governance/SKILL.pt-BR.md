@@ -20,6 +20,8 @@ description: "Use when analytical datasets need consistent row, column, or aggre
 
 Entregue a matriz de acesso, os pontos de aplicação, o procedimento de revogação e as evidências dos testes por caminho de consumo.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se um dashboard mostra a todos os analistas dados que a consulta SQL restringe, aplique a mesma regra de linha e coluna nas duas camadas e teste com perfis diferentes que as exportações respeitam o mesmo limite.

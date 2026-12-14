@@ -22,6 +22,8 @@ description: "Use when isolating integration test dependencies with disposable s
 6. Para serviços que se integram entre si, adote testes de contrato orientados ao consumidor (por exemplo, Pact): o consumidor publica as interações de que depende, o provedor as verifica na própria suíte e o pipeline impede a publicação quando o contrato quebra. Use dublês de teste (stubs, mocks, fakes) na fronteira do componente, evite simular o que o próprio teste deveria exercitar e confira que o dublê continua aderente ao contrato real.
 7. Entregue as alterações, os comandos de execução, os cenários verificados e as diferenças observadas entre a simulação e o serviço real.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para testar um serviço que usa banco e fila, suba instâncias descartáveis por teste, simule a API externa com respostas gravadas e confirme que os testes não dependem de serviços compartilhados.

@@ -18,6 +18,8 @@ description: "Use when creating YouTube chapters or timestamped video indexes fo
 3. Open or play the marked points with the destination version and confirm that each title matches the passage. Check jumps, trims and offsets after edits. Validate access permissions and, in interactive interfaces, keyboard navigation.
 4. Deliver chapters and indexes according to scope, with the reference of the version checked and the destinations that still require validation.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a 40-minute lesson, use the timed transcript to find the transitions, propose chapters with short, specific titles (starting at 00:00), confirm each time in the final video and check YouTube's rules, such as the minimum of three chapters and the length of each.

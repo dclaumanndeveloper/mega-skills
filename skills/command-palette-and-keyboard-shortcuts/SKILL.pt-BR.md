@@ -13,6 +13,8 @@ Inventarie comandos, escopos, permissões e atalhos do navegador, do sistema e d
 
 Reutilize os manipuladores e valide permissões na execução. Implemente pesquisa com diálogo acessível e navegação pelos resultados. Ofereça botão visível além do atalho opcional, trate Escape e restaure foco. Preserve digitação, composição por IME e atalhos nativos. Resolva conflitos por prioridade explícita e preserve confirmações de ações com consequências. Teste teclado, anúncios de leitor de tela, permissões, conflitos e ações durante mudanças de rota. Entregue a implementação, o mapa de atalhos e as evidências.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Abra a paleta no painel, pesquise uma fatura pelo teclado e confirme que o atalho preserva a digitação e que Escape restaura o foco.

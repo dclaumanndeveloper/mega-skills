@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue os achados no formato `Severidade | Origem
 
 Entregue o contrato OpenAPI, as convenções adotadas, as alterações, os testes de contrato e as decisões de compatibilidade e de versionamento.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um recurso de pedidos, use `POST /orders` com chave de idempotência e resposta 201, `GET /orders` paginado por cursor com limite máximo, `409` para atualização com versão antiga e erros padronizados com código e identificador de correlação.

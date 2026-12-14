@@ -20,6 +20,8 @@ description: "Use when workloads contend for shared resources and a critical flo
 
 Entregue o mapa de contenção, os recursos isolados, os orçamentos por classe e global, os resultados dos testes e a estratégia de reversão.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para que um job de relatórios não derrube o checkout, reserve um pool de conexões e uma fila separados para cada carga, defina um teto de concorrência para o relatório, deixe-o rejeitar ou atrasar quando o limite acabar e prove em teste de carga que o checkout mantém a latência.

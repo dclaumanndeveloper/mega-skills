@@ -19,6 +19,8 @@ description: "Use when transcribing audio or video, validating searchable transc
 4. For video, generate SRT or WebVTT according to the destination player. Check order, intervals, duration, line breaks and legibility. Play passages from the start, middle and end, including cuts and overlapping speech, to detect delay or drift.
 5. Test with noisy samples, multiple speakers and language changes when they are in scope. Deliver the requested files, the review results and the intervals that need human checking.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 When transcribing an interview, generate the text, fix names and technical terms from a glossary, export the captions as SRT and WebVTT and confirm the sync at the start, middle and end points.

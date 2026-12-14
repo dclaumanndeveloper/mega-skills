@@ -29,6 +29,8 @@ In **read-only mode**, deliver ownership and usage findings as `Severity | Sourc
 
 Deliver the prioritized inventory, product definitions with owner, schema, and service levels, catalog entries, version policy, automated governance standards, and usage and quality metrics.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For an orders table used by finance, marketing, and logistics, assign an owning team. Publish the schema and a commitment to refresh by 6 a.m., validate commitments daily, and notify consumers 30 days before a breaking change.

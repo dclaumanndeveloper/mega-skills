@@ -20,6 +20,8 @@ description: "Use when storing or querying points, polygons, distances, or servi
 
 Entregue o esquema e as convenções de coordenadas, a consulta piloto ou proposta, as regras de fronteira e os resultados funcionais e de desempenho.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para buscar lojas em até 5 km, armazene coordenadas em um tipo geográfico com índice espacial, confirme a ordem longitude e latitude do GeoJSON, calcule a distância em metros e não em graus e teste com um ponto no limite e com uma loja fora da cobertura.

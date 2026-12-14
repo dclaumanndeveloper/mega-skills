@@ -21,6 +21,8 @@ description: "Use when designing or implementing plan-based feature access, seat
 5. Test allowed and blocked features, account isolation, the last available unit, concurrent usage, event replay, renewals, upgrades, downgrades, and grace period expiry. Include mid-operation failures and an unavailable rules source.
 6. Deliver the changes and test evidence. Document decisions for legacy accounts and metrics for denials, delayed plan changes, and usage discrepancies.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a plan with a five-user limit, enforce the limit on the server, handle downgrades for accounts already over the limit, and verify counts during concurrent requests.

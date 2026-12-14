@@ -26,6 +26,8 @@ Implement or optimize the integration using its delivery contract and representa
 - Test unroutable messages, confirm timeouts, duplicates, crashes after persistence and before ACK, slow consumers, and invalid messages. In a suitable environment, verify broker recovery and the impact of losing a node in clustered deployments.
 - Deliver code, configuration, and run instructions. Document guarantees at each stage, metrics and alerts, DLQ replay, and verified limits. Include outstanding production checks and rollback instructions when changing an existing integration.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Write an order and its outbox row in one transaction. Have the publisher wait for confirmation and check routing returns. On confirm timeout, keep the event pending and reuse its ID on retry. Have the consumer persist the effect with the ID before ACK. A redelivery after failure then finds the existing record and acknowledges it without repeating the effect.

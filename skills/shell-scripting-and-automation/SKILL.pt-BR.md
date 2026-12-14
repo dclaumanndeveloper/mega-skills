@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue os achados no formato `Severidade | Origem
 
 Entregue o script corrigido, o resultado dos analisadores e dos testes por sistema, as limitações conhecidas e o que ficou sem verificar.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se um script de limpeza usa `rm -rf $DIR/*` com `DIR` possivelmente vazio, use `"${DIR:?}"` com aspas, valide que o caminho está dentro do esperado, ofereça `--dry-run` e teste com um diretório de nome com espaços.

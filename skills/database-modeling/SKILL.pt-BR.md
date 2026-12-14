@@ -41,6 +41,8 @@ Se a URL estiver ausente ou usar um esquema genérico, consulte o adaptador e a 
 - Para um modelo novo, inclua SQL de criação quando o dialeto estiver definido. Crie tabelas referenciadas antes das FKs ou adicione as FKs em etapa posterior. Se o dialeto estiver em aberto, entregue o modelo e indique a informação necessária para gerar o SQL. Para um banco existente, trate o DDL documentado e o SQL proposto como artefatos distintos.
 - Se houver proposta para um banco existente, descreva as pré-condições e a ordem da migração. Para mudanças em restrições, identifique registros incompatíveis, proponha tratamento para aprovação e indique como verificar os dados antes de aplicar a restrição. Entregue o SQL como artefato. A execução em um banco requer autorização para aquele ambiente.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 O DDL indica que `item.pedido_id` é uma FK anulável e admite duplicatas. A chave primária de ITEM é independente. No diagrama atual, use `PEDIDO |o..o{ ITEM : agrupa`. Cada item pode ter de zero a um pedido e cada pedido pode ter zero ou mais itens. Se só houver migrations e ORM disponíveis, informe quais fontes sustentam o diagrama e que a estrutura implantada permanece sem verificação.

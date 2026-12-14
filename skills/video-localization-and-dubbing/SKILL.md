@@ -19,6 +19,8 @@ description: "Use when localizing a video with translated captions or dubbed aud
 4. Review the start, middle and end and check right after cuts, pace changes and overlapping speech. Check the selectable tracks and captions in the final file, if applicable. Ask for review by a fluent speaker when quality validation depends on it and record the languages still pending.
 5. Deliver the requested captions, audio tracks and video versions, with language identification and review results.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a tutorial in Portuguese, translate the captions respecting reading time, record or generate the dubbing in another language with sync and review the terminology with a native speaker.

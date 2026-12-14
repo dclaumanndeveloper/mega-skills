@@ -20,6 +20,8 @@ description: "Use when attributing or controlling warehouse costs for queries, d
 
 Deliver the attribution matrix, cost and performance baseline, controls implemented, comparison results, and pending billing checks.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If one dashboard query consumes half the budget, attribute it to the team and dashboard, reduce scans through partitioning and aggregation, and configure a per-team limit and alert.

@@ -32,6 +32,8 @@ Inventarie candidatos, determine quem ainda pode depender deles e entregue um re
 
 Para cada candidato, reporte os achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, informando revisão ou ambiente, cobertura e decisão. Liste arquivos alterados, testes executados, plano de reversão e operações de dados preparadas ou executadas. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se uma tabela não recebeu consultas no último mês, verifique jobs e dashboards trimestrais e a retenção antes de propor arquivamento. Se uma função privada não tiver referências estáticas ou dinâmicas e os testes dos módulos afetados passarem após removê-la, registre o diff e a evidência da regressão.

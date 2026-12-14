@@ -30,6 +30,8 @@ Implemente um ambiente reproduzível para validar o commit de um PR. Use Docker 
 - Verifique criação, atualização de commit, testes, falha de inicialização e limpeza. Teste dois PRs concorrentes ou use simulação quando o provedor não estiver disponível.
 - Entregue configurações, comandos, evidências e estado por ambiente. Inclua o SHA validado, resultado dos testes, URL quando disponível, acesso esperado e prazo de expiração. Registre os passos remotos que ficaram pendentes. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um PR que altera uma API e um worker RabbitMQ, suba API, banco, broker e worker no Compose do CI. Aplique migrations com dados sintéticos e confirme que o evento publicado é consumido. Se houver preview remoto, associe a URL ao SHA testado e limpe seus recursos ao fechar o PR.

@@ -22,6 +22,8 @@ Em **modo somente leitura**, entregue fluxos de login, MFA, recuperação e sess
 5. Teste em ambiente isolado login, MFA ou passkeys, recuperação, expiração, renovação, logout e revogação. Verifique que sessões expiradas ou revogadas perdem acesso dentro do prazo definido e que indisponibilidade do provedor não concede acesso. Valide clientes existentes e um plano de migração quando o fluxo estiver em produção.
 6. Entregue as alterações, os controles por tipo de conta, as evidências dos testes e as limitações do provedor. Documente como revogar sessões e recuperar acesso administrativo.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se a recuperação de senha envia um link que não expira, defina um prazo curto e uso único, invalide as sessões ao trocar a senha e teste o link expirado, reutilizado e de outra conta.

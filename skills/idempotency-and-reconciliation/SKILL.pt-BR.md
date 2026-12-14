@@ -28,6 +28,8 @@ Identifique efeitos que precisam ocorrer uma única vez por intenção de negóc
 - Verifique quantidade de efeitos, estado final, resposta às repetições e comportamento no vencimento da chave. Registre o procedimento para reconciliar ou encaminhar operações pendentes.
 - Entregue diagnóstico, implementação, testes e evidências, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Informe o escopo das garantias, as dependências externas e as verificações pendentes. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se um pagamento retornar timeout, mantenha o resultado em aberto e consulte o provedor pelo identificador original. Se a cobrança já estiver confirmada, registre a confirmação local. Reenvie somente quando o contrato e o estado verificado permitirem, mantendo a identidade da operação.

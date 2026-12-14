@@ -24,6 +24,8 @@ Meça o efeito de uma mudança por comparação controlada. Use a infraestrutura
 - Relate tamanho dos grupos, efeito absoluto e relativo, intervalo de confiança ou incerteza equivalente, qualidade da medição e resultados das métricas de proteção. Preserve a unidade de randomização na análise. Verifique importância prática e registre como inconclusivo quando a evidência for insuficiente.
 - Entregue código ou configuração, verificações executadas, relatório e decisão proposta. Distinga experimentos preparados, iniciados, pausados e concluídos. Promova ou encerre o rollout conforme a autorização e registre o estado final. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um novo checkout, atribua cada conta a uma variante estável e meça a proporção de contas elegíveis que concluíram o pedido na janela definida. Acompanhe erros de pagamento e latência. Se houver desequilíbrio de grupos ou falha de coleta, investigue a instrumentação antes de interpretar o resultado.

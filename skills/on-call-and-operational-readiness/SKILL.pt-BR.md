@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue os achados sobre plantão e prontidão ope
 
 Entregue o diagnóstico de alertas (acionáveis, ruído, sem dono), a escala e o escalonamento propostos, os runbooks que faltam, o modelo de passagem de turno, a lista de prontidão com itens bloqueantes, as métricas de saúde do plantão e as ações priorizadas.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se o plantão recebe 40 alertas por semana e 30 não exigem ação, rebaixe os 30 ao painel, vincule cada alerta restante a um runbook testado, defina escalonamento de 15 minutos e acompanhe o número de acionamentos noturnos nas próximas quatro semanas.

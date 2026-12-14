@@ -30,6 +30,8 @@ Em **modo somente leitura**, entregue o inventário e os achados no formato `Sev
 
 Entregue o inventário de acessos, o modelo de acesso adotado, as políticas por grupo e recurso, o procedimento de emergência, os resultados dos testes de acesso permitido e negado, o registro e os alertas configurados e as exceções com dono e data de revisão.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para uma equipe que acessa o painel administrativo por uma VPN com acesso total, publique o painel atrás de um proxy de acesso por usuário e dispositivo, exija chave de segurança, dê aos administradores elevação com prazo e teste o bloqueio de um notebook sem criptografia.

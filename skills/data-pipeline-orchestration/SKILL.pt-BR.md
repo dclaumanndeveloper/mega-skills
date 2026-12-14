@@ -1,6 +1,6 @@
 ---
 name: data-pipeline-orchestration
-description: "Use when an analytics pipeline must run and publish based on the readiness of versioned dataset partitions (e.g. orchestrate ETL jobs, DAGs with dependencies and retries, Airflow-style scheduling, rerun without duplicates). Use ao orquestrar pipelines por dependências de dados e critérios de prontidão (p. ex.: orquestrar jobs de ETL, DAGs com dependências e novas tentativas, agendamento estilo Airflow, reexecutar sem duplicar)."
+description: "Use when an analytics pipeline must run and publish based on the readiness of versioned dataset partitions (e.g. orchestrate ETL jobs, DAGs with dependencies and retries, Airflow-style scheduling, rerun without duplicates). Use ao orquestrar pipelines por dependências de dados e critérios de prontidão (p. ex.: orquestrar jobs de ETL, DAGs com dependências e novas tentativas, agendamento estilo Airflow, reexecutar sem duplicar). Use para agendar cargas de dados recorrentes e monitorar fluxos de ETL."
 ---
 
 # Orquestração de pipelines por disponibilidade dos dados
@@ -19,6 +19,8 @@ description: "Use when an analytics pipeline must run and publish based on the r
 4. Teste o pipeline com duas fontes do mesmo período, uma delas atrasada, notificações duplicadas, erro após gravação parcial, entrada corrigida durante retentativa e reexecução seletiva. Verifique que consumidores leem somente saídas autorizadas para o recorte. Use `data-contract-design-and-validation` para as garantias das entradas e `historical-data-backfill` para recomputações históricas autorizadas.
 
 Entregue o grafo, a política de prontidão, o manifesto de execução, o contrato de publicação e os resultados dos testes.
+
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
 
 ### Exemplo
 

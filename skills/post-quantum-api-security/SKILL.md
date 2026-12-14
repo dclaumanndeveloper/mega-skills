@@ -39,6 +39,8 @@ ML-KEM is a key encapsulation mechanism. ML-DSA and SLH-DSA are signature algori
 - Where legacy compatibility is necessary, limit the exception to authorized clients, measure usage and negotiation failures, set an expiration and removal criteria, and record rollback. If a profile is mandatory, fail connections that cannot negotiate it.
 - Deliver changes and summarize controls, post-quantum coverage per hop or component, tests run, and pending work. Use `Severity | Source | Evidence | Applicability/Status | Recommended action` for findings. Record infrastructure dependencies where API code changes cannot reach the TLS termination point.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To plan migration, inventory TLS, signatures, and long-lived keys. Prioritize data that must remain confidential for years and test hybrid algorithm support in staging.

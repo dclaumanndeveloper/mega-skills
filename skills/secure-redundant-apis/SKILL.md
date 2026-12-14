@@ -31,6 +31,8 @@ Implement resilience without weakening security controls. Use [post-quantum-api-
 - Verify authorization, isolation between tenants, certificate validity and TLS negotiation during failover. Monitor errors, latency, saturation, replica lag and queue age without logging secrets.
 - Deliver code, configuration and instructions to run, test and recover the service. Record evidence, measured objectives, gaps and environment dependencies. Run failure tests in a shared environment only with authorization for that target. In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimal check and record what was left out of scope or pending instead of failing.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If the API loses the database's response while creating an order, check the idempotency key on the authorized primary before repeating the operation. If the transaction was committed, return the persisted result. Publish the event through the outbox and confirm processing in the consumer after persisting the result. Verify that the alternate route keeps the same access decisions.

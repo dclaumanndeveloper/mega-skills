@@ -15,6 +15,8 @@ Identifique a chave dos registros, o contrato de consulta, os totais disponívei
 2. Mostre se a seleção em lote abrange IDs explícitos ou todos os registros de um filtro. Fixe ou invalide a seleção se o filtro mudar. Confirme ações com consequências indicando o escopo e valide permissões no servidor. Registre o resultado por linha, repita apenas o trabalho pendente após conciliação e preserve edições em caso de conflito.
 3. Valide teclado e tecnologia assistiva, telas estreitas, seleção entre páginas, respostas fora de ordem, edição concorrente e falhas parciais em lote. Meça o volume antes de virtualizar e confira o foco ao reciclar linhas. Entregue a implementação, as regras de interação e as evidências.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Selecione todas as faturas pendentes de um filtro e confirme que mudar o filtro não altera silenciosamente os registros de uma ação em lote.

@@ -30,6 +30,8 @@ Controle a admissão de trabalho para manter os fluxos críticos dentro da capac
 - Em ambiente autorizado, teste carga representativa, rajada de um cliente, múltiplas réplicas, recuperação do limitador, consumidor lento e saturação de dependências. Confirme que outros clientes mantêm os objetivos definidos e que o backlog volta a níveis normais.
 - Meça latência por fluxo, rejeições por motivo, idade da fila, vazão concluída e carga na origem. Entregue política, configuração, testes, comparação antes e depois, condições de reversão e pendências, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Ative controles de produção dentro do escopo autorizado. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Aplique um limite por conta em uma API que cria pedidos e limite separadamente o trabalho simultâneo dos workers. Durante uma rajada de uma conta de teste, verifique 429 para essa conta, sucesso para as demais e estabilidade das conexões do banco.

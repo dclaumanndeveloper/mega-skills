@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue os achados no formato `Severidade | Origem
 
 Entregue o inventário, a linha de base aplicada e seus desvios aceitos com justificativa, as mudanças feitas como código, os resultados da verificação antes e depois, o procedimento de acesso de emergência e de reversão e as pendências.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Em um servidor web com SSH por senha e todas as portas abertas, ative chaves e desative senhas e `root` após confirmar um segundo acesso, feche o firewall deixando 22, 80 e 443, ative atualizações automáticas e confirme a melhora na verificação de linha de base.

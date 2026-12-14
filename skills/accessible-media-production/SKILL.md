@@ -19,6 +19,8 @@ description: "Use when auditing or producing descriptive captions or audio descr
 4. Validate the captions with the audio muted and check the audio description by listening without relying on the picture. In the destination player, verify selection, sync and legibility. Record passages and conditions still pending review.
 5. Deliver the files, the audio description script and the validation evidence according to scope.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a demo video where information appears only on screen, write the audio description for the passages without speech, sync the descriptive captions and check that a viewer without the picture understands the content.

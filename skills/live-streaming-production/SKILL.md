@@ -27,6 +27,8 @@ In **read-only mode**, deliver the matrix `risk | impact | control | owner` and 
 
 Deliver the production plan, the technical configuration, the contingency plan, the moderation rules, the rehearsal results and the post-broadcast report. Record scenarios and platforms not yet tested. Streaming on behalf of third parties or with people's data requires authorization.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a one-hour webinar, measure the upload bandwidth, configure the encoder with margin, rehearse in private mode, keep a second connection for contingency, define who moderates the chat and generate the captions from the recording after the event.

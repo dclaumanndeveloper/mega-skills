@@ -27,6 +27,8 @@ Entregue o inventário, o diff de zona e delegação, evidências de resolução
 
 Consulte `../tls-certificate-and-pki-management/SKILL.md` para certificados e `../system-decommissioning/SKILL.md` para desativação. Em instalação parcial, use os procedimentos equivalentes do registrador e do provedor DNS.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Antes de migrar a zona DNS para outro provedor, inventarie todos os registros, replique-os no novo provedor, confirme a resolução antes da troca de delegação e ative o bloqueio de transferência do domínio.

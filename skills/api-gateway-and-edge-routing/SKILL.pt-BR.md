@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue o mapa de rotas, os achados no formato `Se
 
 Entregue o mapa de rotas, os achados, as mudanças validadas, a evidência dos testes e da implantação gradual, o plano de reversão e o que ficou sem verificar.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se um serviço confia em um cabeçalho de usuário que o cliente também consegue enviar, faça o gateway remover o cabeçalho de entrada e reescrevê-lo a partir do token validado, e teste com uma requisição forjada que o serviço ignora o valor do cliente.

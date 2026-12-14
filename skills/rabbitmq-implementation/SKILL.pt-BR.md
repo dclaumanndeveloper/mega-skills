@@ -26,6 +26,8 @@ Implemente ou otimize a integração com base no contrato de entrega e na carga 
 - Teste publicação sem rota, timeout de confirmação, duplicata, queda após persistir o efeito e antes do ACK, consumidor lento e mensagem inválida. Em ambiente apropriado, verifique recuperação do broker e impacto da perda de um nó quando houver cluster.
 - Entregue código, configuração e passos de execução. Documente garantias por etapa, métricas e alertas, procedimento de reprocessamento da DLQ e limites verificados. Inclua pendências de produção e instruções de reversão quando alterar uma integração existente.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Grave o pedido e a linha de outbox na mesma transação. O publicador aguarda o confirm e observa retornos de roteamento. Se o confirm expirar, mantenha o evento pendente e reutilize o identificador na nova tentativa. O consumidor registra o efeito e o identificador juntos antes do ACK. Uma reentrega após falha encontra o registro existente e confirma a mensagem, preservando o efeito já aplicado.

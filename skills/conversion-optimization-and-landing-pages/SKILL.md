@@ -29,6 +29,8 @@ In **read-only mode**, deliver findings about the current page and funnel as `Se
 
 Deliver the funnel diagnosis and drop-off points, the page or proposed changes with hypotheses, the event and goal specification, the test plan, and a record of results and lessons.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If 70% of visitors abandon an eight-field signup form, cut it to three fields, explain how the data is used, test both versions for two weeks, and track how many signups activate their accounts.

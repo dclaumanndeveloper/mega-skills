@@ -30,6 +30,8 @@ description: "Use when auditing or fixing native desktop accessibility in Window
 
 Entregue achados priorizados, correções e uma matriz com sistema, framework, tecnologia assistiva, jornada, método e resultado. Limite declarações de conformidade aos requisitos aplicáveis e às evidências coletadas. Em uma instalação parcial, aplique verificações mínimas equivalentes e registre as pendências.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 No editor de configurações de um app Qt empacotado, abra um diálogo pelo teclado, envie um valor inválido e confirme que o leitor de tela anuncia o erro e que o campo continua alcançável. Cancele e confirme que o foco retorna ao controle que abriu o diálogo. Repita com esse controle removido e verifique se o foco chega ao próximo controle lógico na janela principal.

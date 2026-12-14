@@ -42,6 +42,8 @@ Diagnose bottlenecks under representative load, make the smallest change support
 - Define dashboard and alert windows, severity, and routing under existing policy. Base thresholds on service objectives or the measured baseline. Verify alert delivery through authorized test routes. Restrict access to metrics and the Docker daemon.
 - Deliver changes, before-and-after comparison, alert criteria, rollback procedure, and pending checks by environment. Report findings using `Severity | Source | Evidence | Applicability/Status | Recommended action`.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a slow API with past OOM events, correlate errors and latency with memory events, throttling, and host capacity before changing limits. If a Windows bind mount raises WSL latency, measure the local change and verify production storage separately. For a 1.4 GB image that rebuilds from scratch on every commit, move build tools into a builder stage, copy dependency manifests before the source, and compare size and build time before and after.

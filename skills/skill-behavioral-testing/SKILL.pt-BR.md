@@ -19,6 +19,8 @@ description: "Use when testing SKILL.md instructions against actual agent behavi
 3. Salve as observações em uma lista JSON conforme o exemplo. Execute `python3 scripts/check.py --results observations.json` neste diretório. A extração do PDF requer pdftotext. Acrescente `--monitor /caminho/monitor/usage.mjs` para registrar resultados como behavior-test no painel local.
 4. No CI, exija observações verificadas quando houver executor isolado. Identifique testes sintéticos do verificador separadamente. Entregue resultados por skill, idioma, versão e modo, regressões e casos pendentes. Em instalação parcial use verificações equivalentes e registre dependências ausentes.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Em auditoria completa valide os dois arquivos e registre verificações independentes. Use review para revisão pontual e implement para alteração.

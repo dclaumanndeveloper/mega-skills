@@ -19,6 +19,8 @@ description: "Use when turning a specification into an implementation for a new 
 3. Valide os critérios de aceite no estado final. Cubra cenários de sucesso e falha que afetem o requisito. Quando houver migração, repetição de operações ou coexistência de versões, verifique a consistência e a compatibilidade pertinentes.
 4. Entregue as alterações, as evidências por requisito, as decisões tomadas e as verificações pendentes. Registre o commit, o ambiente ou o artefato usado na validação quando relevante.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Dada a especificação de um filtro de pedidos, extraia os requisitos verificáveis, implemente em passos pequenos com testes para cada critério e confirme no fim que todos os requisitos estão atendidos.

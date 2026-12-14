@@ -27,6 +27,8 @@ Entregue a matriz de cobertura, o esquema, as configurações de acesso e reten�
 
 Consulte `../incident-monitoring-setup/SKILL.md` para alertas e `../incident-response/SKILL.md` para investigação e recuperação. Em instalação parcial, use os mecanismos equivalentes do projeto.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para ações administrativas, registre ator, alvo, resultado e origem de cada concessão de permissão e exportação, diferencie tentativa, recusa e sucesso, grave o evento junto da operação, proteja o armazenamento contra alteração e bloqueie a ação crítica se o registro não puder ser gravado.

@@ -20,6 +20,8 @@ description: "Use when an AI application in production has unsafe or incorrect o
 
 Deliver the timeline, confirmed and estimated scope, actions taken, recovery evidence, and pending actions with owners.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If an assistant starts exposing excerpts from another customer's documents, disable the affected data source, preserve records, identify the retrieval-layer cause, and verify the fix with test queries before restoring access.

@@ -28,6 +28,8 @@ Esta skill trata de **mensagens em massa de marketing**. Mensagens transacionais
 
 Entregue o plano da campanha, os segmentos e as bases legais, o e-mail testado nos clientes principais, a configuração de descadastro e autenticação, o relatório de resultados por segmento e as ações de higiene da lista.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para uma campanha de reativação, selecione contatos com consentimento válido e sem compra há seis meses, envie a uma amostra de 5%, confirme reclamações abaixo do limite, ofereça descadastro em um clique e compare a receita com o grupo de controle.

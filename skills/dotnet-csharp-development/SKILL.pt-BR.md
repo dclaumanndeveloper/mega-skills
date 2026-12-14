@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue os achados no esquema `Severidade | Origem
 
 Entregue as mudanças com a saída do build e dos testes, as configurações habilitadas (nullable, analisadores, avisos como erros), a lista de riscos e supressões que permanecem e as versões exigidas de SDK ou runtime.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Um serviço ASP.NET Core lança `NullReferenceException` sob carga e às vezes trava. Habilite as anotações de nulidade para expor os caminhos sem verificação, troque as chamadas `.Result` por `await` com token de cancelamento, mova o `new HttpClient()` por requisição para `IHttpClientFactory` e adicione um teste de integração que reproduza a requisição com falha.

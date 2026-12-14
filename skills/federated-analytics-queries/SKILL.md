@@ -20,6 +20,8 @@ description: "Use when analytics queries join independent data sources at read t
 
 Deliver the source map, consistency contract, pilot or proposed query, operational limits, and test evidence.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To join database sales with data from an external service, cap transfer volume, define what happens when a source is slow or stale, and validate results against a reference copy.

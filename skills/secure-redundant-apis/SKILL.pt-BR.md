@@ -31,6 +31,8 @@ Implemente resiliência sem enfraquecer os controles de segurança. Use [post-qu
 - Verifique autorização, isolamento entre tenants, validade de certificados e negociação TLS durante o failover. Monitore erros, latência, saturação, atraso de réplica e idade da fila sem registrar segredos.
 - Entregue código, configuração e instruções para executar, testar e recuperar o serviço. Registre evidências, objetivos medidos, lacunas e dependências do ambiente. Execute testes de falha em ambiente compartilhado somente com autorização para aquele alvo. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se a API perder a resposta do banco durante a criação de um pedido, consulte a chave de idempotência no primário autorizado antes de repetir a operação. Caso a transação tenha sido confirmada, retorne o resultado persistido. Publique o evento pelo outbox e confirme o processamento no consumidor após persistir o resultado. Verifique que a rota alternativa mantém as mesmas decisões de acesso.

@@ -20,6 +20,8 @@ description: "Use when records across data sources lack a common reliable identi
 
 Deliver the identity contract, rules and thresholds, versioned or proposed mapping, pending review cases, and validation metrics.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To link records from two systems without a shared identifier, compare normalized names, dates, and addresses. Classify pairs as confirmed, likely, or ambiguous and send ambiguous pairs for manual review.

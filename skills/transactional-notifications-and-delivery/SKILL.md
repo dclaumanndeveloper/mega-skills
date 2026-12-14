@@ -21,6 +21,8 @@ description: "Use when designing or implementing transactional email, push notif
 5. For inbound email, verify sender authenticity and unique-address routing. Bound message and attachment size, scan attachments, ignore quoted history, extract inert text, deduplicate by message ID, and avoid automated loops through existing channels. Use sandbox or fake providers to test acceptance, rejection, timeout, replay, preference changes before sending, token expiry, account changes, and read isolation.
 6. Deliver changes, test evidence, and troubleshooting procedures. Monitor queue delay, failures by channel, permanent rejections, and uncertain outcomes.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Send order confirmation through a provider with an authenticated domain. Track bounces and complaints, deduplicate messages, and offer an in-app notification as an alternative.

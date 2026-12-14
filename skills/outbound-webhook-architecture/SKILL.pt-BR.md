@@ -21,6 +21,8 @@ description: "Use when a service publishes events to subscriber-managed HTTP end
 
 Entregue o contrato de assinatura e entrega, a tabela de tentativas e estados, os controles de cadastro e revogação e os resultados dos testes. Use `transactional-inbox` quando o escopo incluir o receptor.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para enviar eventos a endpoints de clientes, assine cada entrega, registre o resultado por destinatário, reenvie com espera progressiva e desative endpoints que falham por muito tempo, avisando o dono.

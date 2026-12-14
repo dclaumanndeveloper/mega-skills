@@ -30,6 +30,8 @@ Em **modo somente leitura**, entregue o mapa de regras e os achados no formato `
 
 Entregue o mapa de regras com vigência e fonte, o fluxo de emissão e de eventos, os testes com casos de referência validados por profissional, a política de guarda, o monitoramento de rejeições e de vencimento do certificado e as questões que dependem de validação tributária.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para uma loja que vende produtos físicos, emita a nota ao confirmar o pagamento com chave idempotente por pedido, calcule os tributos a partir de tabelas versionadas, cubra a rejeição por cadastro inválido e guarde o documento autorizado pelo prazo legal.

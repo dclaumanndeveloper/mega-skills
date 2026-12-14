@@ -20,6 +20,8 @@ description: "Use when facts have business validity periods and historical queri
 
 Entregue o modelo, os contratos de escrita e consulta, o período coberto e as evidências de correção retroativa e reprodução histórica.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para a tabela de preços, guarde a vigência do preço e o instante em que ele foi registrado, de modo que a pergunta "qual preço valia em 10 de março, segundo o que sabíamos em 15 de março?" tenha resposta, e que uma correção retroativa crie uma nova versão em vez de apagar a anterior.

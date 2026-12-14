@@ -19,6 +19,8 @@ description: "Use when planning videos for one channel or coordinating an editor
 4. Review the calendar against the team's capacity and the availability of materials. Define how to measure each piece after publishing and compare results across suitable windows and formats. Use the analysis to adjust the next round.
 5. Deliver the calendar, the briefs and the reuse map according to scope. Record hypotheses, pending dependencies and the proposed date to review results.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a campaign across three networks, define the goal and the topic, adapt the format and duration of each video to the network, build the calendar and record the metrics to track.

@@ -20,6 +20,8 @@ description: "Use when application rules are tightly coupled to frameworks, data
 
 Entregue o mapa de dependências, as portas e os adaptadores do fluxo, o impacto nos contratos e os resultados dos testes. Identifique verificações que dependam de infraestrutura indisponível.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se uma regra de negócio chama diretamente o ORM e uma API externa, defina portas para esses acessos, mova a regra para um caso de uso independente e teste-o com adaptadores falsos.

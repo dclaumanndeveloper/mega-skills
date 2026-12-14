@@ -21,6 +21,8 @@ description: "Use when an application needs host-managed plugin extension points
 
 Entregue o contrato de extensão, o manifesto, a matriz de compatibilidade, o plugin de referência ou o plano de implementação e os resultados dos testes.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para permitir plugins, defina os pontos de extensão e o manifesto com versão do contrato, o ciclo de instalar, ativar, atualizar e desativar, e teste um plugin incompatível sendo recusado.

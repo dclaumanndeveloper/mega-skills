@@ -16,6 +16,8 @@ description: "Use when evaluating RAG retrieval, answer grounding, citation accu
 2. Evaluate claims against retrieved passages and verify that citations identify the specific supporting content. Test when the expected evidence is withheld or irrelevant. Measure correct abstention and unnecessary refusal separately. Use calibrated human checks for a sample of automated judgments.
 3. Compare baseline and candidate with the same corpus, access context, test cases and metrics. Use known relevant passages as a diagnostic control to distinguish retrieval from generation failures. Deliver versioned cases, per-stage results, regression criteria and gaps.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Compare two chunking configurations on the same questions and verify whether each incorrect answer came from missing evidence or a claim unsupported by retrieved text.

@@ -27,6 +27,8 @@ Em **modo somente leitura**, entregue as medições de referência e a matriz `r
 
 Entregue a configuração do índice, o conjunto de referência e as métricas antes e depois, a política de filtros e de isolamento, o plano de reindexação e reversão e o monitoramento. Registre volumes, filtros e idiomas ainda não medidos.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Ao trocar a divisão dos documentos em trechos, construa um índice paralelo, compare o recall em consultas de referência com e sem filtro de tenant, mude o tráfego aos poucos e mantenha o índice anterior até confirmar a qualidade.

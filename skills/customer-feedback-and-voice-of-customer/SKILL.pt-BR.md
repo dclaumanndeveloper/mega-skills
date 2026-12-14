@@ -30,6 +30,8 @@ Em **modo somente leitura**, entregue os achados sobre o processo atual de feedb
 
 Entregue as fontes e o viés de cada uma, o instrumento de coleta, o esquema de categorias, o relatório por tema e segmento com impacto, os itens priorizados no backlog com evidência e o plano de fechamento do ciclo com clientes e, quando o suporte estiver no escopo, as regras de triagem e escalonamento e a base de conhecimento.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se o cancelamento sobe, cruze os motivos informados no cancelamento com os tickets dos últimos 90 dias, categorize por tema, descubra que a importação de dados falha para clientes de um segmento, abra o item no backlog com as citações e avise esses clientes quando for corrigido.

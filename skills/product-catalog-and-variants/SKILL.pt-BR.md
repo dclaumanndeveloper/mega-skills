@@ -15,6 +15,8 @@ Inventarie famílias de produtos, SKUs vendáveis, atributos, componentes de kit
 2. Modele rascunho, ativo e aposentado e acompanhe a publicação por canal. Valide campos de cada canal, concilie o mapeamento e a entrega por versão e impeça publicações atrasadas de reativar SKUs aposentados. Preserve consulta ao histórico para consumidores autorizados.
 3. Teste variantes duplicadas, alteração de kit, falha parcial de publicação, entrega fora de ordem e aposentadoria de variante presente em pedidos antigos. Entregue esquema, fluxo de publicação, decisões de migração ou compatibilidade e evidências.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Aposente uma variante de tamanho em duas lojas e confirme que novos pedidos não podem comprá-la e que itens antigos continuam legíveis.

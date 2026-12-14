@@ -27,6 +27,8 @@ This skill covers **extracting structure or labels from free text at scale**. Se
 
 Deliver the problem statement and metrics, comparisons with cost and latency, versioned model or prompt, thresholds, human review flow, monitoring, and known limits by language and class.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To route support tickets into six categories, compare TF-IDF with logistic regression, embeddings with a classifier, and an LLM. Choose the lowest-cost option that meets the F1 requirement on rare classes and send low-confidence tickets for review.

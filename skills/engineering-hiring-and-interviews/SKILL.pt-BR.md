@@ -30,6 +30,8 @@ Em **modo somente leitura**, entregue a revisão no esquema `Severidade | Origem
 
 Entregue a definição da vaga, a matriz de competências, o plano de etapas com responsáveis, o banco de perguntas e a rubrica, o roteiro do exercício, o modelo de debrief, os modelos de comunicação com candidatos e as métricas para revisar o processo.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para contratar uma pessoa de backend, defina uma matriz com desenho de API, depuração, colaboração e senso de dono. Aplique um exercício de depuração em par de 45 minutos e um desenho de sistemas de 60 minutos, peça que cada entrevistador envie suas notas por escrito antes do debrief e decida pela rubrica, não por impressão geral.

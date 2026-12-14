@@ -29,6 +29,8 @@ In **read-only mode**, deliver the inventory and priorities as `Severity | Origi
 
 Deliver the evidence-backed inventory, priorities with costs and assumptions, repayment plan, completion criteria, tracking metrics, and decisions to accept debt.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If a payments module accounts for half of all bugs and few people feel comfortable changing it, characterize its behavior with tests, extract the most confusing part in small steps alongside upcoming features, and track whether incidents decline over the following months.

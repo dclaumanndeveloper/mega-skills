@@ -29,6 +29,8 @@ Consulte `../analytics-data-access-governance/SKILL.md` para autorização anal�
 
 - [privacy-impact-assessment-and-privacy-by-design](../privacy-impact-assessment-and-privacy-by-design/SKILL.md) para a avaliação de impacto à privacidade de novos usos de dados.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para exportações de relatórios, classifique colunas com CPF e e-mail como restritas, permita exportar completo só para o perfil financeiro, mascare para os demais, bloqueie envio a destinatários externos e meça falsos positivos por duas semanas em modo de alerta antes de bloquear.

@@ -21,6 +21,8 @@ description: "Use when switching AI providers or moving provider-dependent sessi
 
 Entregue a matriz de compatibilidade, o plano de migração e reversão, as mudanças de integração, os resultados dos testes e as pendências por ambiente ou fluxo.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para migrar de um provedor de modelos a outro, compare as respostas em um conjunto de avaliação, adapte chamadas de ferramentas e embeddings, reindexe se os vetores mudarem e mantenha o provedor antigo para reversão.

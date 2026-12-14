@@ -18,6 +18,8 @@ description: "Use when configuring or migrating repository instructions for codi
 3. Check the files, links, and commands. When the agent is available, start a fresh session with a representative task at the repository root and, where applicable, in a module with its own rules. Confirm which instructions loaded and whether the expected commands ran. Record static checks separately from observed tests for each agent.
 4. Deliver the files, compatibility map, evidence, and outstanding work. Document which source to update when shared instructions change.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 In a repository with instructions for only one agent, create equivalent instructions for the others using the same build and test commands, resolve discrepancies, and confirm that each agent loads the intended file.

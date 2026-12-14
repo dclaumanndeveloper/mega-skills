@@ -15,6 +15,8 @@ Mapeie elegibilidade, versões da política, prazos, itens e pacotes originais e
 2. Registre reintegração, reparo, descarte ou rejeição como movimentos autorizados. Em trocas, reserve o substituto separadamente e defina o tratamento de indisponibilidade. Calcule estornos autorizados a partir do pagamento e rateio originais, incluindo descontos e cobranças conforme a política. Concilie resultados incertos antes de repetir.
 3. Teste devolução parcial entre pacotes, recebimento duplicado, solicitações concorrentes, inspeção reprovada, substituto sem estoque e timeout no estorno. Confira efeitos no saldo e na contabilidade e entregue evidências, fluxo e exceções pendentes.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Devolva um item de um pedido com dois pacotes e confirme que só o item recebido e aprovado volta ao estoque e gera estorno.

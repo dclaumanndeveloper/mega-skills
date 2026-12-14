@@ -27,6 +27,8 @@ Deliver the coverage matrix, the schema, the access and retention settings, the 
 
 See `../incident-monitoring-setup/SKILL.md` for alerts and `../incident-response/SKILL.md` for investigation and recovery. In a partial installation, use the project's equivalent mechanisms.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For administrative actions, record the actor, target, result and source of every permission grant and export, distinguish attempt, refusal and success, write the event together with the operation, protect the storage against alteration and block the critical action if the record cannot be written.

@@ -29,6 +29,8 @@ Entregue a matriz de acesso, a especificação das chaves e índices, as garanti
 
 Consulte `../document-database-modeling/SKILL.md` para modelagem de documentos e `../database-sharding-architecture/SKILL.md` para topologia de shards. ### Exemplo
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Em uma tabela de pedidos por cliente, use o cliente como chave de partição e a data com o identificador como chave de ordenação, liste os últimos pedidos com paginação por cursor, use escrita condicional para evitar duplicatas e verifique a distribuição com um cliente que tem milhões de pedidos.

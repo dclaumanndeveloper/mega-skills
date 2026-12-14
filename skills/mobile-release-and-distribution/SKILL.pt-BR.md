@@ -19,6 +19,8 @@ description: "Use when planning, signing, building, or distributing Android and 
 4. Acompanhe o processamento na loja e confirme a disponibilidade para o grupo ou a faixa escolhida. Registre separadamente upload, processamento, revisão e distribuição. Valide a instalação e uma jornada básica com uma conta de teste quando disponível.
 5. Entregue a configuração, os comandos, os identificadores dos builds e as evidências por plataforma. Registre as validações pendentes e como interromper a distribuição de um build de teste se necessário.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para entregar uma versão a testadores, gere o build assinado para cada plataforma, publique na faixa de testes (Google Play) ou no TestFlight e confirme a instalação em um dispositivo real.

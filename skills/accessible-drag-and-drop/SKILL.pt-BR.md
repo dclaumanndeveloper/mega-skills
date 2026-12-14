@@ -15,6 +15,8 @@ Mapeie itens móveis, destinos permitidos, persistência e quem pode mover cada 
 2. Persista movimentos com IDs estáveis e ordenação consistente. Valide permissões e restrições no servidor. Se uma movimentação otimista falhar, restaure ou recarregue a ordem oficial e anuncie o resultado. Cancele interações interrompidas sem gravar mudanças indevidas.
 3. Teste mouse, toque, teclado e tecnologia assistiva, incluindo rolagem, destinos inválidos, cancelamento e concorrência. Entregue a implementação, as regras de interação e as evidências.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Mova um cartão entre colunas por menu e teclado e confira o foco e o anúncio quando a atualização for recusada.

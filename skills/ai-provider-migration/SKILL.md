@@ -21,6 +21,8 @@ description: "Use when switching AI providers or moving provider-dependent sessi
 
 Deliver the compatibility matrix, migration and rollback plans, integration changes, test results, and outstanding work by environment or workflow.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 When switching AI providers, compare responses on an evaluation set, adapt tool calls and embeddings, rebuild the index if vectors change, and retain the old provider for rollback.

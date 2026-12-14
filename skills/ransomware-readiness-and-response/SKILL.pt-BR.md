@@ -23,6 +23,8 @@ description: "Use when preparing for or responding to ransomware: reducing the a
 7. **Verifique e aprenda.** Confirme que não há persistência remanescente, com [threat-hunting-and-attack-coverage](../threat-hunting-and-attack-coverage/SKILL.md), e conduza a revisão pós-incidente com ações para as lacunas encontradas.
 8. Entregue o plano ou o relatório, os tempos de restauração medidos, as evidências de contenção e recuperação, as decisões registradas com quem as tomou e as lacunas ainda abertas.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se um servidor de arquivos aparece criptografado, isole-o da rede sem desligá-lo, confirme que os backups imutáveis estão intactos, descubra por logs que o acesso inicial foi uma conta VPN sem MFA dez dias antes, restaure a partir de um ponto anterior a essa data depois de redefinir as credenciais e valide a integridade dos dados antes de reabrir o acesso.

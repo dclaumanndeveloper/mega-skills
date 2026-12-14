@@ -19,6 +19,8 @@ description: "Use when correcting exposure and color continuity across video sho
 4. Export with the color parameters and metadata the destination requires. Reopen the exported file and check cuts, shadows, highlights, skin tones and consistency with the timeline. If SDR and HDR versions are in scope, validate each in the appropriate playback environment.
 5. Deliver the final version, the color parameters of the project and of the export and the review evidence. Record source, monitor or playback limitations.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For an interview recorded on two cameras, correct exposure and white balance to match the shots, apply the chosen visual style and check the result on the waveform monitors.

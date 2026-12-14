@@ -52,6 +52,8 @@ Implemente observabilidade para os fluxos críticos, da requisição inicial ao 
 2. Identifique esperas no caminho crítico. Conte esperas sequenciais e o ramo que determina a conclusão de cada junção em paralelo, sem somar spans sobrepostos. Separe tempo e erros das tentativas do resultado final. Distinga falhas absorvidas pelo fallback das percebidas pelo usuário e meça também a latência e os resultados degradados do fallback.
 3. Compare grupos afetados e saudáveis sob cargas semelhantes. Correlacione achados dos traces com latência da jornada, taxa de erros e uso de fallback. Trate coincidência temporal como hipótese até obter evidência. Em homologação, atrase uma dependência de teste com fallback ativo e inativo em ensaios separados. Confira quais chamadas atrasam a conclusão, como o resultado ao usuário muda e como traces incompletos limitam a análise. Registre evidências, impacto e caminhos não verificados.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Uma API aceita pedidos, publica em uma fila e devolve sucesso, mas o worker está atrasado. Propague o contexto pela mensagem e relacione as tentativas de processamento ao evento original. Mostre no painel a idade da fila, a taxa de conclusão e os erros do worker. Dispare o alerta de atraso mesmo quando a API estiver disponível e valide o fluxo com dados sintéticos.

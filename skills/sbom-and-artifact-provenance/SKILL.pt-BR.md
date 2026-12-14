@@ -21,6 +21,8 @@ description: "Use when generating release SBOMs, signing artifacts, or producing
 5. Valide um artefato correto e, com amostras descartáveis, confirme a rejeição de artefatos alterados, assinaturas ausentes, identidade fora da política e atestação vinculada a outro digest. Verifique que todas as variantes publicadas têm a documentação e as evidências exigidas.
 6. Entregue as configurações, a política de confiança e os resultados dos testes, com comandos de verificação e limitações observadas.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para cada release, gere o SBOM, assine o artefato, publique a proveniência do build e verifique a assinatura e a origem antes de promover o artefato para produção.

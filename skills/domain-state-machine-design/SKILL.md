@@ -20,6 +20,8 @@ description: "Use when a business entity needs explicit lifecycle states, guarde
 
 Deliver the state table or diagram, invariants, pilot workflow or plan, test results, and pending compatibility checks.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For orders, list states such as created, paid, shipped, delivered, and canceled. Define transitions with guards and actors, make a second payment command idempotent, disallow cancellation after delivery, and use a conditional update to protect against concurrent commands.

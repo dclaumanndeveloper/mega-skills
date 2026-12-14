@@ -30,6 +30,8 @@ Verify how an application degrades and recovers when a dependency slows down or 
 - Deliver the plan, scripts or tests, run commands, and report. Include environment, revision, load, duration, impact, recovery time, data integrity, evidence, prioritized fixes, and outstanding steps. Identify which scenarios were prepared, simulated, or executed.
 - After an authorized fix, repeat the scenario under the same conditions and compare outcomes. Use [automated-regression-testing](../automated-regression-testing/SKILL.md) for deterministic checks in isolated environments. In a partial installation, use equivalent minimum checks for unavailable related skills and record what is pending or out of scope.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 In isolated staging, briefly stop the test broker. Verify that accepted orders were persisted and the API met its timeout. Restore the broker, watch the queue drain, and confirm redeliveries did not duplicate effects.

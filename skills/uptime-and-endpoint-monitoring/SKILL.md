@@ -15,6 +15,8 @@ Inventory authorized endpoints, regions, expected response semantics, certificat
 2. Classify failures by DNS, connection, TLS or response. Compare independent regions to distinguish confirmed outages, localized failures and probe failures. Treat missing runs as unknown and define maintenance and recovery behavior.
 3. Test controlled failures and recovery without disrupting production. Verify regional signals, uptime calculation, certificate alerts and incident routing. Deliver probe configuration, runbook and validation evidence.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Probe a public API from two regions and verify that a probe outage and a failing API result in distinct alerts.

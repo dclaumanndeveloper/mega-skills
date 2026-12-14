@@ -65,6 +65,8 @@ def check_file(name, path, lang, expected_desc=None):
     if len(d) > 1024:
         err(label, 'descrição acima de 1024 caracteres')
     body = text[m.end():]
+    if '.md`' not in body or '.pdf`' not in body:
+        err(label, 'falta entrega de revisão completa em Markdown e PDF')
     if not re.search(r'^# \S', body, re.M):
         err(label, 'sem título H1')
     if '\t' in text:

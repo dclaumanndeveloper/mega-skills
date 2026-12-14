@@ -23,6 +23,8 @@ Execute testes de caracterização pelo ponto de entrada real. Na modularizaçã
 
 Entregue o mapa de dependências, o plano de migração, o controle de propriedade dos dados, os resultados dos testes e as condições para a próxima etapa.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para extrair o módulo de faturamento de um monólito, defina o contrato e a posse dos dados, rode o novo serviço em paralelo, migre o tráfego por etapas e mantenha o caminho de reversão.

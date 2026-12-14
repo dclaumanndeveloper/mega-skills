@@ -34,6 +34,8 @@ See `../dns-and-domain-security/SKILL.md` for zone management and `../transactio
 
 In a partial installation, use the providers' equivalent controls.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a domain that sends email through two providers, list the authorized senders, configure SPF and DKIM for each and start DMARC in monitoring mode before moving to quarantine.

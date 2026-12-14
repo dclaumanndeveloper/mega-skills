@@ -28,6 +28,8 @@ Em **modo somente leitura**, entregue o inventário e os achados no formato `Sev
 
 Entregue o inventário, a classificação com o critério, as fichas, os controles exigidos por nível, as pendências com responsável e as questões que exigem revisão jurídica.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um assistente que pré-seleciona candidatos a vagas, classifique-o como risco alto, documente os dados e as métricas por grupo, exija revisão humana de toda recusa, ofereça canal de contestação e reavalie a cada troca de modelo.

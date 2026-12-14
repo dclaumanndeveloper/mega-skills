@@ -18,6 +18,8 @@ description: "Use when designing or producing animated typography, graphic eleme
 3. Sync the movements with speech, pauses and cuts. Review transitions and held states. Avoid rapid flashes and consider a reduced-motion alternative when the delivery is interactive.
 4. Play the export at the expected sizes, including phone. Check labels, values and units against the source and verify legibility, duration, safe areas and sync. Deliver the editable composition when requested, the export and the review evidence.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To animate a bar chart in a video, define the order in which the data enters, the timing of each element and the legibility of the text on a small screen, and validate the result frame by frame.

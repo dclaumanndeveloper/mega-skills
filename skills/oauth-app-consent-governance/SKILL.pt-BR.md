@@ -27,6 +27,8 @@ Entregue inventário, decisões, mudanças, evidências sanitizadas e plano de r
 
 Consulte `../authentication-and-session-management/SKILL.md` para sessões da aplicação e `../cloud-iam-least-privilege/SKILL.md` para acesso a recursos de nuvem. Em instalação parcial, use os controles nativos do serviço e o fluxo de aprovação do projeto.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Ao revisar os aplicativos de terceiros de um tenant, liste as concessões e os escopos, remova os sem uso e os com permissões excessivas e confirme com os responsáveis antes de revogar.

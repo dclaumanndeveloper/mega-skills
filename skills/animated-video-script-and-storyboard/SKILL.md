@@ -19,6 +19,8 @@ description: "Use when planning animated shorts or longer explainers with a time
 4. Review the preview in the destination format. For short videos, check that the opening is understood, legibility on a small screen and the areas the interface occupies. For long explainers, check clarity and pacing per block, plus continuity between examples.
 5. Deliver the script, the storyboard, the shot table with timings and the animatic according to scope. Indicate which movements, sounds and transitions still need to be produced in the final animation.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a 45-second Short explaining what an API is, define one central idea, an opening with the question in the first three seconds, three blocks with a restaurant metaphor, safe areas for vertical captions and an animatic with the temporary narration to validate the pacing before animating.

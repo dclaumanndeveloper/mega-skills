@@ -20,6 +20,8 @@ description: "Use when building a design system, consolidating existing interfac
 4. Execute testes de interação usando os pontos de entrada reais dos componentes. Cubra foco, teclado, estados de erro e desabilitado, responsividade, temas e conteúdo longo. Configure regressão visual com fontes, viewport e dados previsíveis. Revise as diferenças antes de aceitar novas referências.
 5. Entregue os componentes e tokens, exemplos de adoção, resultados dos testes e instruções de migração. Se a biblioteca for distribuída, registre a política de versionamento e as mudanças incompatíveis.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Ao consolidar três botões diferentes de um produto, defina tokens semânticos de cor e espaçamento, crie um único componente com estados de foco, desabilitado e carregando, migre uma tela por vez e cubra o teclado e a regressão visual antes de remover os botões antigos.

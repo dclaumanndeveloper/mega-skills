@@ -27,6 +27,8 @@ Entregue regras, fixtures sintéticas, resultados dos testes, métricas observad
 
 Consulte `../security-audit-logging/SKILL.md` para produzir evidências e `../incident-monitoring-setup/SKILL.md` para roteamento de alertas. Use `../threat-hunting-and-attack-coverage/SKILL.md` para procurar atividade que as regras ainda não detectam.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para detectar uma concessão de privilégio administrativo sem mudança aprovada vinculada, mapeie os campos de ator e alvo, correlacione com os pedidos de mudança, teste com eventos reais e simulados, meça falsos positivos por duas semanas e documente a triagem de cada alerta.

@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue os achados sobre uma recomendação existe
 
 Entregue o objetivo e as métricas, a comparação das abordagens com a linha de base, o resultado offline e do experimento, o tratamento da partida a frio e da privacidade, o monitoramento e as limitações.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para uma loja online, compare produtos populares por categoria com um modelo de candidatos por embeddings e um ranqueador, avalie com nDCG em dados do último mês, rode um experimento com 10% do tráfego e proteja a diversidade e as devoluções.

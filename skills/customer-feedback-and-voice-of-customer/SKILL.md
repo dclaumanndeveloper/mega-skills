@@ -30,6 +30,8 @@ In **read-only mode**, deliver findings as `Severity | Origin | Evidence | Appli
 
 Deliver the sources and their biases, collection instrument, taxonomy, impact report by theme and segment, prioritized backlog with evidence, and a plan to follow up with customers. When support is in scope, include triage, escalation, and knowledge base materials.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If churn rises, compare cancellation reasons with support tickets from the last 90 days. Group them by theme, identify a segment affected by data import failures, create a backlog item with supporting quotes, and notify those customers after the fix.

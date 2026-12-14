@@ -22,6 +22,8 @@ description: "Use when building or reviewing a bot or app for a chat or messagin
 6. Teste com um espaço de trabalho ou número de teste: instalação, comandos, mensagens interativas, assinatura inválida, evento duplicado, limite de taxa, token revogado e desinstalação. Confirme os registros sem conteúdo sensível e o monitoramento de falhas e de atraso da entrega.
 7. Entregue o código, a configuração do aplicativo (manifesto, escopos, URLs), as evidências dos testes, os passos de instalação e revisão da plataforma e as limitações conhecidas.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um comando `/escala` no Slack, valide a assinatura da requisição, responda em menos de três segundos com uma confirmação, processe a consulta em segundo plano, publique o resultado com o `response_url`, ignore o reenvio do mesmo evento e peça apenas os escopos de comando e de leitura do canal.

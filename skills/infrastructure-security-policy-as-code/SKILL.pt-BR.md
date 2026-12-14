@@ -27,6 +27,8 @@ Entregue regras, casos de teste, integração de CI, registro de exceções e ev
 
 Consulte `../infrastructure-as-code/SKILL.md` para o fluxo de plano e aplicação e `../ci-cd-workflow-hardening/SKILL.md` para permissões do pipeline. Em instalação parcial, use os mecanismos equivalentes do projeto.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para impedir buckets públicos, escreva uma política que avalia o plano do Terraform, teste com um plano que viola a regra e outro que a cumpre e bloqueie a aplicação quando a política falhar.

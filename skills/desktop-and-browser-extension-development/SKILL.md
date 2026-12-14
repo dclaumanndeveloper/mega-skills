@@ -29,6 +29,8 @@ In **read-only mode**, deliver findings using `Severity | Source | Evidence | Ap
 
 Deliver findings, fixes, packaged test results, signing and update configuration with secrets omitted, and outstanding checks by OS or store.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If an Electron app loads remote pages and exposes the entire `ipcRenderer` to the UI, enable context isolation, expose only two validated channels through the bridge, restrict navigation to approved origins, and verify in the signed package that IPC denies unauthorized pages.

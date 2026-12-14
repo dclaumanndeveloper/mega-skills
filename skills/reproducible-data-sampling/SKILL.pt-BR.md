@@ -20,6 +20,8 @@ description: "Use when a data audit or validation requires a reproducible sample
 
 Entregue o plano, o manifesto reproduzível, a cobertura, os pesos e as estimativas com suas limitações.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para auditar 2 milhões de transações, defina a população e o período, use uma amostra estratificada com semente registrada, inclua os grupos raros por estrato, calcule o intervalo de confiança da taxa de erro e salve a lista dos identificadores sorteados para que outra pessoa reproduza a amostra.

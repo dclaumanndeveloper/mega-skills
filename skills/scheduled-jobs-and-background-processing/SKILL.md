@@ -27,6 +27,8 @@ description: "Use when designing or implementing recurring schedules and asynchr
 2. Reconcile expected occurrences with durable start and terminal records. Distinguish a missed start, an overdue running job, a terminal failure, and unavailable evidence. Group retries under the original occurrence and keep late completion visible without erasing the missed deadline.
 3. Monitor the checker itself through a separate heartbeat and alert route. In staging, stop the scheduler before a known occurrence and verify a missed-start alert without job logs. Also test a hung worker, a terminal failure, an authorized pause, and recovery. Record routing, deadlines, and evidence.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a job that sends a report every morning, define the time zone and missed-run behavior, prevent duplicate execution across replicas, and test worker failure during processing.

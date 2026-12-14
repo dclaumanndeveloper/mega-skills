@@ -20,6 +20,8 @@ description: "Use when designing frontend composition with independently deploye
 
 Deliver the composition map, contracts and compatibility matrix, pilot route or proposal, and evidence for rollout, failure handling, and rollback.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To split an interface across teams, define route-level composition, shared dependencies, and module contracts. Verify that one module can deploy independently.

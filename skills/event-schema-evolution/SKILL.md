@@ -22,6 +22,8 @@ In **read-only mode**, deliver event contracts and compatibility risks in the fo
 - For CDC, confirm the connector's behavior in the face of DDL and the sequence with [change-data-capture](../change-data-capture/SKILL.md). In an authorized environment, verify publishing, reading, replay and adoption metrics. Preserve the readers needed for the retention period or document the mechanism that converts the history before removing the old version.
 - Deliver the changes, the verified compatibility matrix, the tests, the rollout order and the rollback procedure. State which steps were run and which still depend on access or authorization.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To replace a numeric identifier with text, preserve the existing field during the transition and introduce a text field compatible with the format. Test new consumers with old events and old consumers with new events before release. Remove the old path only after confirming adoption and the handling of retained events.

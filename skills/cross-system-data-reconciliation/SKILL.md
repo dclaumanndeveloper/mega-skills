@@ -24,6 +24,8 @@ Use the first part for read-only diagnosis and planning. Use the second to imple
 
 Deliver matching criteria, the difference report by category, applied authorized repairs with before-and-after evidence, and unresolved discrepancies.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If a payment provider reports a confirmed payment while the order is pending, match the transaction reference, verify amount and currency, and wait for the agreed lag window. If the discrepancy persists, dry-run the local update. After approval, apply the state transition with a stable key and verify that the order has not changed since diagnosis. Repairing the local projection preserves the confirmed charge.

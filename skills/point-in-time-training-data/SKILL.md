@@ -26,6 +26,8 @@ Deliver transformations and tests, the dataset version, and a manifest with sour
 
 See `../machine-learning-development/SKILL.md` for training and `../historical-data-backfill/SKILL.md` for operational backfills. In a partial installation, use equivalent project workflows and retain point-in-time validation.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To predict churn, build each example as of its decision time and use only features available then, accounting for ingestion lag. Keep the label window separate, exclude examples with insufficient follow-up, and verify that a feature calculated after the cutoff is absent from training.

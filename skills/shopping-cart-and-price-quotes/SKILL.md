@@ -17,6 +17,8 @@ description: "Use when implementing shopping carts, guest cart merges, price quo
 3. Return a refreshed quote and show material differences when terms change. Require the user to accept the new total before passing the accepted quote to [payment-checkout-integration](../payment-checkout-integration/SKILL.md). Bind payment session creation to that revision and prevent duplicate sessions on retry.
 4. Test repeated merges, concurrent edits, price or stock changes, expired quotes, incompatible currencies and retries at checkout. Deliver the cart and quote contracts, implementation, and test evidence.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Change a price while a guest cart is open. On login, merge compatible lines without duplication, show the updated total, and require confirmation before creating a payment session.

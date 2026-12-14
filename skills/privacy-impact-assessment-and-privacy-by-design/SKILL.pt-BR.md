@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue os achados sobre o uso de dados pessoais n
 
 Entregue a descrição do tratamento, o mapa dos dados, as bases legais, os riscos com classificação, as salvaguardas e o risco residual, a decisão documentada com responsável, as condições de lançamento e o calendário de reavaliação.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um recurso que recomenda conteúdo com base no histórico de uso, registre os campos usados, troque o identificador por pseudônimo, limite a retenção a 90 dias, ofereça desativar a personalização com um toque e documente o risco residual aceito pelo responsável antes do lançamento.

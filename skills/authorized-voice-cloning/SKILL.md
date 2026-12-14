@@ -29,6 +29,8 @@ Create a clone or generate audio with an already registered voice. Use the reque
 
 Deliver the final files and a summary with language, format, provider and the checks performed. Preserve the person's privacy and restrict access to samples and identifiers. On expiry or revocation, stop new generations, review access and follow the authorized policy for retaining or deleting the samples and the clone.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If a person authorized cloning their voice for a course in Portuguese, use that authorization for the course narration. If a request for an ad in another language arises, confirm the authorization for the advertising purpose and the new language before generating the audio.

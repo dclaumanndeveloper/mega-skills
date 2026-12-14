@@ -24,6 +24,8 @@ description: "Use when automating user journeys on an installed Windows, macOS, 
 
 Entregue testes, comandos, a matriz de sistemas e artefatos, resultados do CI e lacunas de cobertura. Use [Testes automatizados e regressão](../automated-regression-testing/SKILL.md) para verificações obrigatórias de merge. Para alterar comportamento nativo da interface, use [Desenvolvimento de aplicativos desktop nativos](../native-desktop-application-development/SKILL.md). Em uma instalação parcial, aplique verificações mínimas equivalentes e registre o que ficou pendente.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Inicie um editor Qt empacotado em um perfil descartável. Use o atalho Abrir, confirme o foco no diálogo nativo do editor, abra um arquivo de teste, salve uma edição única, encerre e reabra. Confira a edição na interface e no arquivo em cada sistema suportado. Se outra janela tomar o foco, capture a janela ativa e a árvore de acessibilidade antes de repetir para diagnóstico.

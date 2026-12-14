@@ -19,6 +19,8 @@ description: "Use when reviewing a pull request or implementing and validating r
 3. Draft a short response for each comment with the change, evidence, or rationale. Publish replies, resolve threads, or push commits only within the authorization given. Before resolving a thread, verify that the relevant commit addresses the comment.
 4. Deliver an itemized summary with status, files, tests, and open items. If a subsequent review exists, confirm its status before declaring the PR approved or ready to merge.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Read the PR description and diff, rank findings by severity, and cite code evidence. When acting on feedback, apply the relevant requests, run the tests, and report the results for each comment.

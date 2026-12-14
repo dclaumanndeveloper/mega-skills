@@ -27,6 +27,8 @@ Deliver the policy matrix, updated types and contracts, conversion or allocation
 
 See `../financial-ledger-and-audit-trail/SKILL.md` for ledger entries and `../cross-system-data-reconciliation/SKILL.md` for reconciliation. In a partial installation, use equivalent project contracts and procedures.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To add amounts in two currencies, store each amount in minor units with its currency, convert using a recorded and dated exchange rate, specify rounding, and test that the allocation preserves the total.

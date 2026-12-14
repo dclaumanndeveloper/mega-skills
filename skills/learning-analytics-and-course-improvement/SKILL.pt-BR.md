@@ -20,6 +20,8 @@ description: "Use when a published course needs a review of completion, particip
 
 Entregue o diagnóstico agregado, as alterações realizadas ou propostas, o plano de medição e os resultados disponíveis. Indique se a evidência sustenta manter, ajustar ou reverter a revisão.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se a maioria dos alunos abandona no módulo três, compare conclusão e resultados por módulo, leia o feedback, proponha uma mudança (por exemplo, dividir o módulo) e meça o efeito na turma seguinte.

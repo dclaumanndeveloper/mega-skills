@@ -21,6 +21,8 @@ description: "Use when creating a Git-based service catalog or integrating servi
 5. Validate a representative set including a new service, ownership transfer, removed dependency, and retired entity. For Backstage integrations, verify Git updates appear in the catalog.
 6. Deliver descriptors, configuration, and evidence. Document how to add services, correct metadata, and track unresolved ownership.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Create one Git catalog descriptor per service with its owner and dependencies. Validate descriptor format in CI and verify each service has an owner.

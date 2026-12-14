@@ -28,6 +28,8 @@ Em **modo somente leitura**, entregue o inventário de estado compartilhado e os
 
 Entregue o relatório (estado compartilhado, causa demonstrada), o teste de regressão, a correção, as medições antes e depois e os cenários ainda sem cobertura.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se dois pedidos simultâneos reduzem o mesmo estoque e o saldo fica errado, escreva um teste com requisições paralelas, troque a leitura seguida de escrita por uma atualização condicional atômica e confirme que o saldo final fica correto em centenas de repetições.

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Retrieval self-test for skill descriptions (stdlib only).
 
-For each skill, the worked example in its "Exemplo" section is used as a
+For each skill, the worked example in each language’s example section is used as a
 realistic request. Every skill is ranked against that request using only its
 name and frontmatter description, the text an agent sees when choosing a
 skill. A skill whose own example does not retrieve it in the top results has a
@@ -42,30 +42,33 @@ def tokens(text):
     return [stem(w) for w in norm(text)]
 
 
-def load():
+def load(filename, heading):
     skills = {}
     for d in sorted(ROOT.iterdir()):
-        f = d / "SKILL.md"
-        if not f.is_file():
+        f = d / filename
+        if not d.is_dir():
             continue
         text = f.read_text(encoding="utf8")
         m = re.match(r"---\n(.*?)\n---\n(.*)", text, re.S)
         if not m:
-            continue
+            raise SystemExit(f"Invalid frontmatter: {f}")
         desc = re.search(r'^description:\s*"?(.*?)"?\s*$', m.group(1), re.M)
-        ex = re.search(r"### Exemplo\n\n(.*?)(?:\n\n## |\Z)", m.group(2), re.S)
-        if not desc or not ex:
-            continue
+        ex = re.search(rf"^### {heading}[^\n]*\n(.*?)(?=^## |\Z)", m.group(2), re.S | re.M)
+        if not desc or not ex or not ex.group(1).strip():
+            raise SystemExit(f"Missing description or example: {f}")
         skills[d.name] = {"doc": d.name.replace("-", " ") + " " + desc.group(1), "query": ex.group(1)}
     return skills
 
 
-def main():
+def evaluate(filename, heading):
     show_all = "--all" in sys.argv
     min_top3 = None
     if "--min-top3" in sys.argv:
         min_top3 = float(sys.argv[sys.argv.index("--min-top3") + 1])
-    skills = load()
+    skills = load(filename, heading)
+    if not skills:
+        raise SystemExit("Empty catalog")
+    print(filename)
     docs = {n: Counter(tokens(s["doc"])) for n, s in skills.items()}
     n_docs = len(docs)
     df = Counter(t for c in docs.values() for t in c)
@@ -103,4 +106,5 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    evaluate("SKILL.md", "Example")
+    evaluate("SKILL.pt-BR.md", "Exemplo")

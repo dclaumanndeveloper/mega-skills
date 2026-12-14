@@ -29,6 +29,8 @@ In **read-only mode**, report onboarding and knowledge risks using `Severity | S
 
 Deliver the tested getting-started guide, system map, 30-, 60-, and 90-day plan, handover inventory of knowledge and access, record of fixed gaps, and measured time to the first passing test and first contribution.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 When the only person familiar with the billing module is leaving, map the knowledge they alone hold and record walkthroughs of critical flows. Have the incoming owner perform a deployment and handle a simulated incident with guidance from the outgoing owner. Record the procedures in a runbook.

@@ -17,6 +17,8 @@ description: "Use when implementing appointment scheduling with staff or resourc
 3. Reschedule by securing the new interval and releasing the old one in the same transaction where possible. Otherwise keep the original booking valid until the replacement is secured and reconcile any partial transition. Release canceled or expired holds once. Send notifications after committed changes and deduplicate deliveries.
 4. Test competing requests for the same slot, shared resources, back-to-back appointments, time-zone transitions, retries, stale external calendars and unsuccessful rescheduling. Deliver the implementation, booking rules, test evidence and unresolved capacity or integration limits.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Two customers request the same technician and room at 10 a.m. Verify one confirmation and check that a failed reschedule leaves the confirmed appointment available to its owner.

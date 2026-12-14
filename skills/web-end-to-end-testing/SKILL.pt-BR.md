@@ -27,6 +27,8 @@ Em **modo somente leitura**, entregue a matriz `jornada | cobertura atual | cama
 
 Entregue a suíte, a configuração do CI, a política de dados e de isolamento, a taxa de instabilidade medida e o tempo de execução. Registre navegadores, jornadas e integrações ainda sem cobertura.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para o fluxo de compra, crie o produto e a conta por API, simule o provedor de pagamento, faça o teste pela interface com seletores por papel e confirme o pedido concluído. Rode a suíte dez vezes no CI antes de torná-la obrigatória.

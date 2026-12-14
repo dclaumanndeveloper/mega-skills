@@ -20,6 +20,8 @@ description: "Use when auditing dependency licenses, generating third-party noti
 4. Teste casos de licença permitida, bloqueada, desconhecida e dupla, exceção vencida, dependência transitiva e componente incorporado. Confirme que os avisos produzidos estão presentes no artefato final.
 5. Entregue a política implementada, o relatório, os avisos gerados, as evidências de teste e os casos pendentes de decisão.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para uma biblioteca com licença incompatível com a distribuição do produto, gere o inventário de licenças, identifique o caminho da dependência, substitua ou obtenha autorização e adicione a verificação ao CI.

@@ -18,6 +18,8 @@ description: "Use when restoring recorded speech or mixing and mastering audio f
 3. Adjust integrated loudness and true peaks to the destination's requirements, leaving headroom for encoding. Export in the requested format and channel configuration. When there are alternate tracks, document their order and purpose.
 4. Play the export with the picture. Check sync at the start, middle and end, intelligibility, distortion, abrupt level changes and possible processing artifacts. Deliver the final file, the separate tracks when requested and the measurements and limitations observed.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a recording with background noise, reduce the noise carefully so as not to distort the voice, level the dialogue, mix the music below the speech and check the final loudness against the destination platform's standards.

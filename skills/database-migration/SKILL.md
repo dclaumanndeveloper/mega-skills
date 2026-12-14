@@ -31,6 +31,8 @@ Plan, rehearse, and verify the data transfer. Preserve the source and set separa
 
 Deliver mappings, commands or configuration, rehearsal results, parity evidence, accepted differences, checkpoints, measured timings, and cutover and recovery plans. Report which steps were rehearsed or executed and the state of each environment. In a partial installation, use equivalent minimum checks for unavailable related skills and record pending or out-of-scope work.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To move from MySQL to PostgreSQL, test timestamp and numeric conversions before the full load. Validate the copy and apply accumulated changes. Before redirecting writes, confirm parity at the final checkpoint and verify the procedure for reconciling writes received after cutover.

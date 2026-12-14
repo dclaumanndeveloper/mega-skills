@@ -18,6 +18,8 @@ description: "Use when business representatives need to validate a release candi
 3. Peça ao responsável de negócio autorizado que registre o aceite, o aceite com ressalvas ou a reprovação para o build específico. Para ressalvas, registre a limitação aceita, a mitigação, o responsável, o prazo e a verificação de acompanhamento. Se a decisão ainda não tiver sido registrada, indique aceite pendente.
 4. Entregue a matriz de cenários, as evidências, os defeitos em aberto e a decisão assinada ou pendente para [release-readiness-review](../release-readiness-review/SKILL.md).
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para uma nova rotina de aprovação de faturas, peça a um solicitante e a um aprovador do financeiro que confirmem que a fatura chega à pessoa certa e que uma fatura devolvida pode ser corrigida e reenviada. Registre a decisão do responsável financeiro para o build testado.

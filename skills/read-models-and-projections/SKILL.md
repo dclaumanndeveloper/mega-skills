@@ -28,6 +28,8 @@ Design the read model from a real query. Keep the source of truth identifiable a
 - Before switching the read target, confirm compatibility, parity, acceptable lag and authorization. Keep the previous projection during the agreed window. Plan how to keep it updated or sync it before a rollback.
 - Deliver the design, implementation, tests, metrics, limits and the rebuild and switch procedures, reporting findings and divergences in the minimal schema `Severity | Origin | Evidence | Applicability/State | Recommended action`. Record which steps were rehearsed and which took place in the target environment. In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimal check and record what was left out of scope or pending instead of failing.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 An orders view aggregates payment, stock and shipping. Test redeliveries and make sure an old status does not overwrite a new one. Rebuild another version of the view, follow the changes during the process and compare with the source before switching the query.

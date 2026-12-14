@@ -16,6 +16,8 @@ description: "Use when normalizing, validating, or geocoding postal addresses wi
 2. Respect provider limits and approved caching. Keep raw addresses out of general logs. Handle timeouts and quotas distinctly from no match and protect manual corrections from automatic overwrite.
 3. Test accents, unit numbers, local postal formats, ambiguous streets, provider outages and coordinates of known precision. Use the geospatial modeling skill for storage and querying. Deliver the normalization rules, provider mapping, evidence, and unresolved coverage.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Require a confirmed building-level match for delivery and route postcode-centroid results to review.

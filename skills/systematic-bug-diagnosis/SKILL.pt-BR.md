@@ -19,6 +19,8 @@ description: "Use when diagnosing application bugs and validating fixes with reg
 3. Execute o teste de regressão, os testes relacionados e o fluxo original de reprodução quando possível. Compare os resultados. Se o problema continuar, retome a investigação a partir da evidência nova.
 4. Entregue a correção, a causa demonstrada, os comandos e os resultados antes e depois. Identifique o que permaneceu sem verificação.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se um pedido é cobrado duas vezes, reproduza com dados de teste, siga o fluxo até o primeiro ponto errado, escreva um teste que falha pelo motivo certo, corrija a causa e confirme que o teste passa.

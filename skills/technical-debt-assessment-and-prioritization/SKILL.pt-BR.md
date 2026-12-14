@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue o inventário e a priorização, no format
 
 Entregue o inventário com evidências, a priorização com custos e premissas, o plano de pagamento, os critérios de pronto, as métricas de acompanhamento e as decisões de aceitar a dívida.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se um módulo de pagamentos concentra metade dos bugs e quase ninguém quer alterá-lo, cubra seu comportamento atual com testes de caracterização, extraia a parte mais confusa em pequenos passos ligados às próximas funcionalidades e confirme que os incidentes nessa área diminuem ao longo dos meses.

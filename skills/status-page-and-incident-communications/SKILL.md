@@ -15,6 +15,8 @@ Map public-facing components, dependencies, incident owners, subscribers and mai
 2. Correlate monitoring signals to component IDs and deduplicated drafts. Keep publication explicit and authorized, including subscriber notifications. Record actual scope, verified facts, next-update time and recovery evidence. Preserve a timeline of changes and avoid publishing internal identifiers or sensitive logs.
 3. Exercise the workflow on a private test page: open a draft, update partial impact, schedule maintenance, verify recovery, and resolve. Confirm duplicate alerts and expired windows do not publish or notify twice. Deliver page configuration, draft workflow, permissions, and exercise evidence.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Trigger a simulated regional outage, draft a status update for the affected component, and verify a duplicate alert does not notify subscribers again.

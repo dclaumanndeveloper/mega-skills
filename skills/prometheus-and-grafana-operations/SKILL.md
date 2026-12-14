@@ -15,6 +15,8 @@ Inventory scrape targets, discovery, transport security, metric names, label car
 2. Version PromQL recording and alerting rules. Use appropriate rate windows, preserve denominators, and account for resets and missing series. Validate config and rules with promtool and test representative series for normal, absent, and failing data.
 3. Provision Grafana data sources and dashboard JSON with stable UIDs and environment variables. Check queries against real sample data. Distinguish failed scrape, no traffic, and missing target configuration. Deliver configurations, verification evidence and rollback steps.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Disable one scrape target in staging and verify dashboard and alert outcomes differ from a service receiving zero requests.

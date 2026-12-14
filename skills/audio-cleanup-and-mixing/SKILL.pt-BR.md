@@ -18,6 +18,8 @@ description: "Use when restoring recorded speech or mixing and mastering audio f
 3. Ajuste o volume integrado e os picos verdadeiros aos requisitos do destino, preservando margem para a codificação. Exporte no formato e na configuração de canais solicitados. Quando houver trilhas alternativas, documente sua ordem e finalidade.
 4. Reproduza a exportação com a imagem. Confira sincronia no início, meio e fim, inteligibilidade, distorção, mudanças bruscas de nível e possíveis artefatos do tratamento. Entregue o arquivo final, as trilhas separadas quando solicitadas e as medições e limitações observadas.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para uma gravação com ruído de fundo, reduza o ruído com cuidado para não distorcer a voz, nivele o diálogo, mixe a trilha abaixo da fala e confira o volume final nos padrões da plataforma de destino.

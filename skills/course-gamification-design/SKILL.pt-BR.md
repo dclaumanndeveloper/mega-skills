@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue o diagnóstico e as recomendações, no fo
 
 Entregue as mecânicas ligadas aos objetivos, as regras publicadas, as salvaguardas (acessibilidade, privacidade, equidade), o plano de piloto e as métricas, e o que ainda não foi testado com alunos.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Em um curso de programação com baixa conclusão, troque pontos por tempo online por selos concedidos ao passar em exercícios com correção automática, dê metas semanais pessoais, deixe o ranking opcional e confirme no piloto que a conclusão sobe sem queda nas notas.

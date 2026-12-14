@@ -25,6 +25,8 @@ In **read-only mode**, deliver the matrix `Right or purpose | Systems holding da
 
 Deliver the request workflow, systems matrix, consent record model, test evidence, rollout and rollback plan, and pending checks by system, processor, and workflow.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For an erasure request, verify identity, remove or anonymize personal data in the primary database, search index, and analytics, request deletion by the email processor, and record the invoice retention deadline. Verify that backup restoration reapplies erasure before reopening reads.

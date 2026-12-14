@@ -22,6 +22,8 @@ Use a Parte 1 para diagnosticar e planejar em leitura. Use a Parte 2 quando o pe
 - Concilie movimentos e saldos com extratos e registros internos por conta, moeda e período. Considere atraso de liquidação, taxas e diferença entre valores brutos e líquidos. Use [cross-system-data-reconciliation](../cross-system-data-reconciliation/SKILL.md) para investigar divergências e [idempotency-and-reconciliation](../idempotency-and-reconciliation/SKILL.md) para repetir operações com segurança.
 - Em teste ou sandbox, verifique equilíbrio, duplicatas, concorrência, estornos parciais, taxas, transferências, reconstrução de saldos e conciliação. Entregue desenho, código, migrations, evidências e pendências. Movimentações reais e ajustes em produção dependem de autorização para o ambiente e a operação.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Após confirmar um estorno parcial, registre um novo lançamento vinculado à captura original. Uma reentrega deve produzir o mesmo resultado sem duplicar a movimentação. Confira o saldo reconstruído e concilie o estorno com o extrato do provedor.

@@ -30,6 +30,8 @@ In **read-only mode**, deliver findings as `Severity | Source | Evidence | Appli
 
 Deliver the charge and webhook flow, state machine, stored identifiers, refund and expiration rules, reconciliation report with owners, test evidence, and the list of pending production checks.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 A store releases an order only when the Pix webhook confirms the exact amount for the charge ID. If the webhook is lost, a job queries pending charges every few minutes, and the nightly reconciliation compares the bank statement with paid orders and lists any difference for the finance team.

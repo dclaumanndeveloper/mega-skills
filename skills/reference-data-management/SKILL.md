@@ -26,6 +26,8 @@ Deliver the versioned source, mappings, change history, compatibility matrix, te
 
 See `../data-contract-design-and-validation/SKILL.md` for cross-system guarantees and `../temporal-data-modeling/SKILL.md` for effective dates and retroactive corrections. In a partial installation, use the project's available contracts and history mechanisms.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 When changing a status code table, version the mapping, preserve the interpretation of historical records, and coordinate publication across all systems that use the codes.

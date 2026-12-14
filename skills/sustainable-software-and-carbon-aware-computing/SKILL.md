@@ -29,6 +29,8 @@ In **read-only mode**, deliver findings about consumption and emissions using `S
 
 Deliver the scope and methodology, consumption and estimated emissions by service, prioritized actions and expected savings, region and scheduling changes, before-and-after results, and the report with assumptions and uncertainty.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a service with overnight batch processing, turn off test environments outside working hours, schedule the batch in the cleaner grid window with a six-hour maximum delay, and compare estimated emissions per transaction the following month.

@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue o diagnóstico e o plano, no formato `Seve
 
 Entregue o motivo da escolha, a configuração de build, as medições comparativas, os testes, os limites de segurança aplicados e o que ficou sem verificar por navegador ou runtime.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para redimensionar imagens grandes no navegador, compile a rotina em Rust para Wasm, execute em um Worker, passe o buffer uma única vez e confirme com medição que o tempo cai em relação ao JavaScript sem aumentar o tamanho do pacote além do orçamento.

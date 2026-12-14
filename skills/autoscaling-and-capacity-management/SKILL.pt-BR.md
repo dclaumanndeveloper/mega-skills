@@ -26,6 +26,8 @@ Dimensione a capacidade, proponha políticas e implemente testes no ambiente aut
 - Em teste, reproduza subida e queda de demanda, atraso de inicialização, indisponibilidade da métrica e saturação de uma dependência. Confira quantas réplicas foram solicitadas, quantas ficaram prontas, tempo de reação, erros, latência, atraso de fila e uso das dependências. Verifique se a redução preserva as tarefas em andamento.
 - Compare com a linha de base e confirme recuperação e reversão. Entregue dimensionamento, configuração, resultados, monitoramento e verificações pendentes por ambiente, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se um worker RabbitMQ acumular mensagens antigas, calcule o máximo de réplicas pela concorrência que o banco suporta. Teste se escalar reduz o atraso sem saturar as conexões. Na redução, verifique que os workers drenam mensagens ou permitem reentrega segura.

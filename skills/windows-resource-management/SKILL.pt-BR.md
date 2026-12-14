@@ -34,6 +34,8 @@ Meça o consumo, identifique o gargalo e aplique mudanças reversíveis que aten
 
 Repita a carga com condições comparáveis. Confira a métrica alvo, o tempo percebido pelo usuário e efeitos em outros recursos. Reverta o ajuste se a carga piorar e a reversão for segura. Informe causa confirmada ou hipótese em aberto, valores antes e depois, alterações, reversão e pendências no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se o disco e `vmmemWSL` apresentarem picos ao mesmo tempo, verifique se o disco acompanha paginação do host, swap na distro ou I/O do processo Linux. Se a causa confirmada for concorrência excessiva no build, ajuste primeiro a concorrência do build. Meça novamente o tempo total, a latência de disco e a pressão de memória antes de considerar um limite global do WSL.

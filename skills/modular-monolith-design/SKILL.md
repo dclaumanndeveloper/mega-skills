@@ -21,6 +21,8 @@ description: "Use when designing a modular monolith or untangling in-process mod
 
 Deliver the map of modules and data, the flow's contracts, the transaction strategy and the test results.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If modules access each other's tables, define a public interface per module, move data access inside each one and verify the boundaries with an architecture test.

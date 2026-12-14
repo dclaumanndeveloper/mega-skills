@@ -33,6 +33,8 @@ See `../infrastructure-as-code/SKILL.md` for versioning and deployment and `../c
 
 In a partial installation, use the platform's equivalent controls and analyzers.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If a staging environment reaches the production database, restrict the routes and security groups between the networks, test that the connection is denied and that legitimate flows keep working.

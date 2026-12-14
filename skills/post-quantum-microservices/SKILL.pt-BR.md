@@ -36,6 +36,8 @@ Implemente um serviço executável e seus pontos de integração. Use [post-quan
 - Verifique em ambiente de teste o perfil negociado por trecho, comportamento diante de pares incompatíveis, rotação de credenciais e impacto de latência. Registre quais trechos foram medidos e quais dependem da infraestrutura de destino.
 - Entregue código, contratos e configuração necessários para executar o serviço. Resuma propriedade dos dados, integrações, cobertura pós-quântica e pendências. Inclua sequência de migração e reversão quando extrair código existente. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Ao extrair pedidos, mantenha uma fonte de escrita durante a cópia inicial e a sincronização. Verifique a paridade antes de transferir a escrita e encaminhar o tráfego. Use outbox para publicar mudanças e trate entregas repetidas no consumidor. Se o broker não suportar o perfil híbrido, registre a lacuna de produtores e consumidores separadamente e valide a atualização antes de exigir o perfil nesses trechos.

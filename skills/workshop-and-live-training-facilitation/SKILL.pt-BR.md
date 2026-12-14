@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue os achados sobre o plano atual no formato 
 
 Entregue o roteiro com blocos e tempos, os materiais e as atividades com critério de término, o plano de ambiente e de contingência, o instrumento de avaliação e os ajustes recomendados para a próxima edição.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um workshop de meio dia sobre testes automatizados, defina que cada dupla termina com um teste rodando no CI, alterne 10 minutos de demonstração com 25 de prática, tenha um exemplo pronto para quem travar e meça o resultado pelo número de duplas com o teste verde.

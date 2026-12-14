@@ -30,6 +30,8 @@ Validate a new version with limited traffic or in a parallel environment before 
 - In an authorized environment, test an advance, a pause and a rollback, as far as the available support allows. After the switch, verify the domain, TLS, health, the version being served and the state of the deploy triggers.
 - Deliver the configuration and a report with versions, stages, observed distribution, metrics per window, decisions, actions taken and pending items. If the provider or access prevents validation, identify the mechanism that went untested. In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimal check and record what was left out of scope or pending instead of failing.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If the project authorizes a 5% canary, confirm the observed fraction and wait for the combined sample. If the error rate rises above the threshold, pause and verify whether the stable version can receive all the traffic. In blue-green, test the new version through the protected endpoint before the switch and keep the previous version available until verification is complete.

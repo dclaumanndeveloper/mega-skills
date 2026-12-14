@@ -17,6 +17,8 @@ description: "Use when setting up continuous database monitoring for connection 
 3. Configure alertas com base em limites operacionais e na linha de base. Defina janelas sustentadas, tratamento de ausência e recuperação e vincule um procedimento operacional. Use [database-performance-optimization](../database-performance-optimization/SKILL.md) para diagnóstico direcionado.
 4. Ensaie saturação do pool, contenção por bloqueios e interrupção da coleta em ambiente isolado. Verifique entrega e recuperação dos alertas, atribuição dos sinais e sobrecarga. Entregue configuração, painéis, procedimentos e evidências.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Sature um pool em homologação. Confirme que o alerta aponta a espera por conexão e que o painel mostra se ainda existem conexões disponíveis no banco.

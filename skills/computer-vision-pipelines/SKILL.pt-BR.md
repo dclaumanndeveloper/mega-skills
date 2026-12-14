@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue os achados sobre um pipeline existente no 
 
 Entregue a tarefa e as métricas, a descrição dos dados e das condições, a avaliação por classe e por condição, o modelo versionado com o pré-processamento, os limiares e o fluxo de revisão, o plano de privacidade e de monitoramento e as limitações.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para detectar capacetes ausentes em câmeras de obra, ajuste um detector pré-treinado com imagens de várias obras e horários, divida os dados por obra, avalie a revocação com luz fraca, borre rostos fora da detecção e envie à revisão humana os casos de baixa confiança.

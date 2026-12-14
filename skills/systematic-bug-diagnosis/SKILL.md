@@ -19,6 +19,8 @@ description: "Use when diagnosing application bugs and validating fixes with reg
 3. Run the regression test, related tests, and original reproduction where possible. Compare outcomes and resume diagnosis with the new evidence if the failure persists.
 4. Deliver the fix, demonstrated cause, commands, before-and-after results, and unverified items.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If an order is charged twice, reproduce with test data, trace the first divergence, write a test that fails for the expected reason, fix the cause, and confirm that the test passes.

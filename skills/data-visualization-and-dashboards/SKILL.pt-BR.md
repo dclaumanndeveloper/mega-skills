@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue os achados, no formato `Severidade | Orige
 
 Entregue o painel ou as recomendações, as definições das métricas, as evidências de conferência dos números, o resultado de acessibilidade e desempenho e o que ficou sem verificar.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Em um painel de vendas com um gráfico de pizza de dez regiões e eixo truncado, troque por barras ordenadas com eixo iniciado em zero, mostre a meta como linha de referência, adicione uma tabela alternativa e confirme que o total bate com a consulta da fonte.

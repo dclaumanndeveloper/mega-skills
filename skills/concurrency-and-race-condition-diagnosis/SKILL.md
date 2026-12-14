@@ -28,6 +28,8 @@ In **read-only mode**, deliver the shared-state inventory and findings using `Se
 
 Deliver the shared-state and cause report, regression test, fix, before-and-after measurements, and remaining coverage gaps.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If simultaneous orders cause incorrect inventory, test parallel requests, replace read-then-write with an atomic conditional update, and verify the final count over hundreds of runs.

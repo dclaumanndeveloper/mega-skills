@@ -30,6 +30,8 @@ Implement the engine in the target project. Support two modes in the same execut
 
 Implement an entry point and runnable workflow that demonstrates both modes. Document how to start, inspect, cancel, and resume an execution. Use simulated agents to test ordering, branch joins, duplicate delivery, transient failure, restart, review limits, and expired or repeated human decisions. Record the checks run and pending integrations.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Two agents summarize documents in parallel. The coordinator waits for both results, consolidates them, and sends the version for review. If the reviewer requests changes, the coordinator returns the artifact for revision and counts one round. When the round limit is reached, the engine pauses for a human decision on the current revision. A duplicate decision delivery retrieves the recorded outcome.

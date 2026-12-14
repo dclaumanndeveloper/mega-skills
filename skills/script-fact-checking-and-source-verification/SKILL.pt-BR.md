@@ -18,6 +18,8 @@ description: "Use when fact-checking video scripts or auditing and correcting pr
 2. Em vídeos produzidos, preserve o mestre e mapeie as correções por trecho e faixa. Ajuste e confira voz, textos em tela, gráficos, legendas e respectivas referências. Para vídeos publicados, prepare a nota de correção ou a versão substituta conforme o caso. Atualize a publicação quando autorizado.
 3. Revise o roteiro final ou reproduza a exportação. Compare os trechos corrigidos com as fontes e verifique consistência de datas, números, unidades e citações entre as faixas. Entregue a versão revisada, o registro das mudanças e as questões ainda inconclusivas.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Em um roteiro com estatísticas, verifique cada afirmação em uma fonte primária, registre o link e a data, corrija o que estiver errado ou sem fonte e revise o vídeo pronto para o mesmo problema.

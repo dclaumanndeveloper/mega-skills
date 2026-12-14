@@ -20,6 +20,8 @@ description: "Use when auditing technical SEO, implementing indexation controls,
 4. Test representative URLs by template in a test environment. Verify status codes, canonicals, directives, rendered HTML, and structured data. Check for redirect loops and chains and cover critical pages with regression tests.
 5. Deliver changes, evidence, and outstanding checks. After authorized deployment, verify published signals and report indexing states that still require recrawling.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Before migrating a site, map old URLs to new ones, configure permanent redirects, verify robots directives, sitemaps, and canonicals, and monitor indexing after cutover.

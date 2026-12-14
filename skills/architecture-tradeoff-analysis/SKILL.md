@@ -21,6 +21,8 @@ description: "Use when a team must choose between software architecture options,
 
 Deliver the comparison matrix, the reproducible results, the ADR and the agreed adoption or review steps.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To decide between a managed queue and a self-run broker, write measurable scenarios (a peak of 5,000 messages per second, zero loss, recovery in 10 minutes), score both options against each scenario, validate the most uncertain one with a measured prototype and record the decision with the cost of reverting it.

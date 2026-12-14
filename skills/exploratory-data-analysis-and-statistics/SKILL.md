@@ -27,6 +27,8 @@ This skill covers **answering questions with existing data**. Controlled experim
 
 Deliver the question and the decision supported, the description and cleaning of the data, the hypotheses and methods, the results with intervals and effect size, the limitations, the reproducible notebook or script and the recommended next analyses.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To find out whether a discount increases repurchase, define the 90-day window, clean duplicates and canceled orders while recording the impact, compare the groups with a confidence interval for the effect, check whether customers who received the discount already bought more before and conclude with the caveat that only an experiment proves the cause.

@@ -21,6 +21,8 @@ description: "Use when reducing the impact of phishing and social-engineering em
 5. Test the filters, link rewriting, report button, bulk removal, and session revocation end to end with harmless authorized messages. Verify original headers reach triage.
 6. Deliver configuration, reporting and triage workflow, response playbook, exercise plan, reporting and removal metrics, account compromise metrics, and verified limitations.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For suspicious invoice links, enforce DMARC and link analysis, add a report button that routes to triage, remove malicious messages from affected mailboxes, revoke at-risk sessions, and track whether reporting improves during exercises.

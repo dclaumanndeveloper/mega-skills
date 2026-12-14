@@ -21,6 +21,8 @@ description: "Use when proactively looking for attacker activity that existing a
 5. Valide a caça com uma simulação autorizada e inofensiva do comportamento, como um teste de ATT&CK em ambiente de teste ou um exercício coordenado, e confirme que a consulta ou a detecção a encontra. Use apenas alvos e técnicas autorizados.
 6. Entregue o relatório com hipóteses, consultas, resultados, falsos positivos, detecções criadas, o mapa de cobertura antes e depois e as lacunas pendentes, com o plano para a próxima caça.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para verificar persistência em servidores Linux, formule a hipótese de novas tarefas agendadas e chaves SSH fora de uma mudança aprovada, consulte as fontes de log por 30 dias, descarte as criadas por automação conhecida, converta a consulta numa detecção testada e registre que contêineres efêmeros ainda não enviam logs.

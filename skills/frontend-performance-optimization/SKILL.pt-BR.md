@@ -33,6 +33,8 @@ Meça jornadas representativas, corrija gargalos comprovados e configure verific
 - Separe falha da aplicação, indisponibilidade do runner e amostra insuficiente no relatório. Verifique um cenário que passa e um que deve falhar antes de tornar o check obrigatório. Vincule à [revisão de release](../release-readiness-review/SKILL.md) quando previsto no projeto.
 - Entregue relatório priorizado, alterações, comparação antes e depois e configuração do CI, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Informe testes executados e verificações de campo ou de CI ainda pendentes. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se a imagem principal for o elemento LCP e aparecer tarde na cascata, confirme quando o navegador a descobre. Ajuste a entrega da imagem e repita as medições. Verifique também CLS, peso transferido e a renderização em tela estreita antes de aplicar o limite no CI.

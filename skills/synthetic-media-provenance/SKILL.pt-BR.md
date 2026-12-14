@@ -19,6 +19,8 @@ description: "Use when recording or verifying provenance for AI-generated or edi
 4. Após converter ou exportar, verifique novamente a credencial. Em publicações autorizadas, confira a declaração e a disponibilidade dos metadados na versão entregue pela plataforma. Se a plataforma remover as credenciais, registre a limitação e confirme a divulgação no canal de destino.
 5. Entregue o manifesto, o resultado da verificação e o texto de divulgação por canal. Identifique as versões e verificações pendentes.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Ao publicar uma imagem gerada por IA, registre a ferramenta, o prompt e as edições, inclua os metadados de proveniência e a divulgação pública e verifique que a informação sobrevive à exportação.

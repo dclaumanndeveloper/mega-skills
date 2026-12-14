@@ -30,6 +30,8 @@ Em **modo somente leitura**, entregue os achados, no formato `Severidade | Orige
 
 Entregue a arquitetura, a fatia jogável ou as correções, as medições de desempenho nos dispositivos, os testes, os achados de playtest e o que não foi verificado por plataforma.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se um jogo mobile cai para 30 quadros por segundo em uma batalha, perfile em um dispositivo de entrada, identifique alocações a cada disparo, introduza um pool de projéteis e confirme que a taxa de quadros se mantém estável e sem picos de coleta de lixo.

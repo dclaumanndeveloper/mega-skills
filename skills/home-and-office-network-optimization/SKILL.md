@@ -28,6 +28,8 @@ In **read-only mode**, deliver findings and a tuning plan using `Severity | Sour
 
 Deliver the baseline, affected network layer, changes made or recommended, before-and-after measurements, rollback steps, and outstanding measurements.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If wired speed meets the plan but a wall weakens 5 GHz in the living room and nearby networks congest 2.4 GHz, try a more central router placement and a less congested channel. Verify throughput and latency in the living room and record the original settings for rollback.

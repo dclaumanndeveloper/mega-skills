@@ -27,6 +27,8 @@ Define indicators from critical journeys and implement checks that help decide w
 - Integrate the result into the real publishing path when provided for in [release-readiness-review](../release-readiness-review/SKILL.md). Confirm the environment, the window and the freshness of the measurement before the decision. Test one candidate that passes and another that should pause or block according to the policy.
 - Deliver the configuration, evidence, decisions per environment and activation items still pending, reporting deviations and risks in the minimal schema `Severity | Origin | Evidence | Applicability/State | Recommended action`. Record which checks were run and which depend on access or integration. In partial installations, if a referenced sibling skill is not installed locally, apply the equivalent minimal check and record what was left out of scope or pending instead of failing.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To complete 99.9% of eligible checkouts within two seconds over a rolling 30-day window, count as good only the checkout confirmed within the deadline. With 100,000 eligible events, the budget is 100 failures. If there are 50 bad results, half the budget has been consumed. Use the alert windows to tell a brief spike from a sustained degradation.

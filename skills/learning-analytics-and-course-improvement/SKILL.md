@@ -20,6 +20,8 @@ description: "Use when a published course needs a review of completion, particip
 
 Deliver aggregate findings, implemented or proposed changes, measurement plan, and available results. State whether evidence supports keeping, adjusting, or rolling back the revision.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If most learners leave in module three, compare module completion and performance, review feedback, propose splitting the module, and measure the outcome in the next cohort.

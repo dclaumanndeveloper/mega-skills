@@ -22,6 +22,8 @@ description: "Use when restructuring existing code without changing its behavior
 5. Execute a suíte completa, os verificadores de tipos e de estilo e, quando houver risco de desempenho ou de contrato, benchmarks ou testes de compatibilidade. Para mudanças de alto risco, compare entradas e saídas antes e depois com [differential-testing-and-migration-validation](../differential-testing-and-migration-validation/SKILL.md).
 6. Entregue o código reestruturado, os testes adicionados, o resumo dos passos e dos commits, as evidências de que o comportamento não mudou e o que ficou de fora, com o motivo.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Antes de acrescentar uma regra a uma função de 300 linhas, escreva testes de caracterização para as entradas principais, extraia o cálculo em funções menores uma de cada vez, rodando os testes a cada passo, publique isso num commit separado e só então implemente a regra nova em outro.

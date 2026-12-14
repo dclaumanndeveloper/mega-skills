@@ -27,6 +27,8 @@ Deliver versioned configuration, the access matrix, test evidence, and cleanup a
 
 See `../agent-prompt-injection-defense/SKILL.md` for instruction provenance and `../container-runtime-hardening/SKILL.md` for container controls. In a partial installation, use the executor's equivalent policies.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Run user-submitted code in an isolated environment with network access disabled, no secrets, and CPU, memory, and time limits. Verify that attempts to read unapproved test files or connect to unapproved test destinations are denied.

@@ -38,6 +38,8 @@ Para cada item, registre o estado, a evidência e a ação necessária. Classifi
 
 Resuma o parecer, o candidato, o ambiente, as evidências e as pendências, reportando bloqueios e lacunas no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Informe se a integração do CI foi preparada ou verificada. A revisão pode ser executada sob demanda com as mesmas regras de decisão. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se os testes passaram no commit anterior, mas o candidato atual altera uma migration, registre o parecer como pendente até obter testes da revisão atual e evidência sobre a compatibilidade da migration. O CI bloqueia a implantação desse candidato até os critérios obrigatórios serem satisfeitos.

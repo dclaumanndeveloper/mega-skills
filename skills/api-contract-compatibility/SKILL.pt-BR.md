@@ -36,6 +36,8 @@ Compare o candidato com os contratos publicados que ainda têm consumidores. Ava
 
 Apresente referências comparadas, resultado por contrato, estratégia de migração e estado do CI, reportando achados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Use [rabbitmq-implementation](../rabbitmq-implementation/SKILL.md) para aplicar mudanças de topologia ou mensageria. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se um produtor passar a exigir um campo novo no schema de um evento, teste o consumidor novo com uma mensagem antiga. Se houver falha, planeje uma etapa em que o consumidor aceite as duas versões antes de tornar o campo obrigatório.

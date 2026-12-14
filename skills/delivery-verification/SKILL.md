@@ -19,6 +19,8 @@ description: "Use when verifying code changes, pull requests, deployments, or pu
 4. Read the outputs and tie each result to its requirement. If there is a recoverable failure within the authorized scope, fix it and repeat the affected checks. If a check depends on unavailable access, record the blocker and the alternative evidence obtained.
 5. Deliver the results per requirement, with commands or links, the commit or artifact identity and the environment. Declare complete only the results the evidence supports, and state failures and pending checks.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Before saying a deploy has finished, confirm that the published version is the expected one, run the health check and a main flow, and record what was verified and what was left unverified.

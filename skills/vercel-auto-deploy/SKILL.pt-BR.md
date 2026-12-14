@@ -24,6 +24,8 @@ Configure o deploy exclusivamente para a Vercel. Confirme equipe, projeto, repos
 - Preserve um deployment de produção válido para rollback. Verifique domínio, estado da atribuição automática após reversão e compatibilidade com mudanças de dados. Ative gatilhos, promova ou reverta produção conforme autorização.
 - Entregue configuração, gatilhos, projeto e ambiente verificados, URLs quando disponíveis e instruções de reversão. Registre se o pipeline foi apenas preparado ou efetivamente verificado no destino.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Em um monorepo com Git integrado para `apps/web`, mantenha um único publicador para a branch de produção. Use CI para testar o código e proteja credenciais de deploy de execuções vindas de forks.

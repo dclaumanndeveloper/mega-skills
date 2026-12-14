@@ -27,6 +27,8 @@ Deliver the inventory, issuance and alert configuration, trust bundle versions, 
 
 See `../cryptographic-key-lifecycle/SKILL.md` for managed keys and `../incident-response/SKILL.md` for containment. In a partial installation, use equivalent provider and project procedures.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To prevent expiration, inventory certificate dates, automate renewal with advance alerts, and rehearse private CA rollover in staging with mTLS between services.

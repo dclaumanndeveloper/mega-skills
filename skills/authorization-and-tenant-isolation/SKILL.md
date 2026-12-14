@@ -19,6 +19,8 @@ description: "Use when auditing or implementing role-based and attribute-based a
 4. Test the matrix in an isolated environment with fictitious organizations and accounts. Cover allowed and denied access, role changes, revocation, batch operations and the separation of cache, search and export results. Include tests of the authorized administrative flows.
 5. Deliver the changes, the test results and the adopted policies. Document exceptions, the revocation deadline and the migration plan for existing memberships.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For an API where the order identifier comes in the URL, check the user's organization on the server for every access and test that a user from another organization is denied when requesting the same identifier.

@@ -20,6 +20,8 @@ description: "Use when routinely updating analytics tables from changed records 
 
 Deliver the incremental strategy, the checkpoint contract, the equivalence criteria and the results compared with the full rebuild.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To update a daily table with only the changed records, define the key and the change marker, handle deletions and periodically compare the result with a full rebuild.

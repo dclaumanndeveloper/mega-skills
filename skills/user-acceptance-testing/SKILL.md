@@ -18,6 +18,8 @@ description: "Use when business representatives need to validate a release candi
 3. Ask the authorized business owner to record acceptance, conditional acceptance, or rejection for the specific build. For conditional acceptance, record the accepted limitation, mitigation, owner, deadline, and follow-up verification. If no decision is recorded, report sign-off as pending.
 4. Deliver the scenario matrix, evidence, open defects, and signed-off decision or pending status to [release-readiness-review](../release-readiness-review/SKILL.md).
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a new invoice approval workflow, have a requester and a finance approver confirm that a submitted invoice reaches the correct approver and that a returned invoice can be corrected and resubmitted. Record the finance owner's decision for the tested build.

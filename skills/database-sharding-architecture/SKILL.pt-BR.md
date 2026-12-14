@@ -20,6 +20,8 @@ description: "Use when selecting a database shard key, designing cross-shard rou
 
 Entregue a justificativa da chave, o mapa e o contrato de roteamento, a estratégia de rebalanceamento e os resultados dos testes. Use `distributed-transactions-and-sagas` quando uma operação de negócio exigir coordenação entre fronteiras independentes.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Ao escolher a chave de distribuição de uma tabela de pedidos, evite uma chave que concentre tráfego em um shard, defina o roteamento e as consultas entre shards e teste o rebalanceamento com dados de exemplo.

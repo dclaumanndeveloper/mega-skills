@@ -20,6 +20,8 @@ description: "Use when published datasets contain incorrect, incomplete, duplica
 
 Entregue a linha do tempo, o mapa de impacto, as versões corrigidas, as evidências no destino e o estado de relatórios e consumidores ainda pendentes.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se uma tabela publicada passou a ter linhas duplicadas, avise os consumidores, interrompa a publicação, corrija a carga, republique a partir de um ponto confiável e compare contagens e somas com a fonte antes de normalizar.

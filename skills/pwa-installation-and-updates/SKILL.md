@@ -15,6 +15,8 @@ Inventory target browsers, install paths, service worker scope, release artifact
 2. Version cached assets and keep worker and app versions compatible during rollout. Detect a waiting update and activate it at a safe point, coordinating open tabs and preserving unsaved state. Avoid caching personalized responses unless the project explicitly isolates and governs them. Document recovery from a broken cached release.
 3. Test first launch, launch from the installed icon, multiple tabs, unsaved work, updating from an older release, and recovery on supported browsers. Deliver manifest and worker changes, upgrade and recovery procedures, and evidence.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Install a dashboard, open it in two windows, and verify that a new release activates without losing a draft.

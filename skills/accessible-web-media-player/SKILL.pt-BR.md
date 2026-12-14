@@ -15,6 +15,8 @@ Inventarie fontes, navegadores, faixas de legenda, descrição e áudio, control
 2. Derive o estado da interface dos eventos de mídia. Trate reprodução rejeitada, interrupções de rede e faixas indisponíveis. Preserve a posição ao trocar fontes compatíveis. Facilite selecionar legendas e áudio e ofereça transcrição ou descrição quando disponível no projeto.
 3. Teste com teclado, toque e tecnologia assistiva. Cubra autoplay bloqueado, troca de faixa, avanço, entrada e saída de tela cheia, buffering e recuperação após falha de rede. Entregue a implementação, a matriz testada e as evidências.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Reproduza um vídeo por teclado, ative as legendas, troque a faixa de áudio e confirme a recuperação após uma interrupção de rede.

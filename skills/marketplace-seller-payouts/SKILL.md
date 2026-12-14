@@ -15,6 +15,8 @@ Identify provider accounts, seller associations, currencies, funds availability,
 2. Compute eligible payouts from settled balances and authorized reserves. Create one provider operation per stable payout key and prevent concurrent consumption of the same balance. Reconcile ambiguous requests and duplicate notifications before retries. Restrict real payouts to authorized operations.
 3. Reconcile payout batches to provider statements and seller balances. Post post-payout refunds and disputes as explicit adjustments under the agreed policy. Test multi-seller splits, rounding, failed payouts, repeated events, and disputes after settlement. Deliver allocation rules, ledger mapping, reconciliation results and test evidence.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Split one order between two sellers and reconcile a partial refund for one seller after payout without adjusting the other balance.

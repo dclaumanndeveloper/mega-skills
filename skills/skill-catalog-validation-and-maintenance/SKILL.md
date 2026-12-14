@@ -21,6 +21,8 @@ description: "Use when validating or maintaining an Agent Skills repository, its
 4. If a skill uses external materials, write the workflow in your own words, cite the reference, and verify the license before reusing content or code. Preserve required attribution.
 5. After an authorized publication, verify the branch, reread the README, and compare the remote inventory with the catalog again. Deliver the changes, counts, checks run, and pending items.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Before accepting a PR that adds a skill, verify that the directory and `name` match, the description explains when to use it, relative links resolve, the catalog entry and counts match the files, and the skill does not duplicate existing scope.

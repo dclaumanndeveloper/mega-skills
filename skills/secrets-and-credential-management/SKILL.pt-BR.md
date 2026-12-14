@@ -1,6 +1,6 @@
 ---
 name: secrets-and-credential-management
-description: "Use when auditing secret storage and access, configuring a secret manager, or planning and executing authorized credential and certificate rotation (e.g. leaked API key, store passwords and tokens safely, vault, rotate credentials and certificates). Use também para auditar segredos e permissões, configurar cofre de segredos e rotacionar credenciais ou certificados (p. ex.: chave de API vazada, guardar senhas e tokens com segurança, cofre de segredos, rotacionar credenciais)."
+description: "Use when auditing secret storage and access, configuring a secret manager, or planning and executing authorized credential and certificate rotation (e.g. leaked API key, store passwords and tokens safely, vault, rotate credentials and certificates). Use também para auditar segredos e permissões, configurar cofre de segredos e rotacionar credenciais ou certificados (p. ex.: chave de API vazada, guardar senhas e tokens com segurança, cofre de segredos, rotacionar credenciais). Use para auditar permissões de acesso a chaves, certificados e credenciais."
 ---
 
 # Gestão de segredos e credenciais
@@ -32,6 +32,8 @@ Audite o uso de segredos e implemente mudanças autorizadas no ambiente escolhid
 ## 4. Entregar
 
 Inclua escopo, inventário sanitizado, achados priorizados no esquema mínimo `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`, mudanças realizadas, verificações por consumidor e pendências. Informe se a credencial anterior continua ativa e por qual motivo, quando aplicável. Em instalações parciais, se alguma skill irmã referenciada não estiver instalada localmente, aplique a verificação mínima equivalente e registre o que ficou fora de escopo ou pendente em vez de falhar.
+
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
 
 ### Exemplo
 

@@ -31,6 +31,8 @@ description: "Use when building or reviewing native desktop applications with WP
 - Exercise large inputs, cancel and retry, close during work, and failed saves. Verify that the interface remains responsive, late results cannot change closed or replaced documents, and the last saved version is preserved if writing fails.
 - Deliver changes, build commands, and a matrix with OS, architecture, toolkit version, journey, and result. Record unavailable checks explicitly, including signed or packaged builds that could not be exercised.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 A Qt document editor freezes during imports and sometimes loses edits on close. Move parsing to a worker, apply validated results on the GUI thread only while the same document and operation are active, and define the save/discard/cancel behavior during import. On each supported OS, close during a large import, repeat with a failed save, and verify that no late result changes the document and the previous saved copy survives.

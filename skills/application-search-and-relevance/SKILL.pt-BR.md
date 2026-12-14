@@ -20,6 +20,8 @@ description: "Use when implementing or tuning application search with database f
 4. Para autocompletar, use índice por prefixo ou sugestores do motor, aplique debounce e cancele requisições antigas no cliente, limite o número de sugestões, respeite as permissões, ordene por popularidade e relevância sem expor termos sensíveis de outros usuários e trate consultas vazias, muito curtas e com erros de digitação. Meça a latência por tecla digitada. Ajuste pesos, analisadores, sinônimos e tolerância a erros com as consultas de referência. Compare a qualidade antes e depois dos ajustes. Valide paginação, atualização, exclusão, reprocessamento, falha do serviço e ausência de acesso entre contas.
 5. Entregue as alterações, os resultados de relevância e latência e os procedimentos de operação. Acompanhe consultas sem resultado, erros e atraso do índice com cuidado para evitar a retenção desnecessária de dados pessoais de busca.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se a busca de produtos retorna resultados irrelevantes, comece pela busca textual do banco, monte um conjunto de consultas com resultados esperados, ajuste pesos e sinônimos e meça a relevância antes e depois.

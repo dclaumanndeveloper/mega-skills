@@ -27,6 +27,8 @@ Em **modo somente leitura**, entregue o inventário por idioma e a matriz `mater
 
 Entregue os materiais localizados, o glossário e o guia de estilo, o registro de sincronização por idioma, as evidências de validação no LMS e o plano de manutenção. Registre idiomas, materiais e públicos ainda não revisados.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para uma trilha em espanhol, traduza com o glossário, troque exemplos que dependem da legislação local, revise as questões para manter a mesma dificuldade, localize as legendas dos vídeos e valide o curso completo no LMS com uma conta de teste.

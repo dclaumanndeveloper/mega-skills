@@ -29,6 +29,8 @@ In **read-only mode**, deliver findings using `Severity | Source | Evidence | Ap
 
 Deliver templates, generator, tests including edge cases, performance measurements, security and accessibility controls, and unverified viewer or printer combinations.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a monthly report with long tables, render with a headless browser isolated from the network, repeat table headers, generate asynchronously, and use an authenticated expiring link. Test 5,000 rows and names containing accents.

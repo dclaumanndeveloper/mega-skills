@@ -15,6 +15,8 @@ Identifique jornadas, tipos de navegação, navegadores, requisitos de consentim
 2. Valide eventos ponta a ponta com navegador de teste e confira os tempos com a evidência do navegador. Teste sessões sem consentimento, retentativas, atribuição de versão e cobertura. Informe métricas ausentes e grupos com amostra insuficiente. Trate ausência de telemetria como estado desconhecido.
 3. Crie painéis e alertas por jornada, dispositivo e versão. Compare p75 e taxa de erros em grupos equivalentes com amostra suficiente. Combine checagens sintéticas para investigar lacunas de tráfego ou coleta. Entregue instrumentação, regras de privacidade, painéis e evidências.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Compare a latência de interação no checkout móvel antes e depois de um release, conferindo amostra, atribuição de versão e uptime sintético separadamente.

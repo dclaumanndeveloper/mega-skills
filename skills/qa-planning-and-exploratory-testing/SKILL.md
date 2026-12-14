@@ -18,6 +18,8 @@ description: "Use when planning risk-based software QA, running manual explorato
 3. Retest against the build that includes the fix. Repeat the original case and check adjacent journeys. Record evidence before closing or reopening the defect. Send stable, repeatable cases to [automated-regression-testing](../automated-regression-testing/SKILL.md).
 4. Deliver the QA plan, coverage matrix, session evidence, prioritized defects, retest outcomes, and residual risks. Send the evidence and open blockers to [release-readiness-review](../release-readiness-review/SKILL.md).
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For a checkout change, explore interrupted payment, returning to the cart, and retrying after a decline with test data. Document any lost cart state with the build and reproduction steps, then verify the fix on the updated build.

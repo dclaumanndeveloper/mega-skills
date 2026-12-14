@@ -20,6 +20,8 @@ description: "Use when domain write state must be reconstructed from an authorit
 
 Deliver the aggregate boundaries, the event catalog, the write contract, the reconstruction strategy and the test results.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 For an account with a balance, write the deposit and withdrawal events as the source of truth, rebuild the balance from them and test replaying the history and evolving an event's format.

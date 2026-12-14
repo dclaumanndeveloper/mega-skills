@@ -31,6 +31,8 @@ description: "Use when building or reviewing native desktop applications with WP
 - Exercite entradas grandes, cancelamento e nova tentativa, fechamento durante processamento e falhas ao salvar. Confirme que a interface responde, que resultados atrasados não alteram documentos fechados ou substituídos e que falhas de gravação preservam a última versão salva.
 - Entregue alterações, comandos de build e uma matriz com sistema operacional, arquitetura, versão do framework, jornada e resultado. Registre verificações pendentes, incluindo builds assinados ou empacotados que não puderam ser testados.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Um editor de documentos em Qt trava na importação e às vezes perde edições ao fechar. Mova o processamento para uma thread de trabalho, aplique o resultado validado na thread da interface apenas enquanto a operação e o documento continuarem ativos e defina como salvar, descartar ou cancelar o fechamento durante a importação. Em cada sistema suportado, feche durante uma importação grande, repita com uma falha de salvamento e confirme que o resultado atrasado não altera o documento e que a cópia salva continua intacta.

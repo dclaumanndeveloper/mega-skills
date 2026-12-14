@@ -41,6 +41,8 @@ Review the code, check the dependencies and investigate CVE alerts, in that orde
 
 Summarize the scope, the coverage per ecosystem and the three steps in the order executed. Report each finding in the minimum schema `Severity | Origin | Evidence | Applicability/State | Recommended action`, stating the impact and, for external alerts, the identifiers, official links and query date. Prioritize fixes by observed exposure, impact and known exploitation, recording limitations, pending checks and what to revalidate after fixing.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example of triage
 
 The official advisory lists the version resolved in the lockfile as affected. The NVD range disagrees, so record both and use the maintainer's range for this package. Applicability to the version is confirmed and production exposure stays undetermined until the configuration is checked. Recommend the fixed version given by the maintainer and confirm the new resolution in the lockfile after the update.

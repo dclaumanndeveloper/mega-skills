@@ -27,6 +27,8 @@ Inspecione manifestos, lockfiles, comandos, suítes e configuração de CI. Reut
 
 Informe cenários cobertos, comandos, revisões e resultados por suíte. Registre falhas intermitentes, limitações e estado da proteção de merge.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Se um PR altera uma biblioteca compartilhada, verifique a biblioteca e seus consumidores. Se um PR muda apenas documentação fora do escopo, o check final ainda é emitido e registra que nenhum teste era necessário.

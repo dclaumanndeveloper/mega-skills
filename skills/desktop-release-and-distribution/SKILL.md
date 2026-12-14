@@ -27,6 +27,8 @@ description: "Use when shipping native Windows, macOS, or Linux desktop installe
 4. For authorized publication, promote the validated artifacts to a test or limited audience where supported. Retrieve the release through the intended channel and verify the version, signature, and artifact selection from a client. Expand only after the defined checks pass.
 5. Rehearse stopping promotion, withdrawing a faulty update where supported, and recovering already-upgraded clients. Verify channel metadata as clients see it after cache refresh. Deliver artifact IDs, verification evidence, rollout state and pending work by target.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 If CI stops after uploading a signed Windows installer, find the existing package by version and verify its digest before resuming other targets. Keep the stable channel on the previous release until the full matrix passes. If the new build changed local data incompatibly, rehearse recovery with a compatible build or a tested restore before promotion.

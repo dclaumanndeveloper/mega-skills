@@ -29,6 +29,8 @@ Em **modo somente leitura**, entregue os achados sobre previsões ou detectores 
 
 Entregue o problema e a decisão apoiada, a análise da série, a comparação com as linhas de base, o resultado do backtesting, os intervalos, os limiares dos alertas, o plano de monitoramento e retreino e as limitações conhecidas.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para prever a demanda diária de uma loja, compare o modelo sazonal com a média da mesma semana anterior em 12 janelas de backtesting, entregue intervalos de 90% e faça o alerta de anomalia comparar as vendas reais com a faixa prevista por hora.

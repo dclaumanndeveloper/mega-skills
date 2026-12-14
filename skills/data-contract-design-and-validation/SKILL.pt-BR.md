@@ -20,6 +20,8 @@ description: "Use when a published dataset needs producer and consumer guarantee
 
 Entregue o contrato versionado, o mapa de consumidores, os resultados de compatibilidade e a estratégia de publicação e retirada.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para a tabela de pedidos consumida por financeiro e marketing, publique o contrato com tipos, nulabilidade, unidade do valor em centavos e atualização diária até as 6h, valide cada publicação contra ele e trate a mudança de centavos para reais como incompatível, com período de convivência.

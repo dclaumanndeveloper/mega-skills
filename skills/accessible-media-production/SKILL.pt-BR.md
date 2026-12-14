@@ -19,6 +19,8 @@ description: "Use when auditing or producing descriptive captions or audio descr
 4. Valide as legendas com o áudio silenciado e confira a audiodescrição ouvindo sem depender da imagem. No player de destino, verifique seleção, sincronismo e legibilidade. Registre trechos e condições ainda pendentes de revisão.
 5. Entregue os arquivos, o roteiro de audiodescrição e as evidências de validação conforme o escopo.
 
+Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
+
 ### Exemplo
 
 Para um vídeo de demonstração em que informações aparecem só na tela, escreva a audiodescrição dos trechos sem fala, sincronize as legendas descritivas e confira se um espectador sem imagem entende o conteúdo.

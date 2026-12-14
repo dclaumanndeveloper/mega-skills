@@ -19,6 +19,8 @@ description: "Use when extracting and validating structured data from PDFs, scan
 4. Validate dates, currencies, decimal precision, subtotals, totals, and cross-field rules. Route inconsistencies to review with the original excerpt or cell and record evidence of manual corrections.
 5. Test digital and scanned PDFs, poor-quality images, layout variations, formula-bearing spreadsheets, missing headers, and incomplete documents. Measure per-field accuracy, completeness, source-reference accuracy, and review volume. Deliver the schema, examples, and results by format.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 To extract invoice totals and Brazilian business tax IDs (CNPJ) from PDFs and images, parse text directly when available and use OCR for scans. Retain evidence for each field, validate the CNPJ check digits and the sum of line items, and route mismatched totals to human review.

@@ -18,6 +18,8 @@ description: "Use when clarifying requirements, comparing designs for a new feat
 3. When uncertainty requires practical validation, build a prototype within the authorized scope. Define the question and expected result before testing. Record what the prototype demonstrated and what remains open.
 4. Deliver a short specification covering scope, decisions, acceptance criteria, and dependencies. Use it as input for implementation when that phase is part of the request.
 
+For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
+
 ### Example
 
 Before building an approval workflow, interview its users, capture requirements and constraints, compare two options and their risks, and validate the chosen option with a prototype or usage scenario.
