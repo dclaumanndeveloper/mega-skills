@@ -184,3 +184,7 @@ incident-monitoring-setup	pt	test	configurar alertas de indisponibilidade para o
 secrets-and-credential-management	pt	test	como controlar acesso aos segredos e rotacionar tokens de serviço
 data-lineage-catalog	en	test	trace which downstream reports depend on a renamed column in the warehouse
 distributed-transactions-and-sagas	en	test	coordinate compensating actions when one service fails during a saga
+ai-context-engineering	en	dev	select code excerpts for a coding agent with a limited token budget
+ai-context-engineering	pt	dev	quais arquivos devo enviar ao agente para reduzir tokens no monorepo
+ai-context-engineering	en	test	my coding assistant loses important callers when a large repo exceeds its context window
+ai-context-engineering	pt	test	o contexto do agente ficou grande demais e perdeu os testes do código compartilhado
