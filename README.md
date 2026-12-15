@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 64 |
+| Produção de conteúdo e mídia | 65 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **418** |
+| **Total do repositório** | **419** |
 
 ### Segurança
 
@@ -644,6 +644,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`rigid-body-and-fracture-simulation`](skills/rigid-body-and-fracture-simulation/SKILL.md) | Simula colisões, empilhamento, articulações e fragmentação de corpos rígidos em cenas 3D. |
 | [`crowd-and-traffic-simulation`](skills/crowd-and-traffic-simulation/SKILL.md) | Simula multidões e tráfego urbano em 3D com rotas, grupos, semáforos e verificação de conflitos. |
 | [`pbr-material-and-texture-authoring`](skills/pbr-material-and-texture-authoring/SKILL.md) | Cria materiais PBR e texturas sem emendas, corrige UVs e organiza mapas em bibliotecas reutilizáveis. |
+| [`cinematic-lighting-and-light-direction`](skills/cinematic-lighting-and-light-direction/SKILL.md) | Planeja e ajusta a iluminação cinematográfica 3D, sombras, reflexos e continuidade entre planos. |
 | [`virtual-camera-and-cinematic-direction`](skills/virtual-camera-and-cinematic-direction/SKILL.md) | Dirige câmeras virtuais 3D com trajetórias, dolly zoom, foco dinâmico e controle de oclusões. |
 | [`cinematic-3d-product-animation`](skills/cinematic-3d-product-animation/SKILL.md) | Anima produtos 3D com giros de 360°, vistas explodidas e sequências de montagem para lojas e campanhas. |
 | [`architectural-visualization-and-interior-design`](skills/architectural-visualization-and-interior-design/SKILL.md) | Modela interiores a partir de plantas e medidas, verifica circulação e cria vistas e passeios virtuais. [Exemplo 3D](examples/archviz/) |

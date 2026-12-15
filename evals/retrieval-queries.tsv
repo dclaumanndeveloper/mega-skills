@@ -304,3 +304,5 @@ pbr-material-and-texture-authoring	pt	test	criar uma biblioteca de materiais PBR
 pbr-material-and-texture-authoring	en	test	author a tileable painted metal material and pack roughness and metallic texture channels for Unreal
 virtual-camera-and-cinematic-direction	pt	test	animar uma câmera virtual no Blender com dolly zoom sem perder o personagem de foco
 virtual-camera-and-cinematic-direction	en	test	fix camera rig occlusions and smooth the tracking path in Unity Cinemachine
+cinematic-lighting-and-light-direction	pt	test	ajustar a iluminação de três pontos e manter a continuidade da luz entre planos no Blender
+cinematic-lighting-and-light-direction	en	test	match cinematic lighting across reverse shots and balance HDRI with the key light

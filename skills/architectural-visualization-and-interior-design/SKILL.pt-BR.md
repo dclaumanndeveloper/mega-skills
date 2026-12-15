@@ -37,6 +37,8 @@ Para criar e validar materiais PBR reutilizáveis e seus mapas, use [pbr-materia
 
 Para transformar a intenção do plano em trajetórias, foco e controles de câmera 3D, use [virtual-camera-and-cinematic-direction](../virtual-camera-and-cinematic-direction/SKILL.md).
 
+Para planejar as fontes de luz da cena 3D e conferir a continuidade entre planos, use [cinematic-lighting-and-light-direction](../cinematic-lighting-and-light-direction/SKILL.md).
+
 ## Skills relacionadas
 
 - [procedural-city-and-urban-generation](../procedural-city-and-urban-generation/SKILL.md)

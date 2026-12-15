@@ -37,6 +37,8 @@ To author and validate reusable PBR materials and their maps, use [pbr-material-
 
 To turn shot intent into 3D camera paths, focus and controls, use [virtual-camera-and-cinematic-direction](../virtual-camera-and-cinematic-direction/SKILL.md).
 
+To plan 3D scene lighting and check continuity across shots, use [cinematic-lighting-and-light-direction](../cinematic-lighting-and-light-direction/SKILL.md).
+
 ## Related skills
 
 - [procedural-city-and-urban-generation](../procedural-city-and-urban-generation/SKILL.md)

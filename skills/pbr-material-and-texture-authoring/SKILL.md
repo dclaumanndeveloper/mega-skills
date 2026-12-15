@@ -33,6 +33,8 @@ Deliver requested materials, map manifest, target settings and validation result
 
 For painted metal, use a chip mask to separate dielectric paint from exposed metal. If the target expects ORM, verify red for occlusion, green for roughness and blue for metallic. Inspect individual channels after import.
 
+To plan 3D scene lighting and check continuity across shots, use [cinematic-lighting-and-light-direction](../cinematic-lighting-and-light-direction/SKILL.md).
+
 ## Related skills
 
 - [cinematic-3d-product-animation](../cinematic-3d-product-animation/SKILL.md)

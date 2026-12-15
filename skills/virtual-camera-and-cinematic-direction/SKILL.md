@@ -33,6 +33,8 @@ Deliver the shot plan, editable controls, curves, lens and focus settings and ch
 
 To preserve the apparent size of a flat front-facing target while moving from 6 m to 3 m, reduce focal length from 50 mm to 25 mm. At 4.5 m, check for 37.5 mm and compare target height in pixels.
 
+To plan 3D scene lighting and check continuity across shots, use [cinematic-lighting-and-light-direction](../cinematic-lighting-and-light-direction/SKILL.md).
+
 ## Related skills
 
 - [animated-video-script-and-storyboard](../animated-video-script-and-storyboard/SKILL.md)

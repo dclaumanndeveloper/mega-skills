@@ -33,6 +33,8 @@ Entregue plano por tomada, controles editáveis, curvas, configurações de lent
 
 Para manter o tamanho aparente de um alvo plano e frontal ao aproximar a câmera de 6 m para 3 m, reduza a distância focal de 50 mm para 25 mm. A 4,5 m, confira 37,5 mm e compare a altura do alvo em pixels.
 
+Para planejar as fontes de luz da cena 3D e conferir a continuidade entre planos, use [cinematic-lighting-and-light-direction](../cinematic-lighting-and-light-direction/SKILL.md).
+
 ## Skills relacionadas
 
 - [animated-video-script-and-storyboard](../animated-video-script-and-storyboard/SKILL.md)
