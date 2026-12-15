@@ -50,6 +50,8 @@ Para animar a boca e as expressões de personagens a partir da fala, use [ai-lip
 
 Para simular o movimento de roupas, cabelos e pelos sobre o personagem animado, use [cloth-hair-and-fur-simulation](../cloth-hair-and-fur-simulation/SKILL.md).
 
+Para medir o custo da renderização 3D, distribuir quadros ou retomar lotes interrompidos, use [3d-rendering-and-render-farm-optimization](../3d-rendering-and-render-farm-optimization/SKILL.md).
+
 ## Skills relacionadas
 
 - [animated-character-consistency](../animated-character-consistency/SKILL.md) para manter personagens consistentes entre cenas.

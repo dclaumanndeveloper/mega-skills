@@ -282,3 +282,5 @@ ai-lip-sync-and-facial-animation	pt	test	sincronizar a boca de um personagem 2D 
 ai-lip-sync-and-facial-animation	en	test	generate lip sync and facial blendshape curves from recorded dialogue
 cloth-hair-and-fur-simulation	pt	test	simular roupas e cabelos no Blender sem atravessar o corpo do personagem
 cloth-hair-and-fur-simulation	en	test	fix garment collisions and bake cloth and fur simulation caches
+3d-rendering-and-render-farm-optimization	pt	test	otimizar a renderização 3D no Blender e distribuir quadros entre várias máquinas
+3d-rendering-and-render-farm-optimization	en	test	resume interrupted render farm jobs and benchmark GPU rendering in Cycles

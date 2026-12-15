@@ -33,6 +33,8 @@ Entregue cena editável, guias, mapas de fixação, caches aplicáveis, prévia 
 
 No Blender 4.3.2, solte uma grade horizontal de 1 m com 11 × 11 vértices a 0,5 m sobre um piso de 4 m em Z = 0. Use Cloth com qualidade 6 e Collision no piso. Registre o menor Z mundial dos vértices avaliados nos quadros 1 a 48 a 24 fps. Confirme que a grade cai e permanece acima do piso. Repita sem colisão do tecido em nova cena para confirmar que o teste detecta a passagem pelo piso.
 
+Para medir o custo da renderização 3D, distribuir quadros ou retomar lotes interrompidos, use [3d-rendering-and-render-farm-optimization](../3d-rendering-and-render-farm-optimization/SKILL.md).
+
 ## Skills relacionadas
 
 - [animated-character-consistency](../animated-character-consistency/SKILL.md)

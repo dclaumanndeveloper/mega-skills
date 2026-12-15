@@ -33,6 +33,8 @@ Deliver editable scene, guides, pin maps, applicable caches, preview and measure
 
 In Blender 4.3.2, drop a horizontal 1 m grid with 11 × 11 vertices from 0.5 m above a 4 m floor at Z = 0. Use Cloth with quality 6 and Collision on the floor. Record minimum evaluated vertex world Z for frames 1 through 48 at 24 fps. Verify that the grid falls and stays above the floor. Repeat with cloth collision disabled in a fresh scene to confirm the test detects passage through the floor.
 
+To benchmark 3D rendering costs, distribute frames or resume interrupted batches, use [3d-rendering-and-render-farm-optimization](../3d-rendering-and-render-farm-optimization/SKILL.md).
+
 ## Related skills
 
 - [animated-character-consistency](../animated-character-consistency/SKILL.md)
