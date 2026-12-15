@@ -35,6 +35,8 @@ Se a fala começar no quadro 100 a 24 fps, um evento em 0,5 s corresponde ao qua
 
 Para criar atuação corporal original por quadros-chave a partir do roteiro, use [character-keyframe-animation](../character-keyframe-animation/SKILL.md).
 
+Para desenhar a ação em 2D quadro a quadro e controlar a exposição de cada desenho, use [traditional-2d-frame-by-frame-animation](../traditional-2d-frame-by-frame-animation/SKILL.md).
+
 ## Skills relacionadas
 
 - [authorized-voice-cloning](../authorized-voice-cloning/SKILL.md)

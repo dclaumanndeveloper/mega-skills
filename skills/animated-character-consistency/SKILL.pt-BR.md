@@ -28,6 +28,8 @@ Para transferir movimentos de uma gravação autorizada ao esqueleto do personag
 
 Para simular o movimento de roupas, cabelos e pelos sobre o personagem animado, use [cloth-hair-and-fur-simulation](../cloth-hair-and-fur-simulation/SKILL.md).
 
+Para desenhar a ação em 2D quadro a quadro e controlar a exposição de cada desenho, use [traditional-2d-frame-by-frame-animation](../traditional-2d-frame-by-frame-animation/SKILL.md).
+
 ## Referências e skills relacionadas
 
 - [Magnific](https://www.magnific.com/) para a referência de produção com personagens consistentes.

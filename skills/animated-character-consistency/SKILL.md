@@ -28,6 +28,8 @@ To transfer motion from an authorized recording to the character skeleton, use [
 
 To simulate clothing, hair and fur on the animated character, use [cloth-hair-and-fur-simulation](../cloth-hair-and-fur-simulation/SKILL.md).
 
+To draw 2D action frame by frame and time each drawing on an exposure sheet, use [traditional-2d-frame-by-frame-animation](../traditional-2d-frame-by-frame-animation/SKILL.md).
+
 ## References and related skills
 
 - [Magnific](https://www.magnific.com/) as the production reference for consistent characters.

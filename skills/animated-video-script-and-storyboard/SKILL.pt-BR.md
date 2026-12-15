@@ -31,6 +31,8 @@ Para transformar a intenção do plano em trajetórias, foco e controles de câm
 
 Para criar atuação corporal original por quadros-chave a partir do roteiro, use [character-keyframe-animation](../character-keyframe-animation/SKILL.md).
 
+Para desenhar a ação em 2D quadro a quadro e controlar a exposição de cada desenho, use [traditional-2d-frame-by-frame-animation](../traditional-2d-frame-by-frame-animation/SKILL.md).
+
 ## Referência e skills relacionadas
 
 - [Magnific](https://www.magnific.com/) para pré-visualização de cenas e planejamento visual.
