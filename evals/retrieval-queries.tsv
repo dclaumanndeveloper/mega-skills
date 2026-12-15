@@ -284,3 +284,5 @@ cloth-hair-and-fur-simulation	pt	test	simular roupas e cabelos no Blender sem at
 cloth-hair-and-fur-simulation	en	test	fix garment collisions and bake cloth and fur simulation caches
 3d-rendering-and-render-farm-optimization	pt	test	otimizar a renderização 3D no Blender e distribuir quadros entre várias máquinas
 3d-rendering-and-render-farm-optimization	en	test	resume interrupted render farm jobs and benchmark GPU rendering in Cycles
+fluid-and-water-simulation	pt	test	simular uma cachoeira com espuma e respingos no Blender Mantaflow
+fluid-and-water-simulation	en	test	simulate liquid collisions and water splashes with Houdini FLIP

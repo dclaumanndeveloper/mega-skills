@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 54 |
+| Produção de conteúdo e mídia | 55 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **408** |
+| **Total do repositório** | **409** |
 
 ### Segurança
 
@@ -640,6 +640,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`synthetic-media-provenance`](skills/synthetic-media-provenance/SKILL.md) | Registra e verifica a proveniência de mídia sintética e prepara a divulgação por canal. |
 | [`ai-lip-sync-and-facial-animation`](skills/ai-lip-sync-and-facial-animation/SKILL.md) | Sincroniza lábios e expressões de personagens 2D e 3D com a fala por meio de fonemas e visemas. |
 | [`3d-rendering-and-render-farm-optimization`](skills/3d-rendering-and-render-farm-optimization/SKILL.md) | Otimiza renderizações 3D, distribui quadros entre máquinas e recupera lotes interrompidos. |
+| [`fluid-and-water-simulation`](skills/fluid-and-water-simulation/SKILL.md) | Simula líquidos, ondas e respingos em 3D e verifica colisões, volume e continuidade da superfície. |
 | [`cloth-hair-and-fur-simulation`](skills/cloth-hair-and-fur-simulation/SKILL.md) | Simula roupas, cabelos e pelos em personagens 3D, corrige colisões e valida caches de animação. |
 | [`motion-capture-and-retargeting`](skills/motion-capture-and-retargeting/SKILL.md) | Captura movimentos por vídeo, transfere animações entre esqueletos 3D e corrige apoios com cinemática inversa. |
 | [`animated-character-consistency`](skills/animated-character-consistency/SKILL.md) | Cria ou padroniza personagens animados e verifica identidade, figurino e escala entre planos. |

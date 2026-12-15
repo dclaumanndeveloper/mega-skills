@@ -35,6 +35,8 @@ With a blue background on input 0 and a red object against pure green on input 1
 
 To reconstruct objects or environments from multiple views, use [photogrammetry-and-3d-reconstruction](../photogrammetry-and-3d-reconstruction/SKILL.md).
 
+To simulate liquids, waves and water interaction with objects, use [fluid-and-water-simulation](../fluid-and-water-simulation/SKILL.md).
+
 ## Related skills
 
 - [professional-video-editing](../professional-video-editing/SKILL.md)

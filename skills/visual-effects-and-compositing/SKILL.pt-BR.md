@@ -35,6 +35,8 @@ Com fundo azul na entrada 0 e objeto vermelho sobre verde puro na entrada 1, tes
 
 Para reconstruir objetos ou ambientes a partir de várias vistas, use [photogrammetry-and-3d-reconstruction](../photogrammetry-and-3d-reconstruction/SKILL.md).
 
+Para simular líquidos, ondas e interação da água com objetos, use [fluid-and-water-simulation](../fluid-and-water-simulation/SKILL.md).
+
 ## Skills relacionadas
 
 - [professional-video-editing](../professional-video-editing/SKILL.md)
