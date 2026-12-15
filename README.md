@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 33 |
+| Produção de conteúdo e mídia | 34 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **387** |
+| **Total do repositório** | **388** |
 
 ### Segurança
 
@@ -611,6 +611,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`software-tutorial-video-production`](skills/software-tutorial-video-production/SKILL.md) | Produz videoaulas reproduzíveis de interfaces web e móveis, terminal, código e APIs. |
 | [`video-chapters-and-navigation`](skills/video-chapters-and-navigation/SKILL.md) | Cria capítulos para YouTube e índices temporizados para cursos e documentação. |
 | [`motion-graphics-and-animated-infographics`](skills/motion-graphics-and-animated-infographics/SKILL.md) | Produz e valida textos, elementos gráficos, gráficos de dados e diagramas animados. |
+| [`interactive-stories-production`](skills/interactive-stories-production/SKILL.md) | Cria Stories interativos para Instagram e Facebook e sequências de Status do WhatsApp com peças verticais e guia de interações nativas. |
 | [`social-carousel-production`](skills/social-carousel-production/SKILL.md) | Cria carrosséis para Instagram, LinkedIn, Facebook e TikTok com cards, legendas, textos alternativos e arquivos editáveis. |
 | [`presentation-and-slide-deck-design`](skills/presentation-and-slide-deck-design/SKILL.md) | Planeja e projeta apresentações: narrativa, layout legível, notas do apresentador, acessibilidade e exportação. |
 | [`template-based-video-rendering`](skills/template-based-video-rendering/SKILL.md) | Cria templates reutilizáveis e renderiza vídeos em lote a partir de CSV, JSON ou API. |

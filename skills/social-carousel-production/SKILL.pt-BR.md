@@ -34,6 +34,7 @@ Crie um carrossel de cinco cards para Instagram e LinkedIn sobre backup. Abra co
 
 ## Skills relacionadas
 
+- [interactive-stories-production](../interactive-stories-production/SKILL.md) para Stories com interações nativas e Status do WhatsApp.
 - [image-production-and-editing](../image-production-and-editing/SKILL.md) para produção e tratamento visual.
 - [script-fact-checking-and-source-verification](../script-fact-checking-and-source-verification/SKILL.md) para conferir alegações e fontes.
 - [social-content-publishing](../social-content-publishing/SKILL.md) para publicação autorizada.
