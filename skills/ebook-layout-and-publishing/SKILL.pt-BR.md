@@ -5,6 +5,8 @@ description: "Use when typesetting manuscripts, designing book covers and interi
 
 # Diagramação e produção de livros digitais
 
+Para produzir a edição narrada por capítulos, use [audiobook-production-and-mastering](../audiobook-production-and-mastering/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Identifique a versão aprovada, idioma, público, canais, formatos e recursos disponíveis. Preserve o original. Inventarie capítulos, notas, tabelas, ilustrações, créditos e links para conferir após a conversão.
