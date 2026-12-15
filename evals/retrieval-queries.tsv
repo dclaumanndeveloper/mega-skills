@@ -274,3 +274,5 @@ video-restoration-and-upscaling	pt	test	restaurar um vídeo VHS pixelado com ru�
 video-restoration-and-upscaling	en	test	deinterlace old footage and compare AI video upscaling with conventional resizing
 visual-effects-and-compositing	pt	test	remover fundo verde com chroma key e integrar objeto 3D à filmagem com rastreamento de câmera
 visual-effects-and-compositing	en	test	composite a set extension into live footage with planar tracking and rotoscoping
+photogrammetry-and-3d-reconstruction	pt	test	reconstruir um objeto em 3D a partir de fotos usando fotogrametria e conferir a escala
+photogrammetry-and-3d-reconstruction	en	test	reconstruct a scene from video using Gaussian Splatting and test novel views

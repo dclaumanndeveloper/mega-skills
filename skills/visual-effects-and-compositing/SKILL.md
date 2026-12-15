@@ -33,6 +33,8 @@ Deliver finished shots, project, mattes, tracking data, settings, comparisons an
 
 With a blue background on input 0 and a red object against pure green on input 1, test the FFmpeg filter `[1:v]chromakey=0x00FF00:0.10:0.05[fg];[0:v][fg]overlay`. Check the blue background and red object throughout the clip. Recalibrate the key for each real shot's lighting.
 
+To reconstruct objects or environments from multiple views, use [photogrammetry-and-3d-reconstruction](../photogrammetry-and-3d-reconstruction/SKILL.md).
+
 ## Related skills
 
 - [professional-video-editing](../professional-video-editing/SKILL.md)
