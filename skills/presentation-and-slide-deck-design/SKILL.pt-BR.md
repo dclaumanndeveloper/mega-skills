@@ -37,6 +37,7 @@ Para apresentar um resultado trimestral à diretoria em 15 minutos, defina a dec
 
 ## Skills relacionadas
 
+- [social-carousel-production](../social-carousel-production/SKILL.md) para sequências de cards em redes sociais.
 - [data-visualization-and-dashboards](../data-visualization-and-dashboards/SKILL.md) para gráficos honestos e legíveis.
 - [workshop-and-live-training-facilitation](../workshop-and-live-training-facilitation/SKILL.md) para conduzir a apresentação como sessão ao vivo.
 - [accessible-media-production](../accessible-media-production/SKILL.md) para legendas e alternativas de mídia.

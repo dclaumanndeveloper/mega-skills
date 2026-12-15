@@ -236,3 +236,5 @@ workload-failure-isolation	pt	test	implementar degradação controlada do checko
 workload-failure-isolation	en	test	design graceful degradation and read-only fallback to preserve critical flows during dependency failures
 architecture-tests-and-module-boundaries	pt	test	detectar desvios arquiteturais entre os diagramas C4 e as chamadas observadas nos traces
 architecture-tests-and-module-boundaries	en	test	detect architecture drift between approved dependencies and runtime OpenTelemetry traces
+social-carousel-production	pt	test	transformar meu artigo em um carrossel de seis cards para Instagram e LinkedIn com legenda
+social-carousel-production	en	test	turn this tutorial into a swipeable Instagram carousel with captions and an editable source
