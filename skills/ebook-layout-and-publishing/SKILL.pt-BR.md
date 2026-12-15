@@ -7,6 +7,8 @@ description: "Use when typesetting manuscripts, designing book covers and interi
 
 Para produzir a edição narrada por capítulos, use [audiobook-production-and-mastering](../audiobook-production-and-mastering/SKILL.md).
 
+Para criar a narrativa em quadros e adaptar a leitura para rolagem vertical, use [comics-and-webtoon-production](../comics-and-webtoon-production/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Identifique a versão aprovada, idioma, público, canais, formatos e recursos disponíveis. Preserve o original. Inventarie capítulos, notas, tabelas, ilustrações, créditos e links para conferir após a conversão.

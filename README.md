@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 44 |
+| Produção de conteúdo e mídia | 45 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **398** |
+| **Total do repositório** | **399** |
 
 ### Segurança
 
@@ -617,6 +617,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`animated-video-script-and-storyboard`](skills/animated-video-script-and-storyboard/SKILL.md) | Cria roteiros, storyboards e animatics para vídeos animados curtos e explicativos mais longos. |
 | [`script-fact-checking-and-source-verification`](skills/script-fact-checking-and-source-verification/SKILL.md) | Verifica fontes e corrige afirmações em roteiros e vídeos já produzidos. |
 | [`audiobook-production-and-mastering`](skills/audiobook-production-and-mastering/SKILL.md) | Produz audiolivros, confere a narração com o manuscrito e prepara capítulos em M4B, MP3 e WAV. |
+| [`comics-and-webtoon-production`](skills/comics-and-webtoon-production/SKILL.md) | Cria quadrinhos, mangás e webtoons com quadros, balões, leitura vertical e exportação em CBZ, PDF e EPUB. |
 | [`ebook-layout-and-publishing`](skills/ebook-layout-and-publishing/SKILL.md) | Diagrama capa e miolo, gera PDF e EPUB 3 e valida edições para Kindle, Google Play Livros e Apple Books. |
 | [`editorial-content-production`](skills/editorial-content-production/SKILL.md) | Produz artigos, newsletters e e-books: briefing, estrutura, edição em camadas, checagem de fatos e publicação. |
 | [`video-privacy-and-redaction`](skills/video-privacy-and-redaction/SKILL.md) | Identifica e protege dados sensíveis na imagem, no áudio, nas legendas e nos metadados de vídeos. |

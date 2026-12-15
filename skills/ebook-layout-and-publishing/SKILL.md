@@ -7,6 +7,8 @@ description: "Use when typesetting manuscripts, designing book covers and interi
 
 For a narrated edition organized by chapter, use [audiobook-production-and-mastering](../audiobook-production-and-mastering/SKILL.md).
 
+For sequential panel storytelling and vertical scrolling adaptations, use [comics-and-webtoon-production](../comics-and-webtoon-production/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Identify the approved version, language, audience, channels, formats and available tools. Preserve the original. Inventory chapters, notes, tables, illustrations, credits and links for comparison after conversion.
