@@ -268,3 +268,5 @@ comics-and-webtoon-production	pt	test	transformar meu roteiro em uma HQ com bal�
 comics-and-webtoon-production	en	test	lay out manga panels right to left and export the comic as CBZ
 documentary-production	pt	test	montar um documentário histórico com depoimentos e imagens de arquivo vinculadas às fontes
 documentary-production	en	test	build a documentary paper edit from interviews and archival footage with labeled reenactments
+immersive-video-and-vr-production	pt	test	criar uma visita virtual em vídeo 360° com áudio espacial para Meta Quest
+immersive-video-and-vr-production	en	test	stitch panoramic footage and verify immersive video playback in WebXR
