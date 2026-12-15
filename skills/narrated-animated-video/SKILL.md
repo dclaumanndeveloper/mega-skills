@@ -44,6 +44,8 @@ For six shots about the water cycle with a recurring character, fix the characte
 
 If degradation persists in the best available source and rerendering the scene is impossible, use [video-restoration-and-upscaling](../video-restoration-and-upscaling/SKILL.md).
 
+To transfer motion from an authorized recording to the character skeleton, use [motion-capture-and-retargeting](../motion-capture-and-retargeting/SKILL.md).
+
 ## Related skills
 
 - [animated-character-consistency](../animated-character-consistency/SKILL.md) to keep characters consistent across scenes.

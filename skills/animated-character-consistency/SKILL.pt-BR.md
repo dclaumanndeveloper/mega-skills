@@ -24,6 +24,8 @@ Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo
 
 Para uma série com um mascote, crie uma ficha com proporções, paleta e expressões, aplique-a em todos os planos e revise os quadros lado a lado para achar mudanças de cor ou de forma entre cenas.
 
+Para transferir movimentos de uma gravação autorizada ao esqueleto do personagem, use [motion-capture-and-retargeting](../motion-capture-and-retargeting/SKILL.md).
+
 ## Referências e skills relacionadas
 
 - [Magnific](https://www.magnific.com/) para a referência de produção com personagens consistentes.

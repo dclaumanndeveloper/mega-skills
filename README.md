@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 50 |
+| Produção de conteúdo e mídia | 51 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **404** |
+| **Total do repositório** | **405** |
 
 ### Segurança
 
@@ -638,6 +638,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`brand-identity-and-content-design`](skills/brand-identity-and-content-design/SKILL.md) | Cria ou revisa marcas, logotipos, manuais e templates com perfil visual reutilizável entre canais. |
 | [`image-production-and-editing`](skills/image-production-and-editing/SKILL.md) | Cria, edita e exporta imagens estáticas para web, redes e impressão, com retoque, remoção de fundo e registro de direitos. |
 | [`synthetic-media-provenance`](skills/synthetic-media-provenance/SKILL.md) | Registra e verifica a proveniência de mídia sintética e prepara a divulgação por canal. |
+| [`motion-capture-and-retargeting`](skills/motion-capture-and-retargeting/SKILL.md) | Captura movimentos por vídeo, transfere animações entre esqueletos 3D e corrige apoios com cinemática inversa. |
 | [`animated-character-consistency`](skills/animated-character-consistency/SKILL.md) | Cria ou padroniza personagens animados e verifica identidade, figurino e escala entre planos. |
 | [`social-content-publishing`](skills/social-content-publishing/SKILL.md) | Publica ou agenda conteúdo pronto em redes sociais quando houver integração autorizada. |
 | [`social-content-performance`](skills/social-content-performance/SKILL.md) | Analisa retenção, alcance e engajamento e gera relatórios sob demanda ou periódicos. |
