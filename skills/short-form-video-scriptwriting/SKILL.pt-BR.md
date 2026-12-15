@@ -38,6 +38,7 @@ Para um roteiro de vídeo curto de 30 segundos sobre IA em reuniões, teste dois
 
 - [social-video-editorial-planning](../social-video-editorial-planning/SKILL.md) para planejar a campanha.
 - [script-fact-checking-and-source-verification](../script-fact-checking-and-source-verification/SKILL.md) para validar alegações.
+- [video-shooting-and-cinematography](../video-shooting-and-cinematography/SKILL.md) para preparar o cenário e validar a captação.
 - [professional-video-editing](../professional-video-editing/SKILL.md) para montar o material gravado.
 - [social-content-performance](../social-content-performance/SKILL.md) para avaliar a retenção após a publicação.
 

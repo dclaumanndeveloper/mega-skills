@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 40 |
+| Produção de conteúdo e mídia | 41 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **394** |
+| **Total do repositório** | **395** |
 
 ### Segurança
 
@@ -600,6 +600,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`podcast-production-and-distribution`](skills/podcast-production-and-distribution/SKILL.md) | Planeja, produz e distribui episódios de podcast, com show notes, capítulos, feed RSS válido e verificações de publicação. |
 | [`video-localization-and-dubbing`](skills/video-localization-and-dubbing/SKILL.md) | Localiza vídeos com legendas traduzidas, dublagem autorizada e validação por idioma. |
 | [`authorized-voice-cloning`](skills/authorized-voice-cloning/SKILL.md) | Cria clones de voz autorizados e gera áudio com clones existentes. |
+| [`video-shooting-and-cinematography`](skills/video-shooting-and-cinematography/SKILL.md) | Planeja filmagens, desenha o cenário, orienta câmera, luz e microfones e avalia gravações de teste. |
 | [`professional-video-editing`](skills/professional-video-editing/SKILL.md) | Monta ou refina vídeos, trata áudio e cor e exporta versões para redes sociais. |
 | [`video-quality-control-and-export`](skills/video-quality-control-and-export/SKILL.md) | Audita nitidez, movimento e sincronismo e valida exportações verticais e horizontais. |
 | [`live-streaming-production`](skills/live-streaming-production/SKILL.md) | Planeja, executa e revisa transmissões ao vivo, com codificação, redundância, moderação, acessibilidade e pós-transmissão. |

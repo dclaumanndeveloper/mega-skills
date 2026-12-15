@@ -38,6 +38,7 @@ For a 30-second short-form video script about AI in meetings, test two three-sec
 
 - [social-video-editorial-planning](../social-video-editorial-planning/SKILL.md) for campaign planning.
 - [script-fact-checking-and-source-verification](../script-fact-checking-and-source-verification/SKILL.md) for claim verification.
+- [video-shooting-and-cinematography](../video-shooting-and-cinematography/SKILL.md) for set preparation and capture checks.
 - [professional-video-editing](../professional-video-editing/SKILL.md) for assembling recorded footage.
 - [social-content-performance](../social-content-performance/SKILL.md) for retention analysis after publishing.
 
