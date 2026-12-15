@@ -25,6 +25,8 @@ For a full review or audit, deliver both `.md` and `.pdf` reports even in read-o
 
 Before exporting a video for social networks, check the audio, legibility on a small screen and the safe margins, export in vertical and horizontal ratios and verify the final file on the device.
 
+If degradation persists in the best available source and rerendering the scene is impossible, use [video-restoration-and-upscaling](../video-restoration-and-upscaling/SKILL.md).
+
 ## Related skills
 
 - [professional-video-editing](../professional-video-editing/SKILL.md) to fix problems in the edit.

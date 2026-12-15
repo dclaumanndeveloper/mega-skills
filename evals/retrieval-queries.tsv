@@ -270,3 +270,5 @@ documentary-production	pt	test	montar um documentário histórico com depoimento
 documentary-production	en	test	build a documentary paper edit from interviews and archival footage with labeled reenactments
 immersive-video-and-vr-production	pt	test	criar uma visita virtual em vídeo 360° com áudio espacial para Meta Quest
 immersive-video-and-vr-production	en	test	stitch panoramic footage and verify immersive video playback in WebXR
+video-restoration-and-upscaling	pt	test	restaurar um vídeo VHS pixelado com ruído e cintilação e ampliar para 4K
+video-restoration-and-upscaling	en	test	deinterlace old footage and compare AI video upscaling with conventional resizing
