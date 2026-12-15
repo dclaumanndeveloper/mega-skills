@@ -42,6 +42,8 @@ For a full review or audit, deliver both `.md` and `.pdf` reports even in read-o
 
 For six shots about the water cycle with a recurring character, fix the character's look and record the authorized narration in Portuguese. Use the measured durations to build the animatic. If the explanation of condensation grows after review, extend that shot or add a supporting take and check the transitions without changing the pace of the voice.
 
+If degradation persists in the best available source and rerendering the scene is impossible, use [video-restoration-and-upscaling](../video-restoration-and-upscaling/SKILL.md).
+
 ## Related skills
 
 - [animated-character-consistency](../animated-character-consistency/SKILL.md) to keep characters consistent across scenes.

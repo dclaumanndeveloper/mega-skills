@@ -42,6 +42,8 @@ Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo
 
 Para seis planos sobre o ciclo da água com um personagem recorrente, fixe o visual do personagem e grave a narração autorizada em português. Use as durações medidas para montar o animatic. Se a explicação da condensação aumentar após revisão, estenda esse plano ou adicione uma tomada de apoio e confira as transições sem alterar o ritmo da voz.
 
+Se a degradação persistir no melhor original disponível e não for possível renderizar a cena novamente, use [video-restoration-and-upscaling](../video-restoration-and-upscaling/SKILL.md).
+
 ## Skills relacionadas
 
 - [animated-character-consistency](../animated-character-consistency/SKILL.md) para manter personagens consistentes entre cenas.

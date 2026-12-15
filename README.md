@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 47 |
+| Produção de conteúdo e mídia | 48 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **401** |
+| **Total do repositório** | **402** |
 
 ### Segurança
 
@@ -605,6 +605,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`immersive-video-and-vr-production`](skills/immersive-video-and-vr-production/SKILL.md) | Produz vídeos imersivos de 180° e 360° com áudio espacial e verifica a reprodução em YouTube 360°, Meta Quest e WebXR. |
 | [`video-shooting-and-cinematography`](skills/video-shooting-and-cinematography/SKILL.md) | Planeja filmagens, desenha o cenário, orienta câmera, luz e microfones e avalia gravações de teste. |
 | [`professional-video-editing`](skills/professional-video-editing/SKILL.md) | Edita vídeos, sincroniza gravações multicâmera, alterna planos por falante, trata áudio e cor e exporta versões para redes sociais. |
+| [`video-restoration-and-upscaling`](skills/video-restoration-and-upscaling/SKILL.md) | Restaura vídeos degradados, desentrelaça VHS e compara ampliação e interpolação com IA por trecho. |
 | [`video-quality-control-and-export`](skills/video-quality-control-and-export/SKILL.md) | Audita nitidez, movimento e sincronismo e valida exportações verticais e horizontais. |
 | [`live-streaming-production`](skills/live-streaming-production/SKILL.md) | Planeja, executa e revisa transmissões ao vivo, com codificação, redundância, moderação, acessibilidade e pós-transmissão. |
 | [`video-color-correction-and-grading`](skills/video-color-correction-and-grading/SKILL.md) | Corrige diferenças de cor entre planos e valida o estilo visual na exportação de vídeos. |

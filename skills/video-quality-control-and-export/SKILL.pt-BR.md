@@ -25,6 +25,8 @@ Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo
 
 Antes de exportar um vídeo para redes sociais, confira o áudio, a legibilidade em tela pequena e as margens seguras, exporte nas proporções vertical e horizontal e verifique o arquivo final no aparelho.
 
+Se a degradação persistir no melhor original disponível e não for possível renderizar a cena novamente, use [video-restoration-and-upscaling](../video-restoration-and-upscaling/SKILL.md).
+
 ## Skills relacionadas
 
 - [professional-video-editing](../professional-video-editing/SKILL.md) para corrigir problemas na montagem.
