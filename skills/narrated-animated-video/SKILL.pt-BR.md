@@ -44,6 +44,8 @@ Para seis planos sobre o ciclo da água com um personagem recorrente, fixe o vis
 
 Se a degradação persistir no melhor original disponível e não for possível renderizar a cena novamente, use [video-restoration-and-upscaling](../video-restoration-and-upscaling/SKILL.md).
 
+Para transferir movimentos de uma gravação autorizada ao esqueleto do personagem, use [motion-capture-and-retargeting](../motion-capture-and-retargeting/SKILL.md).
+
 ## Skills relacionadas
 
 - [animated-character-consistency](../animated-character-consistency/SKILL.md) para manter personagens consistentes entre cenas.

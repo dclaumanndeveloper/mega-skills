@@ -276,3 +276,5 @@ visual-effects-and-compositing	pt	test	remover fundo verde com chroma key e inte
 visual-effects-and-compositing	en	test	composite a set extension into live footage with planar tracking and rotoscoping
 photogrammetry-and-3d-reconstruction	pt	test	reconstruir um objeto em 3D a partir de fotos usando fotogrametria e conferir a escala
 photogrammetry-and-3d-reconstruction	en	test	reconstruct a scene from video using Gaussian Splatting and test novel views
+motion-capture-and-retargeting	pt	test	transferir a caminhada de um vídeo para meu personagem 3D e corrigir os pés deslizantes
+motion-capture-and-retargeting	en	test	retarget markerless mocap to a different skeleton and fix foot sliding with IK

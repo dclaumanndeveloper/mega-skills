@@ -24,6 +24,8 @@ For a full review or audit, deliver both `.md` and `.pdf` reports even in read-o
 
 For a series with a mascot, create a sheet with proportions, palette and expressions, apply it to all shots and review the frames side by side to find color or shape changes between scenes.
 
+To transfer motion from an authorized recording to the character skeleton, use [motion-capture-and-retargeting](../motion-capture-and-retargeting/SKILL.md).
+
 ## References and related skills
 
 - [Magnific](https://www.magnific.com/) as the production reference for consistent characters.
