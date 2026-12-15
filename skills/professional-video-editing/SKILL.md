@@ -61,6 +61,8 @@ For a full review or audit, deliver both `.md` and `.pdf` reports even in read-o
 
 In a multicamera interview, sync the angles and check alignment across the video. Build the horizontal cut, level the voices and review the captions. For the vertical version, follow the speaker shot by shot and use a split frame when both people's reactions are essential. Play both renders and confirm that text and faces stay visible.
 
+To integrate digital elements into footage using masks and tracking, use [visual-effects-and-compositing](../visual-effects-and-compositing/SKILL.md).
+
 ## Related skills
 
 - [interview-research-and-production](../interview-research-and-production/SKILL.md) to preserve answer context.

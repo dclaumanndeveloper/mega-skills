@@ -272,3 +272,5 @@ immersive-video-and-vr-production	pt	test	criar uma visita virtual em vídeo 360
 immersive-video-and-vr-production	en	test	stitch panoramic footage and verify immersive video playback in WebXR
 video-restoration-and-upscaling	pt	test	restaurar um vídeo VHS pixelado com ruído e cintilação e ampliar para 4K
 video-restoration-and-upscaling	en	test	deinterlace old footage and compare AI video upscaling with conventional resizing
+visual-effects-and-compositing	pt	test	remover fundo verde com chroma key e integrar objeto 3D à filmagem com rastreamento de câmera
+visual-effects-and-compositing	en	test	composite a set extension into live footage with planar tracking and rotoscoping

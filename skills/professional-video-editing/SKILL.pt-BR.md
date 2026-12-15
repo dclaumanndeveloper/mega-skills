@@ -61,6 +61,8 @@ Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo
 
 Em uma entrevista multicâmera, sincronize os planos e confira o alinhamento ao longo do vídeo. Monte o corte horizontal, nivele as vozes e revise as legendas. Para o vertical, acompanhe o falante por plano e use quadro dividido quando as reações dos dois forem essenciais. Reproduza os dois renders e confirme que textos e rostos ficam visíveis.
 
+Para integrar elementos digitais à filmagem com máscaras e rastreamento, use [visual-effects-and-compositing](../visual-effects-and-compositing/SKILL.md).
+
 ## Skills relacionadas
 
 - [interview-research-and-production](../interview-research-and-production/SKILL.md) para preservar o contexto das respostas.
