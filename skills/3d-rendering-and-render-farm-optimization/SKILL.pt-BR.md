@@ -35,6 +35,8 @@ Em uma pasta temporária com três quadros PNG, mantenha o primeiro válido, tru
 
 Para simular líquidos, ondas e interação da água com objetos, use [fluid-and-water-simulation](../fluid-and-water-simulation/SKILL.md).
 
+Para gerar fumaça, fogo e efeitos atmosféricos volumétricos, use [volumetric-fire-smoke-and-atmospherics](../volumetric-fire-smoke-and-atmospherics/SKILL.md).
+
 ## Skills relacionadas
 
 - [cloth-hair-and-fur-simulation](../cloth-hair-and-fur-simulation/SKILL.md)

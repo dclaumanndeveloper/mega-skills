@@ -35,6 +35,8 @@ In a temporary three-frame PNG sequence, keep frame 1 valid, truncate a copy for
 
 To simulate liquids, waves and water interaction with objects, use [fluid-and-water-simulation](../fluid-and-water-simulation/SKILL.md).
 
+To generate volumetric smoke, fire and atmospheric effects, use [volumetric-fire-smoke-and-atmospherics](../volumetric-fire-smoke-and-atmospherics/SKILL.md).
+
 ## Related skills
 
 - [cloth-hair-and-fur-simulation](../cloth-hair-and-fur-simulation/SKILL.md)

@@ -37,6 +37,8 @@ Para reconstruir objetos ou ambientes a partir de várias vistas, use [photogram
 
 Para simular líquidos, ondas e interação da água com objetos, use [fluid-and-water-simulation](../fluid-and-water-simulation/SKILL.md).
 
+Para gerar fumaça, fogo e efeitos atmosféricos volumétricos, use [volumetric-fire-smoke-and-atmospherics](../volumetric-fire-smoke-and-atmospherics/SKILL.md).
+
 ## Skills relacionadas
 
 - [professional-video-editing](../professional-video-editing/SKILL.md)
