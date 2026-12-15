@@ -39,6 +39,8 @@ Para gerar o relevo, os biomas e a distribuição de vegetação do cenário, us
 
 Para gerar ruas, quarteirões e edifícios sobre o relevo, use [procedural-city-and-urban-generation](../procedural-city-and-urban-generation/SKILL.md).
 
+Para modelar e mobiliar interiores a partir de plantas e medidas, use [architectural-visualization-and-interior-design](../architectural-visualization-and-interior-design/SKILL.md).
+
 ## Skills relacionadas
 
 - [video-shooting-and-cinematography](../video-shooting-and-cinematography/SKILL.md)

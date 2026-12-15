@@ -35,6 +35,8 @@ In Blender 4.3.2, run `scripts/city_pilot.py` from the text editor in an empty s
 
 To animate pedestrian and vehicle flows in the scene, use [crowd-and-traffic-simulation](../crowd-and-traffic-simulation/SKILL.md).
 
+To model and furnish interiors from floor plans and dimensions, use [architectural-visualization-and-interior-design](../architectural-visualization-and-interior-design/SKILL.md).
+
 ## Related skills
 
 - [procedural-terrain-and-environment-generation](../procedural-terrain-and-environment-generation/SKILL.md)

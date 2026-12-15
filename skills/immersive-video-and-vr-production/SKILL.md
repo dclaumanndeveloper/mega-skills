@@ -39,6 +39,8 @@ To generate terrain, biomes and vegetation placement for the scene, use [procedu
 
 To generate streets, blocks and buildings on terrain, use [procedural-city-and-urban-generation](../procedural-city-and-urban-generation/SKILL.md).
 
+To model and furnish interiors from floor plans and dimensions, use [architectural-visualization-and-interior-design](../architectural-visualization-and-interior-design/SKILL.md).
+
 ## Related skills
 
 - [video-shooting-and-cinematography](../video-shooting-and-cinematography/SKILL.md)

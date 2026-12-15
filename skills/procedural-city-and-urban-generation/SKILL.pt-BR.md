@@ -35,6 +35,8 @@ No Blender 4.3.2, execute `scripts/city_pilot.py` pelo editor de texto em uma ce
 
 Para animar o fluxo de pedestres e veículos no cenário, use [crowd-and-traffic-simulation](../crowd-and-traffic-simulation/SKILL.md).
 
+Para modelar e mobiliar interiores a partir de plantas e medidas, use [architectural-visualization-and-interior-design](../architectural-visualization-and-interior-design/SKILL.md).
+
 ## Skills relacionadas
 
 - [procedural-terrain-and-environment-generation](../procedural-terrain-and-environment-generation/SKILL.md)

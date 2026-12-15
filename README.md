@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 60 |
+| Produção de conteúdo e mídia | 61 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **414** |
+| **Total do repositório** | **415** |
 
 ### Segurança
 
@@ -643,6 +643,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`volumetric-fire-smoke-and-atmospherics`](skills/volumetric-fire-smoke-and-atmospherics/SKILL.md) | Simula fogo, fumaça e atmosferas em 3D e valida iluminação volumétrica e caches OpenVDB. |
 | [`rigid-body-and-fracture-simulation`](skills/rigid-body-and-fracture-simulation/SKILL.md) | Simula colisões, empilhamento, articulações e fragmentação de corpos rígidos em cenas 3D. |
 | [`crowd-and-traffic-simulation`](skills/crowd-and-traffic-simulation/SKILL.md) | Simula multidões e tráfego urbano em 3D com rotas, grupos, semáforos e verificação de conflitos. |
+| [`architectural-visualization-and-interior-design`](skills/architectural-visualization-and-interior-design/SKILL.md) | Modela interiores a partir de plantas e medidas, verifica circulação e cria vistas e passeios virtuais. [Exemplo 3D](examples/archviz/) |
 | [`procedural-city-and-urban-generation`](skills/procedural-city-and-urban-generation/SKILL.md) | Gera cidades 3D com ruas, quarteirões, lotes e edifícios modulares a partir de descrições ou dados geográficos. |
 | [`procedural-terrain-and-environment-generation`](skills/procedural-terrain-and-environment-generation/SKILL.md) | Gera paisagens 3D com relevo, erosão, biomas e distribuição procedural de vegetação e rochas. |
 | [`fluid-and-water-simulation`](skills/fluid-and-water-simulation/SKILL.md) | Simula líquidos, ondas e respingos em 3D e verifica colisões, volume e continuidade da superfície. |
