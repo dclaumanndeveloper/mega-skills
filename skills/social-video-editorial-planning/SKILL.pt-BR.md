@@ -28,6 +28,7 @@ Para uma campanha em três redes, defina o objetivo e a pauta, adapte formato e 
 ## Referência e skills relacionadas
 
 - [vidIQ — Next Video Planner](https://vidiq.com/) para planejamento de pautas e próximos vídeos.
+- [sponsored-content-production](../sponsored-content-production/SKILL.md) para produzir peças patrocinadas e registrar aprovações.
 - [social-audience-intelligence](../social-audience-intelligence/SKILL.md) para descobrir pautas a partir de dúvidas da audiência.
 - [cross-platform-content-repurposing](../cross-platform-content-repurposing/SKILL.md) para produzir peças de formatos distintos a partir de uma fonte.
 - [short-form-video-scriptwriting](../short-form-video-scriptwriting/SKILL.md) para transformar uma pauta em roteiro de gravação.

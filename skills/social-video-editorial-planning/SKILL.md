@@ -28,6 +28,7 @@ For a campaign across three networks, define the goal and the topic, adapt the f
 ## Reference and related skills
 
 - [vidIQ — Next Video Planner](https://vidiq.com/) for planning topics and next videos.
+- [sponsored-content-production](../sponsored-content-production/SKILL.md) for sponsored creative production and approval tracking.
 - [social-audience-intelligence](../social-audience-intelligence/SKILL.md) to discover topics from audience questions.
 - [cross-platform-content-repurposing](../cross-platform-content-repurposing/SKILL.md) to produce multiple formats from a shared source.
 - [short-form-video-scriptwriting](../short-form-video-scriptwriting/SKILL.md) to turn a topic into a shooting script.
