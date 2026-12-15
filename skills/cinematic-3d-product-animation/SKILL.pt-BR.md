@@ -35,6 +35,8 @@ Para conferir um giro de 4 s a 30 fps, use 120 quadros de 0° a 357° em passos 
 
 Para criar e validar materiais PBR reutilizáveis e seus mapas, use [pbr-material-and-texture-authoring](../pbr-material-and-texture-authoring/SKILL.md).
 
+Para transformar a intenção do plano em trajetórias, foco e controles de câmera 3D, use [virtual-camera-and-cinematic-direction](../virtual-camera-and-cinematic-direction/SKILL.md).
+
 ## Skills relacionadas
 
 - [sponsored-content-production](../sponsored-content-production/SKILL.md)

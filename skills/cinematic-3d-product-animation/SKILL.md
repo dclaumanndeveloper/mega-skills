@@ -35,6 +35,8 @@ To check a four-second turntable at 30 fps, use 120 frames from 0° to 357° in 
 
 To author and validate reusable PBR materials and their maps, use [pbr-material-and-texture-authoring](../pbr-material-and-texture-authoring/SKILL.md).
 
+To turn shot intent into 3D camera paths, focus and controls, use [virtual-camera-and-cinematic-direction](../virtual-camera-and-cinematic-direction/SKILL.md).
+
 ## Related skills
 
 - [sponsored-content-production](../sponsored-content-production/SKILL.md)

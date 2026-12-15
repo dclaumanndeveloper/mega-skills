@@ -35,6 +35,8 @@ No editor de texto do Blender 4.3.2, execute `scripts/room_pilot.py` e selecione
 
 Para criar e validar materiais PBR reutilizáveis e seus mapas, use [pbr-material-and-texture-authoring](../pbr-material-and-texture-authoring/SKILL.md).
 
+Para transformar a intenção do plano em trajetórias, foco e controles de câmera 3D, use [virtual-camera-and-cinematic-direction](../virtual-camera-and-cinematic-direction/SKILL.md).
+
 ## Skills relacionadas
 
 - [procedural-city-and-urban-generation](../procedural-city-and-urban-generation/SKILL.md)
