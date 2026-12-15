@@ -7,6 +7,8 @@ description: "Use when planning, producing, and distributing podcast episodes, i
 
 This skill covers the **episode and feed lifecycle**. Audio treatment lives in `../audio-cleanup-and-mixing/SKILL.md`, transcription in `../audio-transcription-and-validation/SKILL.md` and the video flow in `../professional-video-editing/SKILL.md`.
 
+For guest research and interview questions, use [interview-research-and-production](../interview-research-and-production/SKILL.md).
+
 ## Part 1 — Reading and diagnosis
 
 1. Define the show's format, audience, cadence, duration and editorial voice. Record the episode structure (opening, blocks, calls and close), the use of guests, sponsorships and music, and who approves each stage.
