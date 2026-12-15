@@ -296,3 +296,5 @@ procedural-city-and-urban-generation	pt	test	gerar uma cidade 3D procedural com 
 procedural-city-and-urban-generation	en	test	create urban blocks and subdivide lots for procedural city buildings
 crowd-and-traffic-simulation	pt	test	simular uma multidão de pedestres e carros respeitando semáforos em uma cidade 3D
 crowd-and-traffic-simulation	en	test	animate urban traffic and crowd agents with obstacle avoidance at a crosswalk
+architectural-visualization-and-interior-design	pt	test	transformar uma planta baixa em uma sala 3D mobiliada e verificar a abertura das portas
+architectural-visualization-and-interior-design	en	test	create an architectural walkthrough from a floor plan and check furniture clearances
