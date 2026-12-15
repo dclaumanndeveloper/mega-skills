@@ -26,6 +26,8 @@ For a series with a mascot, create a sheet with proportions, palette and express
 
 To transfer motion from an authorized recording to the character skeleton, use [motion-capture-and-retargeting](../motion-capture-and-retargeting/SKILL.md).
 
+To simulate clothing, hair and fur on the animated character, use [cloth-hair-and-fur-simulation](../cloth-hair-and-fur-simulation/SKILL.md).
+
 ## References and related skills
 
 - [Magnific](https://www.magnific.com/) as the production reference for consistent characters.

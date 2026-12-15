@@ -35,6 +35,8 @@ Em um teste 2D de 31 quadros com pé fixo na origem, mova o quadril de −15 a +
 
 Para animar a boca e as expressões de personagens a partir da fala, use [ai-lip-sync-and-facial-animation](../ai-lip-sync-and-facial-animation/SKILL.md).
 
+Para simular o movimento de roupas, cabelos e pelos sobre o personagem animado, use [cloth-hair-and-fur-simulation](../cloth-hair-and-fur-simulation/SKILL.md).
+
 ## Skills relacionadas
 
 - [animated-character-consistency](../animated-character-consistency/SKILL.md)
