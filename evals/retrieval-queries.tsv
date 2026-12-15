@@ -264,3 +264,5 @@ ebook-layout-and-publishing	pt	test	diagramar meu livro digital com capa e sumá
 ebook-layout-and-publishing	en	test	typeset my manuscript and validate a reflowable EPUB 3 for Apple Books
 audiobook-production-and-mastering	pt	test	transformar meu livro em audiolivro e verificar se a narração pulou frases nos capítulos
 audiobook-production-and-mastering	en	test	master an audiobook with chapter markers and export a single M4B
+comics-and-webtoon-production	pt	test	transformar meu roteiro em uma HQ com balões e adaptar os quadros para webtoon vertical
+comics-and-webtoon-production	en	test	lay out manga panels right to left and export the comic as CBZ
