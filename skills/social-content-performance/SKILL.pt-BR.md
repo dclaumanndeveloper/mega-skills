@@ -37,7 +37,7 @@ Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo
 
 ### Exemplo
 
-Compare Shorts da mesma conta nas primeiras 48 horas. Se vídeos com uma demonstração nos três primeiros segundos mantiverem mais espectadores nessa janela, proponha testar a abertura no próximo roteiro. Registre o tamanho da amostra e confira a mesma métrica após publicar.
+Analise o desempenho de conteúdo publicado comparando a retenção de público dos Shorts da mesma conta do YouTube nas primeiras 48 horas. Se vídeos com uma demonstração nos três primeiros segundos mantiverem mais espectadores nessa janela, proponha testar a abertura no próximo roteiro. Registre o tamanho da amostra e confira a mesma métrica após publicar.
 
 ## Skills relacionadas
 
