@@ -9,6 +9,8 @@ Esta skill trata do **ciclo do episódio e do feed**. O tratamento de áudio fic
 
 Para pesquisar o convidado e montar o roteiro de perguntas, use [interview-research-and-production](../interview-research-and-production/SKILL.md).
 
+Para criar trilha original, ambientes ou Foley, use [sound-design-and-original-scoring](../sound-design-and-original-scoring/SKILL.md).
+
 ## Parte 1 — Leitura e diagnóstico
 
 1. Defina o formato do programa, o público, a periodicidade, a duração e a voz editorial. Registre a estrutura do episódio (abertura, blocos, chamadas e encerramento), o uso de convidados, patrocínios e música, e quem aprova cada etapa.

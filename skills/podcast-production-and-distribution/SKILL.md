@@ -9,6 +9,8 @@ This skill covers the **episode and feed lifecycle**. Audio treatment lives in `
 
 For guest research and interview questions, use [interview-research-and-production](../interview-research-and-production/SKILL.md).
 
+For original music, ambience or Foley, use [sound-design-and-original-scoring](../sound-design-and-original-scoring/SKILL.md).
+
 ## Part 1 — Reading and diagnosis
 
 1. Define the show's format, audience, cadence, duration and editorial voice. Record the episode structure (opening, blocks, calls and close), the use of guests, sponsorships and music, and who approves each stage.

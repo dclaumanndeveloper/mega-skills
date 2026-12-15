@@ -5,6 +5,8 @@ description: "Use when restoring recorded speech or mixing and mastering audio f
 
 # Limpeza de áudio e mixagem para vídeos
 
+Para criar trilha original, ambientes ou Foley, use [sound-design-and-original-scoring](../sound-design-and-original-scoring/SKILL.md).
+
 ## Parte 1 — Leitura e diagnóstico
 
 1. Identifique fontes, trilhas, taxa de amostragem e destinos. Preserve os originais e mapeie diálogo, narração, música, efeitos e faixas alternativas.
