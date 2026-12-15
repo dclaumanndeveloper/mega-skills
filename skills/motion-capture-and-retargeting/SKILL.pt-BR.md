@@ -37,6 +37,8 @@ Para animar a boca e as expressões de personagens a partir da fala, use [ai-lip
 
 Para simular o movimento de roupas, cabelos e pelos sobre o personagem animado, use [cloth-hair-and-fur-simulation](../cloth-hair-and-fur-simulation/SKILL.md).
 
+Para animar o fluxo de pedestres e veículos no cenário, use [crowd-and-traffic-simulation](../crowd-and-traffic-simulation/SKILL.md).
+
 ## Skills relacionadas
 
 - [animated-character-consistency](../animated-character-consistency/SKILL.md)
