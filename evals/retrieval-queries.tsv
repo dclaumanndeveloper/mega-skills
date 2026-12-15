@@ -292,3 +292,5 @@ rigid-body-and-fracture-simulation	pt	test	simular a queda e o empilhamento de c
 rigid-body-and-fracture-simulation	en	test	animate procedural fracture of a ceramic vase with breakable joints in Houdini RBD
 procedural-terrain-and-environment-generation	pt	test	gerar terreno procedural com rios e distribuir árvores por altitude e inclinação no Blender
 procedural-terrain-and-environment-generation	en	test	build a procedural landscape with erosion masks and scatter vegetation by biome in Unreal PCG
+procedural-city-and-urban-generation	pt	test	gerar uma cidade 3D procedural com ruas e fachadas por bairro usando OpenStreetMap
+procedural-city-and-urban-generation	en	test	create urban blocks and subdivide lots for procedural city buildings
