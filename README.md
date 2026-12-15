@@ -601,7 +601,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`video-localization-and-dubbing`](skills/video-localization-and-dubbing/SKILL.md) | Localiza vídeos com legendas traduzidas, dublagem autorizada e validação por idioma. |
 | [`authorized-voice-cloning`](skills/authorized-voice-cloning/SKILL.md) | Cria clones de voz autorizados e gera áudio com clones existentes. |
 | [`video-shooting-and-cinematography`](skills/video-shooting-and-cinematography/SKILL.md) | Planeja filmagens, desenha o cenário, orienta câmera, luz e microfones e avalia gravações de teste. |
-| [`professional-video-editing`](skills/professional-video-editing/SKILL.md) | Monta ou refina vídeos, trata áudio e cor e exporta versões para redes sociais. |
+| [`professional-video-editing`](skills/professional-video-editing/SKILL.md) | Edita vídeos, sincroniza gravações multicâmera, alterna planos por falante, trata áudio e cor e exporta versões para redes sociais. |
 | [`video-quality-control-and-export`](skills/video-quality-control-and-export/SKILL.md) | Audita nitidez, movimento e sincronismo e valida exportações verticais e horizontais. |
 | [`live-streaming-production`](skills/live-streaming-production/SKILL.md) | Planeja, executa e revisa transmissões ao vivo, com codificação, redundância, moderação, acessibilidade e pós-transmissão. |
 | [`video-color-correction-and-grading`](skills/video-color-correction-and-grading/SKILL.md) | Corrige diferenças de cor entre planos e valida o estilo visual na exportação de vídeos. |

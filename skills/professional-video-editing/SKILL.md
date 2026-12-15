@@ -1,6 +1,6 @@
 ---
 name: professional-video-editing
-description: Use when automatically assembling raw footage, refining an existing edit, or delivering polished videos with captions, audio treatment, color correction, and platform-specific exports. Use também para editar vídeos, tratar áudio e cor, gerar legendas e exportar formatos para redes sociais.
+description: Use when automatically assembling raw footage, syncing multicam interviews, switching camera angles by speaker, correcting audio drift, refining an existing edit, or delivering polished videos with captions, audio treatment, color correction, and platform-specific exports. Use também para editar vídeos, sincronizar entrevistas multicâmera, alternar câmeras por falante, corrigir deriva de áudio, tratar áudio e cor, gerar legendas e exportar formatos para redes sociais.
 ---
 
 # Automated and professional video editing
@@ -14,6 +14,10 @@ For [brand identity](../brand-identity-and-content-design/SKILL.md), read the sp
 - Identify goal, audience, duration, channels, aspect ratios, language and visual references. Receive the uploaded files or locate media in an authorized repository. Pin the revision and download the matching binary assets when they live in Git LFS or releases.
 - Preserve the sources and the original project. Inventory picture, audio, captions, licenses and missing files. Inspect duration, resolution, frame rate and color space. Create proxies when they help editing and link the originals in the final render.
 - Use the script or brief to identify order, essential passages, pronunciations and editorial limits. Preserve the intent of the speech when removing pauses or reordering passages.
+- For multicam footage, map each file to camera, participant or wide shot, microphone, start, duration, resolution, fixed or variable frame rate, sample rate and gaps. Mark intervals with lost focus, poor exposure, obstructions or clipped audio. Choose a continuous sync reference and record backup sources.
+- Compare shared events at the beginning, middle and end of each take. Record signed offsets in milliseconds or frames at the timeline rate. Distinguish constant delay, progressive drift and jumps after pauses or dropped frames.
+
+In **read-only mode**, deliver the map and findings as `Severity | Origin | Evidence | Applicability/Status | Recommended action`. Stop without changing the edit.
 
 ## 2. Assemble or refine
 
@@ -27,6 +31,13 @@ For [brand identity](../brand-identity-and-content-design/SKILL.md), read the sp
 - Treat noise and speech levels with adjustments proportional to the problem. Mix so that music and effects preserve intelligibility. Check integrated loudness and true peak against the destination's specification.
 - Fix exposure, white balance and color continuity between shots. Preserve or convert the color space according to the delivery, especially with HDR and SDR sources. Use transitions and graphic elements that help reading.
 
+### Speaker-driven multicam editing
+
+1. Create a nondestructive multicam sequence. Confirm that timecode shares a common origin and timebase. Otherwise align waveforms using a clap or another common event and verify visually. Flag sections without a reliable reference for manual review.
+2. Shift the source for constant delay. For confirmed linear drift, scale segment duration by the reference interval divided by the source interval, preserving audio pitch. For jumps, split and realign each segment. Verify lip sync after correction and after relinking originals.
+3. Map speaking turns to cameras using isolated microphones or a speaker-labeled transcript. Check sample assignments. Automate a first pass using viable angles. Hold the shot through brief interjections and use a wide shot for overlap or uncertain attribution. Flag missing coverage.
+4. Adapt minimum shot length to conversational pace. Preserve eyelines and use reactions from the same moment without implying out-of-context responses. Keep the dialogue mix continuous across picture cuts and mute duplicate scratch audio. Match skin tones, exposure and white balance across simultaneous views.
+
 ## 3. Caption, adapt and export
 
 - Review words, names, punctuation, speaker identification and caption sync. Provide an SRT or VTT file or embedded captions as requested.
@@ -39,12 +50,20 @@ Play each final render and check continuity, sync, intelligibility, framing, leg
 
 For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
 
+### Multicam delivery
+
+- Test rapid speaker changes, overlapping speech, camera failure and long recordings. Check cuts and sync at the beginning, middle, end and every discontinuity in requested versions. Record the largest measured residual offset and compare with project tolerance.
+- Where supported deliver the editable project or timeline with labeled angles and tracks. Reopen and verify links, cuts and speed changes. If interchange loses information, document losses and provide a cut list with source and destination in/out times.
+
 ### Example
 
 In a multicamera interview, sync the angles and check alignment across the video. Build the horizontal cut, level the voices and review the captions. For the vertical version, follow the speaker shot by shot and use a split frame when both people's reactions are essential. Play both renders and confirm that text and faces stay visible.
 
 ## Related skills
 
+- [interview-research-and-production](../interview-research-and-production/SKILL.md) to preserve answer context.
+- [podcast-production-and-distribution](../podcast-production-and-distribution/SKILL.md) for episode structure.
+- [audio-cleanup-and-mixing](../audio-cleanup-and-mixing/SKILL.md) for consistent dialogue levels.
 - [video-color-correction-and-grading](../video-color-correction-and-grading/SKILL.md) to correct and grade color.
 
 In a partial installation, apply the equivalent minimal checks and record what remained pending.

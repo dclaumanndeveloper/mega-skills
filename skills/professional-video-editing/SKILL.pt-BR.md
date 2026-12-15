@@ -1,6 +1,6 @@
 ---
 name: professional-video-editing
-description: Use when automatically assembling raw footage, refining an existing edit, or delivering polished videos with captions, audio treatment, color correction, and platform-specific exports. Use também para editar vídeos, tratar áudio e cor, gerar legendas e exportar formatos para redes sociais.
+description: Use when automatically assembling raw footage, syncing multicam interviews, switching camera angles by speaker, correcting audio drift, refining an existing edit, or delivering polished videos with captions, audio treatment, color correction, and platform-specific exports. Use também para editar vídeos, sincronizar entrevistas multicâmera, alternar câmeras por falante, corrigir deriva de áudio, tratar áudio e cor, gerar legendas e exportar formatos para redes sociais.
 ---
 
 # Edição automatizada e profissional de vídeo
@@ -14,6 +14,10 @@ Para a [identidade visual](../brand-identity-and-content-design/SKILL.md), leia 
 - Identifique objetivo, público, duração, canais, proporções, idioma e referências visuais. Receba os arquivos enviados ou localize mídias em um repositório autorizado. Fixe a revisão e baixe os ativos binários correspondentes quando estiverem em Git LFS ou releases.
 - Preserve fontes e projeto original. Inventarie imagem, áudio, legendas, licenças e arquivos faltantes. Inspecione duração, resolução, taxa de quadros e espaço de cor. Crie proxies quando ajudarem a editar e vincule os originais no render final.
 - Use o roteiro ou briefing para identificar ordem, trechos essenciais, pronúncias e limites editoriais. Preserve a intenção da fala ao remover pausas ou reorganizar trechos.
+- Para multicâmera, monte um mapa por arquivo com câmera, participante ou plano geral, microfone, início, duração, resolução, FPS fixo ou variável, taxa de amostragem e lacunas. Marque intervalos com foco perdido, exposição inadequada, obstruções ou áudio saturado. Escolha uma referência contínua de sincronismo e registre as fontes de reserva.
+- Compare eventos comuns no início, meio e fim de cada tomada. Registre os desvios com sinal em milissegundos ou quadros na taxa da timeline. Diferencie atraso constante, deriva progressiva e saltos após pausas ou perda de quadros.
+
+Em **modo somente leitura**, entregue o mapa e os achados em `Severidade | Origem | Evidência | Aplicabilidade/Estado | Ação recomendada`. Encerre sem alterar a montagem.
 
 ## 2. Montar ou refinar
 
@@ -27,6 +31,13 @@ Para a [identidade visual](../brand-identity-and-content-design/SKILL.md), leia 
 - Trate ruído e níveis de fala com ajustes proporcionais ao problema. Faça a mixagem para que música e efeitos preservem a inteligibilidade. Verifique loudness integrado e true peak conforme a especificação do destino.
 - Corrija exposição, balanço de branco e continuidade de cor entre planos. Preserve ou converta o espaço de cor conforme a entrega, especialmente com fontes HDR e SDR. Use transições e elementos gráficos que ajudem a leitura.
 
+### Montagem multicâmera por falante
+
+1. Crie uma sequência multicâmera não destrutiva. Confirme se o timecode compartilha origem e base de tempo. Caso contrário, alinhe as formas de onda por uma palma ou outro evento comum e confira visualmente. Sem referência confiável, marque o trecho para revisão manual.
+2. Corrija atraso constante deslocando a fonte. Para deriva linear confirmada, ajuste a duração do trecho pela razão entre os intervalos da referência e da fonte, preservando o tom do áudio. Para saltos, divida e realinhe cada segmento. Confira o sincronismo labial após a correção e após religar os originais.
+3. Associe os turnos de fala às câmeras por microfone isolado ou transcrição com identificação de falantes. Confirme a associação em amostras. Automatize uma primeira seleção dos ângulos utilizáveis. Mantenha o plano durante interjeições breves e use o plano geral em sobreposições ou identificação incerta. Se faltar cobertura, sinalize a lacuna.
+4. Ajuste o tempo mínimo entre cortes ao ritmo da conversa. Preserve o eixo de olhar e use reações do mesmo instante, sem sugerir respostas fora de contexto. Mantenha a mixagem de diálogo contínua ao trocar a imagem e silencie o áudio de referência duplicado. Compare pele, exposição e balanço de branco entre câmeras no mesmo instante.
+
 ## 3. Legendar, adaptar e exportar
 
 - Revise palavras, nomes, pontuação, identificação de falantes e sincronismo das legendas. Forneça arquivo SRT ou VTT ou legendas incorporadas conforme a solicitação.
@@ -39,12 +50,20 @@ Reproduza cada render final e confira continuidade, sincronismo, inteligibilidad
 
 Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
 
+### Entrega multicâmera
+
+- Teste troca rápida de falante, fala simultânea, falha de câmera e gravação longa. Verifique cortes e sincronismo no início, meio, fim e em cada descontinuidade nas versões solicitadas. Registre o maior desvio residual medido e compare com a tolerância do projeto.
+- Quando houver suporte, entregue o projeto ou a timeline editável com ângulos e faixas identificados. Reabra e confira vínculos, cortes e ajustes de velocidade. Se o formato de intercâmbio perder informações, documente as perdas e forneça a lista de cortes com origem, destino e tempos de entrada e saída.
+
 ### Exemplo
 
 Em uma entrevista multicâmera, sincronize os planos e confira o alinhamento ao longo do vídeo. Monte o corte horizontal, nivele as vozes e revise as legendas. Para o vertical, acompanhe o falante por plano e use quadro dividido quando as reações dos dois forem essenciais. Reproduza os dois renders e confirme que textos e rostos ficam visíveis.
 
 ## Skills relacionadas
 
+- [interview-research-and-production](../interview-research-and-production/SKILL.md) para preservar o contexto das respostas.
+- [podcast-production-and-distribution](../podcast-production-and-distribution/SKILL.md) para a estrutura do episódio.
+- [audio-cleanup-and-mixing](../audio-cleanup-and-mixing/SKILL.md) para uniformizar as vozes.
 - [video-color-correction-and-grading](../video-color-correction-and-grading/SKILL.md) para corrigir e graduar a cor.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
