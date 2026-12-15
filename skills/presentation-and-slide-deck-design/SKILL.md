@@ -37,6 +37,7 @@ To present a quarterly result to the board in 15 minutes, define the decision re
 
 ## Related skills
 
+- [social-carousel-production](../social-carousel-production/SKILL.md) for swipeable social media posts.
 - [data-visualization-and-dashboards](../data-visualization-and-dashboards/SKILL.md) for honest, legible charts.
 - [workshop-and-live-training-facilitation](../workshop-and-live-training-facilitation/SKILL.md) to run the presentation as a live session.
 - [accessible-media-production](../accessible-media-production/SKILL.md) for captions and media alternatives.
