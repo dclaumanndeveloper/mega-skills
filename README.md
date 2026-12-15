@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 36 |
+| Produção de conteúdo e mídia | 37 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **390** |
+| **Total do repositório** | **391** |
 
 ### Segurança
 
@@ -589,6 +589,8 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 
 Para reutilizar uma identidade visual, peça à skill [brand-identity-and-content-design](skills/brand-identity-and-content-design/SKILL.pt-BR.md) um `brand-profile.json` na raiz do projeto ou indique o arquivo no briefing. As skills integradas leem o perfil ao preparar as peças. Veja o [exemplo fictício](skills/brand-identity-and-content-design/references/brand-profile.example.json) e o [esquema](skills/brand-identity-and-content-design/references/brand-profile.schema.json). Substitua os caminhos ilustrativos pelos arquivos da marca.
 
+Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/brand-voice-and-editorial-style/SKILL.pt-BR.md). O campo `voice` mantém o resumo do tom. O bloco opcional `editorial` detalha vocabulário, formalidade, humor, emoção e exemplos por público e canal. Perfis antigos continuam válidos. Atualize as instalações que usam o esquema anterior antes de incluir o novo bloco.
+
 | Skill | Quando usar |
 | --- | --- |
 | [`audio-transcription-and-validation`](skills/audio-transcription-and-validation/SKILL.md) | Gera transcrições pesquisáveis e legendas SRT ou WebVTT, com revisão textual e de sincronismo. |
@@ -619,6 +621,7 @@ Para reutilizar uma identidade visual, peça à skill [brand-identity-and-conten
 | [`presentation-and-slide-deck-design`](skills/presentation-and-slide-deck-design/SKILL.md) | Planeja e projeta apresentações: narrativa, layout legível, notas do apresentador, acessibilidade e exportação. |
 | [`template-based-video-rendering`](skills/template-based-video-rendering/SKILL.md) | Cria templates reutilizáveis e renderiza vídeos em lote a partir de CSV, JSON ou API. |
 | [`media-asset-and-rights-management`](skills/media-asset-and-rights-management/SKILL.md) | Organiza e versiona ativos de mídia e verifica direitos, atribuições e restrições antes da publicação. |
+| [`brand-voice-and-editorial-style`](skills/brand-voice-and-editorial-style/SKILL.md) | Define a identidade verbal da marca, adapta o tom por público e canal e entrega manual editorial em Markdown e PDF. |
 | [`brand-identity-and-content-design`](skills/brand-identity-and-content-design/SKILL.md) | Cria ou revisa marcas, logotipos, manuais e templates com perfil visual reutilizável entre canais. |
 | [`image-production-and-editing`](skills/image-production-and-editing/SKILL.md) | Cria, edita e exporta imagens estáticas para web, redes e impressão, com retoque, remoção de fundo e registro de direitos. |
 | [`synthetic-media-provenance`](skills/synthetic-media-provenance/SKILL.md) | Registra e verifica a proveniência de mídia sintética e prepara a divulgação por canal. |

@@ -137,6 +137,91 @@
         }
       },
       "required": []
+    },
+    "editorial": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "language": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "formality": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "humor": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "emotion": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "preferredTerms": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "uniqueItems": true
+        },
+        "avoidTerms": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "uniqueItems": true
+        },
+        "contexts": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "audience": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "channel": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "tone": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "avoidExample": {
+                "type": "string",
+                "pattern": "\\S"
+              },
+              "preferredExample": {
+                "type": "string",
+                "pattern": "\\S"
+              }
+            },
+            "required": [
+              "audience",
+              "channel",
+              "tone",
+              "avoidExample",
+              "preferredExample"
+            ]
+          }
+        }
+      },
+      "required": [
+        "language",
+        "formality",
+        "humor",
+        "emotion",
+        "preferredTerms",
+        "avoidTerms",
+        "contexts"
+      ]
     }
   },
   "required": [
