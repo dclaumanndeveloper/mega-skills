@@ -308,3 +308,5 @@ cinematic-lighting-and-light-direction	pt	test	ajustar a iluminação de três p
 cinematic-lighting-and-light-direction	en	test	match cinematic lighting across reverse shots and balance HDRI with the key light
 3d-scene-assembly-and-interoperability	pt	test	montar uma cena 3D de vários artistas e reparar referências quebradas em camadas OpenUSD
 3d-scene-assembly-and-interoperability	en	test	assemble a Blender set and Houdini caches in Maya and validate scene interchange via OpenUSD
+character-keyframe-animation	pt	test	animar um personagem 3D por quadros-chave com caminhada e salto sem gravação de referência
+character-keyframe-animation	en	test	create a pose-to-pose walk cycle with planted feet and smooth FK/IK transitions

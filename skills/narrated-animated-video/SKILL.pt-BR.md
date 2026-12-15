@@ -54,6 +54,8 @@ Para medir o custo da renderização 3D, distribuir quadros ou retomar lotes int
 
 Para transformar a intenção do plano em trajetórias, foco e controles de câmera 3D, use [virtual-camera-and-cinematic-direction](../virtual-camera-and-cinematic-direction/SKILL.md).
 
+Para criar atuação corporal original por quadros-chave a partir do roteiro, use [character-keyframe-animation](../character-keyframe-animation/SKILL.md).
+
 ## Skills relacionadas
 
 - [animated-character-consistency](../animated-character-consistency/SKILL.md) para manter personagens consistentes entre cenas.

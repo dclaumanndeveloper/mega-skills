@@ -33,6 +33,8 @@ Entregue tabela de alinhamento por idioma, mapa de controles, animação editáv
 
 Se a fala começar no quadro 100 a 24 fps, um evento em 0,5 s corresponde ao quadro 112. Para a soltura de /p/ nesse instante, confira o fechamento anterior e a abertura para a vogal seguinte.
 
+Para criar atuação corporal original por quadros-chave a partir do roteiro, use [character-keyframe-animation](../character-keyframe-animation/SKILL.md).
+
 ## Skills relacionadas
 
 - [authorized-voice-cloning](../authorized-voice-cloning/SKILL.md)

@@ -29,6 +29,8 @@ For a 45-second Short explaining what an API is, define one central idea, an ope
 
 To turn shot intent into 3D camera paths, focus and controls, use [virtual-camera-and-cinematic-direction](../virtual-camera-and-cinematic-direction/SKILL.md).
 
+To create original keyframed body acting from a script, use [character-keyframe-animation](../character-keyframe-animation/SKILL.md).
+
 ## Reference and related skills
 
 - [Magnific](https://www.magnific.com/) for scene previews and visual planning.
