@@ -33,6 +33,8 @@ Entregue o projeto editável, a folha de exposição final, a paleta, as saídas
 
 Em um plano de 24 quadros a 24 fps, exponha quatro desenhos por dois quadros cada, oito desenhos por um quadro cada durante o gesto rápido e um desenho final por oito quadros. Confira 13 desenhos em um segundo e a pausa final nos quadros 17 a 24.
 
+Para articular uma ilustração em camadas e reutilizar os movimentos em outros planos, use [2d-character-rigging-and-cutout-animation](../2d-character-rigging-and-cutout-animation/SKILL.md).
+
 ## Skills relacionadas
 
 - [animated-video-script-and-storyboard](../animated-video-script-and-storyboard/SKILL.md)

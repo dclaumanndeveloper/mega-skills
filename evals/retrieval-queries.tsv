@@ -312,3 +312,5 @@ character-keyframe-animation	pt	test	animar um personagem 3D por quadros-chave c
 character-keyframe-animation	en	test	create a pose-to-pose walk cycle with planted feet and smooth FK/IK transitions
 traditional-2d-frame-by-frame-animation	pt	test	desenhar uma animação 2D quadro a quadro com folha de exposição e limpeza dos traços no Krita
 traditional-2d-frame-by-frame-animation	en	test	draw inbetweens and clean up a hand-drawn animation using an exposure sheet
+2d-character-rigging-and-cutout-animation	pt	test	articular um personagem 2D por recortes e criar movimentos reutilizáveis no Moho
+2d-character-rigging-and-cutout-animation	en	test	rig a layered 2D character for cutout animation with mesh weights and pivots in Spine

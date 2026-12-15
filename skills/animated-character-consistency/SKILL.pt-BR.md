@@ -30,6 +30,8 @@ Para simular o movimento de roupas, cabelos e pelos sobre o personagem animado, 
 
 Para desenhar a ação em 2D quadro a quadro e controlar a exposição de cada desenho, use [traditional-2d-frame-by-frame-animation](../traditional-2d-frame-by-frame-animation/SKILL.md).
 
+Para articular uma ilustração em camadas e reutilizar os movimentos em outros planos, use [2d-character-rigging-and-cutout-animation](../2d-character-rigging-and-cutout-animation/SKILL.md).
+
 ## Referências e skills relacionadas
 
 - [Magnific](https://www.magnific.com/) para a referência de produção com personagens consistentes.
