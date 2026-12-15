@@ -29,6 +29,8 @@ Para um Short de 45 segundos que explica o que é uma API, defina uma ideia cent
 
 Para transformar a intenção do plano em trajetórias, foco e controles de câmera 3D, use [virtual-camera-and-cinematic-direction](../virtual-camera-and-cinematic-direction/SKILL.md).
 
+Para criar atuação corporal original por quadros-chave a partir do roteiro, use [character-keyframe-animation](../character-keyframe-animation/SKILL.md).
+
 ## Referência e skills relacionadas
 
 - [Magnific](https://www.magnific.com/) para pré-visualização de cenas e planejamento visual.

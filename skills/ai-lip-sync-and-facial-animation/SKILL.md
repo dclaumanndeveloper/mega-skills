@@ -33,6 +33,8 @@ Deliver per-language alignment tables, control map, editable animation, preview 
 
 If speech starts at frame 100 at 24 fps, an event at 0.5 s lands on frame 112. For a /p/ release there, check the preceding closure and opening into the following vowel.
 
+To create original keyframed body acting from a script, use [character-keyframe-animation](../character-keyframe-animation/SKILL.md).
+
 ## Related skills
 
 - [authorized-voice-cloning](../authorized-voice-cloning/SKILL.md)

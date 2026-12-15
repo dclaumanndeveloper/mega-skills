@@ -54,6 +54,8 @@ To benchmark 3D rendering costs, distribute frames or resume interrupted batches
 
 To turn shot intent into 3D camera paths, focus and controls, use [virtual-camera-and-cinematic-direction](../virtual-camera-and-cinematic-direction/SKILL.md).
 
+To create original keyframed body acting from a script, use [character-keyframe-animation](../character-keyframe-animation/SKILL.md).
+
 ## Related skills
 
 - [animated-character-consistency](../animated-character-consistency/SKILL.md) to keep characters consistent across scenes.

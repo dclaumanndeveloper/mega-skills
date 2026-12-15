@@ -41,6 +41,8 @@ To animate pedestrian and vehicle flows in the scene, use [crowd-and-traffic-sim
 
 To consolidate assets into an editable scene and verify transfer between tools, use [3d-scene-assembly-and-interoperability](../3d-scene-assembly-and-interoperability/SKILL.md).
 
+To create original keyframed body acting from a script, use [character-keyframe-animation](../character-keyframe-animation/SKILL.md).
+
 ## Related skills
 
 - [animated-character-consistency](../animated-character-consistency/SKILL.md)
