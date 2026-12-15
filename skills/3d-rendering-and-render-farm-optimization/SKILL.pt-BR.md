@@ -37,6 +37,8 @@ Para simular líquidos, ondas e interação da água com objetos, use [fluid-and
 
 Para gerar fumaça, fogo e efeitos atmosféricos volumétricos, use [volumetric-fire-smoke-and-atmospherics](../volumetric-fire-smoke-and-atmospherics/SKILL.md).
 
+Para simular a dinâmica, as articulações e a fragmentação de objetos sólidos, use [rigid-body-and-fracture-simulation](../rigid-body-and-fracture-simulation/SKILL.md).
+
 ## Skills relacionadas
 
 - [cloth-hair-and-fur-simulation](../cloth-hair-and-fur-simulation/SKILL.md)

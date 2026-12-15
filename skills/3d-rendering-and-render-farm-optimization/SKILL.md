@@ -37,6 +37,8 @@ To simulate liquids, waves and water interaction with objects, use [fluid-and-wa
 
 To generate volumetric smoke, fire and atmospheric effects, use [volumetric-fire-smoke-and-atmospherics](../volumetric-fire-smoke-and-atmospherics/SKILL.md).
 
+To simulate solid object dynamics, joints and fracture, use [rigid-body-and-fracture-simulation](../rigid-body-and-fracture-simulation/SKILL.md).
+
 ## Related skills
 
 - [cloth-hair-and-fur-simulation](../cloth-hair-and-fur-simulation/SKILL.md)
