@@ -33,6 +33,8 @@ Deliver editable rig, bone map, clips, comparison preview, settings and contact 
 
 In a 31-frame 2D test with the foot pinned at the origin, move the hip from −15 to +15 cm at a height of 90 cm. Transfer from a 50 + 50 cm leg to a 48 + 32 cm leg, scaling the trajectory by 0.8. Compare foot distance from the origin when copying angles and solving target IK.
 
+To animate character mouths and expressions from speech, use [ai-lip-sync-and-facial-animation](../ai-lip-sync-and-facial-animation/SKILL.md).
+
 ## Related skills
 
 - [animated-character-consistency](../animated-character-consistency/SKILL.md)

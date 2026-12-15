@@ -33,6 +33,8 @@ Entregue rig editável, mapa de ossos, clipes, prévia comparativa, parâmetros 
 
 Em um teste 2D de 31 quadros com pé fixo na origem, mova o quadril de −15 a +15 cm a 90 cm de altura. Transfira de uma perna de 50 + 50 cm para outra de 48 + 32 cm, escalando a trajetória por 0,8. Compare a distância do pé à origem ao copiar os ângulos e ao resolver a IK do alvo.
 
+Para animar a boca e as expressões de personagens a partir da fala, use [ai-lip-sync-and-facial-animation](../ai-lip-sync-and-facial-animation/SKILL.md).
+
 ## Skills relacionadas
 
 - [animated-character-consistency](../animated-character-consistency/SKILL.md)

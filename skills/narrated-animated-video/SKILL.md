@@ -46,6 +46,8 @@ If degradation persists in the best available source and rerendering the scene i
 
 To transfer motion from an authorized recording to the character skeleton, use [motion-capture-and-retargeting](../motion-capture-and-retargeting/SKILL.md).
 
+To animate character mouths and expressions from speech, use [ai-lip-sync-and-facial-animation](../ai-lip-sync-and-facial-animation/SKILL.md).
+
 ## Related skills
 
 - [animated-character-consistency](../animated-character-consistency/SKILL.md) to keep characters consistent across scenes.
