@@ -37,6 +37,8 @@ For a rectified stereo pair with parallel cameras and aligned principal points, 
 
 To author and validate reusable PBR materials and their maps, use [pbr-material-and-texture-authoring](../pbr-material-and-texture-authoring/SKILL.md).
 
+To consolidate assets into an editable scene and verify transfer between tools, use [3d-scene-assembly-and-interoperability](../3d-scene-assembly-and-interoperability/SKILL.md).
+
 ## Related skills
 
 - [image-production-and-editing](../image-production-and-editing/SKILL.md)

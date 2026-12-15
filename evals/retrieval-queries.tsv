@@ -306,3 +306,5 @@ virtual-camera-and-cinematic-direction	pt	test	animar uma câmera virtual no Ble
 virtual-camera-and-cinematic-direction	en	test	fix camera rig occlusions and smooth the tracking path in Unity Cinemachine
 cinematic-lighting-and-light-direction	pt	test	ajustar a iluminação de três pontos e manter a continuidade da luz entre planos no Blender
 cinematic-lighting-and-light-direction	en	test	match cinematic lighting across reverse shots and balance HDRI with the key light
+3d-scene-assembly-and-interoperability	pt	test	montar uma cena 3D de vários artistas e reparar referências quebradas em camadas OpenUSD
+3d-scene-assembly-and-interoperability	en	test	assemble a Blender set and Houdini caches in Maya and validate scene interchange via OpenUSD

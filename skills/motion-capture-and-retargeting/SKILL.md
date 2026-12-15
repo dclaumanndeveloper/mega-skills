@@ -39,6 +39,8 @@ To simulate clothing, hair and fur on the animated character, use [cloth-hair-an
 
 To animate pedestrian and vehicle flows in the scene, use [crowd-and-traffic-simulation](../crowd-and-traffic-simulation/SKILL.md).
 
+To consolidate assets into an editable scene and verify transfer between tools, use [3d-scene-assembly-and-interoperability](../3d-scene-assembly-and-interoperability/SKILL.md).
+
 ## Related skills
 
 - [animated-character-consistency](../animated-character-consistency/SKILL.md)

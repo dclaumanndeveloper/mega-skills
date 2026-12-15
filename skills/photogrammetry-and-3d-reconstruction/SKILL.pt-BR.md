@@ -37,6 +37,8 @@ Para um par estéreo retificado com câmeras paralelas e pontos principais alinh
 
 Para criar e validar materiais PBR reutilizáveis e seus mapas, use [pbr-material-and-texture-authoring](../pbr-material-and-texture-authoring/SKILL.md).
 
+Para consolidar ativos em uma cena editável e validar a transferência entre ferramentas, use [3d-scene-assembly-and-interoperability](../3d-scene-assembly-and-interoperability/SKILL.md).
+
 ## Skills relacionadas
 
 - [image-production-and-editing](../image-production-and-editing/SKILL.md)

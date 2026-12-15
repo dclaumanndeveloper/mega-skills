@@ -35,6 +35,8 @@ For painted metal, use a chip mask to separate dielectric paint from exposed met
 
 To plan 3D scene lighting and check continuity across shots, use [cinematic-lighting-and-light-direction](../cinematic-lighting-and-light-direction/SKILL.md).
 
+To consolidate assets into an editable scene and verify transfer between tools, use [3d-scene-assembly-and-interoperability](../3d-scene-assembly-and-interoperability/SKILL.md).
+
 ## Related skills
 
 - [cinematic-3d-product-animation](../cinematic-3d-product-animation/SKILL.md)

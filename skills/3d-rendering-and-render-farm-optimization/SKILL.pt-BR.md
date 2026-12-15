@@ -39,6 +39,8 @@ Para gerar fumaça, fogo e efeitos atmosféricos volumétricos, use [volumetric-
 
 Para simular a dinâmica, as articulações e a fragmentação de objetos sólidos, use [rigid-body-and-fracture-simulation](../rigid-body-and-fracture-simulation/SKILL.md).
 
+Para consolidar ativos em uma cena editável e validar a transferência entre ferramentas, use [3d-scene-assembly-and-interoperability](../3d-scene-assembly-and-interoperability/SKILL.md).
+
 ## Skills relacionadas
 
 - [cloth-hair-and-fur-simulation](../cloth-hair-and-fur-simulation/SKILL.md)

@@ -35,6 +35,8 @@ Para metal pintado, use uma máscara de lascas para separar tinta dielétrica de
 
 Para planejar as fontes de luz da cena 3D e conferir a continuidade entre planos, use [cinematic-lighting-and-light-direction](../cinematic-lighting-and-light-direction/SKILL.md).
 
+Para consolidar ativos em uma cena editável e validar a transferência entre ferramentas, use [3d-scene-assembly-and-interoperability](../3d-scene-assembly-and-interoperability/SKILL.md).
+
 ## Skills relacionadas
 
 - [cinematic-3d-product-animation](../cinematic-3d-product-animation/SKILL.md)
