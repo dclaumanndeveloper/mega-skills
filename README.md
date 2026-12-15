@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 57 |
+| Produção de conteúdo e mídia | 58 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **411** |
+| **Total do repositório** | **412** |
 
 ### Segurança
 
@@ -642,6 +642,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`3d-rendering-and-render-farm-optimization`](skills/3d-rendering-and-render-farm-optimization/SKILL.md) | Otimiza renderizações 3D, distribui quadros entre máquinas e recupera lotes interrompidos. |
 | [`volumetric-fire-smoke-and-atmospherics`](skills/volumetric-fire-smoke-and-atmospherics/SKILL.md) | Simula fogo, fumaça e atmosferas em 3D e valida iluminação volumétrica e caches OpenVDB. |
 | [`rigid-body-and-fracture-simulation`](skills/rigid-body-and-fracture-simulation/SKILL.md) | Simula colisões, empilhamento, articulações e fragmentação de corpos rígidos em cenas 3D. |
+| [`procedural-terrain-and-environment-generation`](skills/procedural-terrain-and-environment-generation/SKILL.md) | Gera paisagens 3D com relevo, erosão, biomas e distribuição procedural de vegetação e rochas. |
 | [`fluid-and-water-simulation`](skills/fluid-and-water-simulation/SKILL.md) | Simula líquidos, ondas e respingos em 3D e verifica colisões, volume e continuidade da superfície. |
 | [`cloth-hair-and-fur-simulation`](skills/cloth-hair-and-fur-simulation/SKILL.md) | Simula roupas, cabelos e pelos em personagens 3D, corrige colisões e valida caches de animação. |
 | [`motion-capture-and-retargeting`](skills/motion-capture-and-retargeting/SKILL.md) | Captura movimentos por vídeo, transfere animações entre esqueletos 3D e corrige apoios com cinemática inversa. |

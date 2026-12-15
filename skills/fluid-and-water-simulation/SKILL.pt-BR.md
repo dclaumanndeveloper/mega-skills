@@ -33,6 +33,8 @@ Entregue cena editável, configurações, caches aplicáveis, prévia, mediçõe
 
 No Blender 4.3.2, configure Ocean em modo Generate com resolução de prévia 8, tamanho espacial 50, vento 12 e semente 7. Compare as alturas dos vértices nos tempos 1, 2 e novamente 1. Confira se há movimento entre instantes e se o primeiro estado se repete.
 
+Para gerar o relevo, os biomas e a distribuição de vegetação do cenário, use [procedural-terrain-and-environment-generation](../procedural-terrain-and-environment-generation/SKILL.md).
+
 ## Skills relacionadas
 
 - [visual-effects-and-compositing](../visual-effects-and-compositing/SKILL.md)

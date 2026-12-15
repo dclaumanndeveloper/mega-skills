@@ -290,3 +290,5 @@ volumetric-fire-smoke-and-atmospherics	pt	test	criar neblina com feixes de luz e
 volumetric-fire-smoke-and-atmospherics	en	test	simulate volumetric fire and smoke in Houdini Pyro and check OpenVDB caches
 rigid-body-and-fracture-simulation	pt	test	simular a queda e o empilhamento de caixas com corpos rígidos no Blender
 rigid-body-and-fracture-simulation	en	test	animate procedural fracture of a ceramic vase with breakable joints in Houdini RBD
+procedural-terrain-and-environment-generation	pt	test	gerar terreno procedural com rios e distribuir árvores por altitude e inclinação no Blender
+procedural-terrain-and-environment-generation	en	test	build a procedural landscape with erosion masks and scatter vegetation by biome in Unreal PCG

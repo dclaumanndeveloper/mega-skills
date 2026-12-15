@@ -35,6 +35,8 @@ Em uma visita virtual, mantenha a câmera parada na entrada. Use o som de uma fo
 
 Para reconstruir objetos ou ambientes a partir de várias vistas, use [photogrammetry-and-3d-reconstruction](../photogrammetry-and-3d-reconstruction/SKILL.md).
 
+Para gerar o relevo, os biomas e a distribuição de vegetação do cenário, use [procedural-terrain-and-environment-generation](../procedural-terrain-and-environment-generation/SKILL.md).
+
 ## Skills relacionadas
 
 - [video-shooting-and-cinematography](../video-shooting-and-cinematography/SKILL.md)

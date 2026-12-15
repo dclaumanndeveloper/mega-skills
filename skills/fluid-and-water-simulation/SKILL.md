@@ -33,6 +33,8 @@ Deliver editable scene, settings, applicable caches, preview, measurements and l
 
 In Blender 4.3.2, configure Ocean in Generate mode with viewport resolution 8, spatial size 50, wind velocity 12 and seed 7. Compare vertex heights at times 1, 2 and 1 again. Check for motion between times and repeatability of the initial state.
 
+To generate terrain, biomes and vegetation placement for the scene, use [procedural-terrain-and-environment-generation](../procedural-terrain-and-environment-generation/SKILL.md).
+
 ## Related skills
 
 - [visual-effects-and-compositing](../visual-effects-and-compositing/SKILL.md)

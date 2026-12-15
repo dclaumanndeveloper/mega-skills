@@ -35,6 +35,8 @@ For a virtual tour, keep the camera still at the entrance. Use a fountain sound 
 
 To reconstruct objects or environments from multiple views, use [photogrammetry-and-3d-reconstruction](../photogrammetry-and-3d-reconstruction/SKILL.md).
 
+To generate terrain, biomes and vegetation placement for the scene, use [procedural-terrain-and-environment-generation](../procedural-terrain-and-environment-generation/SKILL.md).
+
 ## Related skills
 
 - [video-shooting-and-cinematography](../video-shooting-and-cinematography/SKILL.md)
