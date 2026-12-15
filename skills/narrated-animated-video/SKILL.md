@@ -50,6 +50,8 @@ To animate character mouths and expressions from speech, use [ai-lip-sync-and-fa
 
 To simulate clothing, hair and fur on the animated character, use [cloth-hair-and-fur-simulation](../cloth-hair-and-fur-simulation/SKILL.md).
 
+To benchmark 3D rendering costs, distribute frames or resume interrupted batches, use [3d-rendering-and-render-farm-optimization](../3d-rendering-and-render-farm-optimization/SKILL.md).
+
 ## Related skills
 
 - [animated-character-consistency](../animated-character-consistency/SKILL.md) to keep characters consistent across scenes.
