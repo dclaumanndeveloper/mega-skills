@@ -5,6 +5,8 @@ description: "Use when researching a guest and preparing or directing editorial 
 
 # Pesquisa e direção de entrevistas editoriais
 
+Para integrar depoimentos e acervos em um filme documental, use [documentary-production](../documentary-production/SKILL.md).
+
 ## Parte 1 — Pesquisa e planejamento
 
 1. Comece pelo nome do convidado, tema e duração. Identifique público, objetivo, idioma e formato gravado ou ao vivo. Registre premissas quando faltar contexto. Se houver homônimos, confirme a identidade por área, organização ou perfil oficial antes de atribuir fatos.

@@ -5,6 +5,8 @@ description: "Use when researching a guest and preparing or directing editorial 
 
 # Editorial interview research and direction
 
+To weave testimony and archives into a documentary film, use [documentary-production](../documentary-production/SKILL.md).
+
 ## Part 1 — Research and planning
 
 1. Start with the guest's name, topic and duration. Identify audience, objective, language and recorded or live format. State assumptions where context is missing. For namesakes confirm identity through field, organization or official profile before attributing facts.
