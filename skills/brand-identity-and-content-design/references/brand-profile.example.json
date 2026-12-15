@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "brand": "Estúdio Maré Clara",
+  "voice": "Direta e acolhedora. Explique termos técnicos com exemplos.",
+  "palette": {
+    "background": "#FAF6EC",
+    "text": "#152D3A",
+    "accent": "#00645B"
+  },
+  "fonts": {
+    "heading": "Source Serif 4",
+    "body": "Inter",
+    "fallback": "sans-serif"
+  },
+  "logos": {
+    "primary": "assets/marca.svg",
+    "inverse": "assets/inversa.svg",
+    "mono": "assets/mono.png"
+  },
+  "logoRules": "Preserve espaço livre de uma altura da letra M. Use a versão inversa em fundo escuro.",
+  "visualStyle": "Linhas de maré finas e recortes de fotografia em luz natural.",
+  "formats": {
+    "thumbnail": "Uma foto em close e título curto à esquerda.",
+    "video": "Anime as linhas na transição sem cobrir legendas.",
+    "stories": "Reserve o centro para a enquete.",
+    "carousel": "Numere as páginas no canto superior direito."
+  }
+}

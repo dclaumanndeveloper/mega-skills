@@ -41,7 +41,7 @@ Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo
 
 ### Exemplo
 
-Em um painel de faturas, descubra se a tarefa principal é comparar valores e vencimentos ou abrir documentos específicos. Se a comparação dominar, agrupe os filtros perto de uma tabela com valores alinhados e destaque legível para faturas vencidas. Conserve tipografia, tom e cores da marca. Em uma tela estreita, mantenha visíveis os campos decisivos e preserve o acesso aos demais detalhes. Confira abertura da fatura, filtros e estados de carregamento, vazio e erro.
+Para redesenhar a interface de um painel de faturas com design responsivo, descubra se a tarefa principal é comparar valores e vencimentos ou abrir documentos específicos. Se a comparação dominar, agrupe os filtros perto de uma tabela com valores alinhados e destaque legível para faturas vencidas. Conserve tipografia, tom e cores da marca. Em uma tela estreita, mantenha visíveis os campos decisivos e preserve o acesso aos demais detalhes. Confira abertura da fatura, filtros e estados de carregamento, vazio e erro.
 
 ## Skills relacionadas
 

@@ -41,7 +41,7 @@ For a full review or audit, deliver both `.md` and `.pdf` reports even in read-o
 
 ### Example
 
-For an invoice dashboard, determine whether users mainly compare amounts and dates or open individual documents. If comparison dominates, place filters by a table with aligned amounts and clear overdue status. Preserve brand typography, voice, and colors. On narrow screens keep decisive fields visible and other details accessible. Verify opening invoices, filters, and loading, empty, and error states.
+To redesign a generic invoice dashboard with a responsive frontend, determine whether users mainly compare amounts and dates or open individual documents. If comparison dominates, place filters by a table with aligned amounts and clear overdue status. Preserve brand typography, voice, and colors. On narrow screens keep decisive fields visible and other details accessible. Verify opening invoices, filters, and loading, empty, and error states.
 
 ## Related skills
 
