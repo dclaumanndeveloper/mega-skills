@@ -34,6 +34,7 @@ Create a five-card social media carousel for Instagram and LinkedIn about backup
 
 ## Related skills
 
+- [interactive-stories-production](../interactive-stories-production/SKILL.md) for Stories with native interactions and WhatsApp Status.
 - [image-production-and-editing](../image-production-and-editing/SKILL.md) for visual production and retouching.
 - [script-fact-checking-and-source-verification](../script-fact-checking-and-source-verification/SKILL.md) for claims and sources.
 - [social-content-publishing](../social-content-publishing/SKILL.md) for authorized publishing.
