@@ -1,0 +1,154 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "brand": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "voice": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "palette": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "background": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        },
+        "text": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        },
+        "accent": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        }
+      },
+      "required": [
+        "background",
+        "text",
+        "accent"
+      ]
+    },
+    "fonts": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "heading": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "body": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "fallback": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "required": [
+        "heading",
+        "body",
+        "fallback"
+      ]
+    },
+    "logos": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "primary": {
+          "type": "string",
+          "pattern": "^(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_-]+\\.(?:svg|png)$"
+        },
+        "inverse": {
+          "type": "string",
+          "pattern": "^(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_-]+\\.(?:svg|png)$"
+        },
+        "mono": {
+          "type": "string",
+          "pattern": "^(?:[A-Za-z0-9_-]+/)*[A-Za-z0-9_-]+\\.(?:svg|png)$"
+        }
+      },
+      "required": [
+        "primary",
+        "inverse",
+        "mono"
+      ]
+    },
+    "logoRules": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "visualStyle": {
+      "type": "string",
+      "pattern": "\\S"
+    },
+    "formats": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "image": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "video": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "thumbnail": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "carousel": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "stories": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "presentation": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "editorial": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "script": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "campaign": {
+          "type": "string",
+          "pattern": "\\S"
+        }
+      },
+      "required": []
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "revision",
+    "brand",
+    "voice",
+    "palette",
+    "fonts",
+    "logos",
+    "logoRules",
+    "visualStyle",
+    "formats"
+  ]
+}
