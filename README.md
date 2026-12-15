@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 34 |
+| Produção de conteúdo e mídia | 35 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **388** |
+| **Total do repositório** | **389** |
 
 ### Segurança
 
@@ -602,6 +602,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`long-video-to-short-clips`](skills/long-video-to-short-clips/SKILL.md) | Seleciona trechos com marcações de tempo e edita e exporta cortes curtos de vídeos longos. |
 | [`video-thumbnails-and-titles`](skills/video-thumbnails-and-titles/SKILL.md) | Cria e valida títulos, miniaturas e capas para YouTube, Shorts, Reels e TikTok. |
 | [`short-form-video-scriptwriting`](skills/short-form-video-scriptwriting/SKILL.md) | Cria roteiros de vídeos curtos com apresentador, falas cronometradas, teleprompter, lista de tomadas e ganchos para testes A/B. |
+| [`cross-platform-content-repurposing`](skills/cross-platform-content-repurposing/SKILL.md) | Transforma uma fonte em peças de formatos distintos por canal, com referências aos trechos originais e calendário de distribuição. |
 | [`social-video-editorial-planning`](skills/social-video-editorial-planning/SKILL.md) | Planeja pautas, calendários e campanhas de vídeo para um canal ou várias redes. |
 | [`narrated-animated-video`](skills/narrated-animated-video/SKILL.md) | Produz vídeos animados originais com movimento em cena e narração autorizada. |
 | [`animated-video-script-and-storyboard`](skills/animated-video-script-and-storyboard/SKILL.md) | Cria roteiros, storyboards e animatics para vídeos animados curtos e explicativos mais longos. |
