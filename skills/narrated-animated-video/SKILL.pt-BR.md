@@ -56,6 +56,8 @@ Para transformar a intenção do plano em trajetórias, foco e controles de câm
 
 Para criar atuação corporal original por quadros-chave a partir do roteiro, use [character-keyframe-animation](../character-keyframe-animation/SKILL.md).
 
+Para desenhar a ação em 2D quadro a quadro e controlar a exposição de cada desenho, use [traditional-2d-frame-by-frame-animation](../traditional-2d-frame-by-frame-animation/SKILL.md).
+
 ## Skills relacionadas
 
 - [animated-character-consistency](../animated-character-consistency/SKILL.md) para manter personagens consistentes entre cenas.

@@ -310,3 +310,5 @@ cinematic-lighting-and-light-direction	en	test	match cinematic lighting across r
 3d-scene-assembly-and-interoperability	en	test	assemble a Blender set and Houdini caches in Maya and validate scene interchange via OpenUSD
 character-keyframe-animation	pt	test	animar um personagem 3D por quadros-chave com caminhada e salto sem gravação de referência
 character-keyframe-animation	en	test	create a pose-to-pose walk cycle with planted feet and smooth FK/IK transitions
+traditional-2d-frame-by-frame-animation	pt	test	desenhar uma animação 2D quadro a quadro com folha de exposição e limpeza dos traços no Krita
+traditional-2d-frame-by-frame-animation	en	test	draw inbetweens and clean up a hand-drawn animation using an exposure sheet
