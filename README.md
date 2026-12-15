@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 48 |
+| Produção de conteúdo e mídia | 49 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **402** |
+| **Total do repositório** | **403** |
 
 ### Segurança
 
@@ -604,6 +604,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`authorized-voice-cloning`](skills/authorized-voice-cloning/SKILL.md) | Cria clones de voz autorizados e gera áudio com clones existentes. |
 | [`immersive-video-and-vr-production`](skills/immersive-video-and-vr-production/SKILL.md) | Produz vídeos imersivos de 180° e 360° com áudio espacial e verifica a reprodução em YouTube 360°, Meta Quest e WebXR. |
 | [`video-shooting-and-cinematography`](skills/video-shooting-and-cinematography/SKILL.md) | Planeja filmagens, desenha o cenário, orienta câmera, luz e microfones e avalia gravações de teste. |
+| [`visual-effects-and-compositing`](skills/visual-effects-and-compositing/SKILL.md) | Integra efeitos visuais e objetos 3D a filmagens com chroma key, rotoscopia e rastreamento de câmera. |
 | [`professional-video-editing`](skills/professional-video-editing/SKILL.md) | Edita vídeos, sincroniza gravações multicâmera, alterna planos por falante, trata áudio e cor e exporta versões para redes sociais. |
 | [`video-restoration-and-upscaling`](skills/video-restoration-and-upscaling/SKILL.md) | Restaura vídeos degradados, desentrelaça VHS e compara ampliação e interpolação com IA por trecho. |
 | [`video-quality-control-and-export`](skills/video-quality-control-and-export/SKILL.md) | Audita nitidez, movimento e sincronismo e valida exportações verticais e horizontais. |
