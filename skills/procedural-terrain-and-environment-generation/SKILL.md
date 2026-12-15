@@ -33,6 +33,8 @@ Deliver editable scene, graph or script, heightmaps and masks, asset catalog, se
 
 In Blender 4.3.2, generate a 64 × 64 m terrain with 65 × 65 vertices. In Geometry Nodes, distribute points on faces with slope up to 25° and all vertices above 0.10 m. Run twice with seed 7 and compare heights and sorted positions. Repeat with seed 8 and verify variation while respecting the mask.
 
+To generate streets, blocks and buildings on terrain, use [procedural-city-and-urban-generation](../procedural-city-and-urban-generation/SKILL.md).
+
 ## Related skills
 
 - [photogrammetry-and-3d-reconstruction](../photogrammetry-and-3d-reconstruction/SKILL.md)

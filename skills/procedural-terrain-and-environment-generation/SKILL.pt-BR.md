@@ -33,6 +33,8 @@ Entregue cena editável, grafo ou script, mapas de altura e máscaras, catálogo
 
 No Blender 4.3.2, gere um terreno de 64 × 64 m com 65 × 65 vértices. No Geometry Nodes, distribua pontos em faces com inclinação de até 25° e todos os vértices acima de 0,10 m. Execute duas vezes com semente 7 e compare alturas e posições ordenadas. Repita com semente 8 e confirme a variação sem violar a máscara.
 
+Para gerar ruas, quarteirões e edifícios sobre o relevo, use [procedural-city-and-urban-generation](../procedural-city-and-urban-generation/SKILL.md).
+
 ## Skills relacionadas
 
 - [photogrammetry-and-3d-reconstruction](../photogrammetry-and-3d-reconstruction/SKILL.md)

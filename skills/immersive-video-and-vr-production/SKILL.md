@@ -37,6 +37,8 @@ To reconstruct objects or environments from multiple views, use [photogrammetry-
 
 To generate terrain, biomes and vegetation placement for the scene, use [procedural-terrain-and-environment-generation](../procedural-terrain-and-environment-generation/SKILL.md).
 
+To generate streets, blocks and buildings on terrain, use [procedural-city-and-urban-generation](../procedural-city-and-urban-generation/SKILL.md).
+
 ## Related skills
 
 - [video-shooting-and-cinematography](../video-shooting-and-cinematography/SKILL.md)

@@ -37,6 +37,8 @@ Para reconstruir objetos ou ambientes a partir de várias vistas, use [photogram
 
 Para gerar o relevo, os biomas e a distribuição de vegetação do cenário, use [procedural-terrain-and-environment-generation](../procedural-terrain-and-environment-generation/SKILL.md).
 
+Para gerar ruas, quarteirões e edifícios sobre o relevo, use [procedural-city-and-urban-generation](../procedural-city-and-urban-generation/SKILL.md).
+
 ## Skills relacionadas
 
 - [video-shooting-and-cinematography](../video-shooting-and-cinematography/SKILL.md)
