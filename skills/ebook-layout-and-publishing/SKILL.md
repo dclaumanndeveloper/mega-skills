@@ -5,6 +5,8 @@ description: "Use when typesetting manuscripts, designing book covers and interi
 
 # E-book layout and publishing
 
+For a narrated edition organized by chapter, use [audiobook-production-and-mastering](../audiobook-production-and-mastering/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Identify the approved version, language, audience, channels, formats and available tools. Preserve the original. Inventory chapters, notes, tables, illustrations, credits and links for comparison after conversion.
