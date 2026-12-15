@@ -33,6 +33,8 @@ Entregue storyboard, projeto editável com dependências autorizadas, versões s
 
 Para conferir um giro de 4 s a 30 fps, use 120 quadros de 0° a 357° em passos de 3°. Verifique se o avanço até 0° mantém o mesmo passo e se o logotipo permanece legível na vista frontal.
 
+Para criar e validar materiais PBR reutilizáveis e seus mapas, use [pbr-material-and-texture-authoring](../pbr-material-and-texture-authoring/SKILL.md).
+
 ## Skills relacionadas
 
 - [sponsored-content-production](../sponsored-content-production/SKILL.md)

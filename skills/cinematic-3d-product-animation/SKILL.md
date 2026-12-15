@@ -33,6 +33,8 @@ Deliver the storyboard, editable project with authorized dependencies, requested
 
 To check a four-second turntable at 30 fps, use 120 frames from 0° to 357° in 3° increments. Verify that the step back to 0° stays consistent and the logo remains readable in the front view.
 
+To author and validate reusable PBR materials and their maps, use [pbr-material-and-texture-authoring](../pbr-material-and-texture-authoring/SKILL.md).
+
 ## Related skills
 
 - [sponsored-content-production](../sponsored-content-production/SKILL.md)

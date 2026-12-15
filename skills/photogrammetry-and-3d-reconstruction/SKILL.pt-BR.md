@@ -35,6 +35,8 @@ Entregue fontes permitidas, mapa de câmeras, modelo, versões otimizadas, parâ
 
 Para um par estéreo retificado com câmeras paralelas e pontos principais alinhados, calcule `Z = f × B / d`. Com focal de 800 px, base de 0,20 m e disparidade de 80 px, a profundidade é 2 m. Rejeite disparidade nula e confira a projeção em uma terceira vista.
 
+Para criar e validar materiais PBR reutilizáveis e seus mapas, use [pbr-material-and-texture-authoring](../pbr-material-and-texture-authoring/SKILL.md).
+
 ## Skills relacionadas
 
 - [image-production-and-editing](../image-production-and-editing/SKILL.md)

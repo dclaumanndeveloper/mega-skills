@@ -300,3 +300,5 @@ architectural-visualization-and-interior-design	pt	test	transformar uma planta b
 architectural-visualization-and-interior-design	en	test	create an architectural walkthrough from a floor plan and check furniture clearances
 cinematic-3d-product-animation	pt	test	animar um produto 3D em vista explodida e remontar as peças para a loja virtual
 cinematic-3d-product-animation	en	test	create a cinematic 360-degree product turntable with macro shots for an ad
+pbr-material-and-texture-authoring	pt	test	criar uma biblioteca de materiais PBR de madeira com texturas sem emendas e mapas de rugosidade
+pbr-material-and-texture-authoring	en	test	author a tileable painted metal material and pack roughness and metallic texture channels for Unreal

@@ -35,6 +35,8 @@ In Blender 4.3.2, generate a 64 × 64 m terrain with 65 × 65 vertices. In Geome
 
 To generate streets, blocks and buildings on terrain, use [procedural-city-and-urban-generation](../procedural-city-and-urban-generation/SKILL.md).
 
+To author and validate reusable PBR materials and their maps, use [pbr-material-and-texture-authoring](../pbr-material-and-texture-authoring/SKILL.md).
+
 ## Related skills
 
 - [photogrammetry-and-3d-reconstruction](../photogrammetry-and-3d-reconstruction/SKILL.md)
