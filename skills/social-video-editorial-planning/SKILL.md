@@ -28,6 +28,7 @@ For a campaign across three networks, define the goal and the topic, adapt the f
 ## Reference and related skills
 
 - [vidIQ — Next Video Planner](https://vidiq.com/) for planning topics and next videos.
+- [short-form-video-scriptwriting](../short-form-video-scriptwriting/SKILL.md) to turn a topic into a shooting script.
 - [long-video-to-short-clips](../long-video-to-short-clips/SKILL.md) to prepare clips from a main video.
 - [social-content-publishing](../social-content-publishing/SKILL.md) for authorized publishing of the finished pieces.
 

@@ -37,7 +37,7 @@ For a full review or audit, deliver both `.md` and `.pdf` reports even in read-o
 
 ### Example
 
-Compare Shorts from the same account in the first 48 hours. If videos with a demonstration in the first three seconds keep more viewers in that window, propose testing the opening in the next script. Record the sample size and check the same metric after publishing.
+Analyze published content performance by comparing audience retention for YouTube Shorts from the same account in the first 48 hours. If videos with a demonstration in the first three seconds keep more viewers in that window, propose testing the opening in the next script. Record the sample size and check the same metric after publishing.
 
 ## Related skills
 

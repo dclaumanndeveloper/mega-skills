@@ -238,3 +238,5 @@ architecture-tests-and-module-boundaries	pt	test	detectar desvios arquiteturais 
 architecture-tests-and-module-boundaries	en	test	detect architecture drift between approved dependencies and runtime OpenTelemetry traces
 social-carousel-production	pt	test	transformar meu artigo em um carrossel de seis cards para Instagram e LinkedIn com legenda
 social-carousel-production	en	test	turn this tutorial into a swipeable Instagram carousel with captions and an editable source
+short-form-video-scriptwriting	pt	test	escreva um roteiro de 30 segundos para eu gravar um Reels com teleprompter e dois ganchos
+short-form-video-scriptwriting	en	test	write a short-form video script with two hooks and teleprompter copy for a TikTok presenter
