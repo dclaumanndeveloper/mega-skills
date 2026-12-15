@@ -37,6 +37,8 @@ To reconstruct objects or environments from multiple views, use [photogrammetry-
 
 To simulate liquids, waves and water interaction with objects, use [fluid-and-water-simulation](../fluid-and-water-simulation/SKILL.md).
 
+To generate volumetric smoke, fire and atmospheric effects, use [volumetric-fire-smoke-and-atmospherics](../volumetric-fire-smoke-and-atmospherics/SKILL.md).
+
 ## Related skills
 
 - [professional-video-editing](../professional-video-editing/SKILL.md)

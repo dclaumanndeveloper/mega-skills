@@ -286,3 +286,5 @@ cloth-hair-and-fur-simulation	en	test	fix garment collisions and bake cloth and 
 3d-rendering-and-render-farm-optimization	en	test	resume interrupted render farm jobs and benchmark GPU rendering in Cycles
 fluid-and-water-simulation	pt	test	simular uma cachoeira com espuma e respingos no Blender Mantaflow
 fluid-and-water-simulation	en	test	simulate liquid collisions and water splashes with Houdini FLIP
+volumetric-fire-smoke-and-atmospherics	pt	test	criar neblina com feixes de luz e fumaça volumétrica no Blender
+volumetric-fire-smoke-and-atmospherics	en	test	simulate volumetric fire and smoke in Houdini Pyro and check OpenVDB caches
