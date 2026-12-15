@@ -33,6 +33,8 @@ Deliver reproducible settings, manifest, verified outputs and a comparison of fr
 
 In a temporary three-frame PNG sequence, keep frame 1 valid, truncate a copy for frame 2 and leave frame 3 missing. Recovery should render only 2 and 3. Verify that frame 1 remained untouched and a subsequent run schedules no work.
 
+To simulate liquids, waves and water interaction with objects, use [fluid-and-water-simulation](../fluid-and-water-simulation/SKILL.md).
+
 ## Related skills
 
 - [cloth-hair-and-fur-simulation](../cloth-hair-and-fur-simulation/SKILL.md)

@@ -33,6 +33,8 @@ Entregue configurações reproduzíveis, manifesto, saídas verificadas e compar
 
 Em uma pasta temporária com três quadros PNG, mantenha o primeiro válido, trunque uma cópia no segundo e deixe o terceiro ausente. A retomada deve renderizar apenas 2 e 3. Confirme que o primeiro permaneceu intacto e que uma nova execução não agenda trabalho.
 
+Para simular líquidos, ondas e interação da água com objetos, use [fluid-and-water-simulation](../fluid-and-water-simulation/SKILL.md).
+
 ## Skills relacionadas
 
 - [cloth-hair-and-fur-simulation](../cloth-hair-and-fur-simulation/SKILL.md)
