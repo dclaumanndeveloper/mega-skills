@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 45 |
+| Produção de conteúdo e mídia | 46 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **399** |
+| **Total do repositório** | **400** |
 
 ### Segurança
 
@@ -597,6 +597,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`accessible-media-production`](skills/accessible-media-production/SKILL.md) | Produz e valida legendas descritivas e audiodescrição para mídia acessível. |
 | [`sound-design-and-original-scoring`](skills/sound-design-and-original-scoring/SKILL.md) | Compõe trilhas originais e cria vinhetas, ambientes, Foley e efeitos sincronizados em faixas separadas. |
 | [`audio-cleanup-and-mixing`](skills/audio-cleanup-and-mixing/SKILL.md) | Restaura voz gravada e finaliza a mixagem de diálogo, música e efeitos para vídeo. |
+| [`documentary-production`](skills/documentary-production/SKILL.md) | Produz documentários com cronologia, entrevistas, acervos e reconstituições identificadas, vinculando cada trecho às fontes. |
 | [`interview-research-and-production`](skills/interview-research-and-production/SKILL.md) | Pesquisa convidados e prepara entrevistas para podcasts, vídeos e lives com roteiro cronometrado, perguntas de aprofundamento e briefing separado. |
 | [`podcast-production-and-distribution`](skills/podcast-production-and-distribution/SKILL.md) | Planeja, produz e distribui episódios de podcast, com show notes, capítulos, feed RSS válido e verificações de publicação. |
 | [`video-localization-and-dubbing`](skills/video-localization-and-dubbing/SKILL.md) | Localiza vídeos com legendas traduzidas, dublagem autorizada e validação por idioma. |
