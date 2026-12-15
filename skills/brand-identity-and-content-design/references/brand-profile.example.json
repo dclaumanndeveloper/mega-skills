@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 1,
+  "revision": 2,
   "brand": "Estúdio Maré Clara",
   "voice": "Direta e acolhedora. Explique termos técnicos com exemplos.",
   "palette": {
@@ -25,5 +25,35 @@
     "video": "Anime as linhas na transição sem cobrir legendas.",
     "stories": "Reserve o centro para a enquete.",
     "carousel": "Numere as páginas no canto superior direito."
+  },
+  "editorial": {
+    "language": "pt-BR",
+    "formality": "Use você e verbos na voz ativa.",
+    "humor": "Leve em tutoriais, ausente em incidentes.",
+    "emotion": "Reconheça a dificuldade e mostre o próximo passo.",
+    "preferredTerms": [
+      "guia",
+      "exemplo"
+    ],
+    "avoidTerms": [
+      "revolucionário",
+      "sem esforço"
+    ],
+    "contexts": [
+      {
+        "audience": "Iniciantes",
+        "channel": "Instagram",
+        "tone": "Faça uma pergunta curta e demonstre a solução.",
+        "avoidExample": "Conheça nosso método revolucionário!",
+        "preferredExample": "Sua foto saiu escura? Veja como ajustar a luz."
+      },
+      {
+        "audience": "Assinantes",
+        "channel": "Newsletter",
+        "tone": "Explique o benefício e indique um exercício.",
+        "avoidExample": "Domine a fotografia sem esforço.",
+        "preferredExample": "Neste guia, compare duas fotos da mesma cena com a luz em posições diferentes."
+      }
+    ]
   }
 }
