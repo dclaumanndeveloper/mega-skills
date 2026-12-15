@@ -266,7 +266,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`rabbitmq-implementation`](skills/rabbitmq-implementation/SKILL.md) | Implementa ou otimiza produtores, consumidores, filas, confirmações e retries. |
 | [`event-replay-and-dlq-recovery`](skills/event-replay-and-dlq-recovery/SKILL.md) | Diagnostica filas de falhas e planeja e executa reprocessamentos autorizados. |
 | [`incremental-legacy-modernization`](skills/incremental-legacy-modernization/SKILL.md) | Moderniza legados por modularização ou extração gradual, com transferência de escrita e reversão. |
-| [`architecture-tests-and-module-boundaries`](skills/architecture-tests-and-module-boundaries/SKILL.md) | Verifica dependências, ciclos e fronteiras de módulos em monólitos modulares e monorepos com serviços. |
+| [`architecture-tests-and-module-boundaries`](skills/architecture-tests-and-module-boundaries/SKILL.md) | Verifica ciclos e fronteiras de módulos e detecta desvios entre diagramas C4, código e traces do OpenTelemetry. |
 | [`architecture-documentation-and-decisions`](skills/architecture-documentation-and-decisions/SKILL.md) | Documenta a arquitetura com diagramas C4 versionados e registros de decisões arquiteturais. |
 | [`domain-driven-architecture`](skills/domain-driven-architecture/SKILL.md) | Define contextos delimitados, donos de regras e contratos e valida os limites em um fluxo de negócio. |
 | [`hexagonal-architecture`](skills/hexagonal-architecture/SKILL.md) | Isola dependências de infraestrutura com portas e adaptadores e valida o caso de uso pelo fluxo real. |

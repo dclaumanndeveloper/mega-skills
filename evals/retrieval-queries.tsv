@@ -234,3 +234,5 @@ business-continuity-and-disaster-recovery-planning	pt	test	planejar a recuperaç
 business-continuity-and-disaster-recovery-planning	en	test	rehearse coordinated disaster recovery across distributed services and queues and measure RTO and RPO
 workload-failure-isolation	pt	test	implementar degradação controlada do checkout e recuperação gradual após falhas parciais
 workload-failure-isolation	en	test	design graceful degradation and read-only fallback to preserve critical flows during dependency failures
+architecture-tests-and-module-boundaries	pt	test	detectar desvios arquiteturais entre os diagramas C4 e as chamadas observadas nos traces
+architecture-tests-and-module-boundaries	en	test	detect architecture drift between approved dependencies and runtime OpenTelemetry traces
