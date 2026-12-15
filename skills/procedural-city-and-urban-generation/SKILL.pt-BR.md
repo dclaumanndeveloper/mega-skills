@@ -33,6 +33,8 @@ Entregue cena editável, grafo viário, lotes, regras, sementes, ativos, atribui
 
 No Blender 4.3.2, execute `scripts/city_pilot.py` pelo editor de texto em uma cena vazia. O piloto cria uma coleção sem salvar arquivos e verifica 36 volumes em nove quarteirões com ruas de 12 m e recuos de 3 m. Usa limites retangulares alinhados aos eixos. Para lotes irregulares, valide os polígonos.
 
+Para animar o fluxo de pedestres e veículos no cenário, use [crowd-and-traffic-simulation](../crowd-and-traffic-simulation/SKILL.md).
+
 ## Skills relacionadas
 
 - [procedural-terrain-and-environment-generation](../procedural-terrain-and-environment-generation/SKILL.md)

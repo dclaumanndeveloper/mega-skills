@@ -33,6 +33,8 @@ Deliver editable scene, street graph, lots, rules, seeds, assets, credits, previ
 
 In Blender 4.3.2, run `scripts/city_pilot.py` from the text editor in an empty scene. The pilot creates a collection without saving files and checks 36 building volumes across nine blocks with 12 m streets and 3 m setbacks. It uses axis-aligned rectangles. Validate polygons for irregular lots.
 
+To animate pedestrian and vehicle flows in the scene, use [crowd-and-traffic-simulation](../crowd-and-traffic-simulation/SKILL.md).
+
 ## Related skills
 
 - [procedural-terrain-and-environment-generation](../procedural-terrain-and-environment-generation/SKILL.md)
