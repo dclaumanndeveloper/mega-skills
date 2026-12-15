@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 68 |
+| Produção de conteúdo e mídia | 69 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **422** |
+| **Total do repositório** | **423** |
 
 ### Segurança
 
@@ -653,6 +653,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`procedural-terrain-and-environment-generation`](skills/procedural-terrain-and-environment-generation/SKILL.md) | Gera paisagens 3D com relevo, erosão, biomas e distribuição procedural de vegetação e rochas. |
 | [`fluid-and-water-simulation`](skills/fluid-and-water-simulation/SKILL.md) | Simula líquidos, ondas e respingos em 3D e verifica colisões, volume e continuidade da superfície. |
 | [`cloth-hair-and-fur-simulation`](skills/cloth-hair-and-fur-simulation/SKILL.md) | Simula roupas, cabelos e pelos em personagens 3D, corrige colisões e valida caches de animação. |
+| [`2d-character-rigging-and-cutout-animation`](skills/2d-character-rigging-and-cutout-animation/SKILL.md) | Articula personagens 2D por recortes, configura pivôs e deformadores e organiza movimentos reutilizáveis. |
 | [`traditional-2d-frame-by-frame-animation`](skills/traditional-2d-frame-by-frame-animation/SKILL.md) | Planeja e produz animação 2D quadro a quadro com folha de exposição, desenhos intermediários, limpeza de traços e colorização. |
 | [`character-keyframe-animation`](skills/character-keyframe-animation/SKILL.md) | Cria atuação corporal e ciclos de movimento por quadros-chave em personagens 3D e valida apoios e transições FK/IK. |
 | [`motion-capture-and-retargeting`](skills/motion-capture-and-retargeting/SKILL.md) | Captura movimentos por vídeo, transfere animações entre esqueletos 3D e corrige apoios com cinemática inversa. |

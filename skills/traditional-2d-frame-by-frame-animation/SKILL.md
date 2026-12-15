@@ -33,6 +33,8 @@ Deliver the editable project, final exposure sheet, palette, requested outputs a
 
 For a 24-frame shot at 24 fps, expose four drawings for two frames each, eight drawings for one frame each during the fast gesture and a final drawing for eight frames. Verify 13 drawings in one second and a final hold on frames 17 through 24.
 
+To rig layered artwork and reuse motion across shots, use [2d-character-rigging-and-cutout-animation](../2d-character-rigging-and-cutout-animation/SKILL.md).
+
 ## Related skills
 
 - [animated-video-script-and-storyboard](../animated-video-script-and-storyboard/SKILL.md)

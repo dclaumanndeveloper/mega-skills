@@ -58,6 +58,8 @@ To create original keyframed body acting from a script, use [character-keyframe-
 
 To draw 2D action frame by frame and time each drawing on an exposure sheet, use [traditional-2d-frame-by-frame-animation](../traditional-2d-frame-by-frame-animation/SKILL.md).
 
+To rig layered artwork and reuse motion across shots, use [2d-character-rigging-and-cutout-animation](../2d-character-rigging-and-cutout-animation/SKILL.md).
+
 ## Related skills
 
 - [animated-character-consistency](../animated-character-consistency/SKILL.md) to keep characters consistent across scenes.

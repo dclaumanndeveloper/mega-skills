@@ -37,6 +37,8 @@ Para criar atuação corporal original por quadros-chave a partir do roteiro, us
 
 Para desenhar a ação em 2D quadro a quadro e controlar a exposição de cada desenho, use [traditional-2d-frame-by-frame-animation](../traditional-2d-frame-by-frame-animation/SKILL.md).
 
+Para articular uma ilustração em camadas e reutilizar os movimentos em outros planos, use [2d-character-rigging-and-cutout-animation](../2d-character-rigging-and-cutout-animation/SKILL.md).
+
 ## Skills relacionadas
 
 - [authorized-voice-cloning](../authorized-voice-cloning/SKILL.md)

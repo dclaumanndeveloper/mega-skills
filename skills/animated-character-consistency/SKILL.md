@@ -30,6 +30,8 @@ To simulate clothing, hair and fur on the animated character, use [cloth-hair-an
 
 To draw 2D action frame by frame and time each drawing on an exposure sheet, use [traditional-2d-frame-by-frame-animation](../traditional-2d-frame-by-frame-animation/SKILL.md).
 
+To rig layered artwork and reuse motion across shots, use [2d-character-rigging-and-cutout-animation](../2d-character-rigging-and-cutout-animation/SKILL.md).
+
 ## References and related skills
 
 - [Magnific](https://www.magnific.com/) as the production reference for consistent characters.
