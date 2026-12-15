@@ -48,6 +48,8 @@ To transfer motion from an authorized recording to the character skeleton, use [
 
 To animate character mouths and expressions from speech, use [ai-lip-sync-and-facial-animation](../ai-lip-sync-and-facial-animation/SKILL.md).
 
+To simulate clothing, hair and fur on the animated character, use [cloth-hair-and-fur-simulation](../cloth-hair-and-fur-simulation/SKILL.md).
+
 ## Related skills
 
 - [animated-character-consistency](../animated-character-consistency/SKILL.md) to keep characters consistent across scenes.

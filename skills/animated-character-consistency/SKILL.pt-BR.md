@@ -26,6 +26,8 @@ Para uma série com um mascote, crie uma ficha com proporções, paleta e expres
 
 Para transferir movimentos de uma gravação autorizada ao esqueleto do personagem, use [motion-capture-and-retargeting](../motion-capture-and-retargeting/SKILL.md).
 
+Para simular o movimento de roupas, cabelos e pelos sobre o personagem animado, use [cloth-hair-and-fur-simulation](../cloth-hair-and-fur-simulation/SKILL.md).
+
 ## Referências e skills relacionadas
 
 - [Magnific](https://www.magnific.com/) para a referência de produção com personagens consistentes.

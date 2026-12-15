@@ -35,6 +35,8 @@ In a 31-frame 2D test with the foot pinned at the origin, move the hip from −1
 
 To animate character mouths and expressions from speech, use [ai-lip-sync-and-facial-animation](../ai-lip-sync-and-facial-animation/SKILL.md).
 
+To simulate clothing, hair and fur on the animated character, use [cloth-hair-and-fur-simulation](../cloth-hair-and-fur-simulation/SKILL.md).
+
 ## Related skills
 
 - [animated-character-consistency](../animated-character-consistency/SKILL.md)
