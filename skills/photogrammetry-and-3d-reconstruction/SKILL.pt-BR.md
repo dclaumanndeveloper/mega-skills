@@ -5,6 +5,8 @@ description: "Use when reconstructing 3D models from photos or video with photog
 
 # Fotogrametria e reconstrução 3D
 
+Para animar um produto 3D com rotação, montagem ou vista explodida, use [cinematic-3d-product-animation](../cinematic-3d-product-animation/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Defina objeto ou ambiente, uso final, tolerância dimensional, vistas necessárias, formatos, orçamento de polígonos, memória e equipamento. Preserve originais e calibração. Confirme permissões antes de enviar capturas a terceiros e proteja rostos e localização.

@@ -5,6 +5,8 @@ description: "Use when reconstructing 3D models from photos or video with photog
 
 # Photogrammetry and 3D reconstruction
 
+For a 3D product turntable, assembly sequence or exploded view, use [cinematic-3d-product-animation](../cinematic-3d-product-animation/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Define subject, end use, dimensional tolerance, required views, formats, polygon budget, memory and hardware. Preserve originals and calibration. Confirm permissions before sending captures to third parties and protect faces and locations.
