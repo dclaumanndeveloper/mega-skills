@@ -33,6 +33,8 @@ Entregue os materiais solicitados, manifesto de mapas, configurações por desti
 
 Para metal pintado, use uma máscara de lascas para separar tinta dielétrica de metal exposto. Se o destino pedir ORM, confira vermelho para oclusão, verde para rugosidade e azul para metalicidade. Verifique os canais isoladamente após importar.
 
+Para planejar as fontes de luz da cena 3D e conferir a continuidade entre planos, use [cinematic-lighting-and-light-direction](../cinematic-lighting-and-light-direction/SKILL.md).
+
 ## Skills relacionadas
 
 - [cinematic-3d-product-animation](../cinematic-3d-product-animation/SKILL.md)
