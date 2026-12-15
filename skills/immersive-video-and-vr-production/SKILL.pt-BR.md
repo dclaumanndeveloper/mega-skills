@@ -33,6 +33,8 @@ Entregue roteiro espacial, projeto editável, parâmetros de união ou renderiza
 
 Em uma visita virtual, mantenha a câmera parada na entrada. Use o som de uma fonte à direita para guiar o olhar. Ao virar para ela, confirme que o som passa ao centro e a imagem permanece estável.
 
+Para reconstruir objetos ou ambientes a partir de várias vistas, use [photogrammetry-and-3d-reconstruction](../photogrammetry-and-3d-reconstruction/SKILL.md).
+
 ## Skills relacionadas
 
 - [video-shooting-and-cinematography](../video-shooting-and-cinematography/SKILL.md)

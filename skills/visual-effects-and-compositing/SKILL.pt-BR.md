@@ -33,6 +33,8 @@ Entregue planos finalizados, projeto, máscaras, dados de rastreamento, parâmet
 
 Com fundo azul na entrada 0 e objeto vermelho sobre verde puro na entrada 1, teste o filtro FFmpeg `[1:v]chromakey=0x00FF00:0.10:0.05[fg];[0:v][fg]overlay`. Confira o fundo azul e o objeto vermelho ao longo do clipe. Recalibre a chave para a iluminação de cada tomada real.
 
+Para reconstruir objetos ou ambientes a partir de várias vistas, use [photogrammetry-and-3d-reconstruction](../photogrammetry-and-3d-reconstruction/SKILL.md).
+
 ## Skills relacionadas
 
 - [professional-video-editing](../professional-video-editing/SKILL.md)

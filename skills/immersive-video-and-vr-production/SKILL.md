@@ -33,6 +33,8 @@ Deliver the spatial script, editable project, stitching or rendering settings, a
 
 For a virtual tour, keep the camera still at the entrance. Use a fountain sound on the right to guide attention. When facing it, verify that the sound moves to the center and the image remains stable.
 
+To reconstruct objects or environments from multiple views, use [photogrammetry-and-3d-reconstruction](../photogrammetry-and-3d-reconstruction/SKILL.md).
+
 ## Related skills
 
 - [video-shooting-and-cinematography](../video-shooting-and-cinematography/SKILL.md)
