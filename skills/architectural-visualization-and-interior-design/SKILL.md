@@ -33,6 +33,8 @@ Deliver editable scene, furniture plan, variants, requested images or video, ass
 
 Run `scripts/room_pilot.py` in the Blender 4.3.2 text editor and select ArchViz pilot. Play frames 1–25. The study uses a 5 × 4 m room, three furniture volumes, a 0.90 m path and a conservative rectangular door clearance. Dimensions are illustrative. The preview adds colors and a camera.
 
+To author and validate reusable PBR materials and their maps, use [pbr-material-and-texture-authoring](../pbr-material-and-texture-authoring/SKILL.md).
+
 ## Related skills
 
 - [procedural-city-and-urban-generation](../procedural-city-and-urban-generation/SKILL.md)

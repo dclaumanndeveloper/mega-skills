@@ -33,6 +33,8 @@ Entregue cena editável, planta de mobiliário, variantes, imagens ou vídeo sol
 
 No editor de texto do Blender 4.3.2, execute `scripts/room_pilot.py` e selecione ArchViz pilot. Reproduza os quadros 1–25. O estudo usa uma sala de 5 × 4 m, três volumes de móveis, faixa de circulação de 0,90 m e reserva retangular conservadora para a porta. As medidas são ilustrativas. A prévia inclui cores e câmera adicionais.
 
+Para criar e validar materiais PBR reutilizáveis e seus mapas, use [pbr-material-and-texture-authoring](../pbr-material-and-texture-authoring/SKILL.md).
+
 ## Skills relacionadas
 
 - [procedural-city-and-urban-generation](../procedural-city-and-urban-generation/SKILL.md)
