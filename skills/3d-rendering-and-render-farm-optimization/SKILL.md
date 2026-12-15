@@ -39,6 +39,8 @@ To generate volumetric smoke, fire and atmospheric effects, use [volumetric-fire
 
 To simulate solid object dynamics, joints and fracture, use [rigid-body-and-fracture-simulation](../rigid-body-and-fracture-simulation/SKILL.md).
 
+To consolidate assets into an editable scene and verify transfer between tools, use [3d-scene-assembly-and-interoperability](../3d-scene-assembly-and-interoperability/SKILL.md).
+
 ## Related skills
 
 - [cloth-hair-and-fur-simulation](../cloth-hair-and-fur-simulation/SKILL.md)
