@@ -35,6 +35,8 @@ Run `scripts/room_pilot.py` in the Blender 4.3.2 text editor and select ArchViz 
 
 To author and validate reusable PBR materials and their maps, use [pbr-material-and-texture-authoring](../pbr-material-and-texture-authoring/SKILL.md).
 
+To turn shot intent into 3D camera paths, focus and controls, use [virtual-camera-and-cinematic-direction](../virtual-camera-and-cinematic-direction/SKILL.md).
+
 ## Related skills
 
 - [procedural-city-and-urban-generation](../procedural-city-and-urban-generation/SKILL.md)

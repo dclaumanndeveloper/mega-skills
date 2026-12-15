@@ -52,6 +52,8 @@ Para simular o movimento de roupas, cabelos e pelos sobre o personagem animado, 
 
 Para medir o custo da renderização 3D, distribuir quadros ou retomar lotes interrompidos, use [3d-rendering-and-render-farm-optimization](../3d-rendering-and-render-farm-optimization/SKILL.md).
 
+Para transformar a intenção do plano em trajetórias, foco e controles de câmera 3D, use [virtual-camera-and-cinematic-direction](../virtual-camera-and-cinematic-direction/SKILL.md).
+
 ## Skills relacionadas
 
 - [animated-character-consistency](../animated-character-consistency/SKILL.md) para manter personagens consistentes entre cenas.

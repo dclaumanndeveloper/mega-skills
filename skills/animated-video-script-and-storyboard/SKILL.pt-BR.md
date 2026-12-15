@@ -27,6 +27,8 @@ Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo
 
 Para um Short de 45 segundos que explica o que é uma API, defina uma ideia central, abertura com a pergunta nos três primeiros segundos, três blocos com uma metáfora do restaurante, áreas seguras para legenda vertical e um animatic com a narração provisória para validar o ritmo antes de animar.
 
+Para transformar a intenção do plano em trajetórias, foco e controles de câmera 3D, use [virtual-camera-and-cinematic-direction](../virtual-camera-and-cinematic-direction/SKILL.md).
+
 ## Referência e skills relacionadas
 
 - [Magnific](https://www.magnific.com/) para pré-visualização de cenas e planejamento visual.

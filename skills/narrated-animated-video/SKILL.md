@@ -52,6 +52,8 @@ To simulate clothing, hair and fur on the animated character, use [cloth-hair-an
 
 To benchmark 3D rendering costs, distribute frames or resume interrupted batches, use [3d-rendering-and-render-farm-optimization](../3d-rendering-and-render-farm-optimization/SKILL.md).
 
+To turn shot intent into 3D camera paths, focus and controls, use [virtual-camera-and-cinematic-direction](../virtual-camera-and-cinematic-direction/SKILL.md).
+
 ## Related skills
 
 - [animated-character-consistency](../animated-character-consistency/SKILL.md) to keep characters consistent across scenes.

@@ -302,3 +302,5 @@ cinematic-3d-product-animation	pt	test	animar um produto 3D em vista explodida e
 cinematic-3d-product-animation	en	test	create a cinematic 360-degree product turntable with macro shots for an ad
 pbr-material-and-texture-authoring	pt	test	criar uma biblioteca de materiais PBR de madeira com texturas sem emendas e mapas de rugosidade
 pbr-material-and-texture-authoring	en	test	author a tileable painted metal material and pack roughness and metallic texture channels for Unreal
+virtual-camera-and-cinematic-direction	pt	test	animar uma câmera virtual no Blender com dolly zoom sem perder o personagem de foco
+virtual-camera-and-cinematic-direction	en	test	fix camera rig occlusions and smooth the tracking path in Unity Cinemachine

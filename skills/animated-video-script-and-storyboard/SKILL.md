@@ -27,6 +27,8 @@ For a full review or audit, deliver both `.md` and `.pdf` reports even in read-o
 
 For a 45-second Short explaining what an API is, define one central idea, an opening with the question in the first three seconds, three blocks with a restaurant metaphor, safe areas for vertical captions and an animatic with the temporary narration to validate the pacing before animating.
 
+To turn shot intent into 3D camera paths, focus and controls, use [virtual-camera-and-cinematic-direction](../virtual-camera-and-cinematic-direction/SKILL.md).
+
 ## Reference and related skills
 
 - [Magnific](https://www.magnific.com/) for scene previews and visual planning.
