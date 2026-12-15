@@ -25,6 +25,8 @@ For a full review or audit, deliver both `.md` and `.pdf` reports even in read-o
 
 For a tutorial in Portuguese, translate the captions respecting reading time, record or generate the dubbing in another language with sync and review the terminology with a native speaker.
 
+To animate character mouths and expressions from speech, use [ai-lip-sync-and-facial-animation](../ai-lip-sync-and-facial-animation/SKILL.md).
+
 ## Related skills
 
 - [audio-transcription-and-validation](../audio-transcription-and-validation/SKILL.md) for transcription and sync of the source.

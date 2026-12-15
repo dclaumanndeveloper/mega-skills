@@ -25,6 +25,8 @@ Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo
 
 Para um tutorial em português, traduza as legendas respeitando o tempo de leitura, grave ou gere a dublagem em outro idioma com sincronia e revise a terminologia com um falante nativo.
 
+Para animar a boca e as expressões de personagens a partir da fala, use [ai-lip-sync-and-facial-animation](../ai-lip-sync-and-facial-animation/SKILL.md).
+
 ## Skills relacionadas
 
 - [audio-transcription-and-validation](../audio-transcription-and-validation/SKILL.md) para transcrição e sincronização da fonte.

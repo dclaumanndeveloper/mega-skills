@@ -46,6 +46,8 @@ Se a degradação persistir no melhor original disponível e não for possível 
 
 Para transferir movimentos de uma gravação autorizada ao esqueleto do personagem, use [motion-capture-and-retargeting](../motion-capture-and-retargeting/SKILL.md).
 
+Para animar a boca e as expressões de personagens a partir da fala, use [ai-lip-sync-and-facial-animation](../ai-lip-sync-and-facial-animation/SKILL.md).
+
 ## Skills relacionadas
 
 - [animated-character-consistency](../animated-character-consistency/SKILL.md) para manter personagens consistentes entre cenas.

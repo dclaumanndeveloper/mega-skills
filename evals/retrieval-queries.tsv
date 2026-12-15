@@ -278,3 +278,5 @@ photogrammetry-and-3d-reconstruction	pt	test	reconstruir um objeto em 3D a parti
 photogrammetry-and-3d-reconstruction	en	test	reconstruct a scene from video using Gaussian Splatting and test novel views
 motion-capture-and-retargeting	pt	test	transferir a caminhada de um vídeo para meu personagem 3D e corrigir os pés deslizantes
 motion-capture-and-retargeting	en	test	retarget markerless mocap to a different skeleton and fix foot sliding with IK
+ai-lip-sync-and-facial-animation	pt	test	sincronizar a boca de um personagem 2D com a narração usando fonemas e visemas
+ai-lip-sync-and-facial-animation	en	test	generate lip sync and facial blendshape curves from recorded dialogue
