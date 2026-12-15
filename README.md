@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 46 |
+| Produção de conteúdo e mídia | 47 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **400** |
+| **Total do repositório** | **401** |
 
 ### Segurança
 
@@ -602,6 +602,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`podcast-production-and-distribution`](skills/podcast-production-and-distribution/SKILL.md) | Planeja, produz e distribui episódios de podcast, com show notes, capítulos, feed RSS válido e verificações de publicação. |
 | [`video-localization-and-dubbing`](skills/video-localization-and-dubbing/SKILL.md) | Localiza vídeos com legendas traduzidas, dublagem autorizada e validação por idioma. |
 | [`authorized-voice-cloning`](skills/authorized-voice-cloning/SKILL.md) | Cria clones de voz autorizados e gera áudio com clones existentes. |
+| [`immersive-video-and-vr-production`](skills/immersive-video-and-vr-production/SKILL.md) | Produz vídeos imersivos de 180° e 360° com áudio espacial e verifica a reprodução em YouTube 360°, Meta Quest e WebXR. |
 | [`video-shooting-and-cinematography`](skills/video-shooting-and-cinematography/SKILL.md) | Planeja filmagens, desenha o cenário, orienta câmera, luz e microfones e avalia gravações de teste. |
 | [`professional-video-editing`](skills/professional-video-editing/SKILL.md) | Edita vídeos, sincroniza gravações multicâmera, alterna planos por falante, trata áudio e cor e exporta versões para redes sociais. |
 | [`video-quality-control-and-export`](skills/video-quality-control-and-export/SKILL.md) | Audita nitidez, movimento e sincronismo e valida exportações verticais e horizontais. |
