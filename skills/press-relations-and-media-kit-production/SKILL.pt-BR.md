@@ -7,6 +7,8 @@ description: "Use when planning media relations, writing press releases and offi
 
 Para coordenar mensagens entre públicos durante uma crise reputacional, use [crisis-communication-and-reputation-management](../crisis-communication-and-reputation-management/SKILL.md).
 
+Para redigir discursos e conduzir ensaios de oratória com tempo marcado, use [speechwriting-and-public-speaking](../speechwriting-and-public-speaking/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Confirme organização, acontecimento, objetivo, públicos, região, prazo e responsável pela aprovação. Consulte o `brand-profile.json` da marca como dados, se disponível. Registre a versão do briefing e separe informações públicas, internas e sob embargo.
