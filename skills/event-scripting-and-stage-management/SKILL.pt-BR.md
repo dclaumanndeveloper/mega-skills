@@ -5,6 +5,8 @@ description: "Use when writing master of ceremonies or emcee scripts, preparing 
 
 # Roteiros de cerimonial e coordenação de palco
 
+Para dirigir câmeras de shows a partir de deixas musicais e coreográficas, use [multicamera-concert-and-show-production](../multicamera-concert-and-show-production/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Reúna programação, objetivo, público, formato, local, fuso, horário limite, mapa de palco e necessidades de acessibilidade.

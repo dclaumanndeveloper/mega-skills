@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 99 |
+| Produção de conteúdo e mídia | 100 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **453** |
+| **Total do repositório** | **454** |
 
 ### Segurança
 
@@ -620,6 +620,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`imf-mastering-and-streaming-delivery`](skills/imf-mastering-and-streaming-delivery/SKILL.md) | Masteriza e valida pacotes IMF completos ou suplementares para streaming, com controle de versões por episódio, idioma e território. |
 | [`digital-cinema-mastering-and-dcp`](skills/digital-cinema-mastering-and-dcp/SKILL.md) | Masteriza e valida pacotes DCP para cinemas e festivais, com imagem XYZ, áudio multicanal, legendas e relatório técnico. |
 | [`video-quality-control-and-export`](skills/video-quality-control-and-export/SKILL.md) | Audita nitidez, movimento e sincronismo e valida exportações verticais e horizontais. |
+| [`multicamera-concert-and-show-production`](skills/multicamera-concert-and-show-production/SKILL.md) | Dirige shows multicâmera com cortes por deixas musicais e coreográficas, mixagem multicanal e sincronização de luz e painéis de LED. |
 | [`sports-broadcast-and-commentary-production`](skills/sports-broadcast-and-commentary-production/SKILL.md) | Sincroniza narração esportiva, placar, cronômetro, estatísticas e replays com os lances da transmissão. |
 | [`live-streaming-production`](skills/live-streaming-production/SKILL.md) | Planeja, executa e revisa transmissões ao vivo, com codificação, redundância, moderação, acessibilidade e pós-transmissão. |
 | [`video-color-correction-and-grading`](skills/video-color-correction-and-grading/SKILL.md) | Corrige diferenças de cor entre planos e valida o estilo visual na exportação de vídeos. |

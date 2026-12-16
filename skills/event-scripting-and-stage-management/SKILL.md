@@ -5,6 +5,8 @@ description: "Use when writing master of ceremonies or emcee scripts, preparing 
 
 # Event scripting and stage management
 
+To direct concert cameras using musical and choreographic cues, use [multicamera-concert-and-show-production](../multicamera-concert-and-show-production/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Gather the agenda, purpose, audience, format, venue, time zone, hard stop, stage layout and accessibility needs.

@@ -374,3 +374,5 @@ radio-and-web-radio-production	pt	test	Monte a grade de uma web rádio 24 horas 
 radio-and-web-radio-production	en	test	Automate a radio station with Liquidsoap and Icecast, live DJ handoffs and emergency playlists.
 sports-broadcast-and-commentary-production	pt	test	Prepare a transmissão esportiva com narração ao vivo, placar e replays sincronizados.
 sports-broadcast-and-commentary-production	en	test	Sync a live sports scoreboard and play-by-play commentary with instant replays.
+multicamera-concert-and-show-production	pt	test	Dirija um show multicâmera com cortes nos solos e sincronização com painéis de LED.
+multicamera-concert-and-show-production	en	test	Plan multicamera concert switching for a live setlist with improvised solos and lighting cues.
