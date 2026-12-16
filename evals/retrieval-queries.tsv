@@ -330,3 +330,5 @@ adaptive-video-streaming-and-vod	pt	test	Quero vídeo sob demanda com troca auto
 adaptive-video-streaming-and-vod	en	test	Package adaptive bitrate VOD as MPEG-DASH and HLS with shared CMAF segments.
 audiovisual-project-archiving-and-preservation	pt	test	Quero arquivar um projeto editável do Premiere com mídias e plugins e reabrir em outra estação.
 audiovisual-project-archiving-and-preservation	en	test	Archive my After Effects project and verify linked footage reopens without the original drives.
+audiovisual-review-and-approval	pt	test	Consolide os comentários do Frame.io por cena e acompanhe a aprovação do novo corte pelo cliente.
+audiovisual-review-and-approval	en	test	Reconcile conflicting timecoded feedback across video cuts and track client sign-off.

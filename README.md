@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 77 |
+| Produção de conteúdo e mídia | 78 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **431** |
+| **Total do repositório** | **432** |
 
 ### Segurança
 
@@ -636,6 +636,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`social-carousel-production`](skills/social-carousel-production/SKILL.md) | Cria carrosséis para Instagram, LinkedIn, Facebook e TikTok com cards, legendas, textos alternativos e arquivos editáveis. |
 | [`presentation-and-slide-deck-design`](skills/presentation-and-slide-deck-design/SKILL.md) | Planeja e projeta apresentações: narrativa, layout legível, notas do apresentador, acessibilidade e exportação. |
 | [`template-based-video-rendering`](skills/template-based-video-rendering/SKILL.md) | Cria templates reutilizáveis e renderiza vídeos em lote a partir de CSV, JSON ou API. |
+| [`audiovisual-review-and-approval`](skills/audiovisual-review-and-approval/SKILL.md) | Consolida comentários por cena, acompanha correções entre cortes e registra a aprovação explícita de cada versão pelo cliente. |
 | [`audiovisual-project-archiving-and-preservation`](skills/audiovisual-project-archiving-and-preservation/SKILL.md) | Consolida projetos audiovisuais editáveis e suas dependências, verifica hashes e testa a reabertura em ambiente isolado. |
 | [`media-asset-and-rights-management`](skills/media-asset-and-rights-management/SKILL.md) | Organiza e versiona ativos de mídia e verifica direitos, atribuições e restrições antes da publicação. |
 | [`brand-voice-and-editorial-style`](skills/brand-voice-and-editorial-style/SKILL.md) | Define a identidade verbal da marca, adapta o tom por público e canal e entrega manual editorial em Markdown e PDF. |
