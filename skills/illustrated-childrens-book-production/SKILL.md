@@ -5,6 +5,8 @@ description: "Use when creating illustrated children's picture books from a them
 
 # Illustrated children's book production
 
+For children’s activity books and coloring pages, use [childrens-activity-and-coloring-books](../childrens-activity-and-coloring-books/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Start with a theme and age range. Identify language, shared or independent reading, duration, formats and any learning goal. State assumptions about setting, length and reading mode when details are missing.

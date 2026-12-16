@@ -5,6 +5,8 @@ description: "Use when creating illustrated children's picture books from a them
 
 # Criação de livros infantis ilustrados
 
+Para criar livros infantis de atividades e páginas para colorir, use [childrens-activity-and-coloring-books](../childrens-activity-and-coloring-books/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Parta do tema e da faixa etária. Identifique idioma, leitura compartilhada ou autônoma, duração, formatos e objetivo pedagógico, se houver. Quando faltarem detalhes, explicite as escolhas de ambientação, extensão e modalidade de leitura.

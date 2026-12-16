@@ -5,6 +5,8 @@ description: "Use when creating or reviewing quizzes, practical assessments, que
 
 # Designing and validating learning assessments
 
+For children’s activity books and coloring pages, use [childrens-activity-and-coloring-books](../childrens-activity-and-coloring-books/SKILL.md).
+
 ## Part 1 — Reading and planning
 
 1. Identify learners, observable objectives, and the assessment's purpose. Distinguish prior-knowledge diagnosis, practice with feedback, and pass decisions. Record duration, permitted resources, attempts, accommodations, and LMS delivery requirements.
