@@ -334,3 +334,5 @@ audiovisual-review-and-approval	pt	test	Consolide os comentários do Frame.io po
 audiovisual-review-and-approval	en	test	Reconcile conflicting timecoded feedback across video cuts and track client sign-off.
 audiovisual-production-planning-and-budgeting	pt	test	Decupe o roteiro e gere uma planilha de orçamento por cena com diárias e ordens do dia.
 audiovisual-production-planning-and-budgeting	en	test	Build a shooting schedule and call sheets from my script and track actuals against the production budget.
+script-supervision-and-continuity	pt	test	Atue como continuísta e confira figurino, objetos e gestos nas tomadas filmadas fora de ordem.
+script-supervision-and-continuity	en	test	Build a script supervisor take log from slates and flag missing coverage across shooting days.
