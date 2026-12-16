@@ -322,3 +322,5 @@ timelapse-and-hyperlapse-production	pt	test	Calcule o intervalo para um time-lap
 timelapse-and-hyperlapse-production	en	test	Stabilize my walking hyperlapse photo sequence and smooth the camera path.
 slow-motion-and-speed-ramping	pt	test	Quero câmera lenta a 120 fps com uma rampa de velocidade na batida da música.
 slow-motion-and-speed-ramping	en	test	Plan a speed ramp into super slow motion at the moment of impact.
+digital-cinema-mastering-and-dcp	pt	test	Preciso masterizar um DCP 2K Flat com legendas para um festival de cinema.
+digital-cinema-mastering-and-dcp	en	test	Verify the CPL references and packing list hashes in a Digital Cinema Package before theatrical projection.
