@@ -5,6 +5,8 @@ description: "Use when writing speeches or keynote talks, coaching public speaki
 
 # Speechwriting and public speaking
 
+To coordinate ceremonies, event timing and stage cues, use [event-scripting-and-stage-management](../event-scripting-and-stage-management/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Identify speaker, occasion, audience, language, format and goal. State in one sentence what listeners should understand, decide or do. Assess prior knowledge, likely objections, accessibility needs and stage resources.
