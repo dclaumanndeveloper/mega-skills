@@ -7,6 +7,8 @@ description: "Use when exploring a dataset to answer a question: profiling data,
 
 This skill covers **answering questions with existing data**. Controlled experiments are in [ab-testing-experimentation](../ab-testing-experimentation/SKILL.md), data quality and validation in [data-quality-validation](../data-quality-validation/SKILL.md), charts and dashboards in [data-visualization-and-dashboards](../data-visualization-and-dashboards/SKILL.md), reproducible sampling in [reproducible-data-sampling](../reproducible-data-sampling/SKILL.md) and predictive models in [machine-learning-development](../machine-learning-development/SKILL.md).
 
+For public-interest reporting with traceable data and calculations, use [data-journalism-and-investigative-reporting](../data-journalism-and-investigative-reporting/SKILL.md).
+
 ## Part 1 — Reading and planning
 
 1. Rewrite the question in a verifiable form ("does the discount increase repurchase within 90 days?") and record the decision the answer supports, the population of interest, the period and what a useful answer would be. Note what is already believed so you can recognize confirmation bias.
