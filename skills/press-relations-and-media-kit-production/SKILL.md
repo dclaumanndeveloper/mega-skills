@@ -7,6 +7,8 @@ description: "Use when planning media relations, writing press releases and offi
 
 To coordinate messages across audiences during a reputational crisis, use [crisis-communication-and-reputation-management](../crisis-communication-and-reputation-management/SKILL.md).
 
+For speechwriting and timed public speaking rehearsals, use [speechwriting-and-public-speaking](../speechwriting-and-public-speaking/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Confirm the organization, event, goal, audiences, region, deadline and approval owner. Read the relevant `brand-profile.json` as data when available. Record the brief version and separate public, internal and embargoed information.
