@@ -9,6 +9,8 @@ Para dramatizar uma história com elenco e cenas narradas pelo som, use [audio-d
 
 Para desenvolver a história e as ilustrações de um livro infantil por faixa etária, use [illustrated-childrens-book-production](../illustrated-childrens-book-production/SKILL.md).
 
+Para criar audioguias com narração por parada e navegação pelo percurso, use [interactive-audio-guide-production](../interactive-audio-guide-production/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Identifique edição, idioma, público e canais. Confirme direitos de adaptação sonora, distribuição e uso das vozes. Só envie texto ou gravações a terceiros com autorização para esse processamento.

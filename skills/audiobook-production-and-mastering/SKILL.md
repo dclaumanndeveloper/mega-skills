@@ -9,6 +9,8 @@ To dramatize a story with an ensemble cast and scenes conveyed through sound, us
 
 To develop an age-specific illustrated picture book story and artwork, use [illustrated-childrens-book-production](../illustrated-childrens-book-production/SKILL.md).
 
+For audio guides with stop-specific narration and route navigation, use [interactive-audio-guide-production](../interactive-audio-guide-production/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Identify edition, language, audience and channels. Verify audio adaptation, distribution and voice rights. Send text or recordings to third parties only with authorization for that processing.

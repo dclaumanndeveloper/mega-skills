@@ -5,6 +5,8 @@ description: "Use when auditing or producing descriptive captions or audio descr
 
 # Accessibility in video and audio
 
+For audio guides with stop-specific narration and route navigation, use [interactive-audio-guide-production](../interactive-audio-guide-production/SKILL.md).
+
 ## Part 1 — Reading and diagnosis
 
 1. Identify the audience, the language and the destination player. Review the video, the transcript and the tracks and locate speech, relevant sounds, essential visual information and available pauses.
