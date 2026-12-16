@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 87 |
+| Produção de conteúdo e mídia | 88 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **441** |
+| **Total do repositório** | **442** |
 
 ### Segurança
 
@@ -635,6 +635,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`audio-drama-and-fiction-production`](skills/audio-drama-and-fiction-production/SKILL.md) | Cria audiodramas e séries de ficção sonora com direção de elenco, ambientes espaciais e continuidade entre episódios. |
 | [`audiobook-production-and-mastering`](skills/audiobook-production-and-mastering/SKILL.md) | Produz audiolivros, confere a narração com o manuscrito e prepara capítulos em M4B, MP3 e WAV. |
 | [`comics-and-webtoon-production`](skills/comics-and-webtoon-production/SKILL.md) | Cria quadrinhos, mangás e webtoons com quadros, balões, leitura vertical e exportação em CBZ, PDF e EPUB. |
+| [`illustrated-childrens-book-production`](skills/illustrated-childrens-book-production/SKILL.md) | Cria livros infantis ilustrados por faixa etária, coordenando texto, imagens, viradas de página e leitura acessível. |
 | [`ebook-layout-and-publishing`](skills/ebook-layout-and-publishing/SKILL.md) | Diagrama capa e miolo, gera PDF e EPUB 3 e valida edições para Kindle, Google Play Livros e Apple Books. |
 | [`editorial-content-production`](skills/editorial-content-production/SKILL.md) | Produz artigos, newsletters e e-books: briefing, estrutura, edição em camadas, checagem de fatos e publicação. |
 | [`video-privacy-and-redaction`](skills/video-privacy-and-redaction/SKILL.md) | Identifica e protege dados sensíveis na imagem, no áudio, nas legendas e nos metadados de vídeos. |

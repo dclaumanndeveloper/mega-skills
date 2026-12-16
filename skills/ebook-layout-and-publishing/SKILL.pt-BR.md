@@ -9,6 +9,8 @@ Para produzir a edição narrada por capítulos, use [audiobook-production-and-m
 
 Para criar a narrativa em quadros e adaptar a leitura para rolagem vertical, use [comics-and-webtoon-production](../comics-and-webtoon-production/SKILL.md).
 
+Para desenvolver a história e as ilustrações de um livro infantil por faixa etária, use [illustrated-childrens-book-production](../illustrated-childrens-book-production/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Identifique a versão aprovada, idioma, público, canais, formatos e recursos disponíveis. Preserve o original. Inventarie capítulos, notas, tabelas, ilustrações, créditos e links para conferir após a conversão.

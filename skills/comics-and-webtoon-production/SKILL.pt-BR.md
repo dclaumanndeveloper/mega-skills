@@ -5,6 +5,8 @@ description: "Use when creating comics, manga or vertical webtoons, planning pan
 
 # Produção de quadrinhos, mangás e webtoons
 
+Para desenvolver a história e as ilustrações de um livro infantil por faixa etária, use [illustrated-childrens-book-production](../illustrated-childrens-book-production/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Reúna a ideia, roteiro ou páginas existentes, público, idioma, canais e referências autorizadas. Confira direitos das artes e fontes. Defina dimensões de saída, área segura, sangria para impressão e limites de cada plataforma.

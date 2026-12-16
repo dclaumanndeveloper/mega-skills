@@ -9,6 +9,8 @@ For a narrated edition organized by chapter, use [audiobook-production-and-maste
 
 For sequential panel storytelling and vertical scrolling adaptations, use [comics-and-webtoon-production](../comics-and-webtoon-production/SKILL.md).
 
+To develop an age-specific illustrated picture book story and artwork, use [illustrated-childrens-book-production](../illustrated-childrens-book-production/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Identify the approved version, language, audience, channels, formats and available tools. Preserve the original. Inventory chapters, notes, tables, illustrations, credits and links for comparison after conversion.
