@@ -5,6 +5,8 @@ description: "Use when researching, scripting or producing a documentary film, b
 
 # Documentary production
 
+For shooting schedules, call sheets and scene-level production budgets, use [audiovisual-production-planning-and-budgeting](../audiovisual-production-planning-and-budgeting/SKILL.md).
+
 ## Part 1 — Research and planning
 
 1. Start with the topic, available materials, audience, runtime, period and location. Frame a central question and alternative hypotheses. Identify evidence that could change the narrative.

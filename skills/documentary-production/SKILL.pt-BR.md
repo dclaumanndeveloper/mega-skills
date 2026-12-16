@@ -5,6 +5,8 @@ description: "Use when researching, scripting or producing a documentary film, b
 
 # Produção de documentários
 
+Para planejar diárias, ordens do dia e orçamento por cena, use [audiovisual-production-planning-and-budgeting](../audiovisual-production-planning-and-budgeting/SKILL.md).
+
 ## Parte 1 — Pesquisa e planejamento
 
 1. Parta do tema, materiais disponíveis, público, duração, período e território. Formule uma pergunta central e hipóteses alternativas. Defina quais evidências poderiam mudar a narrativa.
