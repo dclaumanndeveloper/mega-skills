@@ -372,3 +372,5 @@ interactive-audio-guide-production	pt	test	Crie um audioguia para o museu com QR
 interactive-audio-guide-production	en	test	Build a walking tour audio guide with GPS-triggered narration and offline playback.
 radio-and-web-radio-production	pt	test	Monte a grade de uma web rádio 24 horas com rodízio musical e detecção de silêncio.
 radio-and-web-radio-production	en	test	Automate a radio station with Liquidsoap and Icecast, live DJ handoffs and emergency playlists.
+sports-broadcast-and-commentary-production	pt	test	Prepare a transmissão esportiva com narração ao vivo, placar e replays sincronizados.
+sports-broadcast-and-commentary-production	en	test	Sync a live sports scoreboard and play-by-play commentary with instant replays.
