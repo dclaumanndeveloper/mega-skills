@@ -29,6 +29,8 @@ Para transferir cartões com verificação, preparar proxies e gerar diárias pa
 
 Para reconstruir o corte aprovado com originais de câmera antes da finalização, use [video-conforming-and-online-finishing](../video-conforming-and-online-finishing/SKILL.md).
 
+Para dirigir câmeras de shows a partir de deixas musicais e coreográficas, use [multicamera-concert-and-show-production](../multicamera-concert-and-show-production/SKILL.md).
+
 ## 1. Preparar o material
 
 - Identifique objetivo, público, duração, canais, proporções, idioma e referências visuais. Receba os arquivos enviados ou localize mídias em um repositório autorizado. Fixe a revisão e baixe os ativos binários correspondentes quando estiverem em Git LFS ou releases.
