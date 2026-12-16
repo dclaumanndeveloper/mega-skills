@@ -5,6 +5,8 @@ description: "Use when breaking down scripts into production budgets, shooting s
 
 # Audiovisual production planning and budgeting
 
+To log takes and check script continuity across shooting days, use [script-supervision-and-continuity](../script-supervision-and-continuity/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Confirm script revision, deliverables, deadline, spending cap, currency, region and available resources. Identify who approves costs and changes. Record source, date and validity for each quote. Mark unknown rates pending and identify incomplete totals.

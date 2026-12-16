@@ -5,6 +5,8 @@ description: "Use when breaking down scripts into production budgets, shooting s
 
 # Planejamento e orçamento de produções audiovisuais
 
+Para registrar tomadas e conferir a continuidade do roteiro entre diárias, use [script-supervision-and-continuity](../script-supervision-and-continuity/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Confirme versão do roteiro, entregas, prazo, teto de gastos, moeda, região e recursos disponíveis. Identifique quem aprova custos e mudanças. Registre a origem, a data e a validade de cada cotação. Sinalize preços desconhecidos como pendentes e indique quais totais estão incompletos.
