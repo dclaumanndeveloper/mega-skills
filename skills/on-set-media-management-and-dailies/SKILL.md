@@ -7,6 +7,8 @@ description: "Use for on-set DIT workflows, verified camera card offloads, produ
 
 To rebuild an approved cut from camera originals before finishing, use [video-conforming-and-online-finishing](../video-conforming-and-online-finishing/SKILL.md).
 
+For planning and monitoring multichannel location sound capture, use [production-sound-and-location-recording](../production-sound-and-location-recording/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Reconcile incoming cards with camera and sound reports. Record shoot day, device, unique card ID, operator, time and receipt status. Confirm recording has stopped and access the source read-only.

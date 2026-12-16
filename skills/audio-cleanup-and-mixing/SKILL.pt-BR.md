@@ -7,6 +7,8 @@ description: "Use when restoring recorded speech or mixing and mastering audio f
 
 Para criar trilha original, ambientes ou Foley, use [sound-design-and-original-scoring](../sound-design-and-original-scoring/SKILL.md).
 
+Para planejar e monitorar a captação multicanal de som direto, use [production-sound-and-location-recording](../production-sound-and-location-recording/SKILL.md).
+
 ## Parte 1 — Leitura e diagnóstico
 
 1. Identifique fontes, trilhas, taxa de amostragem e destinos. Preserve os originais e mapeie diálogo, narração, música, efeitos e faixas alternativas.

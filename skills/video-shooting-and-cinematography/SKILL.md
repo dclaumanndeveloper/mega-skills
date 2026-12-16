@@ -19,6 +19,8 @@ To log takes and check script continuity across shooting days, use [script-super
 
 For verified card offloads, editorial proxies and review dailies, use [on-set-media-management-and-dailies](../on-set-media-management-and-dailies/SKILL.md).
 
+For planning and monitoring multichannel location sound capture, use [production-sound-and-location-recording](../production-sound-and-location-recording/SKILL.md).
+
 ## Part 1 — Review and planning
 
 1. Identify the goal, script, duration, channels, delivery aspect ratios, crew and available time. Inventory camera or smartphone, app, lenses, supports, lights, microphones, power and storage. Prioritize available equipment and verify controls supported by the device and app.

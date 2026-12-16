@@ -7,6 +7,8 @@ description: "Use when restoring recorded speech or mixing and mastering audio f
 
 For original music, ambience or Foley, use [sound-design-and-original-scoring](../sound-design-and-original-scoring/SKILL.md).
 
+For planning and monitoring multichannel location sound capture, use [production-sound-and-location-recording](../production-sound-and-location-recording/SKILL.md).
+
 ## Part 1 — Reading and diagnosis
 
 1. Identify the sources, tracks, sample rate and destinations. Preserve the originals and map dialogue, narration, music, effects and alternate tracks.
