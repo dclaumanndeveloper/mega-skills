@@ -5,6 +5,8 @@ description: "Use when composing original music scores, sonic logos, synchronize
 
 # Sound design and original scoring
 
+To prepare an international music and effects mix for dubbing, use [music-and-effects-international-mixing](../music-and-effects-international-mixing/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Read the script, watch the cut and listen to narration. Record version, duration, frame rate and sequence start. Mark times as estimates when working from a script alone.

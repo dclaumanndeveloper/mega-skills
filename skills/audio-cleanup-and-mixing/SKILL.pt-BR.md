@@ -11,6 +11,8 @@ Para planejar e monitorar a captação multicanal de som direto, use [production
 
 Para substituir falas comprometidas no idioma original em sessão de estúdio, use [automated-dialogue-replacement](../automated-dialogue-replacement/SKILL.md).
 
+Para preparar a trilha internacional de música e efeitos para dublagem, use [music-and-effects-international-mixing](../music-and-effects-international-mixing/SKILL.md).
+
 ## Parte 1 — Leitura e diagnóstico
 
 1. Identifique fontes, trilhas, taxa de amostragem e destinos. Preserve os originais e mapeie diálogo, narração, música, efeitos e faixas alternativas.

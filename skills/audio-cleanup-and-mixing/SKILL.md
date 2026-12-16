@@ -11,6 +11,8 @@ For planning and monitoring multichannel location sound capture, use [production
 
 For studio replacement of damaged dialogue in the original language, use [automated-dialogue-replacement](../automated-dialogue-replacement/SKILL.md).
 
+To prepare an international music and effects mix for dubbing, use [music-and-effects-international-mixing](../music-and-effects-international-mixing/SKILL.md).
+
 ## Part 1 — Reading and diagnosis
 
 1. Identify the sources, tracks, sample rate and destinations. Preserve the originals and map dialogue, narration, music, effects and alternate tracks.
