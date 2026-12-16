@@ -5,6 +5,8 @@ description: "Use when programming a radio station or automating 24/7 web radio 
 
 # Radio and web radio production
 
+To synchronize sports commentary, scoreboards and replays, use [sports-broadcast-and-commentary-production](../sports-broadcast-and-commentary-production/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Define station sound, audience, languages, territory, time zone and distribution channels. Inventory the library, studio, automation, server, versions and listening endpoints.

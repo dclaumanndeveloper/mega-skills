@@ -5,6 +5,8 @@ description: "Use when programming a radio station or automating 24/7 web radio 
 
 # Produção de rádio e programação de web rádios
 
+Para sincronizar narração esportiva, placar e replays, use [sports-broadcast-and-commentary-production](../sports-broadcast-and-commentary-production/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Defina identidade sonora, público, idiomas, território, fuso e canais de distribuição. Inventarie acervo, estúdio, automação, servidor, versões e pontos de escuta.
