@@ -15,6 +15,8 @@ To animate physical objects and assemble stop motion photo sequences, use [stop-
 
 To compress real events into a time-lapse or hyperlapse, use [timelapse-and-hyperlapse-production](../timelapse-and-hyperlapse-production/SKILL.md).
 
+For slow motion and impact-synchronized speed ramps, use [slow-motion-and-speed-ramping](../slow-motion-and-speed-ramping/SKILL.md).
+
 ## 1. Prepare the material
 
 - Identify goal, audience, duration, channels, aspect ratios, language and visual references. Receive the uploaded files or locate media in an authorized repository. Pin the revision and download the matching binary assets when they live in Git LFS or releases.

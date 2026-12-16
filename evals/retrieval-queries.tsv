@@ -320,3 +320,5 @@ stop-motion-animation-production	pt	test	Quero fotografar bonecos de massinha em
 stop-motion-animation-production	en	test	Assemble my numbered stop motion puppet photos with different holds per pose.
 timelapse-and-hyperlapse-production	pt	test	Calcule o intervalo para um time-lapse do pôr do sol e corrija a cintilação.
 timelapse-and-hyperlapse-production	en	test	Stabilize my walking hyperlapse photo sequence and smooth the camera path.
+slow-motion-and-speed-ramping	pt	test	Quero câmera lenta a 120 fps com uma rampa de velocidade na batida da música.
+slow-motion-and-speed-ramping	en	test	Plan a speed ramp into super slow motion at the moment of impact.
