@@ -5,6 +5,8 @@ description: "Use when organizing or versioning media assets or checking usage r
 
 # Media asset and usage rights management
 
+To archive editable projects and test reopening on another workstation, use [audiovisual-project-archiving-and-preservation](../audiovisual-project-archiving-and-preservation/SKILL.md).
+
 ## Part 1 — Reading and diagnosis
 
 1. Inventory images, videos, music, fonts, voices and other embedded assets. Record origin, rights holder or supplier, version and place of use. Include template elements and generated assets where applicable.

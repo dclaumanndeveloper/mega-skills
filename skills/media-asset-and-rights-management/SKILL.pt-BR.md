@@ -5,6 +5,8 @@ description: "Use when organizing or versioning media assets or checking usage r
 
 # Gestão de ativos e direitos de uso de mídia
 
+Para arquivar projetos editáveis e testar a reabertura em outra estação, use [audiovisual-project-archiving-and-preservation](../audiovisual-project-archiving-and-preservation/SKILL.md).
+
 ## Parte 1 — Leitura e diagnóstico
 
 1. Inventarie imagens, vídeos, músicas, fontes, vozes e outros ativos incorporados. Registre origem, titular ou fornecedor, versão e local de uso. Inclua elementos de templates e ativos gerados quando aplicável.
