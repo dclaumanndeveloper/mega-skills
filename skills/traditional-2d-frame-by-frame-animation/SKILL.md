@@ -35,6 +35,8 @@ For a 24-frame shot at 24 fps, expose four drawings for two frames each, eight d
 
 To rig layered artwork and reuse motion across shots, use [2d-character-rigging-and-cutout-animation](../2d-character-rigging-and-cutout-animation/SKILL.md).
 
+To build layered backgrounds with parallax and independent environmental motion, use [2d-background-and-multiplane-animation](../2d-background-and-multiplane-animation/SKILL.md).
+
 ## Related skills
 
 - [animated-video-script-and-storyboard](../animated-video-script-and-storyboard/SKILL.md)

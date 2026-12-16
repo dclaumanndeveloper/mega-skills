@@ -60,6 +60,8 @@ Para desenhar a ação em 2D quadro a quadro e controlar a exposição de cada d
 
 Para articular uma ilustração em camadas e reutilizar os movimentos em outros planos, use [2d-character-rigging-and-cutout-animation](../2d-character-rigging-and-cutout-animation/SKILL.md).
 
+Para criar cenários em camadas com paralaxe e movimento ambiental próprio, use [2d-background-and-multiplane-animation](../2d-background-and-multiplane-animation/SKILL.md).
+
 ## Skills relacionadas
 
 - [animated-character-consistency](../animated-character-consistency/SKILL.md) para manter personagens consistentes entre cenas.

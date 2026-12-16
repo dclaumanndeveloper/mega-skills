@@ -314,3 +314,5 @@ traditional-2d-frame-by-frame-animation	pt	test	desenhar uma animação 2D quadr
 traditional-2d-frame-by-frame-animation	en	test	draw inbetweens and clean up a hand-drawn animation using an exposure sheet
 2d-character-rigging-and-cutout-animation	pt	test	articular um personagem 2D por recortes e criar movimentos reutilizáveis no Moho
 2d-character-rigging-and-cutout-animation	en	test	rig a layered 2D character for cutout animation with mesh weights and pivots in Spine
+2d-background-and-multiplane-animation	pt	test	criar um cenário 2D com paralaxe e animar as árvores e o rio em camadas independentes
+2d-background-and-multiplane-animation	en	test	paint a looping multiplane background with parallax and moving clouds

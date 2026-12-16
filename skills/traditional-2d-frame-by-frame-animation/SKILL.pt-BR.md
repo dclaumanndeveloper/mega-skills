@@ -35,6 +35,8 @@ Em um plano de 24 quadros a 24 fps, exponha quatro desenhos por dois quadros cad
 
 Para articular uma ilustração em camadas e reutilizar os movimentos em outros planos, use [2d-character-rigging-and-cutout-animation](../2d-character-rigging-and-cutout-animation/SKILL.md).
 
+Para criar cenários em camadas com paralaxe e movimento ambiental próprio, use [2d-background-and-multiplane-animation](../2d-background-and-multiplane-animation/SKILL.md).
+
 ## Skills relacionadas
 
 - [animated-video-script-and-storyboard](../animated-video-script-and-storyboard/SKILL.md)

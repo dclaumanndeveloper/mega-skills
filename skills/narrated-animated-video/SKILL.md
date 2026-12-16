@@ -60,6 +60,8 @@ To draw 2D action frame by frame and time each drawing on an exposure sheet, use
 
 To rig layered artwork and reuse motion across shots, use [2d-character-rigging-and-cutout-animation](../2d-character-rigging-and-cutout-animation/SKILL.md).
 
+To build layered backgrounds with parallax and independent environmental motion, use [2d-background-and-multiplane-animation](../2d-background-and-multiplane-animation/SKILL.md).
+
 ## Related skills
 
 - [animated-character-consistency](../animated-character-consistency/SKILL.md) to keep characters consistent across scenes.
