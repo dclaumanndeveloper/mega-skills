@@ -11,6 +11,8 @@ Para a [identidade visual](../brand-identity-and-content-design/SKILL.md), leia 
 
 Para diagramar o manuscrito aprovado e validar as edições digitais, use [ebook-layout-and-publishing](../ebook-layout-and-publishing/SKILL.md).
 
+Para desenvolver livros didáticos e apostilas com edições do aluno e do professor, use [textbook-and-educational-workbook-production](../textbook-and-educational-workbook-production/SKILL.md).
+
 ## Parte 1 — Leitura e planejamento
 
 1. Defina o objetivo do texto (educar, atrair, converter, informar), o público e seu nível, a pergunta que o texto responde, o tom, a extensão, o prazo e como o resultado será medido.

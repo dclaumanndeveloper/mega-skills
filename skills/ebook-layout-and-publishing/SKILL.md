@@ -13,6 +13,8 @@ To develop an age-specific illustrated picture book story and artwork, use [illu
 
 For children’s activity books and coloring pages, use [childrens-activity-and-coloring-books](../childrens-activity-and-coloring-books/SKILL.md).
 
+For textbooks and workbooks with separate student and teacher editions, use [textbook-and-educational-workbook-production](../textbook-and-educational-workbook-production/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Identify the approved version, language, audience, channels, formats and available tools. Preserve the original. Inventory chapters, notes, tables, illustrations, credits and links for comparison after conversion.

@@ -13,6 +13,8 @@ Para desenvolver a história e as ilustrações de um livro infantil por faixa e
 
 Para criar livros infantis de atividades e páginas para colorir, use [childrens-activity-and-coloring-books](../childrens-activity-and-coloring-books/SKILL.md).
 
+Para desenvolver livros didáticos e apostilas com edições do aluno e do professor, use [textbook-and-educational-workbook-production](../textbook-and-educational-workbook-production/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Identifique a versão aprovada, idioma, público, canais, formatos e recursos disponíveis. Preserve o original. Inventarie capítulos, notas, tabelas, ilustrações, créditos e links para conferir após a conversão.
