@@ -25,6 +25,8 @@ To coordinate scene-specific feedback and client approval of video cuts, use [au
 
 To log takes and check script continuity across shooting days, use [script-supervision-and-continuity](../script-supervision-and-continuity/SKILL.md).
 
+For verified card offloads, editorial proxies and review dailies, use [on-set-media-management-and-dailies](../on-set-media-management-and-dailies/SKILL.md).
+
 ## 1. Prepare the material
 
 - Identify goal, audience, duration, channels, aspect ratios, language and visual references. Receive the uploaded files or locate media in an authorized repository. Pin the revision and download the matching binary assets when they live in Git LFS or releases.
