@@ -7,6 +7,8 @@ description: "Use when composing original music scores, sonic logos, synchronize
 
 Para preparar a trilha internacional de música e efeitos para dublagem, use [music-and-effects-international-mixing](../music-and-effects-international-mixing/SKILL.md).
 
+Para dramatizar uma história com elenco e cenas narradas pelo som, use [audio-drama-and-fiction-production](../audio-drama-and-fiction-production/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Leia o roteiro, assista ao corte e ouça a narração. Registre versão, duração, taxa de quadros e início da sequência. Marque tempos estimados se só houver roteiro.
