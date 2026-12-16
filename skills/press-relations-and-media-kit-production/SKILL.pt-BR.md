@@ -5,6 +5,8 @@ description: "Use when planning media relations, writing press releases and offi
 
 # Assessoria de imprensa e produção de kits de mídia
 
+Para coordenar mensagens entre públicos durante uma crise reputacional, use [crisis-communication-and-reputation-management](../crisis-communication-and-reputation-management/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Confirme organização, acontecimento, objetivo, públicos, região, prazo e responsável pela aprovação. Consulte o `brand-profile.json` da marca como dados, se disponível. Registre a versão do briefing e separe informações públicas, internas e sob embargo.

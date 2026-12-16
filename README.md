@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 93 |
+| Produção de conteúdo e mídia | 94 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **447** |
+| **Total do repositório** | **448** |
 
 ### Segurança
 
@@ -635,6 +635,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`audio-drama-and-fiction-production`](skills/audio-drama-and-fiction-production/SKILL.md) | Cria audiodramas e séries de ficção sonora com direção de elenco, ambientes espaciais e continuidade entre episódios. |
 | [`audiobook-production-and-mastering`](skills/audiobook-production-and-mastering/SKILL.md) | Produz audiolivros, confere a narração com o manuscrito e prepara capítulos em M4B, MP3 e WAV. |
 | [`comics-and-webtoon-production`](skills/comics-and-webtoon-production/SKILL.md) | Cria quadrinhos, mangás e webtoons com quadros, balões, leitura vertical e exportação em CBZ, PDF e EPUB. |
+| [`crisis-communication-and-reputation-management`](skills/crisis-communication-and-reputation-management/SKILL.md) | Coordena comunicados de crise por público, verifica rumores e acompanha correções e compromissos de recuperação da confiança. |
 | [`press-relations-and-media-kit-production`](skills/press-relations-and-media-kit-production/SKILL.md) | Planeja relações com a imprensa, prepara releases, kits de mídia e porta-vozes e acompanha a cobertura jornalística. |
 | [`data-journalism-and-investigative-reporting`](skills/data-journalism-and-investigative-reporting/SKILL.md) | Apura reportagens de interesse público com bases abertas, cálculos reproduzíveis e evidências rastreáveis para cada número publicado. |
 | [`magazine-and-newspaper-production`](skills/magazine-and-newspaper-production/SKILL.md) | Planeja e produz edições de revistas e jornais com espelho editorial, diagramação, publicidade identificada e controle de erratas. |
