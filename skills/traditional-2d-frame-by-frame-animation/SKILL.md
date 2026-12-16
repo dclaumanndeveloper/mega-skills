@@ -5,6 +5,8 @@ description: "Use when drawing traditional 2D frame-by-frame animation, timing e
 
 # Traditional 2D frame-by-frame animation
 
+To animate physical objects and assemble stop motion photo sequences, use [stop-motion-animation-production](../stop-motion-animation-production/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Read the script, storyboard, animatic and available dialogue. Identify the intent of each action, contacts and expression changes. Confirm resolution, aspect ratio, frame rate, duration and starting frame for each shot.

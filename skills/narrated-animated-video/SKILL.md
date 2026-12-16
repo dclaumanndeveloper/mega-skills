@@ -11,6 +11,8 @@ For [brand identity](../brand-identity-and-content-design/SKILL.md), read the sp
 
 For original music, ambience or Foley, use [sound-design-and-original-scoring](../sound-design-and-original-scoring/SKILL.md).
 
+To animate physical objects and assemble stop motion photo sequences, use [stop-motion-animation-production](../stop-motion-animation-production/SKILL.md).
+
 ## 1. Define story, style and voice
 
 - Identify topic, audience, language, duration, aspect ratio and destination. If details are missing that do not change the goal, use reversible defaults and record the choices. Use the files and references the user authorized.

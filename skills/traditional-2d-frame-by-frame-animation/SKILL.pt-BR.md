@@ -5,6 +5,8 @@ description: "Use when drawing traditional 2D frame-by-frame animation, timing e
 
 # Animação tradicional 2D quadro a quadro
 
+Para animar objetos físicos e montar sequências fotográficas em stop motion, use [stop-motion-animation-production](../stop-motion-animation-production/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Leia roteiro, storyboard, animatic e falas disponíveis. Identifique a intenção de cada ação, os contatos e as mudanças de expressão. Confirme resolução, proporção, taxa de quadros, duração e primeiro quadro de cada plano.

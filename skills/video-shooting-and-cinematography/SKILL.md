@@ -7,6 +7,8 @@ description: "Use when planning video shoots, directing cinematography, setting 
 
 For panoramic 180° or 360° shoots and virtual reality playback, use [immersive-video-and-vr-production](../immersive-video-and-vr-production/SKILL.md).
 
+To animate physical objects and assemble stop motion photo sequences, use [stop-motion-animation-production](../stop-motion-animation-production/SKILL.md).
+
 ## Part 1 — Review and planning
 
 1. Identify the goal, script, duration, channels, delivery aspect ratios, crew and available time. Inventory camera or smartphone, app, lenses, supports, lights, microphones, power and storage. Prioritize available equipment and verify controls supported by the device and app.

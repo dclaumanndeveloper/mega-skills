@@ -11,6 +11,8 @@ Para a [identidade visual](../brand-identity-and-content-design/SKILL.md), leia 
 
 Para criar trilha original, ambientes ou Foley, use [sound-design-and-original-scoring](../sound-design-and-original-scoring/SKILL.md).
 
+Para animar objetos físicos e montar sequências fotográficas em stop motion, use [stop-motion-animation-production](../stop-motion-animation-production/SKILL.md).
+
 ## 1. Definir história, estilo e voz
 
 - Identifique tema, público, idioma, duração, proporção e destino. Se faltarem detalhes que não alterem o objetivo, use padrões reversíveis e registre as escolhas. Use os arquivos e referências autorizados pelo usuário.

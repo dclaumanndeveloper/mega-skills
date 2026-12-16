@@ -11,6 +11,8 @@ Para a [identidade visual](../brand-identity-and-content-design/SKILL.md), leia 
 
 Para criar trilha original, ambientes ou Foley, use [sound-design-and-original-scoring](../sound-design-and-original-scoring/SKILL.md).
 
+Para animar objetos físicos e montar sequências fotográficas em stop motion, use [stop-motion-animation-production](../stop-motion-animation-production/SKILL.md).
+
 ## 1. Preparar o material
 
 - Identifique objetivo, público, duração, canais, proporções, idioma e referências visuais. Receba os arquivos enviados ou localize mídias em um repositório autorizado. Fixe a revisão e baixe os ativos binários correspondentes quando estiverem em Git LFS ou releases.
