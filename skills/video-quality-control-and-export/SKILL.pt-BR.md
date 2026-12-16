@@ -5,6 +5,8 @@ description: "Use when inspecting or exporting vertical and horizontal videos fo
 
 # Controle de qualidade e exportação de vídeos
 
+Para masterizar ou verificar um pacote DCP para projeção em cinema, use [digital-cinema-mastering-and-dcp](../digital-cinema-mastering-and-dcp/SKILL.md).
+
 ## Parte 1 — Leitura e diagnóstico
 
 1. Identifique o mestre, a linha do tempo e os destinos. Confira nas especificações atuais de cada canal proporção, resolução, taxa de quadros, codec, áudio e formatos de legenda. Registre as configurações aprovadas para cada entrega.

@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 73 |
+| Produção de conteúdo e mídia | 74 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **427** |
+| **Total do repositório** | **428** |
 
 ### Segurança
 
@@ -608,6 +608,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`visual-effects-and-compositing`](skills/visual-effects-and-compositing/SKILL.md) | Integra efeitos visuais e objetos 3D a filmagens com chroma key, rotoscopia e rastreamento de câmera. |
 | [`professional-video-editing`](skills/professional-video-editing/SKILL.md) | Edita vídeos, sincroniza gravações multicâmera, alterna planos por falante, trata áudio e cor e exporta versões para redes sociais. |
 | [`video-restoration-and-upscaling`](skills/video-restoration-and-upscaling/SKILL.md) | Restaura vídeos degradados, desentrelaça VHS e compara ampliação e interpolação com IA por trecho. |
+| [`digital-cinema-mastering-and-dcp`](skills/digital-cinema-mastering-and-dcp/SKILL.md) | Masteriza e valida pacotes DCP para cinemas e festivais, com imagem XYZ, áudio multicanal, legendas e relatório técnico. |
 | [`video-quality-control-and-export`](skills/video-quality-control-and-export/SKILL.md) | Audita nitidez, movimento e sincronismo e valida exportações verticais e horizontais. |
 | [`live-streaming-production`](skills/live-streaming-production/SKILL.md) | Planeja, executa e revisa transmissões ao vivo, com codificação, redundância, moderação, acessibilidade e pós-transmissão. |
 | [`video-color-correction-and-grading`](skills/video-color-correction-and-grading/SKILL.md) | Corrige diferenças de cor entre planos e valida o estilo visual na exportação de vídeos. |
