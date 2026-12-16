@@ -9,6 +9,8 @@ For IMF delivery of films and series to streaming distributors, use [imf-masteri
 
 For studio replacement of damaged dialogue in the original language, use [automated-dialogue-replacement](../automated-dialogue-replacement/SKILL.md).
 
+To prepare an international music and effects mix for dubbing, use [music-and-effects-international-mixing](../music-and-effects-international-mixing/SKILL.md).
+
 ## Part 1 — Reading and planning
 
 1. Identify the master video, the transcript, the available tracks and the requirements of each language, audience and destination channel. Record the duration, frame rate and caption and audio specifications.

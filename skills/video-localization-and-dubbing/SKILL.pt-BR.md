@@ -9,6 +9,8 @@ Para entregar filmes e séries em pacotes IMF a distribuidoras de streaming, use
 
 Para substituir falas comprometidas no idioma original em sessão de estúdio, use [automated-dialogue-replacement](../automated-dialogue-replacement/SKILL.md).
 
+Para preparar a trilha internacional de música e efeitos para dublagem, use [music-and-effects-international-mixing](../music-and-effects-international-mixing/SKILL.md).
+
 ## Parte 1 — Leitura e planejamento
 
 1. Identifique o vídeo mestre, a transcrição, as trilhas disponíveis e os requisitos de cada idioma, público e canal de destino. Registre a duração, a taxa de quadros e as especificações de legendas e áudio.

@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 84 |
+| Produção de conteúdo e mídia | 85 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **438** |
+| **Total do repositório** | **439** |
 
 ### Segurança
 
@@ -605,6 +605,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`immersive-video-and-vr-production`](skills/immersive-video-and-vr-production/SKILL.md) | Produz vídeos imersivos de 180° e 360° com áudio espacial e verifica a reprodução em YouTube 360°, Meta Quest e WebXR. |
 | [`audiovisual-production-planning-and-budgeting`](skills/audiovisual-production-planning-and-budgeting/SKILL.md) | Transforma roteiros em orçamentos, cronogramas e ordens do dia e recalcula custos por cena após revisões. |
 | [`video-conforming-and-online-finishing`](skills/video-conforming-and-online-finishing/SKILL.md) | Reconecta o corte aprovado aos originais de câmera e confere a montagem quadro a quadro antes da correção de cor e masterização. |
+| [`music-and-effects-international-mixing`](skills/music-and-effects-international-mixing/SKILL.md) | Prepara trilhas internacionais de música e efeitos (M&E) para dublagem, recupera sons de cena e verifica resíduos de fala. |
 | [`automated-dialogue-replacement`](skills/automated-dialogue-replacement/SKILL.md) | Prepara sessões de ADR e substitui falas comprometidas no idioma original, preservando sincronismo labial e acústica da cena. |
 | [`production-sound-and-location-recording`](skills/production-sound-and-location-recording/SKILL.md) | Planeja a captação de som direto, orienta a gravação multicanal e identifica falas que precisam ser repetidas na locação. |
 | [`on-set-media-management-and-dailies`](skills/on-set-media-management-and-dailies/SKILL.md) | Transfere e verifica cartões de câmera e som, sincroniza tomadas e prepara proxies e diárias para revisão. |

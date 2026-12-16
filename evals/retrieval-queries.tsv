@@ -344,3 +344,5 @@ production-sound-and-location-recording	pt	test	Planeje o som direto com boom e 
 production-sound-and-location-recording	en	test	Monitor production sound on location and check lavalier dropouts against the boom before requesting retakes.
 automated-dialogue-replacement	pt	test	Prepare uma sessão de ADR para regravar falas em estúdio e manter a acústica da cena.
 automated-dialogue-replacement	en	test	Build an ADR cue sheet for damaged dialogue and match studio retakes to lip movements.
+music-and-effects-international-mixing	pt	test	Prepare uma trilha internacional M&E para dublagem e recupere os passos perdidos ao retirar a fala.
+music-and-effects-international-mixing	en	test	Check the fully filled international music and effects mix for missing production effects and dialogue bleed.
