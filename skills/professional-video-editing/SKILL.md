@@ -27,6 +27,8 @@ To log takes and check script continuity across shooting days, use [script-super
 
 For verified card offloads, editorial proxies and review dailies, use [on-set-media-management-and-dailies](../on-set-media-management-and-dailies/SKILL.md).
 
+To rebuild an approved cut from camera originals before finishing, use [video-conforming-and-online-finishing](../video-conforming-and-online-finishing/SKILL.md).
+
 ## 1. Prepare the material
 
 - Identify goal, audience, duration, channels, aspect ratios, language and visual references. Receive the uploaded files or locate media in an authorized repository. Pin the revision and download the matching binary assets when they live in Git LFS or releases.

@@ -5,6 +5,8 @@ description: "Use for on-set DIT workflows, verified camera card offloads, produ
 
 # On-set media management and dailies (DIT)
 
+To rebuild an approved cut from camera originals before finishing, use [video-conforming-and-online-finishing](../video-conforming-and-online-finishing/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Reconcile incoming cards with camera and sound reports. Record shoot day, device, unique card ID, operator, time and receipt status. Confirm recording has stopped and access the source read-only.

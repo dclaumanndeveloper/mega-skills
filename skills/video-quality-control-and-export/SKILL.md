@@ -13,6 +13,8 @@ For adaptive HLS or MPEG-DASH delivery of recorded video, use [adaptive-video-st
 
 To coordinate scene-specific feedback and client approval of video cuts, use [audiovisual-review-and-approval](../audiovisual-review-and-approval/SKILL.md).
 
+To rebuild an approved cut from camera originals before finishing, use [video-conforming-and-online-finishing](../video-conforming-and-online-finishing/SKILL.md).
+
 ## Part 1 — Reading and diagnosis
 
 1. Identify the master, the timeline and the destinations. Check each channel's current specifications for aspect ratio, resolution, frame rate, codec, audio and caption formats. Record the approved settings for each delivery.

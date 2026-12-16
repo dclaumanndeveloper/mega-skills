@@ -338,3 +338,5 @@ script-supervision-and-continuity	pt	test	Atue como continuísta e confira figur
 script-supervision-and-continuity	en	test	Build a script supervisor take log from slates and flag missing coverage across shooting days.
 on-set-media-management-and-dailies	pt	test	Confira as cópias dos cartões de câmera no set e prepare proxies e diárias sincronizadas.
 on-set-media-management-and-dailies	en	test	Run verified camera card offloads and prepare synced dailies and editorial proxies.
+video-conforming-and-online-finishing	pt	test	Conforme a montagem aprovada em XML e substitua os proxies pelos originais antes da correção de cor.
+video-conforming-and-online-finishing	en	test	Conform my locked offline edit to camera originals and check the EDL frame by frame before grading.

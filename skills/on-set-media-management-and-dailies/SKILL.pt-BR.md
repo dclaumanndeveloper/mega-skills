@@ -5,6 +5,8 @@ description: "Use for on-set DIT workflows, verified camera card offloads, produ
 
 # Gestão de mídia no set e preparação de diárias (DIT)
 
+Para reconstruir o corte aprovado com originais de câmera antes da finalização, use [video-conforming-and-online-finishing](../video-conforming-and-online-finishing/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Confronte os cartões recebidos com os boletins de câmera e som. Registre diária, dispositivo, ID único do cartão, operador, horário e estado de recebimento. Confirme o encerramento da gravação e use acesso somente para leitura na origem.
