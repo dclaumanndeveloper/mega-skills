@@ -15,6 +15,8 @@ Para animar objetos físicos e montar sequências fotográficas em stop motion, 
 
 Para condensar eventos reais em time-lapse ou hyperlapse, use [timelapse-and-hyperlapse-production](../timelapse-and-hyperlapse-production/SKILL.md).
 
+Para câmera lenta e rampas de velocidade sincronizadas com impactos, use [slow-motion-and-speed-ramping](../slow-motion-and-speed-ramping/SKILL.md).
+
 ## 1. Preparar o material
 
 - Identifique objetivo, público, duração, canais, proporções, idioma e referências visuais. Receba os arquivos enviados ou localize mídias em um repositório autorizado. Fixe a revisão e baixe os ativos binários correspondentes quando estiverem em Git LFS ou releases.

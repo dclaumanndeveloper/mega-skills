@@ -5,6 +5,8 @@ description: "Use when restoring degraded footage, deinterlacing VHS transfers, 
 
 # Video restoration and upscaling
 
+For slow motion and impact-synchronized speed ramps, use [slow-motion-and-speed-ramping](../slow-motion-and-speed-ramping/SKILL.md).
+
 ## Part 1 — Analysis and diagnosis
 
 1. Locate the best available master, project and transfer. Preserve originals, record provenance and permissions and work on copies. Confirm destination, aesthetic intent and documentary fidelity requirements.

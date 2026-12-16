@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 72 |
+| Produção de conteúdo e mídia | 73 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **426** |
+| **Total do repositório** | **427** |
 
 ### Segurança
 
@@ -655,6 +655,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`cloth-hair-and-fur-simulation`](skills/cloth-hair-and-fur-simulation/SKILL.md) | Simula roupas, cabelos e pelos em personagens 3D, corrige colisões e valida caches de animação. |
 | [`2d-background-and-multiplane-animation`](skills/2d-background-and-multiplane-animation/SKILL.md) | Cria cenários 2D em camadas com paralaxe, fundos contínuos e animação independente de elementos ambientais. |
 | [`2d-character-rigging-and-cutout-animation`](skills/2d-character-rigging-and-cutout-animation/SKILL.md) | Articula personagens 2D por recortes, configura pivôs e deformadores e organiza movimentos reutilizáveis. |
+| [`slow-motion-and-speed-ramping`](skills/slow-motion-and-speed-ramping/SKILL.md) | Planeja gravações em alta taxa de quadros e cria câmera lenta e rampas de velocidade sincronizadas com impactos e batidas musicais. |
 | [`timelapse-and-hyperlapse-production`](skills/timelapse-and-hyperlapse-production/SKILL.md) | Calcula intervalos de captura, estabiliza trajetórias de hyperlapse e monta time-lapses de fotos ou vídeos com correção de cintilação. |
 | [`stop-motion-animation-production`](skills/stop-motion-animation-production/SKILL.md) | Planeja poses, orienta a captura de objetos físicos e monta sequências fotográficas em stop motion com controle de continuidade e sincronização sonora. |
 | [`traditional-2d-frame-by-frame-animation`](skills/traditional-2d-frame-by-frame-animation/SKILL.md) | Planeja e produz animação 2D quadro a quadro com folha de exposição, desenhos intermediários, limpeza de traços e colorização. |

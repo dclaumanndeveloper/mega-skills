@@ -5,6 +5,8 @@ description: "Use when restoring degraded footage, deinterlacing VHS transfers, 
 
 # Restauração e ampliação de vídeos
 
+Para câmera lenta e rampas de velocidade sincronizadas com impactos, use [slow-motion-and-speed-ramping](../slow-motion-and-speed-ramping/SKILL.md).
+
 ## Parte 1 — Análise e diagnóstico
 
 1. Localize o melhor mestre, projeto e digitalização disponíveis. Preserve os originais, registre origem e permissões e trabalhe em cópia. Confirme destino, intenção estética e exigência de fidelidade documental.

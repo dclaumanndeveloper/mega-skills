@@ -5,6 +5,8 @@ description: "Use when planning time-lapse intervalometer capture, stabilizing m
 
 # Produção de time-lapse e hyperlapse
 
+Para câmera lenta e rampas de velocidade sincronizadas com impactos, use [slow-motion-and-speed-ramping](../slow-motion-and-speed-ramping/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Identifique a origem (nova captura, fotos ou vídeo), o evento, a duração real T em segundos, a duração final D, a taxa F em fps e a resolução. Escolha câmera fixa para time-lapse ou percurso com referência visual estável para hyperlapse.
