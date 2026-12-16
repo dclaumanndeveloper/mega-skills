@@ -7,6 +7,8 @@ description: "Use when inspecting or exporting vertical and horizontal videos fo
 
 To master or verify a DCP for theatrical projection, use [digital-cinema-mastering-and-dcp](../digital-cinema-mastering-and-dcp/SKILL.md).
 
+For IMF delivery of films and series to streaming distributors, use [imf-mastering-and-streaming-delivery](../imf-mastering-and-streaming-delivery/SKILL.md).
+
 ## Part 1 — Reading and diagnosis
 
 1. Identify the master, the timeline and the destinations. Check each channel's current specifications for aspect ratio, resolution, frame rate, codec, audio and caption formats. Record the approved settings for each delivery.

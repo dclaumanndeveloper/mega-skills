@@ -324,3 +324,5 @@ slow-motion-and-speed-ramping	pt	test	Quero câmera lenta a 120 fps com uma ramp
 slow-motion-and-speed-ramping	en	test	Plan a speed ramp into super slow motion at the moment of impact.
 digital-cinema-mastering-and-dcp	pt	test	Preciso masterizar um DCP 2K Flat com legendas para um festival de cinema.
 digital-cinema-mastering-and-dcp	en	test	Verify the CPL references and packing list hashes in a Digital Cinema Package before theatrical projection.
+imf-mastering-and-streaming-delivery	pt	test	Preciso entregar um pacote IMF suplementar com nova dublagem de um episódio para streaming.
+imf-mastering-and-streaming-delivery	en	test	Validate the IMF composition and referenced base tracks for a streaming distributor under SMPTE ST 2067.

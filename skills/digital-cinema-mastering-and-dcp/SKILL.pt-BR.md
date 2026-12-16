@@ -5,6 +5,8 @@ description: "Use when mastering or verifying a Digital Cinema Package (DCP) for
 
 # Masterização para cinema digital e entrega DCP
 
+Para entregar filmes e séries em pacotes IMF a distribuidoras de streaming, use [imf-mastering-and-streaming-delivery](../imf-mastering-and-streaming-delivery/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Obtenha a ficha técnica da sala ou do festival. Registre perfil SMPTE ou Interop, resolução, taxa de quadros aceita, limite de dados, idiomas, criptografia e meio de entrega. Marque requisitos desconhecidos como pendentes antes de fechar a versão.
