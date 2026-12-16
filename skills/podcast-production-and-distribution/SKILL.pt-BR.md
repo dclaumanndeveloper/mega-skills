@@ -11,6 +11,8 @@ Para pesquisar o convidado e montar o roteiro de perguntas, use [interview-resea
 
 Para criar trilha original, ambientes ou Foley, use [sound-design-and-original-scoring](../sound-design-and-original-scoring/SKILL.md).
 
+Para dramatizar uma história com elenco e cenas narradas pelo som, use [audio-drama-and-fiction-production](../audio-drama-and-fiction-production/SKILL.md).
+
 ## Parte 1 — Leitura e diagnóstico
 
 1. Defina o formato do programa, o público, a periodicidade, a duração e a voz editorial. Registre a estrutura do episódio (abertura, blocos, chamadas e encerramento), o uso de convidados, patrocínios e música, e quem aprova cada etapa.

@@ -346,3 +346,5 @@ automated-dialogue-replacement	pt	test	Prepare uma sessão de ADR para regravar 
 automated-dialogue-replacement	en	test	Build an ADR cue sheet for damaged dialogue and match studio retakes to lip movements.
 music-and-effects-international-mixing	pt	test	Prepare uma trilha internacional M&E para dublagem e recupere os passos perdidos ao retirar a fala.
 music-and-effects-international-mixing	en	test	Check the fully filled international music and effects mix for missing production effects and dialogue bleed.
+audio-drama-and-fiction-production	pt	test	Crie uma radionovela em três episódios com múltiplos personagens e ambientes imersivos.
+audio-drama-and-fiction-production	en	test	Produce a serialized audio drama with an ensemble cast and spatial staging.

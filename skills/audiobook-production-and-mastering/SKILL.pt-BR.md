@@ -5,6 +5,8 @@ description: "Use when producing or mastering an audiobook from a manuscript, ch
 
 # Produção e masterização de audiolivros
 
+Para dramatizar uma história com elenco e cenas narradas pelo som, use [audio-drama-and-fiction-production](../audio-drama-and-fiction-production/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Identifique edição, idioma, público e canais. Confirme direitos de adaptação sonora, distribuição e uso das vozes. Só envie texto ou gravações a terceiros com autorização para esse processamento.

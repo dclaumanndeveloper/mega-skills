@@ -7,6 +7,8 @@ description: "Use when composing original music scores, sonic logos, synchronize
 
 To prepare an international music and effects mix for dubbing, use [music-and-effects-international-mixing](../music-and-effects-international-mixing/SKILL.md).
 
+To dramatize a story with an ensemble cast and scenes conveyed through sound, use [audio-drama-and-fiction-production](../audio-drama-and-fiction-production/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Read the script, watch the cut and listen to narration. Record version, duration, frame rate and sequence start. Mark times as estimates when working from a script alone.
