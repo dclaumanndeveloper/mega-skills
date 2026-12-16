@@ -5,6 +5,8 @@ description: "Use when mastering or verifying a Digital Cinema Package (DCP) for
 
 # Digital cinema mastering and DCP delivery
 
+For IMF delivery of films and series to streaming distributors, use [imf-mastering-and-streaming-delivery](../imf-mastering-and-streaming-delivery/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Obtain the venue or festival specifications. Record SMPTE or Interop profile, resolution, accepted edit rate, bitrate cap, languages, encryption and delivery medium. Flag unknown requirements before locking the version.

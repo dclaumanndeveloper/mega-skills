@@ -5,6 +5,8 @@ description: "Use when localizing a video with translated captions or dubbed aud
 
 # Video localization with captions and dubbing
 
+For IMF delivery of films and series to streaming distributors, use [imf-mastering-and-streaming-delivery](../imf-mastering-and-streaming-delivery/SKILL.md).
+
 ## Part 1 — Reading and planning
 
 1. Identify the master video, the transcript, the available tracks and the requirements of each language, audience and destination channel. Record the duration, frame rate and caption and audio specifications.

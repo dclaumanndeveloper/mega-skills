@@ -5,6 +5,8 @@ description: "Use when localizing a video with translated captions or dubbed aud
 
 # Localização de vídeos com legendas e dublagem
 
+Para entregar filmes e séries em pacotes IMF a distribuidoras de streaming, use [imf-mastering-and-streaming-delivery](../imf-mastering-and-streaming-delivery/SKILL.md).
+
 ## Parte 1 — Leitura e planejamento
 
 1. Identifique o vídeo mestre, a transcrição, as trilhas disponíveis e os requisitos de cada idioma, público e canal de destino. Registre a duração, a taxa de quadros e as especificações de legendas e áudio.
