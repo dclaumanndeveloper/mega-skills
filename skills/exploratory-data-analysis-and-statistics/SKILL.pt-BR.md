@@ -7,6 +7,8 @@ description: "Use when exploring a dataset to answer a question: profiling data,
 
 Esta skill trata de **responder perguntas com dados existentes**. Experimentos controlados ficam em [ab-testing-experimentation](../ab-testing-experimentation/SKILL.md), a qualidade e validação de dados em [data-quality-validation](../data-quality-validation/SKILL.md), gráficos e painéis em [data-visualization-and-dashboards](../data-visualization-and-dashboards/SKILL.md), amostragem reprodutível em [reproducible-data-sampling](../reproducible-data-sampling/SKILL.md) e modelos preditivos em [machine-learning-development](../machine-learning-development/SKILL.md).
 
+Para apurar reportagens de interesse público com dados e cálculos rastreáveis, use [data-journalism-and-investigative-reporting](../data-journalism-and-investigative-reporting/SKILL.md).
+
 ## Parte 1 — Leitura e planejamento
 
 1. Reescreva a pergunta de forma verificável ("o desconto aumenta a recompra em 90 dias?") e registre a decisão que a resposta apoia, a população de interesse, o período e o que seria uma resposta útil. Anote o que já se acredita para reconhecer viés de confirmação.

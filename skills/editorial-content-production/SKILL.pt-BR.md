@@ -15,6 +15,8 @@ Para desenvolver livros didáticos e apostilas com edições do aluno e do profe
 
 Para planejar e fechar uma edição completa de revista ou jornal, use [magazine-and-newspaper-production](../magazine-and-newspaper-production/SKILL.md).
 
+Para apurar reportagens de interesse público com dados e cálculos rastreáveis, use [data-journalism-and-investigative-reporting](../data-journalism-and-investigative-reporting/SKILL.md).
+
 ## Parte 1 — Leitura e planejamento
 
 1. Defina o objetivo do texto (educar, atrair, converter, informar), o público e seu nível, a pergunta que o texto responde, o tom, a extensão, o prazo e como o resultado será medido.

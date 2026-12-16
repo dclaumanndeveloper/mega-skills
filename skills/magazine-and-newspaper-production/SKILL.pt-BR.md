@@ -5,6 +5,8 @@ description: "Use when planning and producing complete magazine or newspaper iss
 
 # Produção de revistas e jornais
 
+Para apurar reportagens de interesse público com dados e cálculos rastreáveis, use [data-journalism-and-investigative-reporting](../data-journalism-and-investigative-reporting/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Parta do tema, público e número de páginas. Confirme título, linha editorial, periodicidade, data de corte das informações, formatos e circulação. Identifique a edição por número, data e versão. Registre premissas e diferencie uma proposta de edição de uma publicação confirmada.
