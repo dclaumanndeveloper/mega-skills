@@ -5,6 +5,8 @@ description: "Use when recording production sound on location, choosing boom and
 
 # Som direto e gravação em locação
 
+Para substituir falas comprometidas no idioma original em sessão de estúdio, use [automated-dialogue-replacement](../automated-dialogue-replacement/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Leia roteiro e plano de filmagem. Identifique falas simultâneas, deslocamentos, enquadramentos, mudanças de intensidade e sons ambientes necessários. Confirme autorização para gravar, formatos de entrega e quem opera os equipamentos.

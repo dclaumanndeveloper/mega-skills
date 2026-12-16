@@ -9,6 +9,8 @@ For original music, ambience or Foley, use [sound-design-and-original-scoring](.
 
 For planning and monitoring multichannel location sound capture, use [production-sound-and-location-recording](../production-sound-and-location-recording/SKILL.md).
 
+For studio replacement of damaged dialogue in the original language, use [automated-dialogue-replacement](../automated-dialogue-replacement/SKILL.md).
+
 ## Part 1 — Reading and diagnosis
 
 1. Identify the sources, tracks, sample rate and destinations. Preserve the originals and map dialogue, narration, music, effects and alternate tracks.

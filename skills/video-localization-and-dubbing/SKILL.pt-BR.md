@@ -7,6 +7,8 @@ description: "Use when localizing a video with translated captions or dubbed aud
 
 Para entregar filmes e séries em pacotes IMF a distribuidoras de streaming, use [imf-mastering-and-streaming-delivery](../imf-mastering-and-streaming-delivery/SKILL.md).
 
+Para substituir falas comprometidas no idioma original em sessão de estúdio, use [automated-dialogue-replacement](../automated-dialogue-replacement/SKILL.md).
+
 ## Parte 1 — Leitura e planejamento
 
 1. Identifique o vídeo mestre, a transcrição, as trilhas disponíveis e os requisitos de cada idioma, público e canal de destino. Registre a duração, a taxa de quadros e as especificações de legendas e áudio.
