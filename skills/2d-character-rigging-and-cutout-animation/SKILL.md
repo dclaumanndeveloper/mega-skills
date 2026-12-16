@@ -33,6 +33,8 @@ Deliver layered artwork, editable rig, control map, motion library and per-targe
 
 For a reusable wave, pivot the arm at the shoulder, bend the elbow and delay the wrist. When the hand crosses the face, check draw order. Apply the wave in another shot and verify that the existing facial expression is preserved.
 
+To build layered backgrounds with parallax and independent environmental motion, use [2d-background-and-multiplane-animation](../2d-background-and-multiplane-animation/SKILL.md).
+
 ## Related skills
 
 - [traditional-2d-frame-by-frame-animation](../traditional-2d-frame-by-frame-animation/SKILL.md)

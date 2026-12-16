@@ -33,6 +33,8 @@ Entregue arte em camadas, rig editável, mapa de controles, biblioteca de movime
 
 Para um aceno reutilizável, fixe o pivô do braço no ombro, dobre o cotovelo e atrase o punho. Ao passar a mão diante do rosto, confira a ordem das camadas. Aplique o aceno em outro plano e verifique se a expressão facial existente foi preservada.
 
+Para criar cenários em camadas com paralaxe e movimento ambiental próprio, use [2d-background-and-multiplane-animation](../2d-background-and-multiplane-animation/SKILL.md).
+
 ## Skills relacionadas
 
 - [traditional-2d-frame-by-frame-animation](../traditional-2d-frame-by-frame-animation/SKILL.md)
