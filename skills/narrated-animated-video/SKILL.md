@@ -13,6 +13,8 @@ For original music, ambience or Foley, use [sound-design-and-original-scoring](.
 
 To animate physical objects and assemble stop motion photo sequences, use [stop-motion-animation-production](../stop-motion-animation-production/SKILL.md).
 
+For stories where decisions change scenes and endings, use [interactive-branching-storytelling](../interactive-branching-storytelling/SKILL.md).
+
 ## 1. Define story, style and voice
 
 - Identify topic, audience, language, duration, aspect ratio and destination. If details are missing that do not change the goal, use reversible defaults and record the choices. Use the files and references the user authorized.
