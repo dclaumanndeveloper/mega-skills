@@ -7,6 +7,8 @@ description: "Use when planning, running, or reviewing live video streams, inclu
 
 This skill covers **real-time video**. Editing recordings lives in `../professional-video-editing/SKILL.md`, exporting and quality control of files in `../video-quality-control-and-export/SKILL.md` and publishing ready content in `../social-content-publishing/SKILL.md`.
 
+For adaptive HLS or MPEG-DASH delivery of recorded video, use [adaptive-video-streaming-and-vod](../adaptive-video-streaming-and-vod/SKILL.md).
+
 ## Part 1 — Reading and diagnosis
 
 1. Define the goal, the audience, the destination platform, the duration, the date and the event's requirements: interactivity, chat, sponsorship, content with third-party rights and the need for recording. Record who is responsible for production, technical, moderation and content.

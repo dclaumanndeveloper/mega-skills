@@ -326,3 +326,5 @@ digital-cinema-mastering-and-dcp	pt	test	Preciso masterizar um DCP 2K Flat com l
 digital-cinema-mastering-and-dcp	en	test	Verify the CPL references and packing list hashes in a Digital Cinema Package before theatrical projection.
 imf-mastering-and-streaming-delivery	pt	test	Preciso entregar um pacote IMF suplementar com nova dublagem de um episódio para streaming.
 imf-mastering-and-streaming-delivery	en	test	Validate the IMF composition and referenced base tracks for a streaming distributor under SMPTE ST 2067.
+adaptive-video-streaming-and-vod	pt	test	Quero vídeo sob demanda com troca automática de qualidade em HLS para conexões lentas.
+adaptive-video-streaming-and-vod	en	test	Package adaptive bitrate VOD as MPEG-DASH and HLS with shared CMAF segments.
