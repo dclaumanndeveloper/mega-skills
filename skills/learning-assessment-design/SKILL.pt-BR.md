@@ -5,6 +5,8 @@ description: "Use when creating or reviewing quizzes, practical assessments, que
 
 # Criação e validação de avaliações educacionais
 
+Para criar livros infantis de atividades e páginas para colorir, use [childrens-activity-and-coloring-books](../childrens-activity-and-coloring-books/SKILL.md).
+
 ## Parte 1 — Leitura e planejamento
 
 1. Identifique o público, os objetivos observáveis e a finalidade da avaliação. Diferencie diagnóstico de conhecimentos prévios, prática com feedback e decisão de aprovação. Registre restrições de duração, recursos permitidos, tentativas, acomodações e entrega no LMS.

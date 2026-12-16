@@ -11,6 +11,8 @@ For sequential panel storytelling and vertical scrolling adaptations, use [comic
 
 To develop an age-specific illustrated picture book story and artwork, use [illustrated-childrens-book-production](../illustrated-childrens-book-production/SKILL.md).
 
+For children’s activity books and coloring pages, use [childrens-activity-and-coloring-books](../childrens-activity-and-coloring-books/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Identify the approved version, language, audience, channels, formats and available tools. Preserve the original. Inventory chapters, notes, tables, illustrations, credits and links for comparison after conversion.
