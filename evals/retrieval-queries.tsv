@@ -370,3 +370,5 @@ event-scripting-and-stage-management	pt	test	Monte um roteiro para mestre de cer
 event-scripting-and-stage-management	en	test	Write an emcee script and a minute-by-minute run of show with stage cues for a hybrid conference.
 interactive-audio-guide-production	pt	test	Crie um audioguia para o museu com QR Code por sala e reprodução offline.
 interactive-audio-guide-production	en	test	Build a walking tour audio guide with GPS-triggered narration and offline playback.
+radio-and-web-radio-production	pt	test	Monte a grade de uma web rádio 24 horas com rodízio musical e detecção de silêncio.
+radio-and-web-radio-production	en	test	Automate a radio station with Liquidsoap and Icecast, live DJ handoffs and emergency playlists.

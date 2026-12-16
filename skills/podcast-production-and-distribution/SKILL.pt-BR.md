@@ -13,6 +13,8 @@ Para criar trilha original, ambientes ou Foley, use [sound-design-and-original-s
 
 Para dramatizar uma história com elenco e cenas narradas pelo som, use [audio-drama-and-fiction-production](../audio-drama-and-fiction-production/SKILL.md).
 
+Para programar uma emissora de rádio com transmissão contínua, use [radio-and-web-radio-production](../radio-and-web-radio-production/SKILL.md).
+
 ## Parte 1 — Leitura e diagnóstico
 
 1. Defina o formato do programa, o público, a periodicidade, a duração e a voz editorial. Registre a estrutura do episódio (abertura, blocos, chamadas e encerramento), o uso de convidados, patrocínios e música, e quem aprova cada etapa.

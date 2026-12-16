@@ -13,6 +13,8 @@ For original music, ambience or Foley, use [sound-design-and-original-scoring](.
 
 To dramatize a story with an ensemble cast and scenes conveyed through sound, use [audio-drama-and-fiction-production](../audio-drama-and-fiction-production/SKILL.md).
 
+For continuous radio station programming, use [radio-and-web-radio-production](../radio-and-web-radio-production/SKILL.md).
+
 ## Part 1 — Reading and diagnosis
 
 1. Define the show's format, audience, cadence, duration and editorial voice. Record the episode structure (opening, blocks, calls and close), the use of guests, sponsorships and music, and who approves each stage.
