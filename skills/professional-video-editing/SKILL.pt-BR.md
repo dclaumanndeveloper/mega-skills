@@ -21,6 +21,8 @@ Para masterizar ou verificar um pacote DCP para projeção em cinema, use [digit
 
 Para arquivar projetos editáveis e testar a reabertura em outra estação, use [audiovisual-project-archiving-and-preservation](../audiovisual-project-archiving-and-preservation/SKILL.md).
 
+Para coordenar comentários por cena e aprovação de cortes pelo cliente, use [audiovisual-review-and-approval](../audiovisual-review-and-approval/SKILL.md).
+
 ## 1. Preparar o material
 
 - Identifique objetivo, público, duração, canais, proporções, idioma e referências visuais. Receba os arquivos enviados ou localize mídias em um repositório autorizado. Fixe a revisão e baixe os ativos binários correspondentes quando estiverem em Git LFS ou releases.

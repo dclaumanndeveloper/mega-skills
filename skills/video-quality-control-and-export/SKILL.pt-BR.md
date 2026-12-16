@@ -11,6 +11,8 @@ Para entregar filmes e séries em pacotes IMF a distribuidoras de streaming, use
 
 Para distribuir vídeos gravados com qualidade adaptativa em HLS ou MPEG-DASH, use [adaptive-video-streaming-and-vod](../adaptive-video-streaming-and-vod/SKILL.md).
 
+Para coordenar comentários por cena e aprovação de cortes pelo cliente, use [audiovisual-review-and-approval](../audiovisual-review-and-approval/SKILL.md).
+
 ## Parte 1 — Leitura e diagnóstico
 
 1. Identifique o mestre, a linha do tempo e os destinos. Confira nas especificações atuais de cada canal proporção, resolução, taxa de quadros, codec, áudio e formatos de legenda. Registre as configurações aprovadas para cada entrega.

@@ -21,6 +21,8 @@ To master or verify a DCP for theatrical projection, use [digital-cinema-masteri
 
 To archive editable projects and test reopening on another workstation, use [audiovisual-project-archiving-and-preservation](../audiovisual-project-archiving-and-preservation/SKILL.md).
 
+To coordinate scene-specific feedback and client approval of video cuts, use [audiovisual-review-and-approval](../audiovisual-review-and-approval/SKILL.md).
+
 ## 1. Prepare the material
 
 - Identify goal, audience, duration, channels, aspect ratios, language and visual references. Receive the uploaded files or locate media in an authorized repository. Pin the revision and download the matching binary assets when they live in Git LFS or releases.
