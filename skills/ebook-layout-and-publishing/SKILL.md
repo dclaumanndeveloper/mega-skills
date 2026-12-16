@@ -15,6 +15,8 @@ For children’s activity books and coloring pages, use [childrens-activity-and-
 
 For textbooks and workbooks with separate student and teacher editions, use [textbook-and-educational-workbook-production](../textbook-and-educational-workbook-production/SKILL.md).
 
+To plan and close a complete magazine or newspaper issue, use [magazine-and-newspaper-production](../magazine-and-newspaper-production/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Identify the approved version, language, audience, channels, formats and available tools. Preserve the original. Inventory chapters, notes, tables, illustrations, credits and links for comparison after conversion.

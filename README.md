@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 90 |
+| Produção de conteúdo e mídia | 91 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **444** |
+| **Total do repositório** | **445** |
 
 ### Segurança
 
@@ -635,6 +635,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`audio-drama-and-fiction-production`](skills/audio-drama-and-fiction-production/SKILL.md) | Cria audiodramas e séries de ficção sonora com direção de elenco, ambientes espaciais e continuidade entre episódios. |
 | [`audiobook-production-and-mastering`](skills/audiobook-production-and-mastering/SKILL.md) | Produz audiolivros, confere a narração com o manuscrito e prepara capítulos em M4B, MP3 e WAV. |
 | [`comics-and-webtoon-production`](skills/comics-and-webtoon-production/SKILL.md) | Cria quadrinhos, mangás e webtoons com quadros, balões, leitura vertical e exportação em CBZ, PDF e EPUB. |
+| [`magazine-and-newspaper-production`](skills/magazine-and-newspaper-production/SKILL.md) | Planeja e produz edições de revistas e jornais com espelho editorial, diagramação, publicidade identificada e controle de erratas. |
 | [`textbook-and-educational-workbook-production`](skills/textbook-and-educational-workbook-production/SKILL.md) | Cria livros didáticos e apostilas com matriz curricular, edição do aluno e manual do professor com gabaritos comentados. |
 | [`childrens-activity-and-coloring-books`](skills/childrens-activity-and-coloring-books/SKILL.md) | Cria livros infantis de atividades e desenhos para colorir com dificuldade progressiva e gabaritos verificados. |
 | [`illustrated-childrens-book-production`](skills/illustrated-childrens-book-production/SKILL.md) | Cria livros infantis ilustrados por faixa etária, coordenando texto, imagens, viradas de página e leitura acessível. |
