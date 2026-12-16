@@ -5,6 +5,8 @@ description: "Use when auditing or producing descriptive captions or audio descr
 
 # Acessibilidade em vídeos e áudios
 
+Para criar audioguias com narração por parada e navegação pelo percurso, use [interactive-audio-guide-production](../interactive-audio-guide-production/SKILL.md).
+
 ## Parte 1 — Leitura e diagnóstico
 
 1. Identifique o público, o idioma e o player de destino. Revise o vídeo, a transcrição e as trilhas e localize falas, sons relevantes, informações visuais essenciais e pausas disponíveis.

@@ -368,3 +368,5 @@ speechwriting-and-public-speaking	pt	test	Escreva um discurso de formatura e ava
 speechwriting-and-public-speaking	en	test	Coach my public speaking and shorten my keynote speech to fit the time slot.
 event-scripting-and-stage-management	pt	test	Monte um roteiro para mestre de cerimônias com entradas de palco e cronograma da premiação.
 event-scripting-and-stage-management	en	test	Write an emcee script and a minute-by-minute run of show with stage cues for a hybrid conference.
+interactive-audio-guide-production	pt	test	Crie um audioguia para o museu com QR Code por sala e reprodução offline.
+interactive-audio-guide-production	en	test	Build a walking tour audio guide with GPS-triggered narration and offline playback.
