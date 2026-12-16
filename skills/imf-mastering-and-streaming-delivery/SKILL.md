@@ -5,6 +5,8 @@ description: "Use when authoring or validating Interoperable Master Format (IMF)
 
 # IMF mastering and streaming delivery
 
+For adaptive HLS or MPEG-DASH delivery of recorded video, use [adaptive-video-streaming-and-vod](../adaptive-video-streaming-and-vod/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Obtain the recipient specification and record its revision, SMPTE ST 2067 application (such as App #2E), additional constraints and delivery method. Without a current specification, limit findings to known requirements and list unresolved decisions.

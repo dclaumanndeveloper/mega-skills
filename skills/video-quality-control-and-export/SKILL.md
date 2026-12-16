@@ -9,6 +9,8 @@ To master or verify a DCP for theatrical projection, use [digital-cinema-masteri
 
 For IMF delivery of films and series to streaming distributors, use [imf-mastering-and-streaming-delivery](../imf-mastering-and-streaming-delivery/SKILL.md).
 
+For adaptive HLS or MPEG-DASH delivery of recorded video, use [adaptive-video-streaming-and-vod](../adaptive-video-streaming-and-vod/SKILL.md).
+
 ## Part 1 — Reading and diagnosis
 
 1. Identify the master, the timeline and the destinations. Check each channel's current specifications for aspect ratio, resolution, frame rate, codec, audio and caption formats. Record the approved settings for each delivery.

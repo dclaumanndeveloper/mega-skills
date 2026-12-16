@@ -5,6 +5,8 @@ description: "Use when authoring or validating Interoperable Master Format (IMF)
 
 # Masterização IMF para plataformas de streaming
 
+Para distribuir vídeos gravados com qualidade adaptativa em HLS ou MPEG-DASH, use [adaptive-video-streaming-and-vod](../adaptive-video-streaming-and-vod/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Obtenha a especificação do destinatário e registre revisão, aplicação da família SMPTE ST 2067 (como App #2E), restrições adicionais e forma de entrega. Sem a ficha vigente, limite o parecer aos requisitos conhecidos e liste as decisões pendentes.
