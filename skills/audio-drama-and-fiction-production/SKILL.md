@@ -5,6 +5,8 @@ description: "Use when writing and producing audio drama, radio plays or seriali
 
 # Audio drama and serialized fiction production
 
+For stories where decisions change scenes and endings, use [interactive-branching-storytelling](../interactive-branching-storytelling/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Start from a theme or authorized text. Given only a theme, create an original premise and state assumptions about audience, genre, language, runtime and episode count. For adaptations, identify visual dependencies and translate actions into sound, dialogue or narration.

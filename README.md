@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 86 |
+| Produção de conteúdo e mídia | 87 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **440** |
+| **Total do repositório** | **441** |
 
 ### Segurança
 
@@ -631,6 +631,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`narrated-animated-video`](skills/narrated-animated-video/SKILL.md) | Produz vídeos animados originais com movimento em cena e narração autorizada. |
 | [`animated-video-script-and-storyboard`](skills/animated-video-script-and-storyboard/SKILL.md) | Cria roteiros, storyboards e animatics para vídeos animados curtos e explicativos mais longos. |
 | [`script-fact-checking-and-source-verification`](skills/script-fact-checking-and-source-verification/SKILL.md) | Verifica fontes e corrige afirmações em roteiros e vídeos já produzidos. |
+| [`interactive-branching-storytelling`](skills/interactive-branching-storytelling/SKILL.md) | Cria histórias ramificadas para navegador, preserva escolhas e valida caminhos, retomada e finais alternativos. |
 | [`audio-drama-and-fiction-production`](skills/audio-drama-and-fiction-production/SKILL.md) | Cria audiodramas e séries de ficção sonora com direção de elenco, ambientes espaciais e continuidade entre episódios. |
 | [`audiobook-production-and-mastering`](skills/audiobook-production-and-mastering/SKILL.md) | Produz audiolivros, confere a narração com o manuscrito e prepara capítulos em M4B, MP3 e WAV. |
 | [`comics-and-webtoon-production`](skills/comics-and-webtoon-production/SKILL.md) | Cria quadrinhos, mangás e webtoons com quadros, balões, leitura vertical e exportação em CBZ, PDF e EPUB. |

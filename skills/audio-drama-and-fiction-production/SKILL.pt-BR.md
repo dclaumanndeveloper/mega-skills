@@ -5,6 +5,8 @@ description: "Use when writing and producing audio drama, radio plays or seriali
 
 # Produção de audiodramas e séries de ficção sonora
 
+Para histórias em que decisões alteram cenas e finais, use [interactive-branching-storytelling](../interactive-branching-storytelling/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Parta do tema ou de um texto autorizado. Se houver apenas um tema, crie uma premissa original e explicite as escolhas de público, gênero, idioma, duração e número de episódios. Em adaptações, identifique o que depende da imagem e traduza essas ações em sons, falas ou narração.
