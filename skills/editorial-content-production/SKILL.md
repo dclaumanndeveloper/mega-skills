@@ -17,6 +17,8 @@ To plan and close a complete magazine or newspaper issue, use [magazine-and-news
 
 For public-interest reporting with traceable data and calculations, use [data-journalism-and-investigative-reporting](../data-journalism-and-investigative-reporting/SKILL.md).
 
+To prepare press releases, media kits and spokesperson briefings, use [press-relations-and-media-kit-production](../press-relations-and-media-kit-production/SKILL.md).
+
 ## Part 1 — Reading and planning
 
 1. Define the goal of the text (educate, attract, convert, inform), the audience and its level, the question the text answers, the tone, the length, the deadline and how the result will be measured.

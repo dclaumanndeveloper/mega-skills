@@ -5,6 +5,8 @@ description: "Use when defining or auditing brand voice, editorial style guides,
 
 # Identidade verbal e estilo editorial da marca
 
+Para preparar releases, kits de imprensa e porta-vozes, use [press-relations-and-media-kit-production](../press-relations-and-media-kit-production/SKILL.md).
+
 ## Parte 1 — Leitura e diagnóstico
 
 1. Reúna posicionamento, públicos, canais, idiomas e amostras autorizadas de textos, posts, vídeos e transcrições. Identifique data, autoria e aprovação. Separe falas de convidados e citações da voz da marca. Remova dados pessoais desnecessários.

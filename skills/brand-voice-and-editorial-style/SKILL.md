@@ -5,6 +5,8 @@ description: "Use when defining or auditing brand voice, editorial style guides,
 
 # Brand voice and editorial style
 
+To prepare press releases, media kits and spokesperson briefings, use [press-relations-and-media-kit-production](../press-relations-and-media-kit-production/SKILL.md).
+
 ## Part 1 — Reading and diagnosis
 
 1. Gather positioning, audiences, channels, languages and authorized samples of articles, posts, videos and transcripts. Identify dates, authors and approval status. Separate guest speech and quotations from the brand's own voice. Remove unnecessary personal data.

@@ -360,3 +360,5 @@ magazine-and-newspaper-production	pt	test	Monte uma edição de revista com paut
 magazine-and-newspaper-production	en	test	Produce a newspaper issue with a front page, labeled advertising and a corrections log.
 data-journalism-and-investigative-reporting	pt	test	Faça uma reportagem investigativa sobre gastos municipais usando bases públicas e mostre a origem de cada número.
 data-journalism-and-investigative-reporting	en	test	Produce a data journalism story from open data with traceable figures and a reproducible methodology.
+press-relations-and-media-kit-production	pt	test	Prepare um kit de imprensa com release, perguntas para o porta-voz e clipping da campanha.
+press-relations-and-media-kit-production	en	test	Draft a press release and media kit for a product launch and brief our spokesperson.
