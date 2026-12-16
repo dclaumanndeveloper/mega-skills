@@ -342,3 +342,5 @@ video-conforming-and-online-finishing	pt	test	Conforme a montagem aprovada em XM
 video-conforming-and-online-finishing	en	test	Conform my locked offline edit to camera originals and check the EDL frame by frame before grading.
 production-sound-and-location-recording	pt	test	Planeje o som direto com boom e lapelas e configure faixas isoladas no gravador multicanal.
 production-sound-and-location-recording	en	test	Monitor production sound on location and check lavalier dropouts against the boom before requesting retakes.
+automated-dialogue-replacement	pt	test	Prepare uma sessão de ADR para regravar falas em estúdio e manter a acústica da cena.
+automated-dialogue-replacement	en	test	Build an ADR cue sheet for damaged dialogue and match studio retakes to lip movements.

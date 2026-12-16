@@ -5,6 +5,8 @@ description: "Use when recording production sound on location, choosing boom and
 
 # Production sound and location recording
 
+For studio replacement of damaged dialogue in the original language, use [automated-dialogue-replacement](../automated-dialogue-replacement/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Read the script and shooting plan. Identify overlapping dialogue, movement, framing, changes in vocal intensity and required ambience. Confirm recording permission, delivery formats and equipment operators.

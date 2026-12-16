@@ -9,6 +9,8 @@ Para criar trilha original, ambientes ou Foley, use [sound-design-and-original-s
 
 Para planejar e monitorar a captação multicanal de som direto, use [production-sound-and-location-recording](../production-sound-and-location-recording/SKILL.md).
 
+Para substituir falas comprometidas no idioma original em sessão de estúdio, use [automated-dialogue-replacement](../automated-dialogue-replacement/SKILL.md).
+
 ## Parte 1 — Leitura e diagnóstico
 
 1. Identifique fontes, trilhas, taxa de amostragem e destinos. Preserve os originais e mapeie diálogo, narração, música, efeitos e faixas alternativas.
