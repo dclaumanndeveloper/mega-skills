@@ -318,3 +318,5 @@ traditional-2d-frame-by-frame-animation	en	test	draw inbetweens and clean up a h
 2d-background-and-multiplane-animation	en	test	paint a looping multiplane background with parallax and moving clouds
 stop-motion-animation-production	pt	test	Quero fotografar bonecos de massinha em stop motion e calcular quantas poses preciso.
 stop-motion-animation-production	en	test	Assemble my numbered stop motion puppet photos with different holds per pose.
+timelapse-and-hyperlapse-production	pt	test	Calcule o intervalo para um time-lapse do pôr do sol e corrija a cintilação.
+timelapse-and-hyperlapse-production	en	test	Stabilize my walking hyperlapse photo sequence and smooth the camera path.

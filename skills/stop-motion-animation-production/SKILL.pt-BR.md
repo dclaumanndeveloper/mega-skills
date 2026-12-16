@@ -5,6 +5,8 @@ description: "Use when planning stop motion animation, capturing claymation, pup
 
 # Produção de animações em stop motion
 
+Para condensar eventos reais em time-lapse ou hyperlapse, use [timelapse-and-hyperlapse-production](../timelapse-and-hyperlapse-production/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Identifique se haverá captura ou se as fotos já existem. Confira roteiro, áudio, duração, resolução e taxa de quadros. Para cada plano, registre escala do cenário, posição das miniaturas, pontos de apoio e marcas de continuidade.
