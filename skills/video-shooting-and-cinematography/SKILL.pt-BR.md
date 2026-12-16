@@ -13,6 +13,8 @@ Para condensar eventos reais em time-lapse ou hyperlapse, use [timelapse-and-hyp
 
 Para câmera lenta e rampas de velocidade sincronizadas com impactos, use [slow-motion-and-speed-ramping](../slow-motion-and-speed-ramping/SKILL.md).
 
+Para planejar diárias, ordens do dia e orçamento por cena, use [audiovisual-production-planning-and-budgeting](../audiovisual-production-planning-and-budgeting/SKILL.md).
+
 ## Parte 1 — Leitura e planejamento
 
 1. Identifique o objetivo, roteiro, duração, canais, proporções de entrega, equipe e tempo disponível. Inventarie câmera ou celular, aplicativo, lentes, suportes, luzes, microfones, energia e armazenamento. Priorize o equipamento disponível e confirme quais controles o modelo e o aplicativo oferecem.

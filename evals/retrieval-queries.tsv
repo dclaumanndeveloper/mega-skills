@@ -332,3 +332,5 @@ audiovisual-project-archiving-and-preservation	pt	test	Quero arquivar um projeto
 audiovisual-project-archiving-and-preservation	en	test	Archive my After Effects project and verify linked footage reopens without the original drives.
 audiovisual-review-and-approval	pt	test	Consolide os comentários do Frame.io por cena e acompanhe a aprovação do novo corte pelo cliente.
 audiovisual-review-and-approval	en	test	Reconcile conflicting timecoded feedback across video cuts and track client sign-off.
+audiovisual-production-planning-and-budgeting	pt	test	Decupe o roteiro e gere uma planilha de orçamento por cena com diárias e ordens do dia.
+audiovisual-production-planning-and-budgeting	en	test	Build a shooting schedule and call sheets from my script and track actuals against the production budget.
