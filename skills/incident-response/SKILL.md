@@ -9,6 +9,8 @@ Investigate the alert, reduce the impact within the authorized scope and confirm
 
 **Execution mode:** for review or audit requests, stay in read-only mode (no file edits, CI changes, deployments or environment changes) and deliver only a diagnosis and a prioritized plan. Move to implementation mode only when the request explicitly authorizes changes.
 
+To coordinate messages across audiences during a reputational crisis, use [crisis-communication-and-reputation-management](../crisis-communication-and-reputation-management/SKILL.md).
+
 ## 1. Triage and scope the impact
 
 - Record the origin, time, environment, service, version, dependencies and symptoms. Confirm whether the failure affects users, internal processes or the collection itself. Estimate reach, duration and severity by the project's policy. Identify the owner and the coordination channel.

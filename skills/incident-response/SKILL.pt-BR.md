@@ -9,6 +9,8 @@ Investigue o alerta, reduza o impacto dentro do escopo autorizado e confirme a r
 
 **Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
 
+Para coordenar mensagens entre públicos durante uma crise reputacional, use [crisis-communication-and-reputation-management](../crisis-communication-and-reputation-management/SKILL.md).
+
 ## 1. Triar e delimitar o impacto
 
 - Registre origem, horário, ambiente, serviço, versão, dependências e sintomas. Confirme se a falha afeta usuários, processos internos ou a própria coleta. Estime abrangência, duração e gravidade pela política do projeto. Identifique o responsável e o canal de coordenação.
