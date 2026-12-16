@@ -9,6 +9,8 @@ Esta skill trata do **vídeo em tempo real**. A edição de gravações fica em 
 
 Para distribuir vídeos gravados com qualidade adaptativa em HLS ou MPEG-DASH, use [adaptive-video-streaming-and-vod](../adaptive-video-streaming-and-vod/SKILL.md).
 
+Para coordenar o cerimonial, o cronograma e as entradas de palco, use [event-scripting-and-stage-management](../event-scripting-and-stage-management/SKILL.md).
+
 ## Parte 1 — Leitura e diagnóstico
 
 1. Defina o objetivo, o público, a plataforma de destino, a duração, a data e as exigências do evento: interatividade, bate-papo, patrocínio, conteúdo com direitos de terceiros e necessidade de gravação. Registre os responsáveis por produção, técnica, moderação e conteúdo.

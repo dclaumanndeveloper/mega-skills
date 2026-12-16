@@ -5,6 +5,8 @@ description: "Use when writing speeches or keynote talks, coaching public speaki
 
 # Redação de discursos e oratória profissional
 
+Para coordenar o cerimonial, o cronograma e as entradas de palco, use [event-scripting-and-stage-management](../event-scripting-and-stage-management/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Identifique orador, ocasião, público, idioma, formato e objetivo. Defina em uma frase o que a plateia deve compreender, decidir ou fazer. Levante conhecimentos prévios, possíveis objeções, necessidades de acessibilidade e recursos de palco.
