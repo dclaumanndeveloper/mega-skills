@@ -5,6 +5,8 @@ description: "Use when creating comics, manga or vertical webtoons, planning pan
 
 # Comics, manga and webtoon production
 
+To develop an age-specific illustrated picture book story and artwork, use [illustrated-childrens-book-production](../illustrated-childrens-book-production/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Gather the premise, script or existing pages, audience, language, channels and authorized references. Check artwork and font rights. Define output dimensions, safe areas, print bleed and platform limits.

@@ -7,6 +7,8 @@ description: "Use when producing or mastering an audiobook from a manuscript, ch
 
 To dramatize a story with an ensemble cast and scenes conveyed through sound, use [audio-drama-and-fiction-production](../audio-drama-and-fiction-production/SKILL.md).
 
+To develop an age-specific illustrated picture book story and artwork, use [illustrated-childrens-book-production](../illustrated-childrens-book-production/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Identify edition, language, audience and channels. Verify audio adaptation, distribution and voice rights. Send text or recordings to third parties only with authorization for that processing.

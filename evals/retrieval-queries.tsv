@@ -350,3 +350,5 @@ audio-drama-and-fiction-production	pt	test	Crie uma radionovela em três episód
 audio-drama-and-fiction-production	en	test	Produce a serialized audio drama with an ensemble cast and spatial staging.
 interactive-branching-storytelling	pt	test	Crie uma narrativa interativa com escolhas que mudam o final e permitem retomar o progresso.
 interactive-branching-storytelling	en	test	Build a branching story for the browser with persistent choices and multiple endings.
+illustrated-childrens-book-production	pt	test	Crie um livro infantil ilustrado para crianças de 5 anos com leitura em voz alta e páginas duplas.
+illustrated-childrens-book-production	en	test	Write a picture book for preschoolers with consistent artwork and a surprise after each page turn.
