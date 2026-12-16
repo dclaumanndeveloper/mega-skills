@@ -5,6 +5,8 @@ description: "Use when planning stop motion animation, capturing claymation, pup
 
 # Stop motion animation production
 
+To compress real events into a time-lapse or hyperlapse, use [timelapse-and-hyperlapse-production](../timelapse-and-hyperlapse-production/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Determine whether to capture new poses or ingest existing photos. Check script, audio, duration, resolution and frame rate. Record set scale, miniature placement, supports and continuity marks per shot.

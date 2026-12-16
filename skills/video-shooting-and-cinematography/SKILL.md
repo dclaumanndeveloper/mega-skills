@@ -9,6 +9,8 @@ For panoramic 180° or 360° shoots and virtual reality playback, use [immersive
 
 To animate physical objects and assemble stop motion photo sequences, use [stop-motion-animation-production](../stop-motion-animation-production/SKILL.md).
 
+To compress real events into a time-lapse or hyperlapse, use [timelapse-and-hyperlapse-production](../timelapse-and-hyperlapse-production/SKILL.md).
+
 ## Part 1 — Review and planning
 
 1. Identify the goal, script, duration, channels, delivery aspect ratios, crew and available time. Inventory camera or smartphone, app, lenses, supports, lights, microphones, power and storage. Prioritize available equipment and verify controls supported by the device and app.

@@ -13,6 +13,8 @@ For original music, ambience or Foley, use [sound-design-and-original-scoring](.
 
 To animate physical objects and assemble stop motion photo sequences, use [stop-motion-animation-production](../stop-motion-animation-production/SKILL.md).
 
+To compress real events into a time-lapse or hyperlapse, use [timelapse-and-hyperlapse-production](../timelapse-and-hyperlapse-production/SKILL.md).
+
 ## 1. Prepare the material
 
 - Identify goal, audience, duration, channels, aspect ratios, language and visual references. Receive the uploaded files or locate media in an authorized repository. Pin the revision and download the matching binary assets when they live in Git LFS or releases.

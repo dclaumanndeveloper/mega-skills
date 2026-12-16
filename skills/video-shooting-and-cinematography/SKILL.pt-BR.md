@@ -9,6 +9,8 @@ Para filmagens panorâmicas de 180° ou 360° e reprodução em realidade virtua
 
 Para animar objetos físicos e montar sequências fotográficas em stop motion, use [stop-motion-animation-production](../stop-motion-animation-production/SKILL.md).
 
+Para condensar eventos reais em time-lapse ou hyperlapse, use [timelapse-and-hyperlapse-production](../timelapse-and-hyperlapse-production/SKILL.md).
+
 ## Parte 1 — Leitura e planejamento
 
 1. Identifique o objetivo, roteiro, duração, canais, proporções de entrega, equipe e tempo disponível. Inventarie câmera ou celular, aplicativo, lentes, suportes, luzes, microfones, energia e armazenamento. Priorize o equipamento disponível e confirme quais controles o modelo e o aplicativo oferecem.
