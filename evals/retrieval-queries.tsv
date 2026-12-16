@@ -340,3 +340,5 @@ on-set-media-management-and-dailies	pt	test	Confira as cópias dos cartões de c
 on-set-media-management-and-dailies	en	test	Run verified camera card offloads and prepare synced dailies and editorial proxies.
 video-conforming-and-online-finishing	pt	test	Conforme a montagem aprovada em XML e substitua os proxies pelos originais antes da correção de cor.
 video-conforming-and-online-finishing	en	test	Conform my locked offline edit to camera originals and check the EDL frame by frame before grading.
+production-sound-and-location-recording	pt	test	Planeje o som direto com boom e lapelas e configure faixas isoladas no gravador multicanal.
+production-sound-and-location-recording	en	test	Monitor production sound on location and check lavalier dropouts against the boom before requesting retakes.

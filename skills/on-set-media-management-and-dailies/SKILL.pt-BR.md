@@ -7,6 +7,8 @@ description: "Use for on-set DIT workflows, verified camera card offloads, produ
 
 Para reconstruir o corte aprovado com originais de câmera antes da finalização, use [video-conforming-and-online-finishing](../video-conforming-and-online-finishing/SKILL.md).
 
+Para planejar e monitorar a captação multicanal de som direto, use [production-sound-and-location-recording](../production-sound-and-location-recording/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Confronte os cartões recebidos com os boletins de câmera e som. Registre diária, dispositivo, ID único do cartão, operador, horário e estado de recebimento. Confirme o encerramento da gravação e use acesso somente para leitura na origem.
