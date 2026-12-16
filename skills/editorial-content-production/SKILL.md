@@ -11,6 +11,8 @@ For [brand identity](../brand-identity-and-content-design/SKILL.md), read the sp
 
 To typeset the approved manuscript and validate digital editions, use [ebook-layout-and-publishing](../ebook-layout-and-publishing/SKILL.md).
 
+For textbooks and workbooks with separate student and teacher editions, use [textbook-and-educational-workbook-production](../textbook-and-educational-workbook-production/SKILL.md).
+
 ## Part 1 — Reading and planning
 
 1. Define the goal of the text (educate, attract, convert, inform), the audience and its level, the question the text answers, the tone, the length, the deadline and how the result will be measured.

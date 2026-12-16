@@ -5,6 +5,8 @@ description: "Use when designing a new course or reorganizing existing lessons i
 
 # Designing courses and learning paths
 
+For textbooks and workbooks with separate student and teacher editions, use [textbook-and-educational-workbook-production](../textbook-and-educational-workbook-production/SKILL.md).
+
 ## Part 1 — Reading and planning
 
 1. Verify that training addresses the need. Identify performance or skill gaps through interviews, observation, error data, and support records. Distinguish knowledge gaps from missing tools, processes, or incentives, and decide how to measure improvement. Identify learners, prerequisites, available time, and format. Define observable outcomes.

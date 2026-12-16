@@ -5,6 +5,8 @@ description: "Use when designing a new course or reorganizing existing lessons i
 
 # Criação de cursos e trilhas de aprendizagem
 
+Para desenvolver livros didáticos e apostilas com edições do aluno e do professor, use [textbook-and-educational-workbook-production](../textbook-and-educational-workbook-production/SKILL.md).
+
 ## Parte 1 — Leitura e planejamento
 
 1. Antes de desenhar, confirme que treinamento é a resposta: levante a lacuna de desempenho ou de competência (entrevistas, observação, dados de erros e de suporte), distinga falta de conhecimento de falta de ferramenta, processo ou incentivo, e defina como a melhora será medida. Identifique público, pré-requisitos, tempo disponível e formato. Defina o que o aluno deve demonstrar ao final em termos observáveis.
