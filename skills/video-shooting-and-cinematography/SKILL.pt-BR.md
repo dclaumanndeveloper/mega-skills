@@ -17,6 +17,8 @@ Para planejar diárias, ordens do dia e orçamento por cena, use [audiovisual-pr
 
 Para registrar tomadas e conferir a continuidade do roteiro entre diárias, use [script-supervision-and-continuity](../script-supervision-and-continuity/SKILL.md).
 
+Para transferir cartões com verificação, preparar proxies e gerar diárias para revisão, use [on-set-media-management-and-dailies](../on-set-media-management-and-dailies/SKILL.md).
+
 ## Parte 1 — Leitura e planejamento
 
 1. Identifique o objetivo, roteiro, duração, canais, proporções de entrega, equipe e tempo disponível. Inventarie câmera ou celular, aplicativo, lentes, suportes, luzes, microfones, energia e armazenamento. Priorize o equipamento disponível e confirme quais controles o modelo e o aplicativo oferecem.

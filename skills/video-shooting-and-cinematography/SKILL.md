@@ -17,6 +17,8 @@ For shooting schedules, call sheets and scene-level production budgets, use [aud
 
 To log takes and check script continuity across shooting days, use [script-supervision-and-continuity](../script-supervision-and-continuity/SKILL.md).
 
+For verified card offloads, editorial proxies and review dailies, use [on-set-media-management-and-dailies](../on-set-media-management-and-dailies/SKILL.md).
+
 ## Part 1 — Review and planning
 
 1. Identify the goal, script, duration, channels, delivery aspect ratios, crew and available time. Inventory camera or smartphone, app, lenses, supports, lights, microphones, power and storage. Prioritize available equipment and verify controls supported by the device and app.

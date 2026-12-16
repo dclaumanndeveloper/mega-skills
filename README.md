@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 80 |
+| Produção de conteúdo e mídia | 81 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **434** |
+| **Total do repositório** | **435** |
 
 ### Segurança
 
@@ -604,6 +604,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`authorized-voice-cloning`](skills/authorized-voice-cloning/SKILL.md) | Cria clones de voz autorizados e gera áudio com clones existentes. |
 | [`immersive-video-and-vr-production`](skills/immersive-video-and-vr-production/SKILL.md) | Produz vídeos imersivos de 180° e 360° com áudio espacial e verifica a reprodução em YouTube 360°, Meta Quest e WebXR. |
 | [`audiovisual-production-planning-and-budgeting`](skills/audiovisual-production-planning-and-budgeting/SKILL.md) | Transforma roteiros em orçamentos, cronogramas e ordens do dia e recalcula custos por cena após revisões. |
+| [`on-set-media-management-and-dailies`](skills/on-set-media-management-and-dailies/SKILL.md) | Transfere e verifica cartões de câmera e som, sincroniza tomadas e prepara proxies e diárias para revisão. |
 | [`script-supervision-and-continuity`](skills/script-supervision-and-continuity/SKILL.md) | Registra claquetes e tomadas, acompanha a continuidade entre diárias e identifica falas e ações sem cobertura para a montagem. |
 | [`video-shooting-and-cinematography`](skills/video-shooting-and-cinematography/SKILL.md) | Planeja filmagens, desenha o cenário, orienta câmera, luz e microfones e avalia gravações de teste. |
 | [`photogrammetry-and-3d-reconstruction`](skills/photogrammetry-and-3d-reconstruction/SKILL.md) | Reconstrói modelos 3D a partir de fotos ou vídeos, valida escala e otimiza malhas e texturas. |

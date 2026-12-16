@@ -1,6 +1,6 @@
 ---
 name: engineering-okrs-and-one-on-ones
-description: "Use when managing an engineering team's goals and people: writing OKRs, tracking progress, running one-on-ones, giving feedback, and supporting growth and workload (e.g. set quarterly OKRs for the team, 1:1 agenda, OKRs that are only task lists, how to give feedback, a report seems disengaged). Use para gerir metas e pessoas de um time de engenharia: escrever OKRs, acompanhar o progresso, conduzir 1:1, dar feedback e apoiar crescimento e carga de trabalho (p. ex.: definir OKRs trimestrais do time, pauta de 1:1, OKRs que são só listas de tarefas, como dar feedback, pessoa do time desmotivada)."
+description: "Use when managing an engineering team's goals and people: writing measurable OKRs, tracking progress, running one-on-ones, giving feedback, and supporting growth and workload (e.g. set quarterly OKRs for the team, 1:1 agenda, OKRs that are only task lists, how to give feedback, a report seems disengaged). Use para gerir metas e pessoas de um time de engenharia: escrever OKRs mensuráveis, acompanhar o progresso, conduzir 1:1, dar feedback e apoiar crescimento e carga de trabalho (p. ex.: definir OKRs trimestrais do time, pauta de 1:1, OKRs que são só listas de tarefas, como dar feedback, pessoa do time desmotivada)."
 ---
 
 # OKRs e 1:1 em engenharia

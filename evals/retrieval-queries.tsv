@@ -336,3 +336,5 @@ audiovisual-production-planning-and-budgeting	pt	test	Decupe o roteiro e gere um
 audiovisual-production-planning-and-budgeting	en	test	Build a shooting schedule and call sheets from my script and track actuals against the production budget.
 script-supervision-and-continuity	pt	test	Atue como continuísta e confira figurino, objetos e gestos nas tomadas filmadas fora de ordem.
 script-supervision-and-continuity	en	test	Build a script supervisor take log from slates and flag missing coverage across shooting days.
+on-set-media-management-and-dailies	pt	test	Confira as cópias dos cartões de câmera no set e prepare proxies e diárias sincronizadas.
+on-set-media-management-and-dailies	en	test	Run verified camera card offloads and prepare synced dailies and editorial proxies.

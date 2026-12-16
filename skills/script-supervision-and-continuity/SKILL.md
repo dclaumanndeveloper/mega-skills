@@ -5,6 +5,8 @@ description: "Use when supervising script continuity across out-of-order shoots,
 
 # Script supervision and cinematic continuity
 
+For verified card offloads, editorial proxies and review dailies, use [on-set-media-management-and-dailies](../on-set-media-management-and-dailies/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Gather the approved script and revisions, shot list, call sheets, camera and sound reports and available references. Preserve scene IDs. Separate shooting order, edit order and story chronology, accounting for flashbacks, time jumps and parallel threads.

@@ -5,6 +5,8 @@ description: "Use when supervising script continuity across out-of-order shoots,
 
 # Supervisão de roteiro e continuidade cinematográfica
 
+Para transferir cartões com verificação, preparar proxies e gerar diárias para revisão, use [on-set-media-management-and-dailies](../on-set-media-management-and-dailies/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Reúna roteiro aprovado e revisões, lista de planos, ordens do dia, registros de câmera e som e referências disponíveis. Preserve os IDs das cenas. Separe ordem de filmagem, ordem de montagem e cronologia da história, incluindo flashbacks, elipses e histórias paralelas.
