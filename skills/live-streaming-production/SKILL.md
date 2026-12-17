@@ -15,6 +15,8 @@ For continuous radio station programming, use [radio-and-web-radio-production](.
 
 To synchronize sports commentary, scoreboards and replays, use [sports-broadcast-and-commentary-production](../sports-broadcast-and-commentary-production/SKILL.md).
 
+For real-time translation with simultaneous interpretation channels, use [live-translation-and-simultaneous-interpretation](../live-translation-and-simultaneous-interpretation/SKILL.md).
+
 ## Part 1 — Reading and diagnosis
 
 1. Define the goal, the audience, the destination platform, the duration, the date and the event's requirements: interactivity, chat, sponsorship, content with third-party rights and the need for recording. Record who is responsible for production, technical, moderation and content.
