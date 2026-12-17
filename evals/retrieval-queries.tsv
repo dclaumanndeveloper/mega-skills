@@ -404,3 +404,5 @@ accessible-sheet-music-and-braille-notation	pt	test	Converta esta partitura digi
 accessible-sheet-music-and-braille-notation	en	test	Use OMR to prepare large-print sheet music and braille music notation for a clarinet player.
 data-sonification-and-auditory-graphs	pt	test	Faça a sonificação desta planilha e crie um gráfico sonoro interativo acessível.
 data-sonification-and-auditory-graphs	en	test	Turn time series data into an auditory graph with a pitch legend and missing data cues.
+photosensitive-content-safety-audit	pt	test	Audite o vídeo para fotossensibilidade, reduza flashes e revalide os efeitos estroboscópicos.
+photosensitive-content-safety-audit	en	test	Check this animation for photosensitive seizure risks and retest red flashes after encoding.

@@ -15,6 +15,8 @@ To coordinate scene-specific feedback and client approval of video cuts, use [au
 
 To rebuild an approved cut from camera originals before finishing, use [video-conforming-and-online-finishing](../video-conforming-and-online-finishing/SKILL.md).
 
+To assess and mitigate flash and strobe risks, use [photosensitive-content-safety-audit](../photosensitive-content-safety-audit/SKILL.md).
+
 ## Part 1 — Reading and diagnosis
 
 1. Identify the master, the timeline and the destinations. Check each channel's current specifications for aspect ratio, resolution, frame rate, codec, audio and caption formats. Record the approved settings for each delivery.
