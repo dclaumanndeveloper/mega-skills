@@ -5,6 +5,8 @@ description: "Use when a digital course, LMS assessment, PDF, or training video 
 
 # Acessibilidade de cursos digitais
 
+Para adaptar documentos para linguagem simples ou leitura fácil e testar a compreensão, use [plain-language-and-easy-read-production](../plain-language-and-easy-read-production/SKILL.md).
+
 ## Parte 1 — Leitura e diagnóstico
 
 1. Inventarie páginas, anexos, vídeos, avaliações e ferramentas externas. Mapeie as jornadas de matrícula, acesso ao material, entrega, consulta de nota e conclusão. Identifique a versão do curso, os perfis de acesso e o que pode ser corrigido no conteúdo, no tema do LMS ou com o fornecedor.
@@ -25,3 +27,5 @@ Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo
 ### Exemplo
 
 Em um módulo com vídeos sem legendas e um PDF digitalizado como imagem, registre cada barreira com evidência, corrija legendas e texto alternativo, gere uma versão do PDF com texto selecionável e confirme a leitura com um leitor de tela.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
