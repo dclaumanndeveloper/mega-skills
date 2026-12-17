@@ -7,6 +7,8 @@ description: "Use when creating illustrated children's picture books from a them
 
 For children’s activity books and coloring pages, use [childrens-activity-and-coloring-books](../childrens-activity-and-coloring-books/SKILL.md).
 
+To produce DAISY or EPUB 3 books with synchronized text and audio, use [daisy-and-synchronized-epub-production](../daisy-and-synchronized-epub-production/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Start with a theme and age range. Identify language, shared or independent reading, duration, formats and any learning goal. State assumptions about setting, length and reading mode when details are missing.

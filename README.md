@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 106 |
+| Produção de conteúdo e mídia | 107 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **460** |
+| **Total do repositório** | **461** |
 
 ### Segurança
 
@@ -652,6 +652,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`textbook-and-educational-workbook-production`](skills/textbook-and-educational-workbook-production/SKILL.md) | Cria livros didáticos e apostilas com matriz curricular, edição do aluno e manual do professor com gabaritos comentados. |
 | [`childrens-activity-and-coloring-books`](skills/childrens-activity-and-coloring-books/SKILL.md) | Cria livros infantis de atividades e desenhos para colorir com dificuldade progressiva e gabaritos verificados. |
 | [`illustrated-childrens-book-production`](skills/illustrated-childrens-book-production/SKILL.md) | Cria livros infantis ilustrados por faixa etária, coordenando texto, imagens, viradas de página e leitura acessível. |
+| [`daisy-and-synchronized-epub-production`](skills/daisy-and-synchronized-epub-production/SKILL.md) | Produz livros DAISY e EPUB 3 com narração sincronizada por SMIL, destaque de texto e navegação acessível. |
 | [`ebook-layout-and-publishing`](skills/ebook-layout-and-publishing/SKILL.md) | Diagrama capa e miolo, gera PDF e EPUB 3 e valida edições para Kindle, Google Play Livros e Apple Books. |
 | [`braille-and-tactile-graphics-production`](skills/braille-and-tactile-graphics-production/SKILL.md) | Transcreve documentos em braille, prepara BRF e PEF para impressão em relevo e cria mapas e gráficos táteis em SVG. |
 | [`plain-language-and-easy-read-production`](skills/plain-language-and-easy-read-production/SKILL.md) | Adapta documentos para linguagem simples e leitura fácil, preserva regras e exceções e testa a compreensão com leitores. |

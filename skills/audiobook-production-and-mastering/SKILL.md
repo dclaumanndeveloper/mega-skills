@@ -11,6 +11,8 @@ To develop an age-specific illustrated picture book story and artwork, use [illu
 
 For audio guides with stop-specific narration and route navigation, use [interactive-audio-guide-production](../interactive-audio-guide-production/SKILL.md).
 
+To produce DAISY or EPUB 3 books with synchronized text and audio, use [daisy-and-synchronized-epub-production](../daisy-and-synchronized-epub-production/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Identify edition, language, audience and channels. Verify audio adaptation, distribution and voice rights. Send text or recordings to third parties only with authorization for that processing.

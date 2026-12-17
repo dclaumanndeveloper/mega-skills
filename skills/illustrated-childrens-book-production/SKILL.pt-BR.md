@@ -7,6 +7,8 @@ description: "Use when creating illustrated children's picture books from a them
 
 Para criar livros infantis de atividades e páginas para colorir, use [childrens-activity-and-coloring-books](../childrens-activity-and-coloring-books/SKILL.md).
 
+Para produzir livros DAISY ou EPUB 3 com texto e áudio sincronizados, use [daisy-and-synchronized-epub-production](../daisy-and-synchronized-epub-production/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Parta do tema e da faixa etária. Identifique idioma, leitura compartilhada ou autônoma, duração, formatos e objetivo pedagógico, se houver. Quando faltarem detalhes, explicite as escolhas de ambientação, extensão e modalidade de leitura.

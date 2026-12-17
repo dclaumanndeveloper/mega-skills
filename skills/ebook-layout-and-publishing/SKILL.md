@@ -17,6 +17,8 @@ For textbooks and workbooks with separate student and teacher editions, use [tex
 
 To plan and close a complete magazine or newspaper issue, use [magazine-and-newspaper-production](../magazine-and-newspaper-production/SKILL.md).
 
+To produce DAISY or EPUB 3 books with synchronized text and audio, use [daisy-and-synchronized-epub-production](../daisy-and-synchronized-epub-production/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Identify the approved version, language, audience, channels, formats and available tools. Preserve the original. Inventory chapters, notes, tables, illustrations, credits and links for comparison after conversion.
