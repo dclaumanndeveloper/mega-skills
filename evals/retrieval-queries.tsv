@@ -414,3 +414,5 @@ accessible-wayfinding-and-signage	pt	test	Planeje a sinalização acessível do 
 accessible-wayfinding-and-signage	en	test	Design accessible wayfinding for a campus with tactile room signs and directions at junctions.
 image-alt-text-audit-and-generation	pt	test	Audite as imagens do WordPress e corrija textos alternativos em lote por idioma.
 image-alt-text-audit-and-generation	en	test	Generate contextual image alt text in bulk across our CMS and React components.
+accessible-emergency-alert-production	pt	test	Prepare alertas de emergência acessíveis em CAP para SMS e painéis com atualização e cancelamento.
+accessible-emergency-alert-production	en	test	Validate multilingual public warnings in Common Alerting Protocol and simulate emergency alert cancellation.

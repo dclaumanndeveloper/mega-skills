@@ -5,6 +5,8 @@ description: "Use when designing or implementing transactional email, push notif
 
 # Notificações transacionais e entrega multicanal
 
+Para preparar alertas públicos acessíveis em CAP e testar seu ciclo de vida, use [accessible-emergency-alert-production](../accessible-emergency-alert-production/SKILL.md).
+
 ## Parte 1 — Leitura e planejamento
 
 1. Leia os eventos de negócio, as filas, as integrações com provedores e as preferências dos usuários. Mapeie o evento, destinatário, canal, idioma, prazo de validade e regra de envio de cada mensagem.

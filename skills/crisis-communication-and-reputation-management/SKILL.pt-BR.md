@@ -5,6 +5,8 @@ description: "Use when coordinating crisis communication across audiences, verif
 
 # Comunicação de crise e gestão de reputação
 
+Para preparar alertas públicos acessíveis em CAP e testar seu ciclo de vida, use [accessible-emergency-alert-production](../accessible-emergency-alert-production/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Identifique o evento, horário e fuso, públicos afetados e possíveis danos. Classifique a gravidade conforme impacto nas pessoas, urgência, alcance e velocidade de propagação. Justifique o nível e defina gatilhos de escalonamento. Priorize orientações urgentes mesmo com pouca repercussão.

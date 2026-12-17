@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 119 |
+| Produção de conteúdo e mídia | 120 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **473** |
+| **Total do repositório** | **474** |
 
 ### Segurança
 
@@ -651,6 +651,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`comics-and-webtoon-production`](skills/comics-and-webtoon-production/SKILL.md) | Cria quadrinhos, mangás e webtoons com quadros, balões, leitura vertical e exportação em CBZ, PDF e EPUB. |
 | [`event-scripting-and-stage-management`](skills/event-scripting-and-stage-management/SKILL.md) | Planeja o cerimonial, redige falas para o mestre de cerimônias e coordena entradas de palco, áudio, luz e vídeo por minuto. |
 | [`speechwriting-and-public-speaking`](skills/speechwriting-and-public-speaking/SKILL.md) | Redige discursos e palestras, prepara ensaios cronometrados e avalia ritmo, clareza e vícios de linguagem em gravações. |
+| [`accessible-emergency-alert-production`](skills/accessible-emergency-alert-production/SKILL.md) | Prepara alertas de emergência acessíveis e multilíngues em CAP e testa atualizações e cancelamentos em canais simulados. |
 | [`crisis-communication-and-reputation-management`](skills/crisis-communication-and-reputation-management/SKILL.md) | Coordena comunicados de crise por público, verifica rumores e acompanha correções e compromissos de recuperação da confiança. |
 | [`press-relations-and-media-kit-production`](skills/press-relations-and-media-kit-production/SKILL.md) | Planeja relações com a imprensa, prepara releases, kits de mídia e porta-vozes e acompanha a cobertura jornalística. |
 | [`data-journalism-and-investigative-reporting`](skills/data-journalism-and-investigative-reporting/SKILL.md) | Apura reportagens de interesse público com bases abertas, cálculos reproduzíveis e evidências rastreáveis para cada número publicado. |
