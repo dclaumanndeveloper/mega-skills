@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 114 |
+| Produção de conteúdo e mídia | 115 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **468** |
+| **Total do repositório** | **469** |
 
 ### Segurança
 
@@ -624,6 +624,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`adaptive-video-streaming-and-vod`](skills/adaptive-video-streaming-and-vod/SKILL.md) | Prepara vídeo sob demanda em HLS e MPEG-DASH, configura distribuição por CDN e valida a troca automática de qualidade em diferentes redes. |
 | [`imf-mastering-and-streaming-delivery`](skills/imf-mastering-and-streaming-delivery/SKILL.md) | Masteriza e valida pacotes IMF completos ou suplementares para streaming, com controle de versões por episódio, idioma e território. |
 | [`digital-cinema-mastering-and-dcp`](skills/digital-cinema-mastering-and-dcp/SKILL.md) | Masteriza e valida pacotes DCP para cinemas e festivais, com imagem XYZ, áudio multicanal, legendas e relatório técnico. |
+| [`photosensitive-content-safety-audit`](skills/photosensitive-content-safety-audit/SKILL.md) | Avalia riscos de fotossensibilidade, identifica flashes por intervalo, corrige efeitos estroboscópicos e revalida cada saída. |
 | [`video-quality-control-and-export`](skills/video-quality-control-and-export/SKILL.md) | Audita nitidez, movimento e sincronismo e valida exportações verticais e horizontais. |
 | [`fulldome-and-planetarium-production`](skills/fulldome-and-planetarium-production/SKILL.md) | Produz filmes hemisféricos para planetários e cúpulas, com simulações astronômicas, áudio espacial e validação do Dome Master. |
 | [`projection-mapping-and-immersive-visuals`](skills/projection-mapping-and-immersive-visuals/SKILL.md) | Planeja projeções imersivas, adapta animações a superfícies físicas e calibra a geometria e a sobreposição de projetores. |

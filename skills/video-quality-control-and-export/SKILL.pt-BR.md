@@ -15,6 +15,8 @@ Para coordenar comentários por cena e aprovação de cortes pelo cliente, use [
 
 Para reconstruir o corte aprovado com originais de câmera antes da finalização, use [video-conforming-and-online-finishing](../video-conforming-and-online-finishing/SKILL.md).
 
+Para avaliar e reduzir riscos de flashes e efeitos estroboscópicos, use [photosensitive-content-safety-audit](../photosensitive-content-safety-audit/SKILL.md).
+
 ## Parte 1 — Leitura e diagnóstico
 
 1. Identifique o mestre, a linha do tempo e os destinos. Confira nas especificações atuais de cada canal proporção, resolução, taxa de quadros, codec, áudio e formatos de legenda. Registre as configurações aprovadas para cada entrega.
