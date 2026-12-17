@@ -5,6 +5,8 @@ description: "Use when designing or implementing transactional email, push notif
 
 # Transactional notifications and multichannel delivery
 
+To prepare accessible CAP public warnings and test their lifecycle, use [accessible-emergency-alert-production](../accessible-emergency-alert-production/SKILL.md).
+
 ## Part 1 — Reading and planning
 
 1. Review business events, queues, provider integrations, and user preferences. Map event, recipient, channel, language, expiry, and send rules per notification.

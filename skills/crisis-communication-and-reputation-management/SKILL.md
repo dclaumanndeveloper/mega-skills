@@ -5,6 +5,8 @@ description: "Use when coordinating crisis communication across audiences, verif
 
 # Crisis communication and reputation management
 
+To prepare accessible CAP public warnings and test their lifecycle, use [accessible-emergency-alert-production](../accessible-emergency-alert-production/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Identify the event, time and time zone, affected audiences and potential harm. Classify severity by human impact, urgency, reach and speed of spread. Explain the rating and define escalation triggers. Prioritize urgent guidance even with little publicity.
