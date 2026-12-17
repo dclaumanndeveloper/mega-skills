@@ -376,3 +376,5 @@ sports-broadcast-and-commentary-production	pt	test	Prepare a transmissão esport
 sports-broadcast-and-commentary-production	en	test	Sync a live sports scoreboard and play-by-play commentary with instant replays.
 multicamera-concert-and-show-production	pt	test	Dirija um show multicâmera com cortes nos solos e sincronização com painéis de LED.
 multicamera-concert-and-show-production	en	test	Plan multicamera concert switching for a live setlist with improvised solos and lighting cues.
+projection-mapping-and-immersive-visuals	pt	test	Planeje video mapping na fachada com dois projetores e calibre a sobreposição das imagens.
+projection-mapping-and-immersive-visuals	en	test	Simulate projection mapping on a curved wall and blend the edges of three projectors.
