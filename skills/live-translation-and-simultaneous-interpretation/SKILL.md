@@ -5,6 +5,8 @@ description: "Use when providing live translation or simultaneous interpretation
 
 # Live translation and simultaneous interpretation
 
+For sign language videos and live signing windows, use [sign-language-video-production](../sign-language-video-production/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Identify languages and variants by translation direction, audience, platforms, devices, duration, concurrent channels and accessibility needs. Map audience questions and onstage language changes.

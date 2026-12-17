@@ -5,6 +5,8 @@ description: "Use when providing live translation or simultaneous interpretation
 
 # Tradução ao vivo e interpretação simultânea
 
+Para produzir vídeos em Libras ou inserir uma janela de intérprete de língua de sinais, use [sign-language-video-production](../sign-language-video-production/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Levante idiomas e variantes por sentido de tradução, público, plataformas, dispositivos, duração, canais simultâneos e requisitos de acessibilidade. Mapeie perguntas da plateia e mudanças de idioma no palco.

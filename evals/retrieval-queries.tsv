@@ -382,3 +382,5 @@ fulldome-and-planetarium-production	pt	test	Crie um filme Fulldome para a cúpul
 fulldome-and-planetarium-production	en	test	Render a hemispherical Dome Master for a tilted planetarium with spatial audio.
 live-translation-and-simultaneous-interpretation	pt	test	Configure interpretação simultânea para um congresso com canais de idioma e legendas traduzidas ao vivo.
 live-translation-and-simultaneous-interpretation	en	test	Set up simultaneous interpretation with selectable language channels and live translated captions for a webinar.
+sign-language-video-production	pt	test	Prepare uma janela de Libras para uma aula ao vivo sem cobrir os slides.
+sign-language-video-production	en	test	Produce a sign language video with a selectable interpreter window and review it with Deaf signers.
