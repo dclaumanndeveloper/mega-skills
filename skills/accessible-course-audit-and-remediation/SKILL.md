@@ -7,6 +7,8 @@ description: "Use when a digital course, LMS assessment, PDF, or training video 
 
 To adapt documents into plain language or Easy Read and test comprehension, use [plain-language-and-easy-read-production](../plain-language-and-easy-read-production/SKILL.md).
 
+For braille transcription and tactile graphics, use [braille-and-tactile-graphics-production](../braille-and-tactile-graphics-production/SKILL.md).
+
 ## Part 1 — Reading and assessment
 
 1. Inventory pages, attachments, videos, assessments, and external tools. Map enrollment, material access, submission, grade lookup, and completion. Identify course version, roles, and whether fixes belong in course content, the LMS theme, or the vendor's product.

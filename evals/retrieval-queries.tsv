@@ -386,3 +386,5 @@ sign-language-video-production	pt	test	Prepare uma janela de Libras para uma aul
 sign-language-video-production	en	test	Produce a sign language video with a selectable interpreter window and review it with Deaf signers.
 plain-language-and-easy-read-production	pt	test	Adapte o contrato para linguagem simples e leitura fácil com pictogramas, sem perder as exceções.
 plain-language-and-easy-read-production	en	test	Create an illustrated Easy Read version of this complex document and test comprehension with readers.
+braille-and-tactile-graphics-production	pt	test	Transcreva a apostila em braille e prepare os gráficos táteis para impressão em relevo.
+braille-and-tactile-graphics-production	en	test	Prepare a braille workbook in PEF with tactile maps for an embosser.
