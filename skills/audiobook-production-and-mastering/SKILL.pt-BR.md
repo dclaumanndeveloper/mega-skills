@@ -11,6 +11,8 @@ Para desenvolver a história e as ilustrações de um livro infantil por faixa e
 
 Para criar audioguias com narração por parada e navegação pelo percurso, use [interactive-audio-guide-production](../interactive-audio-guide-production/SKILL.md).
 
+Para produzir livros DAISY ou EPUB 3 com texto e áudio sincronizados, use [daisy-and-synchronized-epub-production](../daisy-and-synchronized-epub-production/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Identifique edição, idioma, público e canais. Confirme direitos de adaptação sonora, distribuição e uso das vozes. Só envie texto ou gravações a terceiros com autorização para esse processamento.

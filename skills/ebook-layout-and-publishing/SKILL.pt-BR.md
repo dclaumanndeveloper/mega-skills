@@ -17,6 +17,8 @@ Para desenvolver livros didáticos e apostilas com edições do aluno e do profe
 
 Para planejar e fechar uma edição completa de revista ou jornal, use [magazine-and-newspaper-production](../magazine-and-newspaper-production/SKILL.md).
 
+Para produzir livros DAISY ou EPUB 3 com texto e áudio sincronizados, use [daisy-and-synchronized-epub-production](../daisy-and-synchronized-epub-production/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Identifique a versão aprovada, idioma, público, canais, formatos e recursos disponíveis. Preserve o original. Inventarie capítulos, notas, tabelas, ilustrações, créditos e links para conferir após a conversão.

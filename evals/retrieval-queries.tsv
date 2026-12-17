@@ -388,3 +388,5 @@ plain-language-and-easy-read-production	pt	test	Adapte o contrato para linguagem
 plain-language-and-easy-read-production	en	test	Create an illustrated Easy Read version of this complex document and test comprehension with readers.
 braille-and-tactile-graphics-production	pt	test	Transcreva a apostila em braille e prepare os gráficos táteis para impressão em relevo.
 braille-and-tactile-graphics-production	en	test	Prepare a braille workbook in PEF with tactile maps for an embosser.
+daisy-and-synchronized-epub-production	pt	test	Crie um livro DAISY com narração sincronizada por frase e navegação por páginas.
+daisy-and-synchronized-epub-production	en	test	Build EPUB 3 Media Overlays with SMIL timing and synchronized text highlighting.
