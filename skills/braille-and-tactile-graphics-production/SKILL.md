@@ -7,6 +7,8 @@ description: "Use when transcribing documents into braille, preparing BRF or PEF
 
 To recover, convert and validate accessible equation structure, use [accessible-math-and-scientific-notation](../accessible-math-and-scientific-notation/SKILL.md).
 
+For accessible sheet music and braille music transcription, use [accessible-sheet-music-and-braille-notation](../accessible-sheet-music-and-braille-notation/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Confirm audience, language per passage, country, purpose, reading experience and target medium. Consult the local authority and record the braille code, edition and contraction rules. In Brazil, check Grafia Braille para a Língua Portuguesa and subject-specific standards.

@@ -400,3 +400,5 @@ office-document-accessibility-remediation	pt	test	Corrija a acessibilidade dos d
 office-document-accessibility-remediation	en	test	Audit Word, Excel and PowerPoint files for accessibility and fix reading order without losing formulas.
 accessible-math-and-scientific-notation	pt	test	Converta equações em imagens para MathML acessível e valide a leitura de frações.
 accessible-math-and-scientific-notation	en	test	Convert LaTeX equations to accessible MathML and OMML and check screen reader math navigation.
+accessible-sheet-music-and-braille-notation	pt	test	Converta esta partitura digitalizada em MusicXML e musicografia braille com áudio por instrumento.
+accessible-sheet-music-and-braille-notation	en	test	Use OMR to prepare large-print sheet music and braille music notation for a clarinet player.
