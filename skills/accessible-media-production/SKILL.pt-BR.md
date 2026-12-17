@@ -9,6 +9,8 @@ Para criar audioguias com narração por parada e navegação pelo percurso, use
 
 Para produzir vídeos em Libras ou inserir uma janela de intérprete de língua de sinais, use [sign-language-video-production](../sign-language-video-production/SKILL.md).
 
+Para audiodescrição ao vivo com deixas e retorno do público, use [live-audio-description-production](../live-audio-description-production/SKILL.md).
+
 ## Parte 1 — Leitura e diagnóstico
 
 1. Identifique o público, o idioma e o player de destino. Revise o vídeo, a transcrição e as trilhas e localize falas, sons relevantes, informações visuais essenciais e pausas disponíveis.

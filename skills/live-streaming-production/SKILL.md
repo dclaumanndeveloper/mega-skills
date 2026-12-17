@@ -17,6 +17,8 @@ To synchronize sports commentary, scoreboards and replays, use [sports-broadcast
 
 For real-time translation with simultaneous interpretation channels, use [live-translation-and-simultaneous-interpretation](../live-translation-and-simultaneous-interpretation/SKILL.md).
 
+For live audio description with real-time cues and listener monitoring, use [live-audio-description-production](../live-audio-description-production/SKILL.md).
+
 ## Part 1 — Reading and diagnosis
 
 1. Define the goal, the audience, the destination platform, the duration, the date and the event's requirements: interactivity, chat, sponsorship, content with third-party rights and the need for recording. Record who is responsible for production, technical, moderation and content.

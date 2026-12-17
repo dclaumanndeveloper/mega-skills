@@ -390,3 +390,5 @@ braille-and-tactile-graphics-production	pt	test	Transcreva a apostila em braille
 braille-and-tactile-graphics-production	en	test	Prepare a braille workbook in PEF with tactile maps for an embosser.
 daisy-and-synchronized-epub-production	pt	test	Crie um livro DAISY com narração sincronizada por frase e navegação por páginas.
 daisy-and-synchronized-epub-production	en	test	Build EPUB 3 Media Overlays with SMIL timing and synchronized text highlighting.
+live-audio-description-production	pt	test	Prepare audiodescrição ao vivo de uma peça com deixas e receptores individuais.
+live-audio-description-production	en	test	Plan live audio description for blind concertgoers and test the listening receivers.

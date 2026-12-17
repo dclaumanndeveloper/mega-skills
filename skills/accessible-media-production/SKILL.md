@@ -9,6 +9,8 @@ For audio guides with stop-specific narration and route navigation, use [interac
 
 For sign language videos and live signing windows, use [sign-language-video-production](../sign-language-video-production/SKILL.md).
 
+For live audio description with real-time cues and listener monitoring, use [live-audio-description-production](../live-audio-description-production/SKILL.md).
+
 ## Part 1 — Reading and diagnosis
 
 1. Identify the audience, the language and the destination player. Review the video, the transcript and the tracks and locate speech, relevant sounds, essential visual information and available pauses.
