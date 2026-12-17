@@ -5,6 +5,8 @@ description: "Use when directing multicamera concerts and stage shows, switching
 
 # Multicamera concert and show production
 
+To project animations onto physical surfaces and calibrate projectors, use [projection-mapping-and-immersive-visuals](../projection-mapping-and-immersive-visuals/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Gather the setlist, script, stage plot, rehearsal, audio inputs and destinations. Confirm recording, broadcast, music and excerpt rights by platform. Identify who approves live changes.
