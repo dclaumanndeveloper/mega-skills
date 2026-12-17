@@ -7,6 +7,8 @@ description: "Use when generating PDFs or printable reports from application dat
 
 This skill covers **generating documents from application data**. Apply the same template/data separation to formatted DOCX and XLSX with a stack-appropriate library. Escape dynamic content, keep untrusted values inert in spreadsheets, including cells beginning with `=`, `+`, `-`, or `@`, use accessible styles and headings, and verify files in target apps. See `../document-extraction-and-validation/SKILL.md` for PDF extraction, `../bulk-data-import-and-export/SKILL.md` for CSV and XLSX exports, `../learning-credential-issuance/SKILL.md` for certificates, `../transactional-notifications-and-delivery/SKILL.md` for email, and `../scheduled-jobs-and-background-processing/SKILL.md` for asynchronous jobs.
 
+To audit and repair the accessibility structure of an existing PDF, use [pdf-accessibility-audit-and-remediation](../pdf-accessibility-audit-and-remediation/SKILL.md).
+
 ## Part 1 — Reading and diagnosis
 
 1. Define purpose, audience, volume, format, language, page size, and accessibility or signing requirements. Consider PDF/A for archiving.

@@ -7,6 +7,8 @@ description: "Use when generating PDFs or printable reports from application dat
 
 Esta skill trata de **produzir documentos a partir de dados**. Para relatórios em Word (.docx) e planilhas (.xlsx) formatadas, aplica-se o mesmo fluxo com uma biblioteca da stack: separe dados e modelo, escape o conteúdo dinâmico, evite fórmulas e macros vindas de entrada não confiável (injeção em células que começam com `=`, `+`, `-` ou `@`), defina estilos e cabeçalhos acessíveis e valide a abertura nos aplicativos de destino. Extração de dados de PDFs fica em `../document-extraction-and-validation/SKILL.md`, exportação de CSV e XLSX em `../bulk-data-import-and-export/SKILL.md`, certificados de cursos em `../learning-credential-issuance/SKILL.md`, entrega por e-mail em `../transactional-notifications-and-delivery/SKILL.md` e jobs assíncronos em `../scheduled-jobs-and-background-processing/SKILL.md`.
 
+Para auditar e corrigir a estrutura de acessibilidade de um PDF existente, use [pdf-accessibility-audit-and-remediation](../pdf-accessibility-audit-and-remediation/SKILL.md).
+
 ## Parte 1 — Leitura e diagnóstico
 
 1. Defina o documento: finalidade, público, volume, formato (PDF, PDF/A para arquivamento, impressão), idioma, tamanho de página e se precisa ser acessível ou assinado.

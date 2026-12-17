@@ -9,6 +9,8 @@ Para adaptar documentos para linguagem simples ou leitura fácil e testar a comp
 
 Para transcrever materiais em braille e preparar gráficos táteis, use [braille-and-tactile-graphics-production](../braille-and-tactile-graphics-production/SKILL.md).
 
+Para auditar e corrigir a estrutura de acessibilidade de um PDF existente, use [pdf-accessibility-audit-and-remediation](../pdf-accessibility-audit-and-remediation/SKILL.md).
+
 ## Parte 1 — Leitura e diagnóstico
 
 1. Inventarie páginas, anexos, vídeos, avaliações e ferramentas externas. Mapeie as jornadas de matrícula, acesso ao material, entrega, consulta de nota e conclusão. Identifique a versão do curso, os perfis de acesso e o que pode ser corrigido no conteúdo, no tema do LMS ou com o fornecedor.
