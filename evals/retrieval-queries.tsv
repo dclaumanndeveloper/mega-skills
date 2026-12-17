@@ -380,3 +380,5 @@ projection-mapping-and-immersive-visuals	pt	test	Planeje video mapping na fachad
 projection-mapping-and-immersive-visuals	en	test	Simulate projection mapping on a curved wall and blend the edges of three projectors.
 fulldome-and-planetarium-production	pt	test	Crie um filme Fulldome para a cúpula do planetário com simulação astronômica.
 fulldome-and-planetarium-production	en	test	Render a hemispherical Dome Master for a tilted planetarium with spatial audio.
+live-translation-and-simultaneous-interpretation	pt	test	Configure interpretação simultânea para um congresso com canais de idioma e legendas traduzidas ao vivo.
+live-translation-and-simultaneous-interpretation	en	test	Set up simultaneous interpretation with selectable language channels and live translated captions for a webinar.

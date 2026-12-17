@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 102 |
+| Produção de conteúdo e mídia | 103 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **456** |
+| **Total do repositório** | **457** |
 
 ### Segurança
 
@@ -601,6 +601,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`interview-research-and-production`](skills/interview-research-and-production/SKILL.md) | Pesquisa convidados e prepara entrevistas para podcasts, vídeos e lives com roteiro cronometrado, perguntas de aprofundamento e briefing separado. |
 | [`radio-and-web-radio-production`](skills/radio-and-web-radio-production/SKILL.md) | Produz programas de rádio, automatiza grades de 24 horas e monitora audiência, silêncio e recuperação da transmissão. |
 | [`podcast-production-and-distribution`](skills/podcast-production-and-distribution/SKILL.md) | Planeja, produz e distribui episódios de podcast, com show notes, capítulos, feed RSS válido e verificações de publicação. |
+| [`live-translation-and-simultaneous-interpretation`](skills/live-translation-and-simultaneous-interpretation/SKILL.md) | Organiza interpretação simultânea, canais de áudio por idioma, legendas traduzidas ao vivo e transição entre IA e intérpretes. |
 | [`video-localization-and-dubbing`](skills/video-localization-and-dubbing/SKILL.md) | Localiza vídeos com legendas traduzidas, dublagem autorizada e validação por idioma. |
 | [`authorized-voice-cloning`](skills/authorized-voice-cloning/SKILL.md) | Cria clones de voz autorizados e gera áudio com clones existentes. |
 | [`immersive-video-and-vr-production`](skills/immersive-video-and-vr-production/SKILL.md) | Produz vídeos imersivos de 180° e 360° com áudio espacial e verifica a reprodução em YouTube 360°, Meta Quest e WebXR. |

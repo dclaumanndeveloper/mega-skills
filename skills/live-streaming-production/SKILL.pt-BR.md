@@ -15,6 +15,8 @@ Para programar uma emissora de rádio com transmissão contínua, use [radio-and
 
 Para sincronizar narração esportiva, placar e replays, use [sports-broadcast-and-commentary-production](../sports-broadcast-and-commentary-production/SKILL.md).
 
+Para tradução em tempo real com canais de interpretação simultânea, use [live-translation-and-simultaneous-interpretation](../live-translation-and-simultaneous-interpretation/SKILL.md).
+
 ## Parte 1 — Leitura e diagnóstico
 
 1. Defina o objetivo, o público, a plataforma de destino, a duração, a data e as exigências do evento: interatividade, bate-papo, patrocínio, conteúdo com direitos de terceiros e necessidade de gravação. Registre os responsáveis por produção, técnica, moderação e conteúdo.

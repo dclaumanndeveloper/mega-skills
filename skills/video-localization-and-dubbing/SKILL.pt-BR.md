@@ -11,6 +11,8 @@ Para substituir falas comprometidas no idioma original em sessão de estúdio, u
 
 Para preparar a trilha internacional de música e efeitos para dublagem, use [music-and-effects-international-mixing](../music-and-effects-international-mixing/SKILL.md).
 
+Para tradução em tempo real com canais de interpretação simultânea, use [live-translation-and-simultaneous-interpretation](../live-translation-and-simultaneous-interpretation/SKILL.md).
+
 ## Parte 1 — Leitura e planejamento
 
 1. Identifique o vídeo mestre, a transcrição, as trilhas disponíveis e os requisitos de cada idioma, público e canal de destino. Registre a duração, a taxa de quadros e as especificações de legendas e áudio.
