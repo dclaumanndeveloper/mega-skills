@@ -9,6 +9,8 @@ This skill covers **how data is presented and read**. Metric definition is in `.
 
 To represent values and time series through sound, use [data-sonification-and-auditory-graphs](../data-sonification-and-auditory-graphs/SKILL.md).
 
+To simulate color vision deficiencies and repair color-dependent cues, use [color-vision-accessibility-remediation](../color-vision-accessibility-remediation/SKILL.md).
+
 ## Part 1 — Reading and diagnosis
 
 1. Define the audience and the decisions the dashboard should support: the questions it must answer, who uses it, how often and on what device. A dashboard with no associated decision becomes noise.

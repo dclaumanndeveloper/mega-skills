@@ -5,6 +5,8 @@ description: "Use when correcting exposure and color continuity across video sho
 
 # Correção de cor e continuidade visual em vídeos
 
+Para simular daltonismo e corrigir informações que dependem da cor, use [color-vision-accessibility-remediation](../color-vision-accessibility-remediation/SKILL.md).
+
 ## Parte 1 — Leitura e diagnóstico
 
 1. Identifique o material de origem, perfis de câmera, espaço de cor, curva de transferência e formato de entrega. Confira metadados e configurações da linha do tempo. Registre ambiguidades antes de atribuir um perfil à imagem.
