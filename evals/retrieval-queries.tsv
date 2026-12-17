@@ -394,3 +394,5 @@ live-audio-description-production	pt	test	Prepare audiodescrição ao vivo de um
 live-audio-description-production	en	test	Plan live audio description for blind concertgoers and test the listening receivers.
 live-captioning-and-cart-production	pt	test	Configure legendagem ao vivo no idioma original com closed caption e correção em tempo real.
 live-captioning-and-cart-production	en	test	Set up live CART captions for a conference and measure caption delay.
+pdf-accessibility-audit-and-remediation	pt	test	Audite este PDF digitalizado e corrija OCR, tags e ordem de leitura para PDF/UA.
+pdf-accessibility-audit-and-remediation	en	test	Remediate an existing PDF for screen readers and verify PDF/UA table headers and form fields.
