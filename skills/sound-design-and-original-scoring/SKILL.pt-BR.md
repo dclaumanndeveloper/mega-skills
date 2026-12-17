@@ -9,6 +9,8 @@ Para preparar a trilha internacional de música e efeitos para dublagem, use [mu
 
 Para dramatizar uma história com elenco e cenas narradas pelo som, use [audio-drama-and-fiction-production](../audio-drama-and-fiction-production/SKILL.md).
 
+Para adaptar partituras e transcrever notação musical em braille, use [accessible-sheet-music-and-braille-notation](../accessible-sheet-music-and-braille-notation/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Leia o roteiro, assista ao corte e ouça a narração. Registre versão, duração, taxa de quadros e início da sequência. Marque tempos estimados se só houver roteiro.
