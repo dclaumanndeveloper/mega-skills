@@ -392,3 +392,5 @@ daisy-and-synchronized-epub-production	pt	test	Crie um livro DAISY com narraçã
 daisy-and-synchronized-epub-production	en	test	Build EPUB 3 Media Overlays with SMIL timing and synchronized text highlighting.
 live-audio-description-production	pt	test	Prepare audiodescrição ao vivo de uma peça com deixas e receptores individuais.
 live-audio-description-production	en	test	Plan live audio description for blind concertgoers and test the listening receivers.
+live-captioning-and-cart-production	pt	test	Configure legendagem ao vivo no idioma original com closed caption e correção em tempo real.
+live-captioning-and-cart-production	en	test	Set up live CART captions for a conference and measure caption delay.

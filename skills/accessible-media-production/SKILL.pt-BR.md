@@ -11,6 +11,8 @@ Para produzir vídeos em Libras ou inserir uma janela de intérprete de língua 
 
 Para audiodescrição ao vivo com deixas e retorno do público, use [live-audio-description-production](../live-audio-description-production/SKILL.md).
 
+Para legendagem ao vivo no idioma original e serviços CART, use [live-captioning-and-cart-production](../live-captioning-and-cart-production/SKILL.md).
+
 ## Parte 1 — Leitura e diagnóstico
 
 1. Identifique o público, o idioma e o player de destino. Revise o vídeo, a transcrição e as trilhas e localize falas, sons relevantes, informações visuais essenciais e pausas disponíveis.

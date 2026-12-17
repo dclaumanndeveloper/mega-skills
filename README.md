@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 108 |
+| Produção de conteúdo e mídia | 109 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **462** |
+| **Total do repositório** | **463** |
 
 ### Segurança
 
@@ -595,6 +595,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | --- | --- |
 | [`audio-transcription-and-validation`](skills/audio-transcription-and-validation/SKILL.md) | Gera transcrições pesquisáveis e legendas SRT ou WebVTT, com revisão textual e de sincronismo. |
 | [`sign-language-video-production`](skills/sign-language-video-production/SKILL.md) | Produz e revisa vídeos em Libras e outras línguas de sinais com janela fixa ou selecionável, interpretação ao vivo e validação linguística. |
+| [`live-captioning-and-cart-production`](skills/live-captioning-and-cart-production/SKILL.md) | Opera legendagem acessível ao vivo e CART com identificação de falantes, correção em tempo real e monitoramento de atraso. |
 | [`live-audio-description-production`](skills/live-audio-description-production/SKILL.md) | Planeja e opera audiodescrição ao vivo com deixas de cena, canais de escuta, controle de atraso e contingência humana. |
 | [`accessible-media-production`](skills/accessible-media-production/SKILL.md) | Produz e valida legendas descritivas e audiodescrição para mídia acessível. |
 | [`sound-design-and-original-scoring`](skills/sound-design-and-original-scoring/SKILL.md) | Compõe trilhas originais e cria vinhetas, ambientes, Foley e efeitos sincronizados em faixas separadas. |
