@@ -9,6 +9,8 @@ Use WCAG 2.2 níveis A e AA como referência, salvo quando o projeto definir out
 
 **Modo de execução:** em pedidos de revisão ou auditoria, permaneça em modo somente leitura (sem editar arquivos, alterar CI, fazer deploy ou executar mudanças no ambiente) e entregue apenas diagnóstico e plano priorizado. Avance para modo implementação somente quando o pedido autorizar alterações explicitamente.
 
+Para auditar e corrigir textos alternativos em lote por contexto de uso, use [image-alt-text-audit-and-generation](../image-alt-text-audit-and-generation/SKILL.md).
+
 ## 1. Definir o escopo
 
 - Confirme revisão, rotas, componentes compartilhados, tarefas críticas e estados como carregamento, erro e confirmação. Identifique navegadores, tamanhos de tela e tecnologias assistivas disponíveis. Use dados de teste em jornadas autenticadas.

@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 118 |
+| Produção de conteúdo e mídia | 119 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **472** |
+| **Total do repositório** | **473** |
 
 ### Segurança
 
@@ -681,6 +681,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`media-asset-and-rights-management`](skills/media-asset-and-rights-management/SKILL.md) | Organiza e versiona ativos de mídia e verifica direitos, atribuições e restrições antes da publicação. |
 | [`brand-voice-and-editorial-style`](skills/brand-voice-and-editorial-style/SKILL.md) | Define a identidade verbal da marca, adapta o tom por público e canal e entrega manual editorial em Markdown e PDF. |
 | [`brand-identity-and-content-design`](skills/brand-identity-and-content-design/SKILL.md) | Cria ou revisa marcas, logotipos, manuais e templates com perfil visual reutilizável entre canais. |
+| [`image-alt-text-audit-and-generation`](skills/image-alt-text-audit-and-generation/SKILL.md) | Audita e gera textos alternativos em lote para sites, repositórios e CMS conforme a função e o idioma de cada ocorrência. |
 | [`image-production-and-editing`](skills/image-production-and-editing/SKILL.md) | Cria, edita e exporta imagens estáticas para web, redes e impressão, com retoque, remoção de fundo e registro de direitos. |
 | [`synthetic-media-provenance`](skills/synthetic-media-provenance/SKILL.md) | Registra e verifica a proveniência de mídia sintética e prepara a divulgação por canal. |
 | [`ai-lip-sync-and-facial-animation`](skills/ai-lip-sync-and-facial-animation/SKILL.md) | Sincroniza lábios e expressões de personagens 2D e 3D com a fala por meio de fonemas e visemas. |
