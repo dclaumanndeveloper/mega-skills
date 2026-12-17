@@ -5,6 +5,8 @@ description: "Use when correcting exposure and color continuity across video sho
 
 # Color correction and visual continuity in videos
 
+To simulate color vision deficiencies and repair color-dependent cues, use [color-vision-accessibility-remediation](../color-vision-accessibility-remediation/SKILL.md).
+
 ## Part 1 — Reading and diagnosis
 
 1. Identify the source material, camera profiles, color space, transfer curve and delivery format. Check metadata and timeline settings. Record ambiguities before assigning a profile to the image.

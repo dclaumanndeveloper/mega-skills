@@ -406,3 +406,5 @@ data-sonification-and-auditory-graphs	pt	test	Faça a sonificação desta planil
 data-sonification-and-auditory-graphs	en	test	Turn time series data into an auditory graph with a pitch legend and missing data cues.
 photosensitive-content-safety-audit	pt	test	Audite o vídeo para fotossensibilidade, reduza flashes e revalide os efeitos estroboscópicos.
 photosensitive-content-safety-audit	en	test	Check this animation for photosensitive seizure risks and retest red flashes after encoding.
+color-vision-accessibility-remediation	pt	test	Simule protanopia e tritanopia e corrija a paleta do mapa para pessoas com daltonismo.
+color-vision-accessibility-remediation	en	test	Simulate deuteranopia and fix color-only cues in animated charts for color-blind viewers.

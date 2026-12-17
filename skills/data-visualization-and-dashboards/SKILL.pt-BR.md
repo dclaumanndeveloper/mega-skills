@@ -9,6 +9,8 @@ Esta skill trata de **como os dados são apresentados e lidos**. Definição de 
 
 Para representar valores e séries temporais pelo som, use [data-sonification-and-auditory-graphs](../data-sonification-and-auditory-graphs/SKILL.md).
 
+Para simular daltonismo e corrigir informações que dependem da cor, use [color-vision-accessibility-remediation](../color-vision-accessibility-remediation/SKILL.md).
+
 ## Parte 1 — Leitura e diagnóstico
 
 1. Defina o público e as decisões que o painel deve apoiar: perguntas que precisa responder, quem o usa, com que frequência e em que dispositivo. Um dashboard sem decisão associada vira ruído.
