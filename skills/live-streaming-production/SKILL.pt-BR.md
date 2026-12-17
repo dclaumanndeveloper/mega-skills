@@ -17,6 +17,8 @@ Para sincronizar narração esportiva, placar e replays, use [sports-broadcast-a
 
 Para tradução em tempo real com canais de interpretação simultânea, use [live-translation-and-simultaneous-interpretation](../live-translation-and-simultaneous-interpretation/SKILL.md).
 
+Para audiodescrição ao vivo com deixas e retorno do público, use [live-audio-description-production](../live-audio-description-production/SKILL.md).
+
 ## Parte 1 — Leitura e diagnóstico
 
 1. Defina o objetivo, o público, a plataforma de destino, a duração, a data e as exigências do evento: interatividade, bate-papo, patrocínio, conteúdo com direitos de terceiros e necessidade de gravação. Registre os responsáveis por produção, técnica, moderação e conteúdo.
