@@ -7,6 +7,8 @@ description: "Use when adapting complex documents into plain language or illustr
 
 Para transcrever materiais em braille e preparar gráficos táteis, use [braille-and-tactile-graphics-production](../braille-and-tactile-graphics-production/SKILL.md).
 
+Para criar pranchas de comunicação aumentativa e alternativa e agendas visuais, use [augmentative-and-alternative-communication](../augmentative-and-alternative-communication/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Identifique quem vai ler, em qual idioma e contexto, o que precisa decidir ou fazer e quais apoios prefere. Consulte o público, inclusive pessoas com deficiência intelectual quando pertinente. Evite inferir habilidades a partir de diagnósticos.

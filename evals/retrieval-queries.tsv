@@ -408,3 +408,5 @@ photosensitive-content-safety-audit	pt	test	Audite o vídeo para fotossensibilid
 photosensitive-content-safety-audit	en	test	Check this animation for photosensitive seizure risks and retest red flashes after encoding.
 color-vision-accessibility-remediation	pt	test	Simule protanopia e tritanopia e corrija a paleta do mapa para pessoas com daltonismo.
 color-vision-accessibility-remediation	en	test	Simulate deuteranopia and fix color-only cues in animated charts for color-blind viewers.
+augmentative-and-alternative-communication	pt	test	Crie uma prancha de CAA com pictogramas ARASAAC e uma agenda visual com saída de voz.
+augmentative-and-alternative-communication	en	test	Build an AAC communication board with switch scanning and export it in Open Board Format.
