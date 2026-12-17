@@ -19,6 +19,8 @@ For public-interest reporting with traceable data and calculations, use [data-jo
 
 To prepare press releases, media kits and spokesperson briefings, use [press-relations-and-media-kit-production](../press-relations-and-media-kit-production/SKILL.md).
 
+To adapt documents into plain language or Easy Read and test comprehension, use [plain-language-and-easy-read-production](../plain-language-and-easy-read-production/SKILL.md).
+
 ## Part 1 — Reading and planning
 
 1. Define the goal of the text (educate, attract, convert, inform), the audience and its level, the question the text answers, the tone, the length, the deadline and how the result will be measured.

@@ -5,6 +5,8 @@ description: "Use when a digital course, LMS assessment, PDF, or training video 
 
 # Digital course accessibility
 
+To adapt documents into plain language or Easy Read and test comprehension, use [plain-language-and-easy-read-production](../plain-language-and-easy-read-production/SKILL.md).
+
 ## Part 1 — Reading and assessment
 
 1. Inventory pages, attachments, videos, assessments, and external tools. Map enrollment, material access, submission, grade lookup, and completion. Identify course version, roles, and whether fixes belong in course content, the LMS theme, or the vendor's product.
@@ -25,3 +27,5 @@ For a full review or audit, deliver both `.md` and `.pdf` reports even in read-o
 ### Example
 
 For a module with uncaptioned videos and an image-only scanned PDF, record each barrier, correct captions and alternative text, provide a PDF with selectable text, and verify it with a screen reader.
+
+In a partial installation, apply the equivalent minimum checks and record what is pending.

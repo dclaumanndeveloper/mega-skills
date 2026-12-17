@@ -384,3 +384,5 @@ live-translation-and-simultaneous-interpretation	pt	test	Configure interpretaç�
 live-translation-and-simultaneous-interpretation	en	test	Set up simultaneous interpretation with selectable language channels and live translated captions for a webinar.
 sign-language-video-production	pt	test	Prepare uma janela de Libras para uma aula ao vivo sem cobrir os slides.
 sign-language-video-production	en	test	Produce a sign language video with a selectable interpreter window and review it with Deaf signers.
+plain-language-and-easy-read-production	pt	test	Adapte o contrato para linguagem simples e leitura fácil com pictogramas, sem perder as exceções.
+plain-language-and-easy-read-production	en	test	Create an illustrated Easy Read version of this complex document and test comprehension with readers.
