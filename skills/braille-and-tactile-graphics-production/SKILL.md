@@ -5,6 +5,8 @@ description: "Use when transcribing documents into braille, preparing BRF or PEF
 
 # Braille and tactile graphics production
 
+To recover, convert and validate accessible equation structure, use [accessible-math-and-scientific-notation](../accessible-math-and-scientific-notation/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Confirm audience, language per passage, country, purpose, reading experience and target medium. Consult the local authority and record the braille code, edition and contraction rules. In Brazil, check Grafia Braille para a Língua Portuguesa and subject-specific standards.

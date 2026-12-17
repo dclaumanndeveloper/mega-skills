@@ -5,6 +5,8 @@ description: "Use when auditing or fixing accessibility barriers in existing Wor
 
 # Auditoria e correção de acessibilidade em documentos Office
 
+Para recuperar, converter e validar a estrutura de equações acessíveis, use [accessible-math-and-scientific-notation](../accessible-math-and-scientific-notation/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Identifique DOCX, XLSX ou PPTX pelo tipo da parte principal em `[Content_Types].xml` e pela relação de documento em `_rels/.rels`. Confira a extensão. Separe arquivos incompatíveis, protegidos ou assinados para tratamento autorizado. Não execute macros nem atualize vínculos externos.

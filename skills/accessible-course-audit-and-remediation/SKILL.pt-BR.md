@@ -13,6 +13,8 @@ Para auditar e corrigir a estrutura de acessibilidade de um PDF existente, use [
 
 Para auditar e corrigir a acessibilidade de arquivos Office existentes, use [office-document-accessibility-remediation](../office-document-accessibility-remediation/SKILL.md).
 
+Para recuperar, converter e validar a estrutura de equações acessíveis, use [accessible-math-and-scientific-notation](../accessible-math-and-scientific-notation/SKILL.md).
+
 ## Parte 1 — Leitura e diagnóstico
 
 1. Inventarie páginas, anexos, vídeos, avaliações e ferramentas externas. Mapeie as jornadas de matrícula, acesso ao material, entrega, consulta de nota e conclusão. Identifique a versão do curso, os perfis de acesso e o que pode ser corrigido no conteúdo, no tema do LMS ou com o fornecedor.

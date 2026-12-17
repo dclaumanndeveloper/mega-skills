@@ -398,3 +398,5 @@ pdf-accessibility-audit-and-remediation	pt	test	Audite este PDF digitalizado e c
 pdf-accessibility-audit-and-remediation	en	test	Remediate an existing PDF for screen readers and verify PDF/UA table headers and form fields.
 office-document-accessibility-remediation	pt	test	Corrija a acessibilidade dos documentos Office DOCX, XLSX e PPTX para leitores de tela.
 office-document-accessibility-remediation	en	test	Audit Word, Excel and PowerPoint files for accessibility and fix reading order without losing formulas.
+accessible-math-and-scientific-notation	pt	test	Converta equações em imagens para MathML acessível e valide a leitura de frações.
+accessible-math-and-scientific-notation	en	test	Convert LaTeX equations to accessible MathML and OMML and check screen reader math navigation.
