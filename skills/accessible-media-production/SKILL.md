@@ -11,6 +11,8 @@ For sign language videos and live signing windows, use [sign-language-video-prod
 
 For live audio description with real-time cues and listener monitoring, use [live-audio-description-production](../live-audio-description-production/SKILL.md).
 
+For same-language live captions and CART services, use [live-captioning-and-cart-production](../live-captioning-and-cart-production/SKILL.md).
+
 ## Part 1 — Reading and diagnosis
 
 1. Identify the audience, the language and the destination player. Review the video, the transcript and the tracks and locate speech, relevant sounds, essential visual information and available pauses.
