@@ -11,6 +11,8 @@ Para a [identidade visual](../brand-identity-and-content-design/SKILL.md), leia 
 
 Para redigir discursos e conduzir ensaios de oratória com tempo marcado, use [speechwriting-and-public-speaking](../speechwriting-and-public-speaking/SKILL.md).
 
+Para auditar e corrigir a acessibilidade de arquivos Office existentes, use [office-document-accessibility-remediation](../office-document-accessibility-remediation/SKILL.md).
+
 ## Parte 1 — Leitura e planejamento
 
 1. Defina o objetivo (informar, decidir, ensinar, vender), a decisão ou ação que a plateia deve tomar, o público e o que ele já sabe, o tempo disponível e o formato (presencial, remoto, para leitura sem apresentador).

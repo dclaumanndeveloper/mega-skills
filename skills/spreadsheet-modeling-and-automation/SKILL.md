@@ -5,6 +5,8 @@ description: "Use when designing, auditing or automating spreadsheets in Excel o
 
 # Spreadsheet modeling and automation
 
+To audit and fix accessibility barriers in existing Office files, use [office-document-accessibility-remediation](../office-document-accessibility-remediation/SKILL.md).
+
 ## Part 1 — Review and diagnosis
 
 1. Identify the spreadsheet's purpose, users, decisions it supports, and how critical its results are, such as for financial reporting, forecasting, or operational controls. Record the platform (Excel or Google Sheets), version, data volume, sharing, and concurrent editing.

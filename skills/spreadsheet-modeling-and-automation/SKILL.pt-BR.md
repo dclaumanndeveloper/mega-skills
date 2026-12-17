@@ -5,6 +5,8 @@ description: "Use when designing, auditing or automating spreadsheets in Excel o
 
 # Modelagem e automação de planilhas
 
+Para auditar e corrigir a acessibilidade de arquivos Office existentes, use [office-document-accessibility-remediation](../office-document-accessibility-remediation/SKILL.md).
+
 ## Parte 1 — Leitura e diagnóstico
 
 1. Identifique o propósito da planilha, quem a usa, quais decisões depende dela e quão crítico é o resultado, como um relatório financeiro, uma previsão ou um controle operacional. Registre o ambiente (Excel, Google Sheets), a versão, o volume de dados e se há compartilhamento e edição simultânea.

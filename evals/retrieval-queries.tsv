@@ -396,3 +396,5 @@ live-captioning-and-cart-production	pt	test	Configure legendagem ao vivo no idio
 live-captioning-and-cart-production	en	test	Set up live CART captions for a conference and measure caption delay.
 pdf-accessibility-audit-and-remediation	pt	test	Audite este PDF digitalizado e corrija OCR, tags e ordem de leitura para PDF/UA.
 pdf-accessibility-audit-and-remediation	en	test	Remediate an existing PDF for screen readers and verify PDF/UA table headers and form fields.
+office-document-accessibility-remediation	pt	test	Corrija a acessibilidade dos documentos Office DOCX, XLSX e PPTX para leitores de tela.
+office-document-accessibility-remediation	en	test	Audit Word, Excel and PowerPoint files for accessibility and fix reading order without losing formulas.
