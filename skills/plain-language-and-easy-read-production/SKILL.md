@@ -5,6 +5,8 @@ description: "Use when adapting complex documents into plain language or illustr
 
 # Plain language and Easy Read production
 
+For braille transcription and tactile graphics, use [braille-and-tactile-graphics-production](../braille-and-tactile-graphics-production/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Identify intended readers, language, context, decisions, tasks and preferred supports. Consult readers, including people with intellectual disabilities where relevant. Avoid inferring abilities from diagnoses.
