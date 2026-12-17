@@ -5,6 +5,8 @@ description: "Use when producing interactive audio guides for museums, exhibitio
 
 # Interactive audio guide production
 
+To plan accessible signage for a physical space and check route continuity, use [accessible-wayfinding-and-signage](../accessible-wayfinding-and-signage/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Gather the current map, collection inventory, historical sources, audience, languages, devices, connectivity and accessibility requirements. Confirm recording and distribution rights.

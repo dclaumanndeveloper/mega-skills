@@ -5,6 +5,8 @@ description: "Use when producing interactive audio guides for museums, exhibitio
 
 # Produção de audioguias interativos
 
+Para planejar a sinalização acessível de um espaço físico e verificar a continuidade das rotas, use [accessible-wayfinding-and-signage](../accessible-wayfinding-and-signage/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Reúna mapa atualizado, inventário de obras, fontes históricas, público, idiomas, dispositivos, conectividade e requisitos de acessibilidade. Confirme permissões de gravação e distribuição.
