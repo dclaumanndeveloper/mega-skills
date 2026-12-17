@@ -5,6 +5,8 @@ description: "Use when designing projection mapping for facades, objects or imme
 
 # Projection mapping and immersive visuals
 
+For hemispherical Dome Master production for planetariums, use [fulldome-and-planetarium-production](../fulldome-and-planetarium-production/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Gather plans, photos, dimensions, materials, ambient light, viewing positions, duration, projectors, lenses, video outputs and software versions. Map obstructions, audience paths and projection exclusion zones.

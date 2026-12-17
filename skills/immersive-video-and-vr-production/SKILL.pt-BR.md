@@ -5,6 +5,8 @@ description: "Use when producing immersive VR180 or 360° video, stitching panor
 
 # Produção de vídeos imersivos e realidade virtual
 
+Para produzir um Dome Master hemisférico para planetários, use [fulldome-and-planetarium-production](../fulldome-and-planetarium-production/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Identifique público, duração, material, câmera ou motor 3D, orçamento de renderização e dispositivos. Confirme se basta olhar ao redor de um ponto ou se o usuário precisa caminhar. Vídeo esférico convencional permite rotação. Deslocamento livre exige uma cena navegável ou outra representação espacial.

@@ -5,6 +5,8 @@ description: "Use when designing projection mapping for facades, objects or imme
 
 # Video mapping e projeções imersivas
 
+Para produzir um Dome Master hemisférico para planetários, use [fulldome-and-planetarium-production](../fulldome-and-planetarium-production/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Reúna plantas, fotos, medidas, materiais, luz ambiente, pontos de observação, duração, projetores, lentes, saídas de vídeo e versões dos programas. Mapeie obstruções, circulação do público e áreas onde a projeção deve ser bloqueada.
