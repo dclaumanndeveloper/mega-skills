@@ -11,6 +11,8 @@ Para dramatizar uma história com elenco e cenas narradas pelo som, use [audio-d
 
 Para adaptar partituras e transcrever notação musical em braille, use [accessible-sheet-music-and-braille-notation](../accessible-sheet-music-and-braille-notation/SKILL.md).
 
+Para representar valores e séries temporais pelo som, use [data-sonification-and-auditory-graphs](../data-sonification-and-auditory-graphs/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Leia o roteiro, assista ao corte e ouça a narração. Registre versão, duração, taxa de quadros e início da sequência. Marque tempos estimados se só houver roteiro.

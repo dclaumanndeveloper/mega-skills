@@ -7,6 +7,8 @@ description: "Use when designing, reviewing, or building charts and dashboards: 
 
 This skill covers **how data is presented and read**. Metric definition is in `../analytics-semantic-layer/SKILL.md`, product events and funnels in `../product-analytics-instrumentation/SKILL.md`, data access in `../analytics-data-access-governance/SKILL.md`, quality in `../data-quality-validation/SKILL.md`, general interface in `../frontend-design/SKILL.md` and web accessibility in `../accessibility-audit-and-remediation/SKILL.md`.
 
+To represent values and time series through sound, use [data-sonification-and-auditory-graphs](../data-sonification-and-auditory-graphs/SKILL.md).
+
 ## Part 1 — Reading and diagnosis
 
 1. Define the audience and the decisions the dashboard should support: the questions it must answer, who uses it, how often and on what device. A dashboard with no associated decision becomes noise.

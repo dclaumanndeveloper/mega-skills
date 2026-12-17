@@ -402,3 +402,5 @@ accessible-math-and-scientific-notation	pt	test	Converta equações em imagens p
 accessible-math-and-scientific-notation	en	test	Convert LaTeX equations to accessible MathML and OMML and check screen reader math navigation.
 accessible-sheet-music-and-braille-notation	pt	test	Converta esta partitura digitalizada em MusicXML e musicografia braille com áudio por instrumento.
 accessible-sheet-music-and-braille-notation	en	test	Use OMR to prepare large-print sheet music and braille music notation for a clarinet player.
+data-sonification-and-auditory-graphs	pt	test	Faça a sonificação desta planilha e crie um gráfico sonoro interativo acessível.
+data-sonification-and-auditory-graphs	en	test	Turn time series data into an auditory graph with a pitch legend and missing data cues.
