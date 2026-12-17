@@ -9,6 +9,8 @@ Use WCAG 2.2 levels A and AA unless the project specifies another standard. Audi
 
 **Execution mode.** For review or audit requests, work in read-only mode. Deliver findings and a prioritized plan. Change files, CI, deployments, or the environment only when the request explicitly authorizes implementation.
 
+To audit and fix image alternatives in bulk by usage context, use [image-alt-text-audit-and-generation](../image-alt-text-audit-and-generation/SKILL.md).
+
 ## 1. Define the scope
 
 - Confirm the revision, routes, shared components, critical tasks, and states such as loading, error, and confirmation. Identify the available browsers, viewport sizes, and assistive technologies. Use test data for authenticated journeys.

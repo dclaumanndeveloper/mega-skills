@@ -412,3 +412,5 @@ augmentative-and-alternative-communication	pt	test	Crie uma prancha de CAA com p
 augmentative-and-alternative-communication	en	test	Build an AAC communication board with switch scanning and export it in Open Board Format.
 accessible-wayfinding-and-signage	pt	test	Planeje a sinalização acessível do hospital com placas direcionais e mapas de localização por pavimento.
 accessible-wayfinding-and-signage	en	test	Design accessible wayfinding for a campus with tactile room signs and directions at junctions.
+image-alt-text-audit-and-generation	pt	test	Audite as imagens do WordPress e corrija textos alternativos em lote por idioma.
+image-alt-text-audit-and-generation	en	test	Generate contextual image alt text in bulk across our CMS and React components.
