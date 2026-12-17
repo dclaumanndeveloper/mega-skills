@@ -5,6 +5,8 @@ description: "Use when auditing or fixing accessibility barriers in existing Wor
 
 # Office document accessibility audit and remediation
 
+To recover, convert and validate accessible equation structure, use [accessible-math-and-scientific-notation](../accessible-math-and-scientific-notation/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Detect DOCX, XLSX or PPTX from the main part content type in `[Content_Types].xml` and the document relationship in `_rels/.rels`. Check the extension. Set aside mismatched, protected or signed files for authorized handling. Do not run macros or refresh external links.

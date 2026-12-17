@@ -13,6 +13,8 @@ To audit and repair the accessibility structure of an existing PDF, use [pdf-acc
 
 To audit and fix accessibility barriers in existing Office files, use [office-document-accessibility-remediation](../office-document-accessibility-remediation/SKILL.md).
 
+To recover, convert and validate accessible equation structure, use [accessible-math-and-scientific-notation](../accessible-math-and-scientific-notation/SKILL.md).
+
 ## Part 1 — Reading and assessment
 
 1. Inventory pages, attachments, videos, assessments, and external tools. Map enrollment, material access, submission, grade lookup, and completion. Identify course version, roles, and whether fixes belong in course content, the LMS theme, or the vendor's product.
