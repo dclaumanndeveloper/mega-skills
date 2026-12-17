@@ -5,6 +5,8 @@ description: "Use when producing immersive VR180 or 360° video, stitching panor
 
 # Immersive video and VR production
 
+For hemispherical Dome Master production for planetariums, use [fulldome-and-planetarium-production](../fulldome-and-planetarium-production/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Identify audience, duration, footage, camera or 3D engine, rendering budget and devices. Determine whether viewers look around from a point or need to walk. Conventional spherical video supports rotation. Free translation requires a navigable scene or another spatial representation.
