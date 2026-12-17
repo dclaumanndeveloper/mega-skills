@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 116 |
+| Produção de conteúdo e mídia | 117 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **470** |
+| **Total do repositório** | **471** |
 
 ### Segurança
 
@@ -664,6 +664,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`accessible-math-and-scientific-notation`](skills/accessible-math-and-scientific-notation/SKILL.md) | Recupera e converte fórmulas entre LaTeX, MathML e OMML e verifica fidelidade matemática e navegação com leitores de tela. |
 | [`accessible-sheet-music-and-braille-notation`](skills/accessible-sheet-music-and-braille-notation/SKILL.md) | Adapta partituras para baixa visão e musicografia braille, recupera notação por OMR e gera áudio de estudo por instrumento. |
 | [`braille-and-tactile-graphics-production`](skills/braille-and-tactile-graphics-production/SKILL.md) | Transcreve documentos em braille, prepara BRF e PEF para impressão em relevo e cria mapas e gráficos táteis em SVG. |
+| [`augmentative-and-alternative-communication`](skills/augmentative-and-alternative-communication/SKILL.md) | Cria pranchas de Comunicação Aumentativa e Alternativa (CAA) e agendas visuais com pictogramas, saída de voz e acesso adaptado. |
 | [`plain-language-and-easy-read-production`](skills/plain-language-and-easy-read-production/SKILL.md) | Adapta documentos para linguagem simples e leitura fácil, preserva regras e exceções e testa a compreensão com leitores. |
 | [`editorial-content-production`](skills/editorial-content-production/SKILL.md) | Produz artigos, newsletters e e-books: briefing, estrutura, edição em camadas, checagem de fatos e publicação. |
 | [`video-privacy-and-redaction`](skills/video-privacy-and-redaction/SKILL.md) | Identifica e protege dados sensíveis na imagem, no áudio, nas legendas e nos metadados de vídeos. |
