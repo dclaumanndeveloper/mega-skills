@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 110 |
+| Produção de conteúdo e mídia | 111 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **464** |
+| **Total do repositório** | **465** |
 
 ### Segurança
 
@@ -655,6 +655,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`childrens-activity-and-coloring-books`](skills/childrens-activity-and-coloring-books/SKILL.md) | Cria livros infantis de atividades e desenhos para colorir com dificuldade progressiva e gabaritos verificados. |
 | [`illustrated-childrens-book-production`](skills/illustrated-childrens-book-production/SKILL.md) | Cria livros infantis ilustrados por faixa etária, coordenando texto, imagens, viradas de página e leitura acessível. |
 | [`daisy-and-synchronized-epub-production`](skills/daisy-and-synchronized-epub-production/SKILL.md) | Produz livros DAISY e EPUB 3 com narração sincronizada por SMIL, destaque de texto e navegação acessível. |
+| [`office-document-accessibility-remediation`](skills/office-document-accessibility-remediation/SKILL.md) | Audita e corrige a acessibilidade de DOCX, XLSX e PPTX preservando conteúdo editável, fórmulas e recursos interativos. |
 | [`pdf-accessibility-audit-and-remediation`](skills/pdf-accessibility-audit-and-remediation/SKILL.md) | Audita e corrige PDFs existentes conforme o perfil PDF/UA e critérios aplicáveis das WCAG, com OCR, estrutura semântica, tabelas e formulários. |
 | [`ebook-layout-and-publishing`](skills/ebook-layout-and-publishing/SKILL.md) | Diagrama capa e miolo, gera PDF e EPUB 3 e valida edições para Kindle, Google Play Livros e Apple Books. |
 | [`braille-and-tactile-graphics-production`](skills/braille-and-tactile-graphics-production/SKILL.md) | Transcreve documentos em braille, prepara BRF e PEF para impressão em relevo e cria mapas e gráficos táteis em SVG. |
