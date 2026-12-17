@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 113 |
+| Produção de conteúdo e mídia | 114 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **467** |
+| **Total do repositório** | **468** |
 
 ### Segurança
 
@@ -598,6 +598,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`live-captioning-and-cart-production`](skills/live-captioning-and-cart-production/SKILL.md) | Opera legendagem acessível ao vivo e CART com identificação de falantes, correção em tempo real e monitoramento de atraso. |
 | [`live-audio-description-production`](skills/live-audio-description-production/SKILL.md) | Planeja e opera audiodescrição ao vivo com deixas de cena, canais de escuta, controle de atraso e contingência humana. |
 | [`accessible-media-production`](skills/accessible-media-production/SKILL.md) | Produz e valida legendas descritivas e audiodescrição para mídia acessível. |
+| [`data-sonification-and-auditory-graphs`](skills/data-sonification-and-auditory-graphs/SKILL.md) | Converte séries de dados em áudio e gráficos sonoros interativos e verifica a fidelidade dos sons aos valores originais. |
 | [`sound-design-and-original-scoring`](skills/sound-design-and-original-scoring/SKILL.md) | Compõe trilhas originais e cria vinhetas, ambientes, Foley e efeitos sincronizados em faixas separadas. |
 | [`audio-cleanup-and-mixing`](skills/audio-cleanup-and-mixing/SKILL.md) | Restaura voz gravada e finaliza a mixagem de diálogo, música e efeitos para vídeo. |
 | [`documentary-production`](skills/documentary-production/SKILL.md) | Produz documentários com cronologia, entrevistas, acervos e reconstituições identificadas, vinculando cada trecho às fontes. |

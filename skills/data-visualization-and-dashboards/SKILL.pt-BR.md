@@ -7,6 +7,8 @@ description: "Use when designing, reviewing, or building charts and dashboards: 
 
 Esta skill trata de **como os dados são apresentados e lidos**. Definição de métricas fica em `../analytics-semantic-layer/SKILL.md`, eventos e funis de produto em `../product-analytics-instrumentation/SKILL.md`, acesso aos dados em `../analytics-data-access-governance/SKILL.md`, qualidade em `../data-quality-validation/SKILL.md`, interface geral em `../frontend-design/SKILL.md` e acessibilidade web em `../accessibility-audit-and-remediation/SKILL.md`.
 
+Para representar valores e séries temporais pelo som, use [data-sonification-and-auditory-graphs](../data-sonification-and-auditory-graphs/SKILL.md).
+
 ## Parte 1 — Leitura e diagnóstico
 
 1. Defina o público e as decisões que o painel deve apoiar: perguntas que precisa responder, quem o usa, com que frequência e em que dispositivo. Um dashboard sem decisão associada vira ruído.

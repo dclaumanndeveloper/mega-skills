@@ -11,6 +11,8 @@ To dramatize a story with an ensemble cast and scenes conveyed through sound, us
 
 For accessible sheet music and braille music transcription, use [accessible-sheet-music-and-braille-notation](../accessible-sheet-music-and-braille-notation/SKILL.md).
 
+To represent values and time series through sound, use [data-sonification-and-auditory-graphs](../data-sonification-and-auditory-graphs/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Read the script, watch the cut and listen to narration. Record version, duration, frame rate and sequence start. Mark times as estimates when working from a script alone.
