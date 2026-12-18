@@ -5,6 +5,8 @@ description: "Use when auditing content freshness and organic traffic decay acro
 
 # Auditoria de atualidade e desempenho de acervos publicados
 
+Para transferir um acervo editorial entre CMS e validar o resultado, use [cms-content-migration-and-validation](../cms-content-migration-and-validation/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Defina canais, idiomas, período, responsáveis e critérios de validade. Concilie exportações autorizadas do CMS, mapas do site e repositórios por ID estável. Registre URL canônica, título, público, intenção, publicação, última revisão substantiva, versão e cobertura. Preserve variantes regionais e históricas.

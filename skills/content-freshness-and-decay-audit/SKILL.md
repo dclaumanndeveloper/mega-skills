@@ -5,6 +5,8 @@ description: "Use when auditing content freshness and organic traffic decay acro
 
 # Content freshness and decay audit
 
+To transfer an editorial archive between CMS platforms and validate the result, use [cms-content-migration-and-validation](../cms-content-migration-and-validation/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Define channels, languages, period, owners and validity criteria. Reconcile authorized CMS exports, sitemaps and repositories by stable ID. Record canonical URL, title, audience, intent, publication, last substantive review, version and coverage. Preserve regional and historical variants.
