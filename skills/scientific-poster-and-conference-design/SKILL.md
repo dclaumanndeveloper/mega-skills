@@ -5,6 +5,8 @@ description: "Use when designing or auditing printed scientific conference poste
 
 # Scientific and academic conference posters
 
+To summarize a paper in a single image for a journal, use [scientific-graphical-abstract-design](../scientific-graphical-abstract-design/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Gather event guidelines, official template, accepted abstract, paper, data and authorized images. Record version, language, orientation, physical size, margins, bleed, pixel dimensions, formats, file size limit and permitted features. Flag unknown requirements.
