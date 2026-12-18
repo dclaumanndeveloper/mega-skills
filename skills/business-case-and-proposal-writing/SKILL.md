@@ -7,6 +7,8 @@ description: "Use when building the case for a decision or investment and writin
 
 Use evidence to make a case and secure a decision. See [build-vs-buy-and-vendor-evaluation](../build-vs-buy-and-vendor-evaluation/SKILL.md) for vendor comparisons, [stakeholder-communication-and-status-reporting](../stakeholder-communication-and-status-reporting/SKILL.md) for tracking approved work, [requirements-discovery-and-solution-design](../requirements-discovery-and-solution-design/SKILL.md) for requirements, [presentation-and-slide-deck-design](../presentation-and-slide-deck-design/SKILL.md) for presentations, and [architecture-documentation-and-decisions](../architecture-documentation-and-decisions/SKILL.md) for decision records.
 
+To prepare research proposals under funding calls, use [research-grant-proposal-and-funding](../research-grant-proposal-and-funding/SKILL.md).
+
 ## Part 1 — Review and planning
 
 1. Define the decision requested, decision maker, criteria, deadline, budget, affected parties, and anyone with veto authority. Write the request in one sentence before analyzing options.
