@@ -9,6 +9,8 @@ This skill covers **answering questions with existing data**. Controlled experim
 
 For public-interest reporting with traceable data and calculations, use [data-journalism-and-investigative-reporting](../data-journalism-and-investigative-reporting/SKILL.md).
 
+To select studies and synthesize evidence in a systematic review, use [systematic-review-and-meta-analysis](../systematic-review-and-meta-analysis/SKILL.md).
+
 ## Part 1 — Reading and planning
 
 1. Rewrite the question in a verifiable form ("does the discount increase repurchase within 90 days?") and record the decision the answer supports, the population of interest, the period and what a useful answer would be. Note what is already believed so you can recognize confirmation bias.

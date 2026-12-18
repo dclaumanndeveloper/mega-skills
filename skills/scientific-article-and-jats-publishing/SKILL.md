@@ -5,6 +5,8 @@ description: "Use when preparing scientific journal articles, verifying referenc
 
 # Scientific articles and JATS publishing
 
+To select studies and synthesize evidence in a systematic review, use [systematic-review-and-meta-analysis](../systematic-review-and-meta-analysis/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Gather the manuscript, bibliography, figures, supplements and official journal instructions. Record guideline version and date, article type, language, limits, blinded review, formats and editorial stage. List unconfirmed requirements.

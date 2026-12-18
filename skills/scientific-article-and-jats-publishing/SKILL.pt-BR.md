@@ -5,6 +5,8 @@ description: "Use when preparing scientific journal articles, verifying referenc
 
 # Artigos científicos e publicação em JATS XML
 
+Para selecionar estudos e sintetizar evidências em revisão sistemática, use [systematic-review-and-meta-analysis](../systematic-review-and-meta-analysis/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Reúna manuscrito, bibliografia, figuras, suplementos e instruções oficiais do periódico. Registre versão e data das normas, tipo de artigo, idioma, limites, revisão cega, formatos e etapa editorial. Liste requisitos não confirmados.
