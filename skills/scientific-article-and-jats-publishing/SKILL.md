@@ -11,6 +11,8 @@ To turn research findings into printed or digital conference posters, use [scien
 
 To draft a scientific peer review or respond to reviewers, use [scientific-peer-review-and-rebuttal](../scientific-peer-review-and-rebuttal/SKILL.md).
 
+To prepare research proposals under funding calls, use [research-grant-proposal-and-funding](../research-grant-proposal-and-funding/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Gather the manuscript, bibliography, figures, supplements and official journal instructions. Record guideline version and date, article type, language, limits, blinded review, formats and editorial stage. List unconfirmed requirements.

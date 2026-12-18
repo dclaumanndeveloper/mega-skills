@@ -442,3 +442,5 @@ scientific-poster-and-conference-design	pt	test	Crie um pôster científico para
 scientific-poster-and-conference-design	en	test	Design a scientific conference poster and check print margins and e-poster readability.
 scientific-peer-review-and-rebuttal	pt	test	Responda aos pareceristas ponto a ponto e confira as correções do manuscrito antes da ressubmissão.
 scientific-peer-review-and-rebuttal	en	test	Draft a scientific peer review identifying major and minor issues in a journal manuscript.
+research-grant-proposal-and-funding	pt	test	Prepare um projeto de pesquisa para edital do CNPq e confira elegibilidade e cronograma físico-financeiro.
+research-grant-proposal-and-funding	en	test	Check eligibility and budget caps for a research grant proposal against the funding call.

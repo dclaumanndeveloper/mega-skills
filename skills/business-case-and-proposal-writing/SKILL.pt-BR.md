@@ -7,6 +7,8 @@ description: "Use when building the case for a decision or investment and writin
 
 Esta skill trata de **convencer com evidências e conseguir uma decisão**. A comparação de fornecedores fica em [build-vs-buy-and-vendor-evaluation](../build-vs-buy-and-vendor-evaluation/SKILL.md), o acompanhamento do que foi aprovado em [stakeholder-communication-and-status-reporting](../stakeholder-communication-and-status-reporting/SKILL.md), o levantamento de requisitos em [requirements-discovery-and-solution-design](../requirements-discovery-and-solution-design/SKILL.md), a apresentação em [presentation-and-slide-deck-design](../presentation-and-slide-deck-design/SKILL.md) e a decisão registrada em [architecture-documentation-and-decisions](../architecture-documentation-and-decisions/SKILL.md).
 
+Para preparar projetos de pesquisa conforme editais de fomento, use [research-grant-proposal-and-funding](../research-grant-proposal-and-funding/SKILL.md).
+
 ## Parte 1 — Leitura e planejamento
 
 1. Defina a decisão pedida, quem decide, o que ela precisa para decidir (critérios, prazo, orçamento), quem é afetado e quem pode vetar. Escreva o pedido em uma frase antes de qualquer análise.
