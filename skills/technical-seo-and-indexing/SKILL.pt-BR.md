@@ -7,6 +7,8 @@ description: "Use when auditing technical SEO, implementing indexation controls,
 
 Para revisar a atualidade de um acervo e priorizar atualizações em lote, use [content-freshness-and-decay-audit](../content-freshness-and-decay-audit/SKILL.md).
 
+Para transferir um acervo editorial entre CMS e validar o resultado, use [cms-content-migration-and-validation](../cms-content-migration-and-validation/SKILL.md).
+
 ## Parte 1 — Leitura e planejamento
 
 1. Leia a configuração de rotas, renderização, metadados e deploy. Em sites existentes, inventarie templates e amostre URLs públicas, privadas, multilingues, paginadas e com filtros. Em projetos novos, faça o inventário a partir das rotas previstas.
