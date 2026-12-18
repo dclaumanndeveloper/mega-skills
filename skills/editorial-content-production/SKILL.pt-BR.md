@@ -23,6 +23,8 @@ Para adaptar documentos para linguagem simples ou leitura fácil e testar a comp
 
 Para revisar a atualidade de um acervo e priorizar atualizações em lote, use [content-freshness-and-decay-audit](../content-freshness-and-decay-audit/SKILL.md).
 
+Para distribuir publicações editoriais por RSS, Atom, JSON Feed e WebSub, use [content-syndication-and-feed-management](../content-syndication-and-feed-management/SKILL.md).
+
 ## Parte 1 — Leitura e planejamento
 
 1. Defina o objetivo do texto (educar, atrair, converter, informar), o público e seu nível, a pergunta que o texto responde, o tom, a extensão, o prazo e como o resultado será medido.
