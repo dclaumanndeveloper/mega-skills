@@ -27,6 +27,8 @@ Para distribuir publicações editoriais por RSS, Atom, JSON Feed e WebSub, use 
 
 Para coordenar aprovações editoriais, embargos e publicação multicanal, use [editorial-governance-and-release-management](../editorial-governance-and-release-management/SKILL.md).
 
+Para preparar artigos científicos e validar JATS XML, use [scientific-article-and-jats-publishing](../scientific-article-and-jats-publishing/SKILL.md).
+
 ## Parte 1 — Leitura e planejamento
 
 1. Defina o objetivo do texto (educar, atrair, converter, informar), o público e seu nível, a pergunta que o texto responde, o tom, a extensão, o prazo e como o resultado será medido.

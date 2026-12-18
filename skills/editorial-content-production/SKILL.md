@@ -27,6 +27,8 @@ For editorial distribution through RSS, Atom, JSON Feed and WebSub, use [content
 
 To coordinate editorial approvals, embargoes and multichannel publishing, use [editorial-governance-and-release-management](../editorial-governance-and-release-management/SKILL.md).
 
+To prepare scientific articles and validate JATS XML, use [scientific-article-and-jats-publishing](../scientific-article-and-jats-publishing/SKILL.md).
+
 ## Part 1 — Reading and planning
 
 1. Define the goal of the text (educate, attract, convert, inform), the audience and its level, the question the text answers, the tone, the length, the deadline and how the result will be measured.

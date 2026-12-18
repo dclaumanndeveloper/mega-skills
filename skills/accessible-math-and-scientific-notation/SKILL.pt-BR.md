@@ -5,6 +5,8 @@ description: "Use when authoring or repairing accessible math and scientific not
 
 # Matemática e notação científica acessíveis
 
+Para preparar artigos científicos e validar JATS XML, use [scientific-article-and-jats-publishing](../scientific-article-and-jats-publishing/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Confirme disciplina, público, idioma, convenções decimais, unidades, formatos de saída e combinações de aplicativo e leitor de tela. Preserve os originais. Para material novo, registre a expressão de referência e as hipóteses fornecidas pelo autor.
