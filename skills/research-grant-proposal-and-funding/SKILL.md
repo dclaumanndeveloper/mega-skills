@@ -5,6 +5,8 @@ description: "Use when preparing research grant proposals, checking funding call
 
 # Research grant proposals and funding
 
+For post-award research grant reporting and closeout, use [research-grant-reporting-and-accountability](../research-grant-reporting-and-accountability/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Gather the official call, annexes, amendments, templates and institutional rules. Record source, version, funding track, language, internal deadline and submission deadline with time zone. Check the specific CNPq, CAPES, FAPESP, Finep or international call. Never transfer rules across calls.
