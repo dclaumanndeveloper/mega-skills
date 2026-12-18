@@ -7,6 +7,8 @@ description: Use when publishing or scheduling ready-made content across YouTube
 
 Receive files and metadata that are already prepared. Validate the destinations, run only the authorized publications and keep a verifiable result for each network and account.
 
+To coordinate editorial approvals, embargoes and multichannel publishing, use [editorial-governance-and-release-management](../editorial-governance-and-release-management/SKILL.md).
+
 ## 1. Pin the source and the plan
 
 - Accept files uploaded by the user or an authorized repository, private ones included. Resolve the branch or tag to a commit and record file paths and asset identifiers or hashes. If a file is in Git LFS or a release, obtain the matching binary through authorized access.

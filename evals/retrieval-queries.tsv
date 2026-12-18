@@ -424,3 +424,5 @@ cms-content-migration-and-validation	pt	test	Migre artigos e mídias do WordPres
 cms-content-migration-and-validation	en	test	Migrate a multilingual CMS archive from Drupal to Contentful and reconcile media references and URLs.
 content-syndication-and-feed-management	pt	test	Gere feeds RSS e Atom por categoria no WordPress e evite notícias duplicadas.
 content-syndication-and-feed-management	en	test	Audit editorial JSON Feed endpoints and configure WebSub notifications with HTTP caching.
+editorial-governance-and-release-management	pt	test	Configure um fluxo de aprovação editorial com embargo e publicação coordenada em vários fusos horários.
+editorial-governance-and-release-management	en	test	Enforce editorial approvals and a publication embargo for a multichannel content release.

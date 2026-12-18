@@ -25,6 +25,8 @@ To review freshness across a published archive and prioritize batch updates, use
 
 For editorial distribution through RSS, Atom, JSON Feed and WebSub, use [content-syndication-and-feed-management](../content-syndication-and-feed-management/SKILL.md).
 
+To coordinate editorial approvals, embargoes and multichannel publishing, use [editorial-governance-and-release-management](../editorial-governance-and-release-management/SKILL.md).
+
 ## Part 1 — Reading and planning
 
 1. Define the goal of the text (educate, attract, convert, inform), the audience and its level, the question the text answers, the tone, the length, the deadline and how the result will be measured.
