@@ -5,6 +5,8 @@ description: "Use when coordinating editorial approval workflows, enforcing publ
 
 # Governança editorial e publicação sob embargo
 
+Para acompanhar erratas e retratações em todos os canais após a publicação, use [editorial-corrections-and-retractions](../editorial-corrections-and-retractions/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Inventarie peças, anexos, traduções, versões, canais, contas, públicos e calendário. Identifique conflitos e dependências entre entregas.

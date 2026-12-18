@@ -7,6 +7,8 @@ description: "Use when planning and producing complete magazine or newspaper iss
 
 For public-interest reporting with traceable data and calculations, use [data-journalism-and-investigative-reporting](../data-journalism-and-investigative-reporting/SKILL.md).
 
+To track corrections and retractions across channels after publication, use [editorial-corrections-and-retractions](../editorial-corrections-and-retractions/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Start with topic, audience and page count. Confirm publication title, editorial direction, frequency, reporting cutoff, formats and circulation. Identify each issue by number, date and version. Record assumptions and distinguish a proposed issue from confirmed publication.

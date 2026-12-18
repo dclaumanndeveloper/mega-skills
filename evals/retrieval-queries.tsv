@@ -426,3 +426,5 @@ content-syndication-and-feed-management	pt	test	Gere feeds RSS e Atom por catego
 content-syndication-and-feed-management	en	test	Audit editorial JSON Feed endpoints and configure WebSub notifications with HTTP caching.
 editorial-governance-and-release-management	pt	test	Configure um fluxo de aprovação editorial com embargo e publicação coordenada em vários fusos horários.
 editorial-governance-and-release-management	en	test	Enforce editorial approvals and a publication embargo for a multichannel content release.
+editorial-corrections-and-retractions	pt	test	Coordene uma retratação editorial e verifique a errata em todos os canais e republicações.
+editorial-corrections-and-retractions	en	test	Track a post-publication retraction and verify correction notices across syndicated copies.

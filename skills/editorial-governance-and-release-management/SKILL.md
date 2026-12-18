@@ -5,6 +5,8 @@ description: "Use when coordinating editorial approval workflows, enforcing publ
 
 # Editorial governance and release management
 
+To track corrections and retractions across channels after publication, use [editorial-corrections-and-retractions](../editorial-corrections-and-retractions/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Inventory assets, attachments, translations, revisions, channels, accounts, audiences and calendar entries. Identify collisions and dependencies between releases.
