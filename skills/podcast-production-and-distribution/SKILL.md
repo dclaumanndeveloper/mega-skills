@@ -15,6 +15,8 @@ To dramatize a story with an ensemble cast and scenes conveyed through sound, us
 
 For continuous radio station programming, use [radio-and-web-radio-production](../radio-and-web-radio-production/SKILL.md).
 
+For editorial distribution through RSS, Atom, JSON Feed and WebSub, use [content-syndication-and-feed-management](../content-syndication-and-feed-management/SKILL.md).
+
 ## Part 1 — Reading and diagnosis
 
 1. Define the show's format, audience, cadence, duration and editorial voice. Record the episode structure (opening, blocks, calls and close), the use of guests, sponsorships and music, and who approves each stage.

@@ -15,6 +15,8 @@ Para dramatizar uma história com elenco e cenas narradas pelo som, use [audio-d
 
 Para programar uma emissora de rádio com transmissão contínua, use [radio-and-web-radio-production](../radio-and-web-radio-production/SKILL.md).
 
+Para distribuir publicações editoriais por RSS, Atom, JSON Feed e WebSub, use [content-syndication-and-feed-management](../content-syndication-and-feed-management/SKILL.md).
+
 ## Parte 1 — Leitura e diagnóstico
 
 1. Defina o formato do programa, o público, a periodicidade, a duração e a voz editorial. Registre a estrutura do episódio (abertura, blocos, chamadas e encerramento), o uso de convidados, patrocínios e música, e quem aprova cada etapa.
