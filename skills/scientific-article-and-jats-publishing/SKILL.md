@@ -7,6 +7,8 @@ description: "Use when preparing scientific journal articles, verifying referenc
 
 To select studies and synthesize evidence in a systematic review, use [systematic-review-and-meta-analysis](../systematic-review-and-meta-analysis/SKILL.md).
 
+To turn research findings into printed or digital conference posters, use [scientific-poster-and-conference-design](../scientific-poster-and-conference-design/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Gather the manuscript, bibliography, figures, supplements and official journal instructions. Record guideline version and date, article type, language, limits, blinded review, formats and editorial stage. List unconfirmed requirements.

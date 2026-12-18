@@ -438,3 +438,5 @@ scientific-article-and-jats-publishing	pt	test	Confira as referências do artigo
 scientific-article-and-jats-publishing	en	test	Validate DOI metadata and convert a journal manuscript to JATS XML for publication.
 systematic-review-and-meta-analysis	pt	test	Faça uma revisão sistemática com triagem de estudos, fluxograma PRISMA e meta-análise.
 systematic-review-and-meta-analysis	en	test	Screen studies for a systematic review and generate a PRISMA diagram and meta-analysis forest plot.
+scientific-poster-and-conference-design	pt	test	Crie um pôster científico para impressão e um e-pôster interativo para o congresso.
+scientific-poster-and-conference-design	en	test	Design a scientific conference poster and check print margins and e-poster readability.

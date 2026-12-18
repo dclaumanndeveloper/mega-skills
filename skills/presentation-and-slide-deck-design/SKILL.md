@@ -13,6 +13,8 @@ For speechwriting and timed public speaking rehearsals, use [speechwriting-and-p
 
 To audit and fix accessibility barriers in existing Office files, use [office-document-accessibility-remediation](../office-document-accessibility-remediation/SKILL.md).
 
+To turn research findings into printed or digital conference posters, use [scientific-poster-and-conference-design](../scientific-poster-and-conference-design/SKILL.md).
+
 ## Part 1 — Reading and planning
 
 1. Define the goal (inform, decide, teach, sell), the decision or action the audience should take, the audience and what it already knows, the time available and the format (in person, remote, for reading without a presenter).
