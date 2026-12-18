@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 132 |
+| Produção de conteúdo e mídia | 133 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **486** |
+| **Total do repositório** | **487** |
 
 ### Segurança
 
@@ -671,6 +671,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`translation-quality-and-terminology-audit`](skills/translation-quality-and-terminology-audit/SKILL.md) | Audita traduções com MQM, corrige inconsistências entre documentos e mantém glossários TBX e memórias TMX. |
 | [`systematic-review-and-meta-analysis`](skills/systematic-review-and-meta-analysis/SKILL.md) | Planeja revisões sistemáticas, registra a seleção de estudos conforme PRISMA e realiza meta-análise quando apropriada. |
 | [`scientific-poster-and-conference-design`](skills/scientific-poster-and-conference-design/SKILL.md) | Cria e valida pôsteres científicos impressos e e-pôsteres interativos conforme as normas do congresso e os dados da pesquisa. |
+| [`scientific-peer-review-and-rebuttal`](skills/scientific-peer-review-and-rebuttal/SKILL.md) | Elabora pareceres científicos e respostas aos revisores e confere as alterações do manuscrito antes da ressubmissão. |
 | [`scientific-article-and-jats-publishing`](skills/scientific-article-and-jats-publishing/SKILL.md) | Prepara artigos científicos em JATS XML, confere referências e DOI e monta pacotes para OJS e SciELO. |
 | [`digital-scholarly-editions-and-tei`](skills/digital-scholarly-editions-and-tei/SKILL.md) | Compara manuscritos e produz edições críticas em TEI/XML com aparato de variantes e fac-símiles IIIF. |
 | [`digital-collections-and-iiif-publishing`](skills/digital-collections-and-iiif-publishing/SKILL.md) | Digitaliza acervos culturais, cataloga objetos com Dublin Core e integra OCR e HTR à busca em visualizadores IIIF. |

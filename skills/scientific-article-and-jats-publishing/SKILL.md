@@ -9,6 +9,8 @@ To select studies and synthesize evidence in a systematic review, use [systemati
 
 To turn research findings into printed or digital conference posters, use [scientific-poster-and-conference-design](../scientific-poster-and-conference-design/SKILL.md).
 
+To draft a scientific peer review or respond to reviewers, use [scientific-peer-review-and-rebuttal](../scientific-peer-review-and-rebuttal/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Gather the manuscript, bibliography, figures, supplements and official journal instructions. Record guideline version and date, article type, language, limits, blinded review, formats and editorial stage. List unconfirmed requirements.

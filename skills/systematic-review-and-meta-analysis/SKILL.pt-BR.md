@@ -5,6 +5,8 @@ description: "Use when planning systematic literature reviews, screening studies
 
 # Revisão sistemática da literatura e meta-análise
 
+Para elaborar parecer científico ou responder aos pareceristas, use [scientific-peer-review-and-rebuttal](../scientific-peer-review-and-rebuttal/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Confirme o tipo de revisão e a pergunta. Use PICO (população, intervenção, comparação e desfecho) para efeitos ou PCC (população, conceito e contexto) para revisão de escopo. Selecione a diretriz de relato aplicável, como PRISMA 2020 ou PRISMA-ScR.
