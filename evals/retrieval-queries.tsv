@@ -432,3 +432,5 @@ web-content-archiving-and-preservation	pt	test	Arquive páginas web em WARC e WA
 web-content-archiving-and-preservation	en	test	Archive web publications in WACZ and verify offline replay of historical snapshots.
 digital-collections-and-iiif-publishing	pt	test	Digitalize um acervo de manuscritos com HTR e publique manifestos IIIF com metadados Dublin Core.
 digital-collections-and-iiif-publishing	en	test	Digitize cultural collections and create searchable IIIF manifests with aligned OCR annotations.
+digital-scholarly-editions-and-tei	pt	test	Compare testemunhos manuscritos e prepare uma edição crítica digital com aparato de variantes em TEI/XML.
+digital-scholarly-editions-and-tei	en	test	Collate manuscript witnesses and encode a critical apparatus for a digital scholarly edition in TEI XML.

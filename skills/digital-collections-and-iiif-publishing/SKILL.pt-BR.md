@@ -5,6 +5,8 @@ description: "Use when digitizing cultural collections, cataloging digital objec
 
 # Digitalização de acervos culturais e publicação IIIF
 
+Para comparar testemunhos e produzir uma edição crítica em TEI/XML, use [digital-scholarly-editions-and-tei](../digital-scholarly-editions-and-tei/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Inventarie coleções, objetos e páginas com identificadores estáveis. Registre ordem física, frente e verso, dimensões, suporte, conservação, procedência, idiomas e sistemas de escrita. Diferencie originais físicos de arquivos recebidos.

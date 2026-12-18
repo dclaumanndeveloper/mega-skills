@@ -5,6 +5,8 @@ description: "Use when digitizing cultural collections, cataloging digital objec
 
 # Digital collections and IIIF publishing
 
+To collate witnesses and produce a scholarly edition in TEI XML, use [digital-scholarly-editions-and-tei](../digital-scholarly-editions-and-tei/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Inventory collections, objects and pages with stable identifiers. Record physical order, recto and verso, dimensions, medium, condition, provenance, languages and scripts. Distinguish physical originals from supplied files.
