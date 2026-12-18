@@ -17,6 +17,8 @@ To manage academic theses, dissertations and capstones through defense and insti
 
 To communicate research findings and uncertainty to the public, use [science-communication-and-public-engagement](../science-communication-and-public-engagement/SKILL.md).
 
+To summarize a paper in a single image for a journal, use [scientific-graphical-abstract-design](../scientific-graphical-abstract-design/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Gather the manuscript, bibliography, figures, supplements and official journal instructions. Record guideline version and date, article type, language, limits, blinded review, formats and editorial stage. List unconfirmed requirements.

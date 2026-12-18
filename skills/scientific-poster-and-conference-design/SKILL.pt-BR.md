@@ -5,6 +5,8 @@ description: "Use when designing or auditing printed scientific conference poste
 
 # Pôsteres científicos e acadêmicos para congressos
 
+Para sintetizar um artigo em uma única imagem para o periódico, use [scientific-graphical-abstract-design](../scientific-graphical-abstract-design/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Reúna edital, modelo oficial, resumo aceito, artigo, dados e imagens autorizadas. Registre versão, idioma, orientação, tamanho físico, margens, sangria, dimensões em pixels, formatos, limite de arquivo e recursos permitidos pelo evento. Sinalize requisitos desconhecidos.

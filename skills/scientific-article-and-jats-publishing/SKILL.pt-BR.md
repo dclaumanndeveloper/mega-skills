@@ -17,6 +17,8 @@ Para acompanhar TCCs, dissertações e teses da pesquisa ao depósito após a de
 
 Para comunicar resultados científicos e suas incertezas ao público geral, use [science-communication-and-public-engagement](../science-communication-and-public-engagement/SKILL.md).
 
+Para sintetizar um artigo em uma única imagem para o periódico, use [scientific-graphical-abstract-design](../scientific-graphical-abstract-design/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Reúna manuscrito, bibliografia, figuras, suplementos e instruções oficiais do periódico. Registre versão e data das normas, tipo de artigo, idioma, limites, revisão cega, formatos e etapa editorial. Liste requisitos não confirmados.
