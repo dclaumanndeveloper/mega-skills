@@ -9,6 +9,8 @@ Para transcrever materiais em braille e preparar gráficos táteis, use [braille
 
 Para criar pranchas de comunicação aumentativa e alternativa e agendas visuais, use [augmentative-and-alternative-communication](../augmentative-and-alternative-communication/SKILL.md).
 
+Para comunicar resultados científicos e suas incertezas ao público geral, use [science-communication-and-public-engagement](../science-communication-and-public-engagement/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Identifique quem vai ler, em qual idioma e contexto, o que precisa decidir ou fazer e quais apoios prefere. Consulte o público, inclusive pessoas com deficiência intelectual quando pertinente. Evite inferir habilidades a partir de diagnósticos.
