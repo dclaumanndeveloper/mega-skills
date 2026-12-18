@@ -19,6 +19,8 @@ Para planejar e fechar uma edição completa de revista ou jornal, use [magazine
 
 Para produzir livros DAISY ou EPUB 3 com texto e áudio sincronizados, use [daisy-and-synchronized-epub-production](../daisy-and-synchronized-epub-production/SKILL.md).
 
+Para comparar testemunhos e produzir uma edição crítica em TEI/XML, use [digital-scholarly-editions-and-tei](../digital-scholarly-editions-and-tei/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Identifique a versão aprovada, idioma, público, canais, formatos e recursos disponíveis. Preserve o original. Inventarie capítulos, notas, tabelas, ilustrações, créditos e links para conferir após a conversão.
