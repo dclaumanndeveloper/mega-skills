@@ -5,6 +5,8 @@ description: "Use when migrating editorial archives between CMS platforms, conve
 
 # Migração e validação de conteúdo entre CMS
 
+Para preservar versões navegáveis de publicações web antes ou depois de mudanças, use [web-content-archiving-and-preservation](../web-content-archiving-and-preservation/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Detecte origem, destino e versões pelos manifestos, configurações sem segredos, exportações e APIs autorizadas. Confirme as capacidades de leitura, escrita, paginação, rascunhos, idiomas e revisões. Registre limitações dos conectores antes de propor a transferência.

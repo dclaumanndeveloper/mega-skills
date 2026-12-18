@@ -7,6 +7,8 @@ description: "Use when coordinating post-publication corrections, errata and ret
 
 Use para acompanhar um erro desde a publicação original até a última cópia conhecida. Para uma única edição impressa, siga o fluxo da publicação.
 
+Para preservar versões navegáveis de publicações web antes ou depois de mudanças, use [web-content-archiving-and-preservation](../web-content-archiving-and-preservation/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Abra um caso com identificador, responsável, data, URL original e alegação contestada. Compare a versão publicada com fontes primárias datadas. Separe erro confirmado, contestação pendente e fato posterior. Encaminhe dúvidas ao editor.

@@ -7,6 +7,8 @@ description: "Use when coordinating post-publication corrections, errata and ret
 
 Use to trace an error from the original publication through the last known copy. For a single print edition, follow the publication workflow.
 
+To preserve browsable versions of web publications before or after changes, use [web-content-archiving-and-preservation](../web-content-archiving-and-preservation/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Open a case with an ID, owner, date, original URL and disputed claim. Compare the published version with dated primary sources. Distinguish confirmed errors, unresolved disputes and later developments. Escalate uncertainty to the editor.
