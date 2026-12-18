@@ -440,3 +440,5 @@ systematic-review-and-meta-analysis	pt	test	Faça uma revisão sistemática com 
 systematic-review-and-meta-analysis	en	test	Screen studies for a systematic review and generate a PRISMA diagram and meta-analysis forest plot.
 scientific-poster-and-conference-design	pt	test	Crie um pôster científico para impressão e um e-pôster interativo para o congresso.
 scientific-poster-and-conference-design	en	test	Design a scientific conference poster and check print margins and e-poster readability.
+scientific-peer-review-and-rebuttal	pt	test	Responda aos pareceristas ponto a ponto e confira as correções do manuscrito antes da ressubmissão.
+scientific-peer-review-and-rebuttal	en	test	Draft a scientific peer review identifying major and minor issues in a journal manuscript.

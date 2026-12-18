@@ -5,6 +5,8 @@ description: "Use when planning systematic literature reviews, screening studies
 
 # Systematic literature review and meta-analysis
 
+To draft a scientific peer review or respond to reviewers, use [scientific-peer-review-and-rebuttal](../scientific-peer-review-and-rebuttal/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Confirm the review type and question. Use PICO (population, intervention, comparator and outcome) for effects or PCC (population, concept and context) for scoping reviews. Select applicable reporting guidance such as PRISMA 2020 or PRISMA-ScR.

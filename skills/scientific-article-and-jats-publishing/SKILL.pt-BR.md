@@ -9,6 +9,8 @@ Para selecionar estudos e sintetizar evidências em revisão sistemática, use [
 
 Para transformar resultados de pesquisa em pôsteres impressos ou digitais de congresso, use [scientific-poster-and-conference-design](../scientific-poster-and-conference-design/SKILL.md).
 
+Para elaborar parecer científico ou responder aos pareceristas, use [scientific-peer-review-and-rebuttal](../scientific-peer-review-and-rebuttal/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Reúna manuscrito, bibliografia, figuras, suplementos e instruções oficiais do periódico. Registre versão e data das normas, tipo de artigo, idioma, limites, revisão cega, formatos e etapa editorial. Liste requisitos não confirmados.
