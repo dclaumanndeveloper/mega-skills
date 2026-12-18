@@ -9,6 +9,8 @@ Esta skill trata de **responder perguntas com dados existentes**. Experimentos c
 
 Para apurar reportagens de interesse público com dados e cálculos rastreáveis, use [data-journalism-and-investigative-reporting](../data-journalism-and-investigative-reporting/SKILL.md).
 
+Para selecionar estudos e sintetizar evidências em revisão sistemática, use [systematic-review-and-meta-analysis](../systematic-review-and-meta-analysis/SKILL.md).
+
 ## Parte 1 — Leitura e planejamento
 
 1. Reescreva a pergunta de forma verificável ("o desconto aumenta a recompra em 90 dias?") e registre a decisão que a resposta apoia, a população de interesse, o período e o que seria uma resposta útil. Anote o que já se acredita para reconhecer viés de confirmação.
