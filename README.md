@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 120 |
+| Produção de conteúdo e mídia | 121 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **474** |
+| **Total do repositório** | **475** |
 
 ### Segurança
 
@@ -668,6 +668,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`braille-and-tactile-graphics-production`](skills/braille-and-tactile-graphics-production/SKILL.md) | Transcreve documentos em braille, prepara BRF e PEF para impressão em relevo e cria mapas e gráficos táteis em SVG. |
 | [`augmentative-and-alternative-communication`](skills/augmentative-and-alternative-communication/SKILL.md) | Cria pranchas de Comunicação Aumentativa e Alternativa (CAA) e agendas visuais com pictogramas, saída de voz e acesso adaptado. |
 | [`plain-language-and-easy-read-production`](skills/plain-language-and-easy-read-production/SKILL.md) | Adapta documentos para linguagem simples e leitura fácil, preserva regras e exceções e testa a compreensão com leitores. |
+| [`translation-quality-and-terminology-audit`](skills/translation-quality-and-terminology-audit/SKILL.md) | Audita traduções com MQM, corrige inconsistências entre documentos e mantém glossários TBX e memórias TMX. |
 | [`editorial-content-production`](skills/editorial-content-production/SKILL.md) | Produz artigos, newsletters e e-books: briefing, estrutura, edição em camadas, checagem de fatos e publicação. |
 | [`video-privacy-and-redaction`](skills/video-privacy-and-redaction/SKILL.md) | Identifica e protege dados sensíveis na imagem, no áudio, nas legendas e nos metadados de vídeos. |
 | [`software-tutorial-video-production`](skills/software-tutorial-video-production/SKILL.md) | Produz videoaulas reproduzíveis de interfaces web e móveis, terminal, código e APIs. |

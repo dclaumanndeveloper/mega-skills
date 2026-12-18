@@ -7,6 +7,8 @@ description: "Use when adapting a course, learning path, or training materials t
 
 Esta skill trata do **conteúdo pedagógico**. A localização de software fica em `../internationalization-and-localization/SKILL.md`, a de vídeos em `../video-localization-and-dubbing/SKILL.md` e a publicação no LMS em `../lms-course-publishing/SKILL.md`.
 
+Para comparar traduções entre documentos e revisar terminologia com MQM, use [translation-quality-and-terminology-audit](../translation-quality-and-terminology-audit/SKILL.md).
+
 ## Parte 1 — Leitura e diagnóstico
 
 1. Defina os idiomas, as regiões e o público de cada versão, a prioridade e o nível de adaptação: tradução fiel, adaptação cultural ou conteúdo regional próprio. Inventarie o curso: textos, slides, avaliações, exemplos, imagens com texto, vídeos, áudios, documentos, links, certificados e metadados.

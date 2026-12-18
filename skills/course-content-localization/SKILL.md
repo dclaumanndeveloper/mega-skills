@@ -7,6 +7,8 @@ description: "Use when adapting a course, learning path, or training materials t
 
 This skill covers **instructional content**. See `../internationalization-and-localization/SKILL.md` for software localization, `../video-localization-and-dubbing/SKILL.md` for video localization, and `../lms-course-publishing/SKILL.md` for LMS publishing.
 
+To compare translations across documents and review terminology with MQM, use [translation-quality-and-terminology-audit](../translation-quality-and-terminology-audit/SKILL.md).
+
 ## Part 1 — Reading and assessment
 
 1. Define each version's language, region, audience, priority, and adaptation level, such as faithful translation, cultural adaptation, or new regional material. Inventory text, slides, assessments, examples, images with text, video, audio, documents, links, certificates, and metadata.
