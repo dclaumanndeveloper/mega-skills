@@ -13,6 +13,8 @@ Para elaborar parecer científico ou responder aos pareceristas, use [scientific
 
 Para preparar projetos de pesquisa conforme editais de fomento, use [research-grant-proposal-and-funding](../research-grant-proposal-and-funding/SKILL.md).
 
+Para acompanhar TCCs, dissertações e teses da pesquisa ao depósito após a defesa, use [academic-thesis-and-dissertation](../academic-thesis-and-dissertation/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Reúna manuscrito, bibliografia, figuras, suplementos e instruções oficiais do periódico. Registre versão e data das normas, tipo de artigo, idioma, limites, revisão cega, formatos e etapa editorial. Liste requisitos não confirmados.
