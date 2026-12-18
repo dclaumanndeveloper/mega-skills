@@ -5,6 +5,8 @@ description: "Use when adding or auditing internationalization and localization 
 
 # Internacionalização e localização de aplicações
 
+Para comparar traduções entre documentos e revisar terminologia com MQM, use [translation-quality-and-terminology-audit](../translation-quality-and-terminology-audit/SKILL.md).
+
 ## Parte 1 — Leitura e planejamento
 
 1. Leia a stack, as rotas, a configuração de renderização e os pontos que produzem conteúdo para usuários, incluindo frontend, respostas da API, e-mails e documentos. Em projetos existentes, inventarie textos fixos, frases concatenadas e formatos dependentes do ambiente. Em projetos novos, use os primeiros fluxos para definir as convenções de catálogo e formatação.

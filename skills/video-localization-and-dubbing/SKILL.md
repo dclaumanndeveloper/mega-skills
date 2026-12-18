@@ -13,6 +13,8 @@ To prepare an international music and effects mix for dubbing, use [music-and-ef
 
 For real-time translation with simultaneous interpretation channels, use [live-translation-and-simultaneous-interpretation](../live-translation-and-simultaneous-interpretation/SKILL.md).
 
+To compare translations across documents and review terminology with MQM, use [translation-quality-and-terminology-audit](../translation-quality-and-terminology-audit/SKILL.md).
+
 ## Part 1 — Reading and planning
 
 1. Identify the master video, the transcript, the available tracks and the requirements of each language, audience and destination channel. Record the duration, frame rate and caption and audio specifications.

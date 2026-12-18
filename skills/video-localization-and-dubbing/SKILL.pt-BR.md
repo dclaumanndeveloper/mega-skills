@@ -13,6 +13,8 @@ Para preparar a trilha internacional de música e efeitos para dublagem, use [mu
 
 Para tradução em tempo real com canais de interpretação simultânea, use [live-translation-and-simultaneous-interpretation](../live-translation-and-simultaneous-interpretation/SKILL.md).
 
+Para comparar traduções entre documentos e revisar terminologia com MQM, use [translation-quality-and-terminology-audit](../translation-quality-and-terminology-audit/SKILL.md).
+
 ## Parte 1 — Leitura e planejamento
 
 1. Identifique o vídeo mestre, a transcrição, as trilhas disponíveis e os requisitos de cada idioma, público e canal de destino. Registre a duração, a taxa de quadros e as especificações de legendas e áudio.
