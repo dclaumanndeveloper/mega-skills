@@ -15,6 +15,8 @@ To audit and fix accessibility barriers in existing Office files, use [office-do
 
 To turn research findings into printed or digital conference posters, use [scientific-poster-and-conference-design](../scientific-poster-and-conference-design/SKILL.md).
 
+To manage academic theses, dissertations and capstones through defense and institutional deposit, use [academic-thesis-and-dissertation](../academic-thesis-and-dissertation/SKILL.md).
+
 ## Part 1 — Reading and planning
 
 1. Define the goal (inform, decide, teach, sell), the decision or action the audience should take, the audience and what it already knows, the time available and the format (in person, remote, for reading without a presenter).

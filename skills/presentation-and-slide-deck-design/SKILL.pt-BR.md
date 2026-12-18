@@ -15,6 +15,8 @@ Para auditar e corrigir a acessibilidade de arquivos Office existentes, use [off
 
 Para transformar resultados de pesquisa em pôsteres impressos ou digitais de congresso, use [scientific-poster-and-conference-design](../scientific-poster-and-conference-design/SKILL.md).
 
+Para acompanhar TCCs, dissertações e teses da pesquisa ao depósito após a defesa, use [academic-thesis-and-dissertation](../academic-thesis-and-dissertation/SKILL.md).
+
 ## Parte 1 — Leitura e planejamento
 
 1. Defina o objetivo (informar, decidir, ensinar, vender), a decisão ou ação que a plateia deve tomar, o público e o que ele já sabe, o tempo disponível e o formato (presencial, remoto, para leitura sem apresentador).
