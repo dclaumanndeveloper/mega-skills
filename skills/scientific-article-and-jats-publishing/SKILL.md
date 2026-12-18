@@ -15,6 +15,8 @@ To prepare research proposals under funding calls, use [research-grant-proposal-
 
 To manage academic theses, dissertations and capstones through defense and institutional deposit, use [academic-thesis-and-dissertation](../academic-thesis-and-dissertation/SKILL.md).
 
+To communicate research findings and uncertainty to the public, use [science-communication-and-public-engagement](../science-communication-and-public-engagement/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Gather the manuscript, bibliography, figures, supplements and official journal instructions. Record guideline version and date, article type, language, limits, blinded review, formats and editorial stage. List unconfirmed requirements.

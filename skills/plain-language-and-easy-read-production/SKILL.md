@@ -9,6 +9,8 @@ For braille transcription and tactile graphics, use [braille-and-tactile-graphic
 
 For augmentative and alternative communication boards and visual schedules, use [augmentative-and-alternative-communication](../augmentative-and-alternative-communication/SKILL.md).
 
+To communicate research findings and uncertainty to the public, use [science-communication-and-public-engagement](../science-communication-and-public-engagement/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Identify intended readers, language, context, decisions, tasks and preferred supports. Consult readers, including people with intellectual disabilities where relevant. Avoid inferring abilities from diagnoses.
