@@ -13,6 +13,8 @@ Para redigir discursos e conduzir ensaios de oratória com tempo marcado, use [s
 
 Para auditar e corrigir a acessibilidade de arquivos Office existentes, use [office-document-accessibility-remediation](../office-document-accessibility-remediation/SKILL.md).
 
+Para transformar resultados de pesquisa em pôsteres impressos ou digitais de congresso, use [scientific-poster-and-conference-design](../scientific-poster-and-conference-design/SKILL.md).
+
 ## Parte 1 — Leitura e planejamento
 
 1. Defina o objetivo (informar, decidir, ensinar, vender), a decisão ou ação que a plateia deve tomar, o público e o que ele já sabe, o tempo disponível e o formato (presencial, remoto, para leitura sem apresentador).
