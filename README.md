@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 125 |
+| Produção de conteúdo e mídia | 126 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **479** |
+| **Total do repositório** | **480** |
 
 ### Segurança
 
@@ -672,6 +672,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`cms-content-migration-and-validation`](skills/cms-content-migration-and-validation/SKILL.md) | Migra acervos entre CMS em lotes retomáveis e compara conteúdo, mídias, permissões, metadados e URLs entre origem e destino. |
 | [`content-freshness-and-decay-audit`](skills/content-freshness-and-decay-audit/SKILL.md) | Audita acervos publicados, verifica informações desatualizadas e quedas de tráfego e prioriza revisões e consolidações. |
 | [`content-syndication-and-feed-management`](skills/content-syndication-and-feed-management/SKILL.md) | Gera e audita feeds RSS, Atom e JSON Feed com atualização incremental, cache HTTP, notificações WebSub e monitoramento. |
+| [`editorial-corrections-and-retractions`](skills/editorial-corrections-and-retractions/SKILL.md) | Coordena erratas e retratações após a publicação, rastreia republicações e verifica correções por canal. |
 | [`editorial-governance-and-release-management`](skills/editorial-governance-and-release-management/SKILL.md) | Coordena aprovações por versão, embargos e publicação editorial em vários canais e fusos horários. |
 | [`editorial-content-production`](skills/editorial-content-production/SKILL.md) | Produz artigos, newsletters e e-books: briefing, estrutura, edição em camadas, checagem de fatos e publicação. |
 | [`video-privacy-and-redaction`](skills/video-privacy-and-redaction/SKILL.md) | Identifica e protege dados sensíveis na imagem, no áudio, nas legendas e nos metadados de vídeos. |
