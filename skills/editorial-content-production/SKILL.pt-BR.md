@@ -25,6 +25,8 @@ Para revisar a atualidade de um acervo e priorizar atualizações em lote, use [
 
 Para distribuir publicações editoriais por RSS, Atom, JSON Feed e WebSub, use [content-syndication-and-feed-management](../content-syndication-and-feed-management/SKILL.md).
 
+Para coordenar aprovações editoriais, embargos e publicação multicanal, use [editorial-governance-and-release-management](../editorial-governance-and-release-management/SKILL.md).
+
 ## Parte 1 — Leitura e planejamento
 
 1. Defina o objetivo do texto (educar, atrair, converter, informar), o público e seu nível, a pergunta que o texto responde, o tom, a extensão, o prazo e como o resultado será medido.

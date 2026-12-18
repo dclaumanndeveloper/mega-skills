@@ -7,6 +7,8 @@ description: Use when publishing or scheduling ready-made content across YouTube
 
 Receba arquivos e metadados já preparados. Valide os destinos, execute apenas as publicações autorizadas e mantenha um resultado verificável para cada rede e conta.
 
+Para coordenar aprovações editoriais, embargos e publicação multicanal, use [editorial-governance-and-release-management](../editorial-governance-and-release-management/SKILL.md).
+
 ## 1. Fixar a origem e o plano
 
 - Aceite arquivos enviados pelo usuário ou um repositório autorizado, inclusive privado. Resolva branch ou tag para um commit e registre caminhos dos arquivos e identificadores ou hashes dos ativos. Se um arquivo estiver em Git LFS ou em um release, obtenha o binário correspondente pelo acesso autorizado.
