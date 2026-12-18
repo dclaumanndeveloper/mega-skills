@@ -21,6 +21,8 @@ To prepare press releases, media kits and spokesperson briefings, use [press-rel
 
 To adapt documents into plain language or Easy Read and test comprehension, use [plain-language-and-easy-read-production](../plain-language-and-easy-read-production/SKILL.md).
 
+To review freshness across a published archive and prioritize batch updates, use [content-freshness-and-decay-audit](../content-freshness-and-decay-audit/SKILL.md).
+
 ## Part 1 — Reading and planning
 
 1. Define the goal of the text (educate, attract, convert, inform), the audience and its level, the question the text answers, the tone, the length, the deadline and how the result will be measured.

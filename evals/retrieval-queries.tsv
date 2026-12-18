@@ -418,3 +418,5 @@ accessible-emergency-alert-production	pt	test	Prepare alertas de emergência ace
 accessible-emergency-alert-production	en	test	Validate multilingual public warnings in Common Alerting Protocol and simulate emergency alert cancellation.
 translation-quality-and-terminology-audit	pt	test	Audite a qualidade das traduções com MQM e corrija inconsistências terminológicas entre documentos.
 translation-quality-and-terminology-audit	en	test	Review XLIFF translations and update the approved TMX translation memory and TBX glossary.
+content-freshness-and-decay-audit	pt	test	Audite o acervo do blog e priorize conteúdo desatualizado, links quebrados e quedas de tráfego orgânico.
+content-freshness-and-decay-audit	en	test	Audit content freshness and traffic decay across our archive and schedule editorial reviews.

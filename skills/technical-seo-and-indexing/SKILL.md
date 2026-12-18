@@ -5,6 +5,8 @@ description: "Use when auditing technical SEO, implementing indexation controls,
 
 # Technical SEO and site indexing
 
+To review freshness across a published archive and prioritize batch updates, use [content-freshness-and-decay-audit](../content-freshness-and-decay-audit/SKILL.md).
+
 ## Part 1 — Reading and planning
 
 1. Review routes, rendering, metadata, and deployment. For existing sites, inventory templates and sample public, private, multilingual, paginated, and filtered URLs. For new sites, inventory planned routes.
