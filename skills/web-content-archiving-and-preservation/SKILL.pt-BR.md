@@ -5,6 +5,8 @@ description: "Use when archiving authorized web publications as WARC and WACZ, v
 
 # Arquivamento e preservação de conteúdo digital
 
+Para digitalizar e catalogar acervos culturais com visualização IIIF, use [digital-collections-and-iiif-publishing](../digital-collections-and-iiif-publishing/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Confirme URLs iniciais, domínios, caminhos, direitos, destino e responsável. Liste páginas, artigos, documentos, imagens e dependências externas a partir de inventários autorizados.

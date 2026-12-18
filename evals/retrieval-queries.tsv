@@ -430,3 +430,5 @@ editorial-corrections-and-retractions	pt	test	Coordene uma retratação editoria
 editorial-corrections-and-retractions	en	test	Track a post-publication retraction and verify correction notices across syndicated copies.
 web-content-archiving-and-preservation	pt	test	Arquive páginas web em WARC e WACZ e valide a reprodução offline das versões históricas.
 web-content-archiving-and-preservation	en	test	Archive web publications in WACZ and verify offline replay of historical snapshots.
+digital-collections-and-iiif-publishing	pt	test	Digitalize um acervo de manuscritos com HTR e publique manifestos IIIF com metadados Dublin Core.
+digital-collections-and-iiif-publishing	en	test	Digitize cultural collections and create searchable IIIF manifests with aligned OCR annotations.
