@@ -21,6 +21,8 @@ Para preparar releases, kits de imprensa e porta-vozes, use [press-relations-and
 
 Para adaptar documentos para linguagem simples ou leitura fácil e testar a compreensão, use [plain-language-and-easy-read-production](../plain-language-and-easy-read-production/SKILL.md).
 
+Para revisar a atualidade de um acervo e priorizar atualizações em lote, use [content-freshness-and-decay-audit](../content-freshness-and-decay-audit/SKILL.md).
+
 ## Parte 1 — Leitura e planejamento
 
 1. Defina o objetivo do texto (educar, atrair, converter, informar), o público e seu nível, a pergunta que o texto responde, o tom, a extensão, o prazo e como o resultado será medido.
