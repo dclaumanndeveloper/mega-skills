@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 126 |
+| Produção de conteúdo e mídia | 127 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **480** |
+| **Total do repositório** | **481** |
 
 ### Segurança
 
@@ -669,6 +669,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`augmentative-and-alternative-communication`](skills/augmentative-and-alternative-communication/SKILL.md) | Cria pranchas de Comunicação Aumentativa e Alternativa (CAA) e agendas visuais com pictogramas, saída de voz e acesso adaptado. |
 | [`plain-language-and-easy-read-production`](skills/plain-language-and-easy-read-production/SKILL.md) | Adapta documentos para linguagem simples e leitura fácil, preserva regras e exceções e testa a compreensão com leitores. |
 | [`translation-quality-and-terminology-audit`](skills/translation-quality-and-terminology-audit/SKILL.md) | Audita traduções com MQM, corrige inconsistências entre documentos e mantém glossários TBX e memórias TMX. |
+| [`web-content-archiving-and-preservation`](skills/web-content-archiving-and-preservation/SKILL.md) | Preserva versões de publicações web em WARC e WACZ, verifica integridade e testa a reprodução offline. |
 | [`cms-content-migration-and-validation`](skills/cms-content-migration-and-validation/SKILL.md) | Migra acervos entre CMS em lotes retomáveis e compara conteúdo, mídias, permissões, metadados e URLs entre origem e destino. |
 | [`content-freshness-and-decay-audit`](skills/content-freshness-and-decay-audit/SKILL.md) | Audita acervos publicados, verifica informações desatualizadas e quedas de tráfego e prioriza revisões e consolidações. |
 | [`content-syndication-and-feed-management`](skills/content-syndication-and-feed-management/SKILL.md) | Gera e audita feeds RSS, Atom e JSON Feed com atualização incremental, cache HTTP, notificações WebSub e monitoramento. |
