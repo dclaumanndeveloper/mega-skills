@@ -5,6 +5,8 @@ description: "Use when designing or auditing a single-image graphical abstract o
 
 # Resumos gráficos científicos
 
+Para produzir um resumo científico em vídeo com evidências por cena, use [scientific-video-abstract-production](../scientific-video-abstract-production/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Reúna a versão do artigo, dados, tabelas e figuras autorizadas. Identifique periódico, tipo de artigo, idioma e canais de divulgação. Registre a versão usada para evitar misturar resultados de revisões diferentes.

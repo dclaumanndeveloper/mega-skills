@@ -5,6 +5,8 @@ description: "Use when designing or auditing a single-image graphical abstract o
 
 # Scientific graphical abstracts
 
+To produce a scientific video abstract with evidence for each scene, use [scientific-video-abstract-production](../scientific-video-abstract-production/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Gather the manuscript version, data, tables and authorized figures. Identify journal, article type, language and outreach channels. Record the version used to avoid mixing findings from different revisions.

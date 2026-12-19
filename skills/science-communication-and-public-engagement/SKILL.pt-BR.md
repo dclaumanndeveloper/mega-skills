@@ -5,6 +5,8 @@ description: "Use when turning research findings into public-facing science stor
 
 # Divulgação científica e diálogo com o público
 
+Para produzir um resumo científico em vídeo com evidências por cena, use [scientific-video-abstract-production](../scientific-video-abstract-production/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Defina público, conhecimentos prévios, pergunta de interesse, canal e formato. Registre o que o público precisa compreender e quais interpretações equivocadas poderiam causar dano.
