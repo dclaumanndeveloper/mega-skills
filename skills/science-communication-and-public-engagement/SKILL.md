@@ -5,6 +5,8 @@ description: "Use when turning research findings into public-facing science stor
 
 # Science communication and public engagement
 
+To produce a scientific video abstract with evidence for each scene, use [scientific-video-abstract-production](../scientific-video-abstract-production/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Define audience, background knowledge, question of interest, channel and format. Record what people need to understand and which misunderstandings could cause harm.

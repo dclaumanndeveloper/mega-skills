@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 138 |
+| Produção de conteúdo e mídia | 139 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **492** |
+| **Total do repositório** | **493** |
 
 ### Segurança
 
@@ -670,6 +670,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`plain-language-and-easy-read-production`](skills/plain-language-and-easy-read-production/SKILL.md) | Adapta documentos para linguagem simples e leitura fácil, preserva regras e exceções e testa a compreensão com leitores. |
 | [`translation-quality-and-terminology-audit`](skills/translation-quality-and-terminology-audit/SKILL.md) | Audita traduções com MQM, corrige inconsistências entre documentos e mantém glossários TBX e memórias TMX. |
 | [`systematic-review-and-meta-analysis`](skills/systematic-review-and-meta-analysis/SKILL.md) | Planeja revisões sistemáticas, registra a seleção de estudos conforme PRISMA e realiza meta-análise quando apropriada. |
+| [`scientific-video-abstract-production`](skills/scientific-video-abstract-production/SKILL.md) | Produz resumos científicos em vídeo com gráficos animados, narração, legendas e evidências por cena para periódicos e redes sociais. |
 | [`scientific-graphical-abstract-design`](skills/scientific-graphical-abstract-design/SKILL.md) | Cria e valida resumos gráficos científicos em uma única imagem para periódicos e redes sociais. |
 | [`scientific-poster-and-conference-design`](skills/scientific-poster-and-conference-design/SKILL.md) | Cria e valida pôsteres científicos impressos e e-pôsteres interativos conforme as normas do congresso e os dados da pesquisa. |
 | [`scientific-peer-review-and-rebuttal`](skills/scientific-peer-review-and-rebuttal/SKILL.md) | Elabora pareceres científicos e respostas aos revisores e confere as alterações do manuscrito antes da ressubmissão. |

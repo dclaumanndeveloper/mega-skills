@@ -452,3 +452,5 @@ science-communication-and-public-engagement	pt	test	Transforme esta pesquisa em 
 science-communication-and-public-engagement	en	test	Write a public-facing science story explaining uncertainty without overstating causal claims.
 scientific-graphical-abstract-design	pt	test	Crie um resumo gráfico científico em uma única imagem conforme as normas do periódico.
 scientific-graphical-abstract-design	en	test	Design a graphical abstract for a journal and check its readability at thumbnail size.
+scientific-video-abstract-production	pt	test	Produza um resumo científico em vídeo para o periódico com evidências por cena e resultados animados.
+scientific-video-abstract-production	en	test	Create a narrated scientific video abstract with animated findings and timecoded sources for journal submission.
