@@ -9,6 +9,8 @@ For post-award research grant reporting and closeout, use [research-grant-report
 
 To prepare research data for repository deposit under FAIR principles, use [research-data-publishing-and-fair](../research-data-publishing-and-fair/SKILL.md).
 
+To preregister hypotheses and check deviations from a study protocol, use [research-preregistration-and-study-protocols](../research-preregistration-and-study-protocols/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Gather the official call, annexes, amendments, templates and institutional rules. Record source, version, funding track, language, internal deadline and submission deadline with time zone. Check the specific CNPq, CAPES, FAPESP, Finep or international call. Never transfer rules across calls.

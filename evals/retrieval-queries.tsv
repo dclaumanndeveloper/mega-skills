@@ -456,3 +456,5 @@ scientific-video-abstract-production	pt	test	Produza um resumo científico em v�
 scientific-video-abstract-production	en	test	Create a narrated scientific video abstract with animated findings and timecoded sources for journal submission.
 research-data-publishing-and-fair	pt	test	Prepare meus dados de pesquisa para depósito no Zenodo com metadados DataCite e avaliação FAIR.
 research-data-publishing-and-fair	en	test	Validate a FAIR research dataset for repository deposit with DataCite metadata and a SHA-256 manifest.
+research-preregistration-and-study-protocols	pt	test	Prepare o pré-registro da pesquisa no OSF e confira desvios entre o protocolo e as análises realizadas.
+research-preregistration-and-study-protocols	en	test	Draft an AsPredicted preregistration separating confirmatory hypotheses from exploratory analyses.

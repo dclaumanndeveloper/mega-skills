@@ -5,6 +5,8 @@ description: "Use when preparing research datasets for FAIR publication, validat
 
 # Publicação de dados científicos e princípios FAIR
 
+Para pré-registrar hipóteses e verificar desvios do protocolo de pesquisa, use [research-preregistration-and-study-protocols](../research-preregistration-and-study-protocols/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Inventarie dados brutos, derivados, código, documentação e resultados associados. Registre origem, versão, responsáveis, formatos, volume, transformações, direitos de terceiros e exigências do financiador e da instituição.

@@ -5,6 +5,8 @@ description: "Use when preparing research datasets for FAIR publication, validat
 
 # Research data publishing and FAIR principles
 
+To preregister hypotheses and check deviations from a study protocol, use [research-preregistration-and-study-protocols](../research-preregistration-and-study-protocols/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Inventory raw and derived data, code, documentation and associated findings. Record origin, version, owners, formats, volume, transformations, third-party rights and funder and institutional requirements.
