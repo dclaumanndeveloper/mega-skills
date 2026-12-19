@@ -7,6 +7,8 @@ description: "Use when preparing research grant proposals, checking funding call
 
 Para acompanhar a execução e prestar contas de projetos científicos financiados, use [research-grant-reporting-and-accountability](../research-grant-reporting-and-accountability/SKILL.md).
 
+Para preparar dados de pesquisa para depósito segundo os princípios FAIR, use [research-data-publishing-and-fair](../research-data-publishing-and-fair/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Reúna edital oficial, anexos, retificações, modelos e regras institucionais. Registre fonte, versão, modalidade, idioma, prazo interno e prazo final com fuso. Confira a chamada específica de CNPq, CAPES, FAPESP, Finep ou agência internacional. Não transfira regras entre chamadas.
