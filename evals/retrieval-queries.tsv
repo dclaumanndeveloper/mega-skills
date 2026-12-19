@@ -454,3 +454,5 @@ scientific-graphical-abstract-design	pt	test	Crie um resumo gráfico científico
 scientific-graphical-abstract-design	en	test	Design a graphical abstract for a journal and check its readability at thumbnail size.
 scientific-video-abstract-production	pt	test	Produza um resumo científico em vídeo para o periódico com evidências por cena e resultados animados.
 scientific-video-abstract-production	en	test	Create a narrated scientific video abstract with animated findings and timecoded sources for journal submission.
+research-data-publishing-and-fair	pt	test	Prepare meus dados de pesquisa para depósito no Zenodo com metadados DataCite e avaliação FAIR.
+research-data-publishing-and-fair	en	test	Validate a FAIR research dataset for repository deposit with DataCite metadata and a SHA-256 manifest.

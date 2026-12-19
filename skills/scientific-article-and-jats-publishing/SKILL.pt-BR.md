@@ -19,6 +19,8 @@ Para comunicar resultados científicos e suas incertezas ao público geral, use 
 
 Para sintetizar um artigo em uma única imagem para o periódico, use [scientific-graphical-abstract-design](../scientific-graphical-abstract-design/SKILL.md).
 
+Para preparar dados de pesquisa para depósito segundo os princípios FAIR, use [research-data-publishing-and-fair](../research-data-publishing-and-fair/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Reúna manuscrito, bibliografia, figuras, suplementos e instruções oficiais do periódico. Registre versão e data das normas, tipo de artigo, idioma, limites, revisão cega, formatos e etapa editorial. Liste requisitos não confirmados.

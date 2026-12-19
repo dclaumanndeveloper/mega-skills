@@ -19,6 +19,8 @@ To communicate research findings and uncertainty to the public, use [science-com
 
 To summarize a paper in a single image for a journal, use [scientific-graphical-abstract-design](../scientific-graphical-abstract-design/SKILL.md).
 
+To prepare research data for repository deposit under FAIR principles, use [research-data-publishing-and-fair](../research-data-publishing-and-fair/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Gather the manuscript, bibliography, figures, supplements and official journal instructions. Record guideline version and date, article type, language, limits, blinded review, formats and editorial stage. List unconfirmed requirements.
