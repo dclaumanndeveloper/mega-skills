@@ -11,6 +11,8 @@ For augmentative and alternative communication boards and visual schedules, use 
 
 To communicate research findings and uncertainty to the public, use [science-communication-and-public-engagement](../science-communication-and-public-engagement/SKILL.md).
 
+To prepare consent and assent documents for human research ethics review, use [research-informed-consent-and-ethics](../research-informed-consent-and-ethics/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Identify intended readers, language, context, decisions, tasks and preferred supports. Consult readers, including people with intellectual disabilities where relevant. Avoid inferring abilities from diagnoses.

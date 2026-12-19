@@ -11,6 +11,8 @@ Para criar pranchas de comunicação aumentativa e alternativa e agendas visuais
 
 Para comunicar resultados científicos e suas incertezas ao público geral, use [science-communication-and-public-engagement](../science-communication-and-public-engagement/SKILL.md).
 
+Para preparar TCLE, TALE e documentos para avaliação ética de pesquisas, use [research-informed-consent-and-ethics](../research-informed-consent-and-ethics/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Identifique quem vai ler, em qual idioma e contexto, o que precisa decidir ou fazer e quais apoios prefere. Consulte o público, inclusive pessoas com deficiência intelectual quando pertinente. Evite inferir habilidades a partir de diagnósticos.
