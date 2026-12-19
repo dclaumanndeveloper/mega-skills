@@ -199,9 +199,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
-| Produção de conteúdo e mídia | 142 |
+| Produção de conteúdo e mídia | 143 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **496** |
+| **Total do repositório** | **497** |
 
 ### Segurança
 
@@ -674,6 +674,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`scientific-graphical-abstract-design`](skills/scientific-graphical-abstract-design/SKILL.md) | Cria e valida resumos gráficos científicos em uma única imagem para periódicos e redes sociais. |
 | [`scientific-poster-and-conference-design`](skills/scientific-poster-and-conference-design/SKILL.md) | Cria e valida pôsteres científicos impressos e e-pôsteres interativos conforme as normas do congresso e os dados da pesquisa. |
 | [`scientific-peer-review-and-rebuttal`](skills/scientific-peer-review-and-rebuttal/SKILL.md) | Elabora pareceres científicos e respostas aos revisores e confere as alterações do manuscrito antes da ressubmissão. |
+| [`scientific-survey-and-questionnaire-design`](skills/scientific-survey-and-questionnaire-design/SKILL.md) | Cria e avalia questionários científicos com pré-testes, escalas, ramificações, pontuação e análise de confiabilidade. |
 | [`research-informed-consent-and-ethics`](skills/research-informed-consent-and-ethics/SKILL.md) | Prepara e revisa TCLE, TALE, materiais acessíveis e documentos para avaliação ética de pesquisas com participantes humanos. |
 | [`research-preregistration-and-study-protocols`](skills/research-preregistration-and-study-protocols/SKILL.md) | Prepara protocolos e pré-registros científicos e compara as análises executadas com o plano registrado. |
 | [`research-data-publishing-and-fair`](skills/research-data-publishing-and-fair/SKILL.md) | Prepara dados científicos para depósito segundo os princípios FAIR e verifica metadados DataCite, integridade, acesso e reprodutibilidade. |
