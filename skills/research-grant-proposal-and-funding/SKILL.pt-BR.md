@@ -9,6 +9,8 @@ Para acompanhar a execução e prestar contas de projetos científicos financiad
 
 Para preparar dados de pesquisa para depósito segundo os princípios FAIR, use [research-data-publishing-and-fair](../research-data-publishing-and-fair/SKILL.md).
 
+Para pré-registrar hipóteses e verificar desvios do protocolo de pesquisa, use [research-preregistration-and-study-protocols](../research-preregistration-and-study-protocols/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Reúna edital oficial, anexos, retificações, modelos e regras institucionais. Registre fonte, versão, modalidade, idioma, prazo interno e prazo final com fuso. Confira a chamada específica de CNPq, CAPES, FAPESP, Finep ou agência internacional. Não transfira regras entre chamadas.
