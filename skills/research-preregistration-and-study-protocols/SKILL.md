@@ -7,6 +7,8 @@ description: "Use when preregistering research on OSF or AsPredicted, preparing 
 
 To prepare consent and assent documents for human research ethics review, use [research-informed-consent-and-ethics](../research-informed-consent-and-ethics/SKILL.md).
 
+To design and pretest scientific questionnaires and check scoring, use [scientific-survey-and-questionnaire-design](../scientific-survey-and-questionnaire-design/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Identify design, team, destination and study stage. Use dated evidence to reconstruct data collection, data access, knowledge of outcomes and analyses already performed. For existing data, disclose what each investigator already knew. Flag uncertain dates and never backdate decisions.

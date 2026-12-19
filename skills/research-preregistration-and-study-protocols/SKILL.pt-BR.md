@@ -7,6 +7,8 @@ description: "Use when preregistering research on OSF or AsPredicted, preparing 
 
 Para preparar TCLE, TALE e documentos para avaliação ética de pesquisas, use [research-informed-consent-and-ethics](../research-informed-consent-and-ethics/SKILL.md).
 
+Para elaborar e pré-testar questionários científicos e conferir a pontuação, use [scientific-survey-and-questionnaire-design](../scientific-survey-and-questionnaire-design/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Identifique desenho, equipe, destino e etapa do estudo. Reconstrua com evidências datadas a cronologia da coleta, acesso aos dados, conhecimento dos resultados e análises já realizadas. Para dados existentes, declare o que cada responsável já conhecia. Marque datas incertas e nunca atribua datas anteriores às decisões.

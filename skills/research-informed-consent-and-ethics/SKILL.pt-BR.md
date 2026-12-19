@@ -5,6 +5,8 @@ description: "Use when drafting or reviewing informed consent and assent materia
 
 # Consentimento informado e documentação ética de pesquisas
 
+Para elaborar e pré-testar questionários científicos e conferir a pontuação, use [scientific-survey-and-questionnaire-design](../scientific-survey-and-questionnaire-design/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Reúna protocolo, instrumentos, convite e modelos institucionais sem identificadores de participantes. Confirme jurisdição, instituição, etapa e instância ética competente. No Brasil, verifique em fontes oficiais datadas as regras vigentes e a aplicabilidade de CEP/Conep e Plataforma Brasil. Registre transições e dúvidas sem presumir o fluxo.

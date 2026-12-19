@@ -5,6 +5,8 @@ description: "Use when drafting or reviewing informed consent and assent materia
 
 # Informed consent and research ethics documentation
 
+To design and pretest scientific questionnaires and check scoring, use [scientific-survey-and-questionnaire-design](../scientific-survey-and-questionnaire-design/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Gather the protocol, instruments, invitation and institutional templates without participant identifiers. Confirm jurisdiction, institution, stage and competent ethics body. In Brazil, check dated official sources for current rules and applicability of CEP/Conep and Plataforma Brasil. Record transitions and uncertainties without assuming the workflow.
