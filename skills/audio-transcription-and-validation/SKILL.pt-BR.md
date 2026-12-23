@@ -5,6 +5,8 @@ description: "Use when transcribing audio or video, validating searchable transc
 
 # Transcrição e validação de áudio
 
+Para codificar relatos e analisar temas em entrevistas, grupos focais ou respostas abertas, use [qualitative-research-and-thematic-analysis](../qualitative-research-and-thematic-analysis/SKILL.md).
+
 ## Parte 1 — Leitura e planejamento
 
 1. Identifique formatos, idioma, duração, qualidade sonora e destino do material. Defina se a entrega exige transcrição para leitura e busca, legendas sincronizadas ou os dois formatos.

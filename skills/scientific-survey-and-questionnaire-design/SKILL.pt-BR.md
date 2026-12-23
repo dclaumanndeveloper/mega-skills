@@ -5,6 +5,8 @@ description: "Use when designing scientific surveys, pretesting questionnaires, 
 
 # Criação e avaliação de questionários científicos
 
+Para codificar relatos e analisar temas em entrevistas, grupos focais ou respostas abertas, use [qualitative-research-and-thematic-analysis](../qualitative-research-and-thematic-analysis/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Confirme objetivo, população, idioma, modo de aplicação, tempo disponível e uso previsto das respostas. Mapeie cada objetivo a uma dimensão, variável, pergunta e análise. Elimine coletas sem finalidade definida.

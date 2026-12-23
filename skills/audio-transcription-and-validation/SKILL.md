@@ -5,6 +5,8 @@ description: "Use when transcribing audio or video, validating searchable transc
 
 # Audio transcription and validation
 
+To code accounts and analyze themes in interviews, focus groups or open-ended responses, use [qualitative-research-and-thematic-analysis](../qualitative-research-and-thematic-analysis/SKILL.md).
+
 ## Part 1 — Reading and planning
 
 1. Identify formats, language, duration, sound quality and destination of the material. Define whether the delivery needs a transcript for reading and search, synchronized captions or both.
