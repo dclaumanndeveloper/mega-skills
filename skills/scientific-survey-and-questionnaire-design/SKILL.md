@@ -5,6 +5,8 @@ description: "Use when designing scientific surveys, pretesting questionnaires, 
 
 # Scientific survey and questionnaire design
 
+To code accounts and analyze themes in interviews, focus groups or open-ended responses, use [qualitative-research-and-thematic-analysis](../qualitative-research-and-thematic-analysis/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Confirm objective, population, language, administration mode, time budget and intended use of responses. Map each objective to a dimension, variable, question and analysis. Remove collection without a defined purpose.
