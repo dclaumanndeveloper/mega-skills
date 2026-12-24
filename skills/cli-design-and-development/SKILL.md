@@ -5,6 +5,8 @@ description: "Use when creating or modernizing command-line tools for people, sc
 
 # Creating and modernizing CLIs
 
+To build a project generator with npm create and configurable templates, use [framework-scaffolding-and-project-generators](../framework-scaffolding-and-project-generators/SKILL.md).
+
 ## Part 1 — Reading and planning
 
 1. Identify tasks, supported platforms, distribution methods, and CLI consumers. For existing tools, inventory commands, flags, configuration, output formats, and exit codes used by scripts.

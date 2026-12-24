@@ -5,6 +5,8 @@ description: "Use when creating or modernizing command-line tools for people, sc
 
 # Criação e modernização de CLIs
 
+Para criar um gerador de projetos com npm create e templates configuráveis, use [framework-scaffolding-and-project-generators](../framework-scaffolding-and-project-generators/SKILL.md).
+
 ## Parte 1 — Leitura e planejamento
 
 1. Identifique as tarefas, os sistemas suportados, o modo de distribuição e os consumidores da CLI. Em projetos existentes, inventarie comandos, flags, configurações, formatos de saída e códigos de saída que scripts já usam.

@@ -468,3 +468,5 @@ javascript-framework-creation	pt	test	Crie meu próprio framework TypeScript do 
 javascript-framework-creation	en	test	Build a new JavaScript framework with a runtime, hooks and an automated first npm release.
 javascript-framework-evolution	pt	test	Atualize meu framework TypeScript já publicado, teste a migração dos consumidores e automatize o lançamento no npm.
 javascript-framework-evolution	en	test	Evolve our existing JavaScript framework and check consumer compatibility before releasing the next npm version.
+framework-scaffolding-and-project-generators	pt	test	Crie um instalador para meu framework com npm create e templates de projetos JavaScript e TypeScript.
+framework-scaffolding-and-project-generators	en	test	Build a create-* project generator with interactive starter templates and package manager selection.
