@@ -194,14 +194,14 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Segurança | 51 |
 | Arquitetura | 40 |
 | Dados | 51 |
-| Desenvolvimento | 113 |
+| Desenvolvimento | 114 |
 | Entrega e CI/CD | 14 |
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 144 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **501** |
+| **Total do repositório** | **502** |
 
 ### Segurança
 
@@ -443,6 +443,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`spreadsheet-modeling-and-automation`](skills/spreadsheet-modeling-and-automation/SKILL.md) | Projeta, audita e automatiza planilhas no Excel e no Google Sheets: estrutura, fórmulas, validação, proteção e scripts. |
 | [`application-error-handling`](skills/application-error-handling/SKILL.md) | Projeta e audita a classificação, a propagação, a retentativa, o registro e a comunicação de erros da aplicação. |
 | [`code-review-and-pr-feedback`](skills/code-review-and-pr-feedback/SKILL.md) | Revisa PRs, implementa feedback aplicável e valida correções por comentário. |
+| [`business-rules-engine-development`](skills/business-rules-engine-development/SKILL.md) | Implementa motor de regras JSON com editor visual, simulação, cache e ativação reversível de versões. |
 | [`spec-to-implementation`](skills/spec-to-implementation/SKILL.md) | Transforma requisitos de funcionalidades novas ou existentes em alterações verificáveis. |
 | [`requirements-discovery-and-solution-design`](skills/requirements-discovery-and-solution-design/SKILL.md) | Define requisitos e valida soluções para funcionalidades novas e fluxos existentes. |
 | [`usability-testing-and-ux-research`](skills/usability-testing-and-ux-research/SKILL.md) | Planeja e conduz testes de usabilidade e pesquisa com usuários e prioriza correções com evidência. |

@@ -35,6 +35,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Testar avaliador de regras de negócio
+        run: python3 -B skills/business-rules-engine-development/scripts/test_engine.py
       - name: Validar cenários e contratos comportamentais sintéticos
         run: python3 evals/test_behavior.py
       - name: Testar adaptadores de execução em ambiente simulado
