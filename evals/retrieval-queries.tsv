@@ -464,3 +464,7 @@ scientific-survey-and-questionnaire-design	pt	test	Crie um questionário cientí
 scientific-survey-and-questionnaire-design	en	test	Pretest a scientific survey and verify questionnaire skip logic, scoring and internal consistency.
 qualitative-research-and-thematic-analysis	pt	test	Faça a análise temática das entrevistas e vincule códigos e temas aos trechos originais.
 qualitative-research-and-thematic-analysis	en	test	Code focus group transcripts for qualitative research and map themes and contradictory cases.
+javascript-framework-creation	pt	test	Crie meu próprio framework TypeScript do zero com ciclo de vida e primeira publicação automática no npm.
+javascript-framework-creation	en	test	Build a new JavaScript framework with a runtime, hooks and an automated first npm release.
+javascript-framework-evolution	pt	test	Atualize meu framework TypeScript já publicado, teste a migração dos consumidores e automatize o lançamento no npm.
+javascript-framework-evolution	en	test	Evolve our existing JavaScript framework and check consumer compatibility before releasing the next npm version.

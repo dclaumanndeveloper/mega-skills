@@ -23,12 +23,22 @@ description: "Use when automating application releases or publishing libraries a
 
 Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo em modo somente leitura. Siga project-review-router quando disponível. Em instalação isolada, renderize o Markdown localmente com resumo, severidade, evidências, ações e limites. Confira os dois arquivos e informe qualquer falha de geração.
 
+## Publicação automática no npm
+
+1. No projeto alvo, configure o CI para uma tag protegida ou merge de release autorizado. Confira commit aprovado, versão exata, nome, registro, visibilidade e canal. Serialize por pacote. Em PRs, execute apenas validações sem permissão de publicação.
+2. Em ambiente sem credenciais de publicação, instale pelo lockfile, teste, compile e execute `npm pack --json`. Inspecione a lista de arquivos contra a lista permitida e exclua segredos. Registre integrity e teste o .tgz em consumidor limpo. Transfira o artefato imutável e confira seu resumo antes de publicar.
+3. Configure Trusted Publishing no npm para o repositório, workflow e ambiente autorizados. Verifique suporte do executor e CLI ao OIDC. No GitHub Actions, limite `id-token: write` ao job de publicação, com `contents: read`. Não execute scripts do projeto nesse job. Se faltar configuração, informe a pendência sem expor tokens.
+4. Compare `npm view "$NAME@$VERSION" dist.integrity` no registro confirmado. Se já existir, exija integridade igual e confira o canal. Falhas de rede ou autenticação bloqueiam o envio. Confirmada a ausência, execute `npm publish "$TGZ" --ignore-scripts --registry "$REGISTRY" --access "$ACCESS" --tag "$CHANNEL"` com valores validados e proveniência quando suportada. Em simulação acrescente `--dry-run`.
+5. Confira integridade remota, dist-tags e instalação da versão exata. Nunca reutilize uma versão. Para reverter a promoção, restaure o canal anterior com autorização.
+
 ### Exemplo
 
 Para publicar uma biblioteca, derive a versão semântica dos commits, gere o changelog, publique a partir da CI com credencial de curto prazo, verifique o pacote em um projeto limpo e tenha um procedimento para identificar e corrigir uma publicação parcial em um dos registros.
 
 ## Skills relacionadas
 
+- [javascript-framework-creation](../javascript-framework-creation/SKILL.md)
+- [javascript-framework-evolution](../javascript-framework-evolution/SKILL.md)
 - [release-readiness-review](../release-readiness-review/SKILL.md) para critérios de prontidão antes de publicar.
 - [api-documentation-and-sdks](../api-documentation-and-sdks/SKILL.md) para gerar e validar clientes de API.
 - [python-packaging-and-pyproject](../python-packaging-and-pyproject/SKILL.md) para construir e publicar pacotes Python a partir do pyproject.toml.
