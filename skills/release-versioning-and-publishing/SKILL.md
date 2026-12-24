@@ -23,12 +23,22 @@ description: "Use when automating application releases or publishing libraries a
 
 For a full review or audit, deliver both `.md` and `.pdf` reports even in read-only mode. Follow project-review-router when available. In standalone installations render the Markdown locally with summary, severity, evidence, actions and limits. Verify both files and report any generation failure.
 
+## Automated npm publishing
+
+1. In the target project, trigger CI on a protected tag or authorized release merge. Verify approved commit, exact version, name, registry, visibility and channel. Serialize per package. Run only unprivileged checks on pull requests.
+2. Without publish credentials, install from the lockfile, test, build and run `npm pack --json`. Inspect the file allowlist and exclude secrets. Record integrity and test the .tgz in a clean consumer. Transfer the immutable artifact and verify its digest before publishing.
+3. Configure npm Trusted Publishing for the authorized repository, workflow and environment. Check runner and CLI support for OIDC. On GitHub Actions limit `id-token: write` to the publish job with `contents: read`. Do not run project scripts in that job. Report missing configuration without exposing tokens.
+4. Check `npm view "$NAME@$VERSION" dist.integrity` on the confirmed registry. For existing versions require matching integrity and check the channel. Block on network or authentication failures. On confirmed absence run `npm publish "$TGZ" --ignore-scripts --registry "$REGISTRY" --access "$ACCESS" --tag "$CHANNEL"` with validated values and provenance where supported. Append `--dry-run` for simulation.
+5. Verify remote integrity, dist-tags and exact-version installation. Never reuse a version. Restore the prior channel with authorization to reverse promotion.
+
 ### Example
 
 To publish a library, derive the semantic version from the commits, generate the changelog, publish from CI with a short-lived credential, verify the package in a clean project and have a procedure to identify and fix a partial publication in one of the registries.
 
 ## Related skills
 
+- [javascript-framework-creation](../javascript-framework-creation/SKILL.md)
+- [javascript-framework-evolution](../javascript-framework-evolution/SKILL.md)
 - [release-readiness-review](../release-readiness-review/SKILL.md) for readiness criteria before publishing.
 - [api-documentation-and-sdks](../api-documentation-and-sdks/SKILL.md) for generating and validating API clients.
 - [python-packaging-and-pyproject](../python-packaging-and-pyproject/SKILL.md) for building and publishing Python packages from pyproject.toml.
