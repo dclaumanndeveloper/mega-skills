@@ -472,3 +472,5 @@ framework-scaffolding-and-project-generators	pt	test	Crie um instalador para meu
 framework-scaffolding-and-project-generators	en	test	Build a create-* project generator with interactive starter templates and package manager selection.
 business-rules-engine-development	pt	test	Implemente um motor de regras de negócio em JSON com editor visual e simulação de versões.
 business-rules-engine-development	en	test	Build a reusable business rules engine with a visual editor and a versioned compiled rule cache.
+parallel-processing-and-worker-pools	pt	test	Implemente um pool de processos para cálculos paralelos e compare com a execução sequencial.
+parallel-processing-and-worker-pools	en	test	Benchmark a bounded local worker pool for CPU-intensive batches against serial execution.

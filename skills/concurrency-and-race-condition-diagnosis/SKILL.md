@@ -7,6 +7,8 @@ description: "Use when diagnosing or preventing race conditions, deadlocks, lost
 
 This skill covers **defects caused by execution order or overlap**. See `../systematic-bug-diagnosis/SKILL.md` for general diagnosis, `../idempotency-and-reconciliation/SKILL.md` for duplicate effects on redelivery, `../flaky-test-diagnosis-and-remediation/SKILL.md` for flaky tests, and `../database-performance-optimization/SKILL.md` for slow database workloads.
 
+To distribute CPU-intensive computations across local workers, use [parallel-processing-and-worker-pools](../parallel-processing-and-worker-pools/SKILL.md).
+
 ## Part 1 — Reading and diagnosis
 
 1. Describe the symptom and when it occurs, such as wrong results under load, lost updates, duplicates, hangs, intermittent failures, or slower execution with more threads. Record the runtime, concurrency model, and database or cache.
