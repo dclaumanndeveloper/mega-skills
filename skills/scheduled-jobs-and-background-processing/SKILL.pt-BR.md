@@ -5,6 +5,8 @@ description: "Use when designing or implementing recurring schedules and asynchr
 
 # Tarefas agendadas e processamento em segundo plano
 
+Para distribuir cálculos intensivos em CPU entre workers locais, use [parallel-processing-and-worker-pools](../parallel-processing-and-worker-pools/SKILL.md).
+
 ## Parte 1 — Leitura e planejamento
 
 1. Leia os pontos de disparo, agendadores, filas, workers e dependências do projeto. Para cada tarefa, documente o disparo, o escopo, os efeitos esperados, a duração, o volume e o prazo de execução.

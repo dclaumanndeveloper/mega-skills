@@ -7,6 +7,8 @@ description: "Use when diagnosing or preventing race conditions, deadlocks, lost
 
 Esta skill trata de **defeitos causados pela ordem ou pela sobreposição de execuções**. O método geral de investigação fica em `../systematic-bug-diagnosis/SKILL.md`, efeitos duplicados por reentrega em `../idempotency-and-reconciliation/SKILL.md`, testes instáveis em `../flaky-test-diagnosis-and-remediation/SKILL.md` e lentidão de banco em `../database-performance-optimization/SKILL.md`.
 
+Para distribuir cálculos intensivos em CPU entre workers locais, use [parallel-processing-and-worker-pools](../parallel-processing-and-worker-pools/SKILL.md).
+
 ## Parte 1 — Leitura e diagnóstico
 
 1. Descreva o sintoma e quando ele aparece: resultado errado só sob carga, valor perdido, duplicidade, travamento, falha intermitente ou degradação com mais threads. Registre o runtime, o modelo de concorrência (threads, event loop, processos, workers, réplicas) e o banco ou cache envolvido.

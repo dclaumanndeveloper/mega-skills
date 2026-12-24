@@ -35,6 +35,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Testar pool de processos
+        run: python3 -B skills/parallel-processing-and-worker-pools/scripts/test_worker_pool.py
       - name: Testar avaliador de regras de negócio
         run: python3 -B skills/business-rules-engine-development/scripts/test_engine.py
       - name: Validar cenários e contratos comportamentais sintéticos

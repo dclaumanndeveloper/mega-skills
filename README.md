@@ -194,14 +194,14 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Segurança | 51 |
 | Arquitetura | 40 |
 | Dados | 51 |
-| Desenvolvimento | 114 |
+| Desenvolvimento | 115 |
 | Entrega e CI/CD | 14 |
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 144 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **502** |
+| **Total do repositório** | **503** |
 
 ### Segurança
 
@@ -427,6 +427,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`differential-testing-and-migration-validation`](skills/differential-testing-and-migration-validation/SKILL.md) | Compara implementações e valida refatorações, trocas de bibliotecas e migrações entre serviços ou stacks. |
 | [`flaky-test-diagnosis-and-remediation`](skills/flaky-test-diagnosis-and-remediation/SKILL.md) | Diagnostica e corrige testes intermitentes unitários, de integração e de ponta a ponta no navegador. |
 | [`systematic-bug-diagnosis`](skills/systematic-bug-diagnosis/SKILL.md) | Investiga causas de bugs de aplicação e valida correções com testes de regressão. |
+| [`parallel-processing-and-worker-pools`](skills/parallel-processing-and-worker-pools/SKILL.md) | Paraleliza tarefas intensivas em CPU com pools limitados de workers e compara desempenho e resultados com a execução sequencial. |
 | [`concurrency-and-race-condition-diagnosis`](skills/concurrency-and-race-condition-diagnosis/SKILL.md) | Diagnostica e previne condições de corrida, deadlocks e atualizações perdidas com testes de concorrência. |
 | [`smart-contract-development-and-security`](skills/smart-contract-development-and-security/SKILL.md) | Escreve, revisa e testa smart contracts: controle de acesso, reentrância, upgrade e implantação segura. |
 | [`webassembly-development-and-integration`](skills/webassembly-development-and-integration/SKILL.md) | Compila e integra módulos WebAssembly: toolchain, fronteira com JS, desempenho, tamanho e segurança. |

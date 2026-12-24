@@ -5,6 +5,8 @@ description: "Use when designing or implementing recurring schedules and asynchr
 
 # Scheduled jobs and background processing
 
+To distribute CPU-intensive computations across local workers, use [parallel-processing-and-worker-pools](../parallel-processing-and-worker-pools/SKILL.md).
+
 ## Part 1 — Reading and planning
 
 1. Review triggers, schedulers, queues, workers, and dependencies. For each job, document its trigger, scope, expected effects, duration, volume, and deadline.
