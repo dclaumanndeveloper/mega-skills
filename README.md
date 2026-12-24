@@ -194,14 +194,14 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Segurança | 51 |
 | Arquitetura | 40 |
 | Dados | 51 |
-| Desenvolvimento | 112 |
+| Desenvolvimento | 113 |
 | Entrega e CI/CD | 14 |
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 144 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **500** |
+| **Total do repositório** | **501** |
 
 ### Segurança
 
@@ -436,6 +436,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`dotnet-csharp-development`](skills/dotnet-csharp-development/SKILL.md) | Constrói e corrige aplicações .NET e C#: nulidade, async, injeção de dependência, EF Core, analisadores e testes. |
 | [`typescript-strict-typing`](skills/typescript-strict-typing/SKILL.md) | Adota TypeScript estrito: opções do tsconfig, remoção de any, estreitamento de tipos e validação nas fronteiras. |
 | [`javascript-framework-creation`](skills/javascript-framework-creation/SKILL.md) | Cria frameworks JavaScript e TypeScript com núcleo, API pública, aplicação de exemplo e primeira publicação automatizada no npm. |
+| [`framework-scaffolding-and-project-generators`](skills/framework-scaffolding-and-project-generators/SKILL.md) | Cria geradores de projetos para frameworks com npm create, templates configuráveis, instalação e testes multiplataforma. |
 | [`javascript-framework-evolution`](skills/javascript-framework-evolution/SKILL.md) | Atualiza frameworks próprios em JavaScript e TypeScript, testa compatibilidade e migrações e automatiza novas versões no npm. |
 | [`python-packaging-and-pyproject`](skills/python-packaging-and-pyproject/SKILL.md) | Descreve, constrói e publica pacotes Python com pyproject.toml, dependências, wheels e publicação confiável. |
 | [`chat-bot-and-messaging-app-development`](skills/chat-bot-and-messaging-app-development/SKILL.md) | Cria bots e apps para Slack, Teams, Discord, Telegram e WhatsApp: eventos, assinatura, permissões, limites e entrega confiável. |
