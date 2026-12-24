@@ -25,3 +25,5 @@ For a full review or audit, deliver both `.md` and `.pdf` reports even in read-o
 ### Example
 
 For discounts based on plan, volume, and date, define a table with precedence and effective periods. Version it and test overlapping conditions and date boundaries.
+
+To implement a reusable engine with visual editing and JSON rule execution, use [business-rules-engine-development](../business-rules-engine-development/SKILL.md). In a partial installation, use the table contract and record pending integrations.

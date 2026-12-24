@@ -25,3 +25,5 @@ Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo
 ### Exemplo
 
 Para regras de desconto que dependem de plano, volume e data, modele uma tabela com precedência e vigência, versione-a e teste os casos de sobreposição e de borda entre datas.
+
+Para implementar um motor reutilizável com editor visual e execução de regras JSON, use [business-rules-engine-development](../business-rules-engine-development/SKILL.md). Em instalação parcial, use o contrato da tabela e registre as integrações pendentes.
