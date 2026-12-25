@@ -7,6 +7,8 @@ description: "Use when adopting or tightening strict TypeScript: tsconfig strict
 
 Esta skill trata do **sistema de tipos e das configurações do compilador**. Use [code-refactoring-and-safe-restructuring](../code-refactoring-and-safe-restructuring/SKILL.md) para reestruturar sem mudar o comportamento, [api-contract-compatibility](../api-contract-compatibility/SKILL.md) para contratos compartilhados com outros consumidores, [react-component-composition](../react-component-composition/SKILL.md) para APIs de componentes e [llm-structured-outputs-and-tool-contracts](../llm-structured-outputs-and-tool-contracts/SKILL.md) para saídas de modelos.
 
+Para automatizar a detecção recorrente de violações com regras próprias de lint, use [custom-linter-and-static-analysis](../custom-linter-and-static-analysis/SKILL.md).
+
 ## Parte 1 — Leitura e planejamento
 
 1. Leia o `tsconfig.json` e cada configuração estendida ou por pacote. Registre `strict` e seus componentes, `noUncheckedIndexedAccess`, `exactOptionalPropertyTypes`, `noImplicitOverride`, `useUnknownInCatchVariables`, as opções de módulo e alvo, a versão do TypeScript e como o build, os testes e o editor chamam o compilador.

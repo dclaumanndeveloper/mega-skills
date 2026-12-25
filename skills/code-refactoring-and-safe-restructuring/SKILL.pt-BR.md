@@ -5,6 +5,8 @@ description: "Use when restructuring existing code without changing its behavior
 
 # Refatoração e reestruturação segura de código
 
+Para automatizar a detecção recorrente de violações com regras próprias de lint, use [custom-linter-and-static-analysis](../custom-linter-and-static-analysis/SKILL.md).
+
 ## Parte 1 — Leitura e planejamento
 
 1. Defina o objetivo da refatoração em termos observáveis: reduzir o custo de uma mudança próxima, remover duplicação, separar responsabilidades, preparar um ponto de extensão. Registre o que não deve mudar (comportamento, API pública, desempenho, formato de dados) e o escopo permitido.

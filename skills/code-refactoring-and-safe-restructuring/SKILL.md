@@ -5,6 +5,8 @@ description: "Use when restructuring existing code without changing its behavior
 
 # Safe code refactoring and restructuring
 
+To detect recurring violations automatically with custom lint rules, use [custom-linter-and-static-analysis](../custom-linter-and-static-analysis/SKILL.md).
+
 ## Part 1 — Review and planning
 
 1. Define an observable objective, such as reducing the cost of an upcoming change, removing duplication, separating responsibilities, or preparing an extension point. Record the allowed scope and the behavior, public API, performance, and data formats to preserve.
