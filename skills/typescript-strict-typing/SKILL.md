@@ -7,6 +7,8 @@ description: "Use when adopting or tightening strict TypeScript: tsconfig strict
 
 This skill covers **the type system and compiler settings**. Use [code-refactoring-and-safe-restructuring](../code-refactoring-and-safe-restructuring/SKILL.md) for behavior-preserving restructuring, [api-contract-compatibility](../api-contract-compatibility/SKILL.md) for contracts shared with other consumers, [react-component-composition](../react-component-composition/SKILL.md) for component APIs, and [llm-structured-outputs-and-tool-contracts](../llm-structured-outputs-and-tool-contracts/SKILL.md) for model outputs.
 
+To detect recurring violations automatically with custom lint rules, use [custom-linter-and-static-analysis](../custom-linter-and-static-analysis/SKILL.md).
+
 ## Part 1 — Reading and planning
 
 1. Read `tsconfig.json` and every extended or per-package config. Record `strict` and its members, `noUncheckedIndexedAccess`, `exactOptionalPropertyTypes`, `noImplicitOverride`, `useUnknownInCatchVariables`, module and target settings, the TypeScript version, and how the build, tests, and editor invoke the compiler.

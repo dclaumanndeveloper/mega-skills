@@ -55,3 +55,16 @@ jobs:
         run: python3 scripts/retrieval-test.py
       - name: Verificar seleção por idioma em casos de teste
         run: python3 scripts/retrieval-eval.py --split test --min-top3 0.90 --per-language
+
+  eslint-example:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: skills/custom-linter-and-static-analysis/scripts
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npm test

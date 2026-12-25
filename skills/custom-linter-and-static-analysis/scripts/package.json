@@ -1,0 +1,14 @@
+{
+  "name": "mega-skills-lint-example",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node rules.test.mjs"
+  },
+  "devDependencies": {
+    "eslint": "10.17.0"
+  },
+  "engines": {
+    "node": "^22.13.0 || >=24"
+  }
+}
