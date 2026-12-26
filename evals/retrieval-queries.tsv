@@ -1142,3 +1142,7 @@ nodejs-runtime-and-streams	en	test	My Node.js stream pipeline buffers huge files
 nodejs-runtime-and-streams	pt	test	Meu pipeline de streams no Node.js carrega o arquivo inteiro na memória; resolva backpressure e cancelamento com AbortController.
 nodejs-runtime-and-streams	en	test	Find why my Node event loop will not exit after a promise rejects; inspect open handles and timers and implement graceful cleanup.
 nodejs-runtime-and-streams	pt	test	O processo Node.js não encerra após falha assíncrona; investigue handles abertos e timers no event loop.
+mcp-client-and-tool-discovery	en	test	Implement an MCP client over stdio that discovers all tools with pagination but exposes only an allowlist to my agent.
+mcp-client-and-tool-discovery	pt	test	Quero construir um cliente MCP via stdio, descobrir ferramentas de forma paginada e bloquear chamadas fora da lista permitida.
+mcp-client-and-tool-discovery	en	test	My MCP host loses its transport session after a disconnect; negotiate capabilities again, refresh tool discovery and avoid unsafe retries.
+mcp-client-and-tool-discovery	pt	test	Meu host MCP via Streamable HTTP perde a sessão; ajuste a reconexão, negociação de capacidades e descoberta de ferramentas.

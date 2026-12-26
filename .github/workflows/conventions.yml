@@ -185,3 +185,21 @@ jobs:
       - run: node --check gzip-file.mjs
       - run: node --check gzip-file.test.mjs
       - run: node --test gzip-file.test.mjs
+
+  mcp-client-example:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        node: ['22', '24']
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        working-directory: skills/mcp-client-and-tool-discovery/scripts
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: ${{ matrix.node }}
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npm test

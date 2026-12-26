@@ -5,6 +5,8 @@ description: "Use when building an MCP server or auditing and hardening an exist
 
 # Desenvolvimento seguro de servidores MCP
 
+Para ciclo de vida do cliente MCP e descoberta de ferramentas, use [mcp-client-and-tool-discovery](../mcp-client-and-tool-discovery/SKILL.md).
+
 ## Parte 1 — Leitura e diagnóstico
 
 1. Identifique clientes, transporte, SDK, integrações e fronteiras de confiança. Em servidores novos, defina as ferramentas e os recursos necessários. Em servidores existentes, inventarie os handlers, credenciais, operações de leitura e escrita e destinos externos.
