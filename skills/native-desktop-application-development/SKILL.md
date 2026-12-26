@@ -5,6 +5,8 @@ description: "Use when building or reviewing native desktop applications with WP
 
 # Native desktop application development
 
+For Python language development, typing and async use [python-development-and-typing](../python-development-and-typing/SKILL.md).
+
 ## Part 1 — Reading and assessment
 
 1. Inspect project files, dependencies, build targets, and CI. Record the framework, supported OS versions and CPU architectures, critical journeys, and tooling needed for each target.

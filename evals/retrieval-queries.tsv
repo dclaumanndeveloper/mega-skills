@@ -1134,3 +1134,7 @@ native-language-bindings-and-ffi	en	test	Expose my Rust library to Python with c
 native-language-bindings-and-ffi	pt	test	Preciso chamar uma biblioteca Rust pelo Python com ctypes; monte os bindings FFI e valide a ABI e os erros.
 native-language-bindings-and-ffi	en	test	My Node-API addon crashes when callbacks outlive the native handle; review ownership and binary compatibility.
 native-language-bindings-and-ffi	pt	test	Meu P/Invoke do C# quebra ao carregar a DLL nativa; confira a convenção de chamada, os tipos e a compatibilidade binária.
+python-development-and-typing	en	test	Refactor my Python asyncio service with TaskGroup, strict mypy types, and safe cancellation when a request fails.
+python-development-and-typing	pt	test	Meu serviço Python usa asyncio e tarefas não cancelam corretamente; ajuste a tipagem mypy e o cleanup das tarefas.
+python-development-and-typing	en	test	Add Python type annotations and Protocols to my existing library, run Ruff and pytest and remove blanket type ignores.
+python-development-and-typing	pt	test	Quero tipar meu código Python com Pyright, validar objetos externos e organizar Ruff e pytest sem trocar o empacotamento.
