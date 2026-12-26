@@ -37,6 +37,8 @@ A library imports fine in the repository but raises `ModuleNotFoundError` after 
 
 ## Related skills
 
+- [native-language-bindings-and-ffi](../native-language-bindings-and-ffi/SKILL.md) for native ABI boundaries between languages.
+
 - [release-versioning-and-publishing](../release-versioning-and-publishing/SKILL.md) for version numbers and release notes.
 - [dependency-update-automation](../dependency-update-automation/SKILL.md) for automated dependency updates.
 - [sbom-and-artifact-provenance](../sbom-and-artifact-provenance/SKILL.md) for signing and provenance of built artifacts.

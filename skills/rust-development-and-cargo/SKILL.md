@@ -37,6 +37,8 @@ A Rust CLI receives several signed 64-bit integer arguments. Keep parsing and ch
 
 ## Related skills
 
+- [native-language-bindings-and-ffi](../native-language-bindings-and-ffi/SKILL.md) for native ABI boundaries between languages.
+
 - [application-error-handling](../application-error-handling/SKILL.md)
 - [concurrency-and-race-condition-diagnosis](../concurrency-and-race-condition-diagnosis/SKILL.md)
 - [reproducible-development-environments](../reproducible-development-environments/SKILL.md)

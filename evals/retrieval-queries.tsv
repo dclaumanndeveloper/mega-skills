@@ -1130,3 +1130,7 @@ business-case-and-proposal-writing	en	test	Prepare a business case and proposal 
 business-case-and-proposal-writing	pt	test	Elabore business case e proposta com benefícios, custos e hipóteses.
 developer-onboarding-and-knowledge-transfer	en	test	Create a developer onboarding plan and knowledge-transfer materials for a new engineering teammate.
 developer-onboarding-and-knowledge-transfer	pt	test	Monte onboarding de desenvolvedor e transferência de conhecimento para nova pessoa da equipe.
+native-language-bindings-and-ffi	en	test	Expose my Rust library to Python with ctypes, define a C ABI and verify the native calls and overflow.
+native-language-bindings-and-ffi	pt	test	Preciso chamar uma biblioteca Rust pelo Python com ctypes; monte os bindings FFI e valide a ABI e os erros.
+native-language-bindings-and-ffi	en	test	My Node-API addon crashes when callbacks outlive the native handle; review ownership and binary compatibility.
+native-language-bindings-and-ffi	pt	test	Meu P/Invoke do C# quebra ao carregar a DLL nativa; confira a convenção de chamada, os tipos e a compatibilidade binária.
