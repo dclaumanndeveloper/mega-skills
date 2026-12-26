@@ -5,6 +5,8 @@ description: "Use when designing, implementing, or testing structured JSON respo
 
 # Saídas estruturadas e contratos para ferramentas de IA
 
+Para ciclo de vida do cliente MCP e descoberta de ferramentas, use [mcp-client-and-tool-discovery](../mcp-client-and-tool-discovery/SKILL.md).
+
 ## Parte 1 — Leitura e planejamento
 
 1. Mapeie modelos, SDKs, consumidores, ferramentas e esquemas existentes. Para cada resposta ou chamada, identifique os campos, tipos, valores aceitos, regras de negócio e efeitos externos.

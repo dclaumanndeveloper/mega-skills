@@ -5,6 +5,8 @@ description: "Use when designing, implementing, or testing structured JSON respo
 
 # Structured outputs and contracts for AI tools
 
+For MCP client lifecycle and tool discovery use [mcp-client-and-tool-discovery](../mcp-client-and-tool-discovery/SKILL.md).
+
 ## Part 1 — Reading and planning
 
 1. Map the models, SDKs, consumers, tools and existing schemas. For each response or call, identify the fields, types, accepted values, business rules and external effects.

@@ -5,6 +5,8 @@ description: "Use when building an MCP server or auditing and hardening an exist
 
 # Secure MCP server development
 
+For MCP client lifecycle and tool discovery use [mcp-client-and-tool-discovery](../mcp-client-and-tool-discovery/SKILL.md).
+
 ## Part 1 — Review and diagnosis
 
 1. Identify clients, transports, SDK, integrations, and trust boundaries. For new servers, define necessary tools and resources. For existing servers, inventory handlers, credentials, read and write operations, and external destinations.

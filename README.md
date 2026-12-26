@@ -198,11 +198,11 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Desenvolvimento | 122 |
 | Entrega e CI/CD | 14 |
 | Operação e desempenho | 31 |
-| IA e agentes | 31 |
+| IA e agentes | 32 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 144 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **510** |
+| **Total do repositório** | **511** |
 
 ### Segurança
 
@@ -572,6 +572,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`ai-agent-memory-governance`](skills/ai-agent-memory-governance/SKILL.md) | Gerencia contexto e retomada de sessões, com governança da memória persistente. |
 | [`ai-provider-migration`](skills/ai-provider-migration/SKILL.md) | Migra integrações de IA entre provedores com testes de contrato, reindexação e reversão. |
 | [`llm-structured-outputs-and-tool-contracts`](skills/llm-structured-outputs-and-tool-contracts/SKILL.md) | Define e valida respostas JSON e contratos de entrada e saída de ferramentas de IA. |
+| [`mcp-client-and-tool-discovery`](skills/mcp-client-and-tool-discovery/SKILL.md) | Integra clientes MCP com negociação, descoberta paginada, autorização local, validação e encerramento de sessões. |
 | [`conversational-assistant-design`](skills/conversational-assistant-design/SKILL.md) | Desenha assistentes conversacionais: fluxos de diálogo, memória, limites de canal e repasse a atendente humano. |
 | [`realtime-voice-agents`](skills/realtime-voice-agents/SKILL.md) | Constrói voz em tempo real: fala para texto, texto para fala e agentes de voz com interrupção e orçamento de latência. |
 | [`llm-output-safety-guardrails`](skills/llm-output-safety-guardrails/SKILL.md) | Projeta e valida filtros de entrada e saída de aplicações com LLM para dados pessoais, conteúdo proibido, recusas e políticas por tenant. |
