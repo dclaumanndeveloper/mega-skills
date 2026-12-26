@@ -37,6 +37,8 @@ Uma CLI Rust recebe vários argumentos inteiros de 64 bits com sinal. Mantenha p
 
 ## Skills relacionadas
 
+- [native-language-bindings-and-ffi](../native-language-bindings-and-ffi/SKILL.md) para fronteiras de ABI nativa entre linguagens.
+
 - [application-error-handling](../application-error-handling/SKILL.md)
 - [concurrency-and-race-condition-diagnosis](../concurrency-and-race-condition-diagnosis/SKILL.md)
 - [reproducible-development-environments](../reproducible-development-environments/SKILL.md)

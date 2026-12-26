@@ -37,6 +37,8 @@ Uma biblioteca importa normalmente no repositório, mas gera `ModuleNotFoundErro
 
 ## Skills relacionadas
 
+- [native-language-bindings-and-ffi](../native-language-bindings-and-ffi/SKILL.md) para fronteiras de ABI nativa entre linguagens.
+
 - [release-versioning-and-publishing](../release-versioning-and-publishing/SKILL.md) para números de versão e notas de lançamento.
 - [dependency-update-automation](../dependency-update-automation/SKILL.md) para atualizações automáticas de dependências.
 - [sbom-and-artifact-provenance](../sbom-and-artifact-provenance/SKILL.md) para assinatura e procedência dos artefatos construídos.
