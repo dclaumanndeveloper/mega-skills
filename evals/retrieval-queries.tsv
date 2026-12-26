@@ -476,3 +476,25 @@ parallel-processing-and-worker-pools	pt	test	Implemente um pool de processos par
 parallel-processing-and-worker-pools	en	test	Benchmark a bounded local worker pool for CPU-intensive batches against serial execution.
 custom-linter-and-static-analysis	pt	test	Crie regras personalizadas de ESLint com análise de AST e testes de correção automática.
 custom-linter-and-static-analysis	en	test	Build a custom linter plugin with AST diagnostics and safe autofixes for project conventions.
+plugin-extension-architecture	en	test	Our application needs a host-managed extension registry with activation and disabling plus contract version checks.
+plugin-extension-architecture	pt	test	Quero permitir extensões de terceiros dentro do meu aplicativo, com ativação, versão do contrato e revogação.
+webassembly-development-and-integration	en	test	Compile an image processing library to Wasm and call it from JavaScript while measuring memory and transfer costs.
+webassembly-development-and-integration	pt	test	Integrar WebAssembly no navegador com fronteira JS e medir o consumo de memória e tamanho do módulo.
+release-versioning-and-publishing	en	test	Our release uploaded half the packages; verify which versions are at the registry before resuming publication.
+release-versioning-and-publishing	pt	test	Organize o versionamento, changelog e publicação dos pacotes no registro sem repetir uma versão já enviada.
+native-desktop-application-development	en	test	A Qt Widgets desktop window freezes when a document is saved; improve lifecycle and close behavior across operating systems.
+native-desktop-application-development	pt	test	Meu aplicativo desktop WPF trava ao salvar e preciso preservar dados não salvos ao fechar a janela.
+desktop-and-browser-extension-development	en	test	Review the IPC and permission boundaries of an Electron desktop app and its browser extension.
+desktop-and-browser-extension-development	pt	test	Revisar a comunicação IPC e permissões de um aplicativo Tauri e a extensão do navegador.
+compiler-and-transpiler-development	en	test	Build a compiler for a tiny expression language that lowers AST nodes into stack instructions.
+compiler-and-transpiler-development	en	test	My transpiler loses source positions after transforming syntax trees; fix its generated diagnostics.
+compiler-and-transpiler-development	pt	test	Quero criar um compilador com lexer e parser para uma linguagem de domínio e geração de código.
+compiler-and-transpiler-development	pt	test	Meu transpilador perde os mapas de origem quando transforma a AST; como corrigir?
+rust-development-and-cargo	en	test	My Rust library will not compile because a borrowed value escapes a function; fix its lifetimes without cloning everything.
+rust-development-and-cargo	en	test	Check the Cargo workspace for a broken feature combination and prove the oldest supported Rust toolchain still builds.
+rust-development-and-cargo	pt	test	A biblioteca Rust não compila porque um valor emprestado escapa da função; corrija o lifetime sem sair clonando dados.
+rust-development-and-cargo	pt	test	Quero conferir as features das crates e o compilador Rust mínimo no workspace Cargo antes de aprovar a build.
+framework-plugin-development	en	test	I need to ship a Fastify plugin that installs in a clean app and registers hooks only in its own route scope.
+framework-plugin-development	en	test	Package an adapter for an existing framework, check peer dependencies and test startup and shutdown in a consumer.
+framework-plugin-development	pt	test	Quero desenvolver um plugin instalável no Fastify e testar se o registro não afeta rotas irmãs.
+framework-plugin-development	pt	test	Empacotar adaptador de um framework existente, conferir os hooks de inicialização e encerramento no aplicativo consumidor.

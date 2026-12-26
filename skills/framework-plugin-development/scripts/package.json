@@ -1,0 +1,30 @@
+{
+  "name": "mega-skills-fastify-plugin-example",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/plugin.d.ts",
+      "import": "./dist/plugin.js"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node test-packed.mjs"
+  },
+  "peerDependencies": {
+    "fastify": "5.12.10"
+  },
+  "devDependencies": {
+    "@types/node": "24.10.1",
+    "fastify": "5.12.10",
+    "typescript": "5.9.3"
+  }
+}
