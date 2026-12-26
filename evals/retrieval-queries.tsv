@@ -1138,3 +1138,7 @@ python-development-and-typing	en	test	Refactor my Python asyncio service with Ta
 python-development-and-typing	pt	test	Meu serviço Python usa asyncio e tarefas não cancelam corretamente; ajuste a tipagem mypy e o cleanup das tarefas.
 python-development-and-typing	en	test	Add Python type annotations and Protocols to my existing library, run Ruff and pytest and remove blanket type ignores.
 python-development-and-typing	pt	test	Quero tipar meu código Python com Pyright, validar objetos externos e organizar Ruff e pytest sem trocar o empacotamento.
+nodejs-runtime-and-streams	en	test	My Node.js stream pipeline buffers huge files and fails on AbortSignal; fix backpressure and resource cleanup.
+nodejs-runtime-and-streams	pt	test	Meu pipeline de streams no Node.js carrega o arquivo inteiro na memória; resolva backpressure e cancelamento com AbortController.
+nodejs-runtime-and-streams	en	test	Find why my Node event loop will not exit after a promise rejects; inspect open handles and timers and implement graceful cleanup.
+nodejs-runtime-and-streams	pt	test	O processo Node.js não encerra após falha assíncrona; investigue handles abertos e timers no event loop.

@@ -5,6 +5,8 @@ description: "Use when adopting or tightening strict TypeScript: tsconfig strict
 
 # Tipagem estrita em TypeScript
 
+Para runtime Node de aplicações, streams e cancelamento, use [nodejs-runtime-and-streams](../nodejs-runtime-and-streams/SKILL.md).
+
 Esta skill trata do **sistema de tipos e das configurações do compilador**. Use [code-refactoring-and-safe-restructuring](../code-refactoring-and-safe-restructuring/SKILL.md) para reestruturar sem mudar o comportamento, [api-contract-compatibility](../api-contract-compatibility/SKILL.md) para contratos compartilhados com outros consumidores, [react-component-composition](../react-component-composition/SKILL.md) para APIs de componentes e [llm-structured-outputs-and-tool-contracts](../llm-structured-outputs-and-tool-contracts/SKILL.md) para saídas de modelos.
 
 Para automatizar a detecção recorrente de violações com regras próprias de lint, use [custom-linter-and-static-analysis](../custom-linter-and-static-analysis/SKILL.md).

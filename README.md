@@ -195,14 +195,14 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Segurança | 51 |
 | Arquitetura | 40 |
 | Dados | 51 |
-| Desenvolvimento | 121 |
+| Desenvolvimento | 122 |
 | Entrega e CI/CD | 14 |
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 144 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **509** |
+| **Total do repositório** | **510** |
 
 ### Segurança
 
@@ -441,6 +441,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`rust-development-and-cargo`](skills/rust-development-and-cargo/SKILL.md) | Desenvolve aplicações e bibliotecas Rust com ownership, erros, concorrência, workspaces Cargo e testes multiplataforma. |
 | [`native-language-bindings-and-ffi`](skills/native-language-bindings-and-ffi/SKILL.md) | Integra bibliotecas nativas entre linguagens com FFI, contratos ABI, ownership, erros e testes de consumidores reais. |
 | [`typescript-strict-typing`](skills/typescript-strict-typing/SKILL.md) | Adota TypeScript estrito: opções do tsconfig, remoção de any, estreitamento de tipos e validação nas fronteiras. |
+| [`nodejs-runtime-and-streams`](skills/nodejs-runtime-and-streams/SKILL.md) | Desenvolve runtime Node.js com event loop, streams, backpressure, cancelamento e liberação de recursos. |
 | [`javascript-framework-creation`](skills/javascript-framework-creation/SKILL.md) | Cria frameworks JavaScript e TypeScript com núcleo, API pública, aplicação de exemplo e primeira publicação automatizada no npm. |
 | [`framework-scaffolding-and-project-generators`](skills/framework-scaffolding-and-project-generators/SKILL.md) | Cria geradores de projetos para frameworks com npm create, templates configuráveis, instalação e testes multiplataforma. |
 | [`javascript-framework-evolution`](skills/javascript-framework-evolution/SKILL.md) | Atualiza frameworks próprios em JavaScript e TypeScript, testa compatibilidade e migrações e automatiza novas versões no npm. |

@@ -5,6 +5,8 @@ description: "Use when creating a new JavaScript or TypeScript framework with it
 
 # JavaScript and TypeScript framework creation
 
+For application-level Node runtime, streams and cancellation use [nodejs-runtime-and-streams](../nodejs-runtime-and-streams/SKILL.md).
+
 To build a project generator with npm create and configurable templates, use [framework-scaffolding-and-project-generators](../framework-scaffolding-and-project-generators/SKILL.md).
 
 For implementing a separately installed plugin against an existing framework, use [framework-plugin-development](../framework-plugin-development/SKILL.md).
