@@ -18,8 +18,9 @@ Quality and discoverability come before volume. Phases are ordered by what most 
 - [x] Retrieval diagnostic (`scripts/retrieval-test.py`). Finding: as a lexical proxy it is weak (top-1 about 45%, top-3 about 62%) because real requests use everyday words while descriptions use technical terms. Use it to compare descriptions, not as a target.
 - [x] Gold set of realistic requests (`evals/retrieval-queries.tsv`, `scripts/retrieval-eval.py`): 4 requests for each of the 36 weakest skills, 2 English and 2 Portuguese, split into `dev` (guided the edits) and `test` (kept aside). CI fails if top-3 drops below 90%.
 - [x] Everyday-language trigger phrases added to those 36 descriptions. Held-out `test` split: top-3 61% to 90%, top-1 40% to 81%; Portuguese top-3 39% to about 83%. Caveats: the requests were written by the same author as the edits, so the test split is not fully independent; and the other 329 skills lost about 2 points of top-3 on the lexical example proxy, because added vocabulary shifts rankings. That cost should fade as more descriptions are enriched.
-- Current numbers (365 skills, 144 requests over 36 skills): top-1 88.2%, top-3 95.1%, MRR 0.917; English top-3 97.2%, Portuguese top-3 93.1% (`scripts/retrieval-eval.py`).
-- [ ] Extend the gold set to the remaining 329 skills in batches of about 40, weakest first, and enrich their descriptions the same way
+- Historical baseline (365 skills, 144 requests over 36 skills): top-1 88.2%, top-3 95.1%, MRR 0.917; English top-3 97.2%, Portuguese top-3 93.1% (`scripts/retrieval-eval.py`).
+- [x] Extend the lexical evaluation corpus to every canonical skill in both languages. Snapshot 2026-12-26: 507/507 bilingual test coverage, 1,026 test queries and 1,131 total; top-3 test ranking 94.8% overall (EN 95.7%, PT 94.0%). New prompts are authored synthetic scenarios, not external user feedback. CI rejects missing bilingual test coverage separately from its ranking threshold.
+- [ ] Improve the remaining ranking misses with development queries and new independently worded test cases; collect human-authored prompts without replacing the existing difficult cases.
 - [ ] Have requests written by people other than the author of the descriptions
 - [ ] Consolidate overlapping pairs found by the audit
 

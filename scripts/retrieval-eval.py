@@ -14,7 +14,7 @@ Usage:
   python3 scripts/retrieval-eval.py              # all splits
   python3 scripts/retrieval-eval.py --split test # held-out requests only
   python3 scripts/retrieval-eval.py --misses     # list requests ranked below 3
-  python3 scripts/retrieval-eval.py --min-top3 0.60 --split test   # CI gate
+  python3 scripts/retrieval-eval.py --min-top3 0.90 --split test --per-language --require-coverage
 """
 import csv, math, re, sys, unicodedata
 from collections import Counter
@@ -53,11 +53,48 @@ def load_docs():
     return docs
 
 
+
+def validate_coverage(docs, rows):
+    """Require one nonempty test row per canonical skill and supported language.
+
+    Coverage is presence, not a rank/accuracy metric. Validate the entire
+    corpus before filtering by split. A dev-only or blank test cannot count.
+    """
+    expected = {(name, lang) for name in docs for lang in ("en", "pt")}
+    covered = set()
+    seen = set()
+    errors = []
+    if not docs:
+        errors.append("nenhuma skill canônica encontrada")
+    for line, row in enumerate(rows, start=2):
+        skill, lang, split, query = (row.get(k) for k in ("skill", "lang", "split", "query"))
+        if None in row or None in (skill, lang, split, query):
+            errors.append(f"linha {line}: campos TSV inválidos")
+            continue
+        if skill not in docs or lang not in ("en", "pt") or split not in ("dev", "test") or not tokens(query):
+            errors.append(f"linha {line}: skill, idioma, divisão ou pedido inválido")
+            continue
+        key = (skill, lang, " ".join(query.casefold().split()))
+        if key in seen:
+            errors.append(f"linha {line}: pedido repetido para {skill}/{lang}")
+            continue
+        seen.add(key)
+        if split == "test":
+            covered.add((skill, lang))
+    missing = expected - covered
+    if missing:
+        errors.extend(f"sem caso test: {skill}/{lang}" for skill, lang in sorted(missing))
+    bilingual = sum((name, "en") in covered and (name, "pt") in covered for name in docs)
+    return bilingual, errors
+
+
 def main():
     split = sys.argv[sys.argv.index("--split") + 1] if "--split" in sys.argv else None
     min_top3 = float(sys.argv[sys.argv.index("--min-top3") + 1]) if "--min-top3" in sys.argv else None
     docs = load_docs()
     n = len(docs)
+    if not n:
+        raise SystemExit("FALHA: nenhuma descrição de skill encontrada")
     df = Counter(t for c in docs.values() for t in c)
     avg = sum(sum(c.values()) for c in docs.values()) / n
     k1, b = 1.5, 0.75
@@ -70,8 +107,24 @@ def main():
                 s += idf * d[t] * (k1 + 1) / (d[t] + k1 * (1 - b + b * dl / avg))
         return s
 
-    with open(REPO / "evals" / "retrieval-queries.tsv", encoding="utf8") as fh:
-        rows = [r for r in csv.DictReader(fh, delimiter="\t") if split in (None, r["split"])]
+    with open(REPO / "evals" / "retrieval-queries.tsv", encoding="utf8", newline="") as fh:
+        reader = csv.DictReader(fh, delimiter="\t")
+        if reader.fieldnames != ["skill", "lang", "split", "query"]:
+            raise SystemExit("FALHA: cabeçalho TSV deve ser skill, lang, split, query")
+        all_rows = list(reader)
+    if "--require-coverage" in sys.argv:
+        canonical = {p.parent.name for p in (REPO / "skills").glob("*/SKILL.md")}
+        if canonical != set(docs):
+            raise SystemExit("FALHA: descrições ausentes em skills canônicas")
+        covered, errors = validate_coverage(docs, all_rows)
+        nskills = len(docs)
+        print(f"cobertura bilíngue (test): {covered}/{nskills} skills ({covered/nskills:.1%})" if nskills else "cobertura bilíngue: 0 skills")
+        if errors:
+            print("\n".join("FALHA: " + e for e in errors))
+            raise SystemExit(1)
+    rows = [r for r in all_rows if split in (None, r["split"])]
+    if not rows:
+        raise SystemExit("FALHA: nenhum pedido selecionado")
     stats = {}
     misses = []
     for r in rows:

@@ -27,6 +27,15 @@ python3 scripts/check-conventions.py
 
 The same script runs in CI. It checks the format, links between skills, orphans, and that the README index and counts match the folders. Add your skill's row to the right area table in `README.md` and link it from at least one related skill.
 
+Add at least one nonempty realistic `test` query per skill in each of English and Portuguese in `evals/retrieval-queries.tsv`. Do not copy descriptions or recycle development queries as test cases. Verify coverage and ranking separately with:
+
+```bash
+python3 -B evals/test_retrieval_coverage.py
+python3 scripts/retrieval-eval.py --split test --min-top3 0.90 --per-language --require-coverage
+```
+
+The coverage gate rejects a new skill with either language missing, even if overall top-3 stays above 90%.
+
 ### Reporting problems
 
 Open an issue for a wrong or outdated step, a description that makes agents pick the wrong skill, or two skills that overlap. Use the templates.
@@ -55,3 +64,12 @@ python3 scripts/check-conventions.py
 ```
 
 O mesmo script roda no CI. Ele confere o formato, os links entre skills, órfãs e se o índice e as contagens do `README.md` batem com as pastas. Adicione a linha da sua skill na tabela da área certa e referencie-a em ao menos uma skill relacionada.
+
+Adicione ao menos um pedido realista não vazio no split `test` por skill, em inglês e português, em `evals/retrieval-queries.tsv`. Não copie a descrição nem reutilize pedidos de desenvolvimento como testes. Verifique cobertura e ranking separadamente:
+
+```bash
+python3 -B evals/test_retrieval_coverage.py
+python3 scripts/retrieval-eval.py --split test --min-top3 0.90 --per-language --require-coverage
+```
+
+O gate de cobertura reprova novas skills sem teste nos dois idiomas, mesmo se o top-3 global continuar acima de 90%.

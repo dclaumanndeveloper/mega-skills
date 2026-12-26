@@ -6,6 +6,9 @@ on:
       - '.github/workflows/conventions.yml'
       - 'skills/**'
       - 'README.md'
+      - 'CONTRIBUTING.md'
+      - 'AGENTS.md'
+      - 'ROADMAP.md'
       - 'scripts/check-conventions.py'
       - 'scripts/check-overlap.py'
       - 'scripts/bundles.py'
@@ -20,6 +23,9 @@ on:
       - '.github/workflows/conventions.yml'
       - 'skills/**'
       - 'README.md'
+      - 'CONTRIBUTING.md'
+      - 'AGENTS.md'
+      - 'ROADMAP.md'
       - 'scripts/check-conventions.py'
       - 'scripts/check-overlap.py'
       - 'scripts/bundles.py'
@@ -51,12 +57,14 @@ jobs:
         run: python3 scripts/check-overlap.py
       - name: Validar pacotes temáticos
         run: python3 scripts/bundles.py
+      - name: Testar barreira de cobertura bilíngue
+        run: python3 -B evals/test_retrieval_coverage.py
       - name: Verificar recuperação das skills por pedidos realistas
         run: python3 scripts/retrieval-eval.py --min-top3 0.90
       - name: Verificar exemplos em inglês e português
         run: python3 scripts/retrieval-test.py
       - name: Verificar seleção por idioma em casos de teste
-        run: python3 scripts/retrieval-eval.py --split test --min-top3 0.90 --per-language
+        run: python3 scripts/retrieval-eval.py --split test --min-top3 0.90 --per-language --require-coverage
 
   eslint-example:
     runs-on: ubuntu-latest
