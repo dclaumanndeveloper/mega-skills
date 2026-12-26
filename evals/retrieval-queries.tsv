@@ -498,3 +498,635 @@ framework-plugin-development	en	test	I need to ship a Fastify plugin that instal
 framework-plugin-development	en	test	Package an adapter for an existing framework, check peer dependencies and test startup and shutdown in a consumer.
 framework-plugin-development	pt	test	Quero desenvolver um plugin instalável no Fastify e testar se o registro não afeta rotas irmãs.
 framework-plugin-development	pt	test	Empacotar adaptador de um framework existente, conferir os hooks de inicialização e encerramento no aplicativo consumidor.
+cybersecurity-review	en	test	Review the security of our application and give me prioritized evidence of exploitable weaknesses, not a penetration test.
+cybersecurity-review	pt	test	Revise a segurança do meu sistema e entregue achados por gravidade com evidências e recomendações.
+defensive-red-team	en	test	Plan a defensive red-team exercise with authorized attack emulation, detection checks and cleanup.
+defensive-red-team	pt	test	Planeje um exercício defensivo de red team autorizado, com simulação e validação das defesas.
+threat-hunting-and-attack-coverage	en	test	Find gaps in threat hunting coverage using our ATT&CK techniques and available logs.
+threat-hunting-and-attack-coverage	pt	test	Quero caçar ameaças nos registros e medir quais técnicas ATT&CK ainda não detectamos.
+phishing-defense-and-reporting	en	test	Staff received a fake password-reset email; organize phishing reporting, containment and training.
+phishing-defense-and-reporting	pt	test	A equipe recebeu falso e-mail de senha; organize o reporte e a defesa contra phishing.
+ransomware-readiness-and-response	en	test	Prepare a ransomware recovery exercise where backups must remain isolated from infected machines.
+ransomware-readiness-and-response	pt	test	Prepare um plano de resposta a ransomware e teste a restauração de cópias isoladas.
+cybersecurity-remediation	en	test	Turn the security audit findings into fixes and verify that the original vulnerabilities are gone.
+cybersecurity-remediation	pt	test	Corrija as vulnerabilidades encontradas na auditoria de segurança e valide a remediação.
+cryptographic-key-lifecycle	en	test	Rotate our signing and encryption keys without losing the ability to verify old records.
+cryptographic-key-lifecycle	pt	test	Planeje a rotação das chaves criptográficas mantendo a leitura e verificação dos registros antigos.
+tls-certificate-and-pki-management	en	test	Renew expiring TLS certificates and verify the chain and PKI trust store everywhere.
+tls-certificate-and-pki-management	pt	test	Renove certificados TLS a vencer, confira a cadeia PKI e a distribuição de confiança.
+dns-and-domain-security	en	test	Review DNS configuration, registrar locks, DNSSEC and potential subdomain takeovers.
+dns-and-domain-security	pt	test	Audite DNS e domínio, inclusive DNSSEC e risco de subdomínio abandonado.
+email-domain-authentication	en	test	Our newsletters fail DMARC alignment; fix SPF and DKIM without breaking other senders.
+email-domain-authentication	pt	test	Nossos e-mails falham no DMARC; acerte SPF e DKIM sem afetar outros remetentes.
+cloud-iam-least-privilege	en	test	Reduce the cloud IAM permissions of a workload role to the operations it actually uses.
+cloud-iam-least-privilege	pt	test	Reduza privilégios IAM da aplicação na nuvem e confira quais operações realmente precisa.
+oauth-app-consent-governance	en	test	Review third-party OAuth app grants and revoke unused delegated consent without disrupting integrations.
+oauth-app-consent-governance	pt	test	Audite os consentimentos de apps OAuth e revogue escopos de integrações que não são mais usadas.
+enterprise-sso-and-user-provisioning	en	test	Connect enterprise SSO with SAML and SCIM provisioning; terminated users must lose access.
+enterprise-sso-and-user-provisioning	pt	test	Integre SSO corporativo com SAML e provisionamento SCIM, incluindo desligamento de usuários.
+security-threat-modeling	en	test	Map assets, trust boundaries and possible abuse scenarios before building our payment feature.
+security-threat-modeling	pt	test	Faça modelagem de ameaças para o novo pagamento, identificando fronteiras de confiança e ativos.
+sensitive-code-ownership	en	test	Require specialist approval before changes to authentication code and other sensitive files can merge.
+sensitive-code-ownership	pt	test	Defina responsáveis pelo código sensível e aprovação obrigatória para alterações de autenticação.
+secure-mcp-server-development	en	test	Build a secure MCP server that rejects unauthorized tools and validates client requests.
+secure-mcp-server-development	pt	test	Implemente servidor MCP seguro com autorização das ferramentas e validação das requisições.
+agent-prompt-injection-defense	en	test	Test whether retrieved documents can inject instructions into an AI agent and prevent unauthorized actions.
+agent-prompt-injection-defense	pt	test	Proteja o agente contra prompt injection em documentos recuperados e chamadas indevidas.
+untrusted-code-execution-sandboxing	en	test	Run code submitted by users in isolated sandboxes with CPU, file and network limits.
+untrusted-code-execution-sandboxing	pt	test	Preciso executar código não confiável em sandbox com limites de recursos e acesso à rede.
+post-quantum-api-security	en	test	Plan a post-quantum cryptography migration for a public API with hybrid negotiation and fallback.
+post-quantum-api-security	pt	test	Planeje segurança pós-quântica de uma API e migração híbrida sem quebrar clientes.
+post-quantum-microservices	en	test	Introduce post-quantum service-to-service cryptography across our microservices and test mixed versions.
+post-quantum-microservices	pt	test	Migre a comunicação criptográfica entre microsserviços para algoritmos pós-quânticos com versões mistas.
+business-flow-abuse-prevention	en	test	Prevent customers from abusing free-trial or coupon business flows even when API inputs are valid.
+business-flow-abuse-prevention	pt	test	Impeça abuso de cupons e testes grátis nos fluxos de negócio mesmo com entradas válidas.
+ddos-waf-and-bot-protection	en	test	Configure WAF and bot controls for a traffic flood while allowing legitimate API customers.
+ddos-waf-and-bot-protection	pt	test	Configure WAF, proteção DDoS e bloqueio de bots sem bloquear clientes legítimos.
+injection-and-ssrf-prevention	en	test	Stop server-side requests to private IPs and injection through untrusted query parameters.
+injection-and-ssrf-prevention	pt	test	Bloqueie SSRF e injeção por parâmetros não confiáveis antes de acessar recursos internos.
+sbom-and-artifact-provenance	en	test	Generate an SBOM and verify artifact provenance and signatures from our build pipeline.
+sbom-and-artifact-provenance	pt	test	Gere SBOM e verifique proveniência e assinaturas dos artefatos entregues pelo build.
+vulnerability-status-and-vex	en	test	Document why a dependency CVE does not affect our shipped artifact using VEX with evidence.
+vulnerability-status-and-vex	pt	test	Registre status de vulnerabilidade e VEX para explicar com evidência por que a CVE não se aplica.
+coordinated-vulnerability-disclosure	en	test	Organize coordinated disclosure of a bug with the vendor, embargo, remediation and advisory timeline.
+coordinated-vulnerability-disclosure	pt	test	Coordene divulgação responsável de vulnerabilidade com fornecedor, correção, embargo e comunicado.
+ci-cd-workflow-hardening	en	test	Harden our CI workflows against untrusted PRs, exposed secrets and overly broad runner credentials.
+ci-cd-workflow-hardening	pt	test	Proteja workflows CI/CD contra PR não confiável, vazamento de segredos e permissões excessivas.
+infrastructure-security-policy-as-code	en	test	Reject insecure Terraform configurations automatically using infrastructure policy checks before deployment.
+infrastructure-security-policy-as-code	pt	test	Crie políticas de segurança como código para barrar configurações de infraestrutura inseguras.
+security-audit-logging	en	test	Design tamper-resistant security audit logs for administrative access and sensitive changes.
+security-audit-logging	pt	test	Projete logs de auditoria de segurança para acesso administrativo e alterações sensíveis.
+data-loss-prevention	en	test	Prevent confidential spreadsheets and source code from leaving approved storage through sharing and exports.
+data-loss-prevention	pt	test	Impeça vazamento de planilhas e código por compartilhamento e exportação com controles de DLP.
+privacy-rights-and-consent-management	en	test	Implement user privacy requests for data access, deletion and consent withdrawal with proof.
+privacy-rights-and-consent-management	pt	test	Implemente direitos de privacidade do titular, revogação de consentimento e solicitações de exclusão.
+privacy-impact-assessment-and-privacy-by-design	en	test	Assess privacy risks before adding biometrics and minimize data by design.
+privacy-impact-assessment-and-privacy-by-design	pt	test	Faça avaliação de impacto à privacidade antes de incluir biometria e minimize dados por padrão.
+security-detection-engineering	en	test	Write and validate security detection rules from authentication telemetry with false-positive review.
+security-detection-engineering	pt	test	Crie regras de detecção de segurança sobre telemetria de login e teste falsos positivos.
+container-runtime-hardening	en	test	Run containers as non-root, remove unnecessary capabilities and validate the runtime security profile.
+container-runtime-hardening	pt	test	Endureça o runtime de containers com usuário não root, capacidades mínimas e isolamento.
+linux-server-hardening-and-administration	en	test	Secure a Linux server by reducing exposed services and hardening SSH and system permissions.
+linux-server-hardening-and-administration	pt	test	Reforce a segurança de um servidor Linux, SSH, permissões e serviços expostos.
+cloud-network-segmentation	en	test	Separate public subnets from databases with cloud network segmentation and explicit traffic paths.
+cloud-network-segmentation	pt	test	Segmente redes de nuvem e isole bancos em sub-redes privadas com regras de tráfego.
+secure-remote-access-and-zero-trust	en	test	Replace broad VPN access with per-application zero-trust remote access and short-lived authorization.
+secure-remote-access-and-zero-trust	pt	test	Troque o acesso VPN amplo por acesso remoto zero trust por aplicativo e permissões temporárias.
+browser-security-headers	en	test	Set browser CSP, HSTS and other security headers without breaking script loading.
+browser-security-headers	pt	test	Configure cabeçalhos de segurança no navegador como CSP e HSTS sem quebrar os scripts.
+mobile-app-security	en	test	Review Android and iOS app security for local tokens, deep links and insecure storage.
+mobile-app-security	pt	test	Audite a segurança mobile em Android e iOS, armazenamento de tokens e deep links.
+dependency-license-compliance	en	test	Inventory dependency licenses and obligations before distributing our application binary.
+dependency-license-compliance	pt	test	Verifique licenças de dependências e obrigações antes de distribuir os binários da aplicação.
+rabbitmq-implementation	en	test	Implement RabbitMQ queues with routing, acknowledgements, retry policy and publisher confirms.
+rabbitmq-implementation	pt	test	Implemente filas RabbitMQ com rotas, ACK, confirmações do produtor e retentativas.
+event-replay-and-dlq-recovery	en	test	Replay failed messages from a DLQ safely without duplicating side effects on consumers.
+event-replay-and-dlq-recovery	pt	test	Reprocesse eventos de uma DLQ sem duplicar os efeitos dos consumidores.
+architecture-documentation-and-decisions	en	test	Create ADRs and architecture diagrams showing why we selected the current component boundaries.
+architecture-documentation-and-decisions	pt	test	Documente arquitetura com diagramas e decisões ADR, explicando por que adotamos esses componentes.
+domain-driven-architecture	en	test	Model order aggregates, bounded contexts and domain language before splitting business services.
+domain-driven-architecture	pt	test	Modele agregados, contextos delimitados e linguagem do domínio para nosso sistema de pedidos.
+serverless-architecture	en	test	Design a serverless solution for bursty functions and evaluate execution limits and cold starts.
+serverless-architecture	pt	test	Projete arquitetura serverless para funções de demanda variável, limites e cold starts.
+api-gateway-and-edge-routing	en	test	Design API gateway routing, authentication boundaries and edge forwarding between services.
+api-gateway-and-edge-routing	pt	test	Defina roteamento no gateway de APIs e regras de borda para serviços.
+architecture-tradeoff-analysis	en	test	Compare modular and distributed architecture options with explicit costs, constraints and tradeoffs.
+architecture-tradeoff-analysis	pt	test	Compare alternativas arquiteturais com critérios, custos, concessões e justificativa da decisão.
+saas-tenant-placement-architecture	en	test	Choose how SaaS tenants are placed across shared and dedicated infrastructure as customers grow.
+saas-tenant-placement-architecture	pt	test	Defina alocação de tenants SaaS entre infraestrutura compartilhada e dedicada conforme a escala.
+api-composition-and-bff	en	test	Build a backend-for-frontend that combines three service calls into one screen response.
+api-composition-and-bff	pt	test	Crie um BFF para compor respostas de várias APIs numa única tela.
+database-sharding-architecture	en	test	Shard a growing customer database and plan partition keys, routing and resharding.
+database-sharding-architecture	pt	test	Projete sharding do banco por chave de partição, roteamento e redistribuição.
+distributed-service-configuration	en	test	Roll out configuration changes to distributed services without restarting all instances at once.
+distributed-service-configuration	pt	test	Gerencie configuração distribuída dos serviços e publique alterações gradualmente.
+service-discovery-architecture	en	test	Set up service discovery with health-aware registration and removal of dead instances.
+service-discovery-architecture	pt	test	Configure descoberta de serviços com registro, saúde e remoção de instâncias indisponíveis.
+cloud-migration-planning	en	test	Plan moving our local infrastructure to the cloud in dependency-ordered waves.
+cloud-migration-planning	pt	test	Planeje migração para nuvem por ondas com dependências, riscos e reversão.
+outbound-webhook-architecture	en	test	Design outbound webhooks with signatures, retry delivery, and per-subscriber isolation.
+outbound-webhook-architecture	pt	test	Projete webhooks de saída assinados com retentativas e isolamento por destinatário.
+migration-risk-classification	en	test	Classify migration risk before choosing cutover, parallel operation or rollback strategy.
+migration-risk-classification	pt	test	Classifique riscos da migração antes de escolher corte, operação paralela ou retorno.
+system-decommissioning	en	test	Retire the old service after verifying callers, data retention and abandoned resources.
+system-decommissioning	pt	test	Desative o sistema legado conferindo consumidores, retenção de dados e recursos órfãos.
+microfrontend-architecture	en	test	Split our frontend into independent microfrontends while preserving navigation and shared contracts.
+microfrontend-architecture	pt	test	Divida o frontend em microfrontends independentes mantendo navegação e contratos compartilhados.
+domain-state-machine-design	en	test	Model allowed order status transitions and reject a transition from cancelled to shipped.
+domain-state-machine-design	pt	test	Modele máquina de estados do pedido e impeça transições de cancelado para enviado.
+business-decision-table-design	en	test	Replace complicated eligibility conditions with a decision table and verify rule combinations.
+business-decision-table-design	pt	test	Transforme condições de elegibilidade em tabela de decisão com combinações e conflitos explícitos.
+temporal-data-modeling	en	test	Store both effective dates and recording dates so historical business facts can be reconstructed.
+temporal-data-modeling	pt	test	Modele dados temporais com vigência e data de registro para reconstruir fatos históricos.
+service-catalog-and-ownership	en	test	Create a service catalog with ownership, dependencies, operational contacts and lifecycle status.
+service-catalog-and-ownership	pt	test	Monte catálogo de serviços com responsáveis, dependências e status de manutenção.
+event-schema-evolution	en	test	Evolve our event schema without breaking old producers or consumers during a mixed-version rollout.
+event-schema-evolution	pt	test	Evolua schema de eventos sem quebrar produtores e consumidores em versões diferentes.
+kafka-stream-processing	en	test	Build a Kafka stream processor handling partitions, offsets, rebalances and replay.
+kafka-stream-processing	pt	test	Implemente processamento de streams Kafka com partições, offsets e reprocessamento.
+transactional-outbox	en	test	Reliably emit an event after a database transaction using a transactional outbox.
+transactional-outbox	pt	test	Implemente outbox transacional para publicar evento após gravar o banco sem perder mensagens.
+transactional-inbox	en	test	Deduplicate consumed events within the same database transaction using an inbox record.
+transactional-inbox	pt	test	Implemente inbox transacional para deduplicar eventos recebidos e gravações atômicas.
+database-modeling	en	test	Design normalized database tables for accounts, orders and relations with integrity constraints.
+database-modeling	pt	test	Modele tabelas relacionais para contas e pedidos com chaves, normalização e restrições.
+database-migration	en	test	Move a MySQL database to PostgreSQL and compare rows, types, sequences and constraints.
+database-migration	pt	test	Migre banco MySQL para PostgreSQL validando tipos, linhas, sequências e restrições.
+database-maintenance-and-version-upgrades	en	test	Upgrade our PostgreSQL server version while verifying offline maintenance, extensions and rollback.
+database-maintenance-and-version-upgrades	pt	test	Planeje manutenção e upgrade de versão do PostgreSQL com extensões e plano de retorno.
+zero-downtime-schema-migrations	en	test	Add a required column to a busy database without downtime using expand and contract.
+zero-downtime-schema-migrations	pt	test	Altere o schema do banco sem indisponibilidade adicionando coluna obrigatória em etapas.
+data-quality-validation	en	test	Validate incoming customer records for nulls, duplicate identifiers and invalid ranges.
+data-quality-validation	pt	test	Implemente validação de qualidade de dados para nulos, IDs duplicados e valores inválidos.
+web-scraping-and-data-collection	en	test	Collect public page data into a dataset using resilient scraping and respect access limits.
+web-scraping-and-data-collection	pt	test	Colete dados de páginas públicas com scraping resiliente e respeite limites de acesso.
+cross-system-data-reconciliation	en	test	Reconcile daily invoice counts and totals between the ERP and billing database.
+cross-system-data-reconciliation	pt	test	Reconcilie faturas e totais diários entre ERP e banco de cobrança, identificando divergências.
+entity-resolution-and-record-linkage	en	test	Match contacts from two datasets despite spelling variations and duplicated identities.
+entity-resolution-and-record-linkage	pt	test	Identifique entidades duplicadas e vincule registros entre bases apesar de variações de nome.
+dimensional-data-modeling	en	test	Build a star schema with facts and slowly changing dimensions for sales reporting.
+dimensional-data-modeling	pt	test	Modele dados dimensionais de vendas com tabelas fato e dimensões históricas.
+analytics-semantic-layer	en	test	Create a semantic metrics layer so revenue means the same thing in every BI dashboard.
+analytics-semantic-layer	pt	test	Defina uma camada semântica para métricas de receita consistentes entre relatórios.
+data-visualization-and-dashboards	en	test	Design a dashboard with interpretable charts and consistent filters for weekly sales.
+data-visualization-and-dashboards	pt	test	Monte visualização de dados e dashboard de vendas com gráficos legíveis e filtros coerentes.
+data-contract-design-and-validation	en	test	Define a producer-consumer data contract and reject breaking schema or freshness changes.
+data-contract-design-and-validation	pt	test	Crie contrato de dados entre produtor e consumidor com validação de schema e atualização.
+data-product-ownership-and-data-mesh	en	test	Organize domain-owned data products with data mesh responsibility and quality agreements.
+data-product-ownership-and-data-mesh	pt	test	Estruture produtos de dados por domínio com data mesh, responsáveis e qualidade.
+reference-data-management	en	test	Manage country and currency code lists as governed reference data with versioned changes.
+reference-data-management	pt	test	Gerencie dados de referência de países e moedas com versionamento e responsáveis.
+historical-data-backfill	en	test	Backfill two years of historical events in resumable batches without disturbing daily processing.
+historical-data-backfill	pt	test	Faça backfill histórico de eventos em lotes retomáveis sem prejudicar o processamento diário.
+point-in-time-training-data	en	test	Construct point-in-time training data so future transactions cannot leak into model features.
+point-in-time-training-data	pt	test	Monte dados de treino point-in-time sem vazar transações futuras para as features.
+ml-feature-serving-and-consistency	en	test	Keep training features and online feature serving consistent for the same model inputs.
+ml-feature-serving-and-consistency	pt	test	Garanta consistência entre features de treino e serving online do modelo.
+lakehouse-table-maintenance	en	test	Compact lakehouse tables and expire old snapshots safely while readers are active.
+lakehouse-table-maintenance	pt	test	Faça manutenção de tabelas lakehouse com compactação e expiração segura de snapshots.
+analytics-data-access-governance	en	test	Restrict analytics access to authorized rows and columns with ownership and audit evidence.
+analytics-data-access-governance	pt	test	Governe acesso a dados analíticos com restrições por linha e coluna e trilha de auditoria.
+differential-privacy-for-analytics	en	test	Release aggregate analytics with differential privacy and account for the privacy budget.
+differential-privacy-for-analytics	pt	test	Publique estatísticas com privacidade diferencial e controle o orçamento de privacidade.
+data-warehouse-cost-governance	en	test	Control warehouse spend by attributing costly queries to teams and setting budgets.
+data-warehouse-cost-governance	pt	test	Governe custos do data warehouse atribuindo consultas caras às equipes e criando limites.
+reproducible-data-sampling	en	test	Produce repeatable stratified data samples using recorded seeds and inclusion criteria.
+reproducible-data-sampling	pt	test	Crie amostras de dados estratificadas reproduzíveis com semente e critérios registrados.
+geospatial-data-modeling-and-queries	en	test	Model geographic points and polygons, indexes and nearest-location queries.
+geospatial-data-modeling-and-queries	pt	test	Modele dados geoespaciais com pontos, polígonos, índices e buscas por proximidade.
+address-validation-and-geocoding	en	test	Normalize and geocode delivery addresses, flagging uncertain matches instead of guessing.
+address-validation-and-geocoding	pt	test	Valide endereços de entrega e geocodifique, sinalizando correspondências incertas.
+time-series-data-modeling	en	test	Store sensor readings as time series with retention, gaps, aggregation and partitions.
+time-series-data-modeling	pt	test	Modele séries temporais de sensores com retenção, lacunas, agregação e partições.
+graph-data-modeling-and-queries	en	test	Model relationships as a graph and query paths between connected entities.
+graph-data-modeling-and-queries	pt	test	Modele entidades num banco de grafos e consulte caminhos entre relacionamentos.
+document-database-modeling	en	test	Design MongoDB documents and indexes considering embedding versus referencing.
+document-database-modeling	pt	test	Modele documentos MongoDB, índices e decisão entre embutir ou referenciar.
+key-value-data-modeling	en	test	Design Redis key-value records, TTL and atomic updates for fast session state.
+key-value-data-modeling	pt	test	Modele dados chave-valor no Redis com TTL e atualizações atômicas.
+financial-ledger-and-audit-trail	en	test	Build an immutable double-entry financial ledger with balanced postings and audit history.
+financial-ledger-and-audit-trail	pt	test	Implemente livro razão financeiro de partidas dobradas com lançamentos balanceados e trilha.
+marketplace-seller-payouts	en	test	Reconcile marketplace seller payouts after fees, refunds and settlement timing.
+marketplace-seller-payouts	pt	test	Calcule e concilie repasses aos vendedores do marketplace após taxas e estornos.
+electronic-invoicing-and-tax-compliance	en	test	Implement electronic invoice issuance and tax validation with auditable correction statuses.
+electronic-invoicing-and-tax-compliance	pt	test	Implemente emissão de nota fiscal eletrônica e validação tributária com estados auditáveis.
+monetary-data-and-currency-conversion	en	test	Convert currency amounts using decimal arithmetic, dated exchange rates and explicit rounding.
+monetary-data-and-currency-conversion	pt	test	Converta valores monetários entre moedas usando decimal, taxa datada e arredondamento.
+vector-search-and-embedding-indexes	en	test	Build a vector embedding index and compare similarity search quality and recall.
+vector-search-and-embedding-indexes	pt	test	Monte índice vetorial de embeddings e avalie qualidade da busca por similaridade.
+change-data-capture	en	test	Capture database changes from logs and resume CDC consumers from a verified checkpoint.
+change-data-capture	pt	test	Implemente captura de mudanças do banco por CDC com retomada de checkpoint.
+safe-test-data	en	test	Generate synthetic test data that preserves useful relations without including production personal information.
+safe-test-data	pt	test	Gere dados sintéticos de teste preservando relações sem incluir informações pessoais reais.
+database-performance-optimization	en	test	Find why database queries became slow using execution plans, indexes and query measurements.
+database-performance-optimization	pt	test	Otimize consultas do banco com plano de execução, índices e medições antes e depois.
+database-observability-and-alerting	en	test	Monitor database latency, locks and replication lag and create actionable alerts.
+database-observability-and-alerting	pt	test	Configure observabilidade de banco com latência, locks, atraso de replicação e alertas.
+database-connection-pooling	en	test	Tune database connection pooling under peak requests and diagnose pool exhaustion.
+database-connection-pooling	pt	test	Ajuste pool de conexões do banco sob pico de requisições e diagnostique esgotamento.
+orm-schema-validation	en	test	Compare ORM models and migrations against the actual database schema to detect drift.
+orm-schema-validation	pt	test	Valide schema do ORM contra migrações e banco real para encontrar divergências.
+orm-schema-remediation	en	test	Repair the ORM schema drift safely and prove migrations converge to the correct database structure.
+orm-schema-remediation	pt	test	Corrija divergências do schema ORM sem perder dados e valide a estrutura final.
+backup-and-recovery	en	test	Design and test database backups and recovery against defined RPO and RTO.
+backup-and-recovery	pt	test	Planeje e teste backup e recuperação do banco conforme RPO e RTO.
+desktop-local-data-and-recovery	en	test	Ensure desktop local SQLite data survives crashes and can recover corrupted application state.
+desktop-local-data-and-recovery	pt	test	Proteja dados locais SQLite do desktop contra travamentos e restaure o estado corrompido.
+database-replication-and-failover	en	test	Configure database replicas and rehearse failover without accepting inconsistent reads.
+database-replication-and-failover	pt	test	Configure replicação do banco e teste failover e consistência de leitura.
+document-extraction-and-validation	en	test	Extract tables and fields from PDFs and validate the extracted values against the original document.
+document-extraction-and-validation	pt	test	Extraia tabelas e campos de PDFs e valide os valores contra os documentos originais.
+project-review-router	en	test	Choose the right review workflow for a full project audit and deliver a consolidated technical report.
+project-review-router	pt	test	Roteie uma auditoria completa de projeto para skills adequadas e entregue relatório técnico consolidado.
+skill-catalog-validation-and-maintenance	en	test	Check our skill catalog for missing frontmatter, inconsistent indexes, broken links and installer drift.
+skill-catalog-validation-and-maintenance	pt	test	Valide catálogo de skills, frontmatter, links quebrados, contagens e instalação.
+accessible-web-media-player	en	test	Build a web video player operable by keyboard with caption, transcript and audio description selection.
+accessible-web-media-player	pt	test	Implemente player de vídeo web acessível por teclado e seleção de legendas e audiodescrição.
+frontend-file-upload-experience	en	test	Improve the frontend upload flow with progress, cancellation, retry and clear validation errors.
+frontend-file-upload-experience	pt	test	Melhore a experiência de upload no frontend com progresso, cancelamento e erros claros.
+rich-text-editor-development	en	test	Build a rich text editor with formatting, paste handling, undo history and safe document serialization.
+rich-text-editor-development	pt	test	Implemente editor de texto rico com formatação, colagem, desfazer e serialização segura.
+command-palette-and-keyboard-shortcuts	en	test	Create a command palette with searchable commands and accessible keyboard shortcuts.
+command-palette-and-keyboard-shortcuts	pt	test	Crie paleta de comandos pesquisável e atalhos de teclado acessíveis.
+browser-print-layouts	en	test	Make an invoice print correctly from the browser with page breaks and repeating headers.
+browser-print-layouts	pt	test	Ajuste layout de impressão no navegador com quebras de página e cabeçalhos repetidos.
+frontend-routing-and-navigation	en	test	Fix frontend routing so deep links, browser back and navigation guards preserve the right screen.
+frontend-routing-and-navigation	pt	test	Corrija roteamento e navegação frontend com deep links, voltar e proteção de rotas.
+accessible-drag-and-drop	en	test	Make drag-and-drop reordering accessible to keyboard users with equivalent move controls.
+accessible-drag-and-drop	pt	test	Implemente arrastar e soltar acessível com alternativa equivalente de reordenação por teclado.
+pwa-installation-and-updates	en	test	Make our PWA installable and ensure service-worker updates do not discard unsaved forms.
+pwa-installation-and-updates	pt	test	Configure instalação e atualização da PWA sem descartar formulários abertos.
+interactive-data-tables-and-grids	en	test	Build an interactive data grid with sorting, filters, pagination and stable row selection.
+interactive-data-tables-and-grids	pt	test	Crie tabela interativa com ordenação, filtros, paginação e seleção estável de linhas.
+complex-forms-and-multistep-flows	en	test	Implement complex multistep forms with conditional fields, validation and safe resume.
+complex-forms-and-multistep-flows	pt	test	Implemente formulários complexos em várias etapas com condicionais, validação e retomada.
+ui-motion-and-transitions	en	test	Animate UI transitions while preserving focus and respecting the reduced-motion preference.
+ui-motion-and-transitions	pt	test	Ajuste animações e transições da interface respeitando movimento reduzido e foco.
+ui-microcopy-and-messaging	en	test	Rewrite unclear empty-state messages and field errors so users know how to recover.
+ui-microcopy-and-messaging	pt	test	Melhore microcopy da interface para estados vazios e mensagens de erro com ações claras.
+ui-prototyping-and-design-handoff	en	test	Turn a Figma prototype into actionable implementation specifications and test states for developers.
+ui-prototyping-and-design-handoff	pt	test	Prepare protótipo de interface e handoff do design com estados e especificações implementáveis.
+design-system-and-component-library	en	test	Create design tokens and accessible reusable components for a consistent component library.
+design-system-and-component-library	pt	test	Crie design system com tokens e biblioteca de componentes reutilizáveis acessíveis.
+react-component-composition	en	test	Refactor deeply nested React components into composable public APIs without prop drilling.
+react-component-composition	pt	test	Componha componentes React com contratos claros evitando prop drilling e acoplamento.
+frontend-state-and-data-fetching	en	test	Fix stale requests and inconsistent frontend state when filters change quickly.
+frontend-state-and-data-fetching	pt	test	Corrija estado do frontend e busca de dados quando respostas antigas sobrescrevem filtros novos.
+internationalization-and-localization	en	test	Localize app strings, pluralization, number formats and right-to-left layouts without hardcoding text.
+internationalization-and-localization	pt	test	Internacionalize aplicativo com traduções, plurais, números e layout RTL.
+accessibility-audit-and-remediation	en	test	Audit a website for keyboard, contrast and screen reader issues and fix the accessibility findings.
+accessibility-audit-and-remediation	pt	test	Audite acessibilidade web com teclado, contraste e leitor de tela, corrigindo achados.
+react-nextjs-performance	en	test	Improve Next.js and React load performance by measuring rendering, hydration and data requests.
+react-nextjs-performance	pt	test	Otimize desempenho de React e Next.js medindo renderização, hidratação e requisições.
+mobile-end-to-end-testing	en	test	Automate an Android and iOS journey from login to checkout on real devices or emulators.
+mobile-end-to-end-testing	pt	test	Automatize testes ponta a ponta mobile de login e compra em Android e iOS.
+native-ios-android-development	en	test	Build native iOS and Android screens using their platform APIs, lifecycle and permission models.
+native-ios-android-development	pt	test	Desenvolva aplicações nativas iOS e Android respeitando ciclo de vida e permissões.
+mobile-accessibility	en	test	Test a mobile app with VoiceOver and TalkBack and repair interaction and touch target issues.
+mobile-accessibility	pt	test	Valide acessibilidade mobile com VoiceOver, TalkBack e alvos de toque.
+desktop-accessibility-audit-and-remediation	en	test	Audit a desktop application for keyboard focus and platform assistive technologies.
+desktop-accessibility-audit-and-remediation	pt	test	Audite acessibilidade desktop com navegação por teclado e tecnologias assistivas do sistema.
+game-development	en	test	Prototype a game loop with input, collisions, rendering and reproducible play-testing.
+game-development	pt	test	Desenvolva jogo com loop, entrada, colisões, renderização e testes de jogabilidade.
+iot-and-embedded-systems	en	test	Develop an embedded sensor firmware that handles disconnects and constrained memory safely.
+iot-and-embedded-systems	pt	test	Implemente firmware IoT embarcado para sensores, reconexão e memória limitada.
+visual-regression-testing	en	test	Detect unexpected visual changes using screenshot baselines across supported viewports.
+visual-regression-testing	pt	test	Crie testes de regressão visual com capturas de referência por resolução de tela.
+cross-browser-and-device-compatibility	en	test	Reproduce a layout bug that only happens in Safari on mobile and verify other browsers.
+cross-browser-and-device-compatibility	pt	test	Valide compatibilidade entre navegadores e dispositivos para bug exclusivo do Safari mobile.
+desktop-end-to-end-testing	en	test	Automate a desktop app's installed workflow including native file picker, tray and restart.
+desktop-end-to-end-testing	pt	test	Automatize testes ponta a ponta desktop incluindo seletor nativo, bandeja e reinício.
+technical-seo-and-indexing	en	test	Improve technical SEO by checking crawlability, canonical URLs, robots and indexing.
+technical-seo-and-indexing	pt	test	Audite SEO técnico: rastreamento, canonical, robots e indexação.
+application-search-and-relevance	en	test	Tune the application search ranking and test whether relevant records appear for real queries.
+application-search-and-relevance	pt	test	Melhore relevância da busca interna e valide ranking com consultas realistas.
+transactional-notifications-and-delivery	en	test	Deliver password-reset and receipt notifications reliably without sending repeated messages.
+transactional-notifications-and-delivery	pt	test	Implemente notificações transacionais e entrega confiável sem duplicar recibos.
+file-upload-and-object-storage	en	test	Secure direct file uploads to object storage with signed URLs and content validation.
+file-upload-and-object-storage	pt	test	Implemente upload de arquivos para object storage com URLs assinadas e validação.
+bulk-data-import-and-export	en	test	Import thousands of CSV rows and export results with validation, resumability and useful errors.
+bulk-data-import-and-export	pt	test	Implemente importação e exportação de dados em lote com validação, retomada e erros por linha.
+pdf-and-report-generation	en	test	Generate customer reports as correctly paginated PDFs and verify text, tables and page counts.
+pdf-and-report-generation	pt	test	Gere relatórios em PDF com paginação correta e confira textos e tabelas.
+realtime-updates-and-streaming	en	test	Stream live status changes to the browser and recover missed updates after reconnecting.
+realtime-updates-and-streaming	pt	test	Implemente atualizações em tempo real por streaming e recuperação após reconexão.
+webrtc-and-video-calls	en	test	Build a WebRTC video call with signaling, ICE and fallback connectivity checks.
+webrtc-and-video-calls	pt	test	Implemente chamadas de vídeo WebRTC com sinalização, ICE e testes de conectividade.
+real-time-collaborative-editing	en	test	Allow multiple users to edit the same document and reconcile concurrent text changes.
+real-time-collaborative-editing	pt	test	Implemente edição colaborativa em tempo real com resolução de alterações concorrentes.
+scheduled-jobs-and-background-processing	en	test	Make a scheduled nightly job safe to retry after worker crashes and overlapping runs.
+scheduled-jobs-and-background-processing	pt	test	Implemente jobs agendados e processamento em background com retentativa sem sobreposição.
+date-time-and-timezone-handling	en	test	Fix appointment times around daylight-saving transitions and preserve the intended time zone.
+date-time-and-timezone-handling	pt	test	Corrija datas, horas e fusos em mudanças de horário de verão sem deslocar eventos.
+appointment-booking-and-availability	en	test	Build appointment booking with available time slots, resource capacity and concurrent reservation checks.
+appointment-booking-and-availability	pt	test	Implemente agendamento de horários com disponibilidade, recursos e prevenção de reservas concorrentes.
+workflow-automation-and-integrations	en	test	Automate the workflow between CRM and invoicing with error recovery and connector logs.
+workflow-automation-and-integrations	pt	test	Automatize fluxo entre CRM e faturamento com integrações e recuperação de erros.
+cache-strategy-and-invalidation	en	test	Avoid stale product prices by designing cache keys, invalidation and refresh rules.
+cache-strategy-and-invalidation	pt	test	Defina estratégia de cache e invalidação de preços para evitar dados desatualizados.
+offline-first-and-data-sync	en	test	Make our application work offline and safely sync conflicting edits when internet returns.
+offline-first-and-data-sync	pt	test	Implemente modo offline-first e sincronização de alterações conflitantes quando reconectar.
+automated-regression-testing	en	test	Build automated regression tests that reproduce the checkout bug and prevent it recurring.
+automated-regression-testing	pt	test	Crie testes automatizados de regressão para o bug de checkout não voltar.
+changed-code-test-coverage	en	test	Measure whether files touched by the pull request have adequate changed-code test coverage.
+changed-code-test-coverage	pt	test	Verifique cobertura dos trechos de código alterados no PR, não só cobertura global.
+combinatorial-testing-and-coverage	en	test	Test combinations of browser, payment type and user role without running every permutation.
+combinatorial-testing-and-coverage	pt	test	Crie cobertura combinatória de navegador, tipo de pagamento e perfil evitando todas as permutações.
+qa-planning-and-exploratory-testing	en	test	Plan exploratory QA sessions around risky flows with charters and reproducible defect notes.
+qa-planning-and-exploratory-testing	pt	test	Planeje QA exploratório por riscos com sessões, roteiros e registro reproduzível de bugs.
+user-acceptance-testing	en	test	Create user acceptance scenarios for business stakeholders to sign off on a new flow.
+user-acceptance-testing	pt	test	Defina critérios e testes de aceite do usuário para homologar um fluxo de negócio.
+test-driven-development	en	test	Use red-green-refactor to implement a new feature starting from a failing test.
+test-driven-development	pt	test	Implemente uma funcionalidade com TDD começando por um teste que falha.
+mutation-testing-and-assertion-quality	en	test	Introduce deliberate mutations into the code to see whether our tests catch behavior changes.
+mutation-testing-and-assertion-quality	pt	test	Use testes de mutação para medir se as asserções detectam mudanças incorretas.
+property-based-testing	en	test	Generate randomized inputs and test business invariants with reproducible counterexamples.
+property-based-testing	pt	test	Crie testes baseados em propriedades com entradas geradas e contraexemplos reproduzíveis.
+systematic-bug-diagnosis	en	test	Investigate a reproducible application bug from evidence and test hypotheses before changing code.
+systematic-bug-diagnosis	pt	test	Diagnostique sistematicamente um bug com reprodução, hipóteses e teste de regressão antes da correção.
+concurrency-and-race-condition-diagnosis	en	test	Find a race condition in concurrent requests that intermittently lose writes or deadlock.
+concurrency-and-race-condition-diagnosis	pt	test	Diagnostique condição de corrida e deadlock em requisições concorrentes com perda de atualizações.
+smart-contract-development-and-security	en	test	Develop and review smart contract access control, upgrade invariants and transaction tests.
+smart-contract-development-and-security	pt	test	Desenvolva e audite smart contract com controle de acesso, invariantes de upgrade e testes.
+shell-scripting-and-automation	en	test	Write a robust shell script with portable quoting, error handling and repeatable execution.
+shell-scripting-and-automation	pt	test	Crie script shell robusto com aspas, tratamento de erros, portabilidade e idempotência.
+technical-debt-assessment-and-prioritization	en	test	Inventory technical debt, assess impact and prioritize improvements against delivery risk.
+technical-debt-assessment-and-prioritization	pt	test	Identifique dívidas técnicas, meça impacto e priorize correções por risco de entrega.
+code-refactoring-and-safe-restructuring	en	test	Refactor a large service into smaller units while preserving all existing behavior and tests.
+code-refactoring-and-safe-restructuring	pt	test	Refatore serviço grande com segurança, sem alterar comportamento, apoiado por testes.
+chat-bot-and-messaging-app-development	en	test	Build a Slack bot with signature verification, event retries and reliable message delivery.
+chat-bot-and-messaging-app-development	pt	test	Implemente bot de mensagens no Slack com assinatura de eventos, retentativas e entrega.
+spreadsheet-modeling-and-automation	en	test	Build an Excel spreadsheet model with auditable formulas, scenario inputs and automated updates.
+spreadsheet-modeling-and-automation	pt	test	Monte planilha Excel com fórmulas auditáveis, cenários e automação de atualização.
+application-error-handling	en	test	Design application error propagation with typed failures, retry rules and user messages.
+application-error-handling	pt	test	Defina tratamento de erros na aplicação com classificação, propagação, retentativas e mensagens.
+code-review-and-pr-feedback	en	test	Review this pull request and address applicable code feedback with verification per comment.
+code-review-and-pr-feedback	pt	test	Revise este PR e trate feedback de código aplicável com validação por comentário.
+spec-to-implementation	en	test	Turn the approved feature specification into implementation tasks and testable acceptance criteria.
+spec-to-implementation	pt	test	Transforme a especificação aprovada em implementação e testes de aceite verificáveis.
+requirements-discovery-and-solution-design	en	test	Interview stakeholders to resolve ambiguous requirements and choose an implementable solution.
+requirements-discovery-and-solution-design	pt	test	Descubra requisitos ambíguos com partes interessadas e defina solução implementável.
+git-worktree-workflows	en	test	Create separate Git worktrees for parallel feature branches without changing my active checkout.
+git-worktree-workflows	pt	test	Crie worktrees Git isoladas para branches de funcionalidades sem alterar o checkout atual.
+integration-test-dependencies	en	test	Provide disposable test dependencies with database containers and mock external services.
+integration-test-dependencies	pt	test	Provisione dependências de integração descartáveis, bancos de teste e APIs simuladas.
+unused-code-and-data-cleanup	en	test	Find unused code paths and data, prove they are unreferenced and plan safe cleanup.
+unused-code-and-data-cleanup	pt	test	Identifique código e dados sem uso com evidência antes de propor remoção segura.
+api-contract-compatibility	en	test	Compare API contracts across versions and catch breaking changes for HTTP and event consumers.
+api-contract-compatibility	pt	test	Verifique compatibilidade de contratos de API HTTP e eventos entre versões.
+api-documentation-and-sdks	en	test	Generate accurate API documentation and typed SDKs from the validated interface contract.
+api-documentation-and-sdks	pt	test	Gere documentação de API e SDKs tipados a partir de contrato validado.
+graphql-api-design-and-security	en	test	Design a GraphQL schema with resolver authorization, query limits and secure production defaults.
+graphql-api-design-and-security	pt	test	Projete API GraphQL com autorização de resolvers, limites de consultas e segurança.
+rest-api-design	en	test	Design REST resources, status codes, pagination and error contracts for our public API.
+rest-api-design	pt	test	Desenhe API REST com recursos, status HTTP, paginação e contratos de erro.
+cli-design-and-development	en	test	Create a command-line tool with useful help, predictable flags, exit codes and tests.
+cli-design-and-development	pt	test	Desenvolva CLI com ajuda, argumentos previsíveis, códigos de saída e testes.
+reproducible-development-environments	en	test	Make development environments reproducible with pinned tools, setup scripts and clean-install tests.
+reproducible-development-environments	pt	test	Torne ambientes de desenvolvimento reproduzíveis com versões fixas e teste de instalação limpa.
+technical-documentation-and-maintenance	en	test	Audit the technical README and setup documentation against actual repo commands.
+technical-documentation-and-maintenance	pt	test	Revise documentação técnica e comandos de setup contra o comportamento real do projeto.
+documentation-site-and-docs-as-code	en	test	Build a documentation site using docs-as-code, versioned guides and link checks.
+documentation-site-and-docs-as-code	pt	test	Crie site de documentação como código com guias versionados e verificação de links.
+agent-project-onboarding	en	test	Prepare an AI coding agent to work on this project using local instructions and safe setup.
+agent-project-onboarding	pt	test	Configure onboarding de agentes de IA no projeto com instruções e ambiente seguro.
+load-and-capacity-testing	en	test	Run a load test to measure throughput, latency and saturation before increasing capacity.
+load-and-capacity-testing	pt	test	Faça teste de carga e capacidade medindo throughput, latência e saturação.
+ab-testing-experimentation	en	test	Design an A/B experiment to compare onboarding variants and choose valid metrics before running it.
+ab-testing-experimentation	pt	test	Planeje experimento A/B de onboarding com métricas válidas e critérios antes da execução.
+rate-limiting-and-backpressure	en	test	Prevent an overloaded service from accepting unlimited requests using rate limits and backpressure.
+rate-limiting-and-backpressure	pt	test	Controle taxa de requisições com rate limiting e backpressure para evitar sobrecarga.
+payment-checkout-integration	en	test	Integrate a payment checkout with provider redirects, callbacks and safe payment-state handling.
+payment-checkout-integration	pt	test	Integre checkout de pagamento com redirecionamento, callbacks e estados de cobrança.
+shopping-cart-and-price-quotes	en	test	Model shopping cart prices, discounts, shipping quotes and expiry consistently at checkout.
+shopping-cart-and-price-quotes	pt	test	Modele carrinho de compras, descontos, cotações de frete e validade de preços.
+inventory-and-stock-reservations	en	test	Reserve the last stock unit atomically so two parallel orders cannot both purchase it.
+inventory-and-stock-reservations	pt	test	Garanta reserva de estoque atômica para duas compras não venderem a última unidade.
+product-catalog-and-variants	en	test	Model product catalog variants, attributes and sellable SKUs consistently.
+product-catalog-and-variants	pt	test	Modele catálogo de produtos com variantes, atributos e SKUs vendáveis.
+order-fulfillment-and-shipment-tracking	en	test	Track order fulfillment, partial shipments and carrier status updates without duplication.
+order-fulfillment-and-shipment-tracking	pt	test	Acompanhe expedição, entregas parciais e status de rastreamento de pedidos.
+order-returns-and-exchanges	en	test	Design returns and exchanges with eligibility, return shipment and refund status.
+order-returns-and-exchanges	pt	test	Implemente devoluções e trocas com elegibilidade, retorno e situação do reembolso.
+payment-disputes-and-chargebacks	en	test	Handle payment disputes and chargebacks with deadlines, evidence and reconciled outcomes.
+payment-disputes-and-chargebacks	pt	test	Trate contestações de pagamento e chargebacks com prazos, evidências e conciliação.
+subscription-entitlements-and-quotas	en	test	Enforce subscription entitlements and quotas after upgrades, downgrades and usage changes.
+subscription-entitlements-and-quotas	pt	test	Implemente benefícios e quotas de assinatura respeitando upgrades, downgrades e consumo.
+windows-wsl-setup	en	test	Repair a Windows WSL development setup that disconnects and loses its Linux tools.
+windows-wsl-setup	pt	test	Corrija ambiente Windows WSL que vive desconectando e perdendo ferramentas Linux.
+mobile-release-and-distribution	en	test	Prepare an iOS and Android mobile release with signing, store testing and rollout.
+mobile-release-and-distribution	pt	test	Prepare distribuição de app mobile nas lojas com assinatura, testes e rollout.
+desktop-release-and-distribution	en	test	Package and sign a desktop installer and validate fresh installation and removal.
+desktop-release-and-distribution	pt	test	Empacote e assine instalador desktop validando instalação limpa e desinstalação.
+delivery-verification	en	test	Verify the final deliverable actually works in the user's environment before reporting completion.
+delivery-verification	pt	test	Verifique a entrega final no ambiente do usuário antes de declarar o trabalho concluído.
+ci-failure-diagnosis-and-remediation	en	test	Diagnose a CI failure from its logs and reproduce the exact failing step before fixing it.
+ci-failure-diagnosis-and-remediation	pt	test	Diagnostique falha de CI pelos logs e reproduza a etapa com erro antes de corrigir.
+development-branch-integration	en	test	Integrate feature branches into the shared development branch and test the combined changes.
+development-branch-integration	pt	test	Integre branches de desenvolvimento e valide o resultado combinado sem perder alterações.
+monorepo-build-and-ci	en	test	Optimize monorepo builds with affected-package detection, task dependencies and CI caching.
+monorepo-build-and-ci	pt	test	Otimize build de monorepo com pacotes afetados, dependências de tarefas e cache CI.
+release-readiness-review	en	test	Review release readiness including test evidence, rollback, migrations and unresolved risks.
+release-readiness-review	pt	test	Revise prontidão para lançamento com testes, rollback, migrações e riscos pendentes.
+dependency-update-automation	en	test	Automate dependency updates in small reviewed PRs with version compatibility testing.
+dependency-update-automation	pt	test	Automatize atualização de dependências em PRs pequenos com testes de compatibilidade.
+hostinger-auto-deploy	en	test	Configure automated deployment of our app to Hostinger and verify rollback paths.
+hostinger-auto-deploy	pt	test	Configure deploy automatizado na Hostinger e verifique o caminho de rollback.
+vercel-auto-deploy	en	test	Configure Vercel automated deployment per branch with verified environment and build settings.
+vercel-auto-deploy	pt	test	Configure deploy automático na Vercel por branch com ambiente e build verificados.
+preview-environments	en	test	Create disposable preview environments for PRs with isolated data and safe cleanup.
+preview-environments	pt	test	Crie ambientes de preview por PR com dados isolados e limpeza segura.
+progressive-delivery	en	test	Roll out a new application version gradually with canary checks and rollback criteria.
+progressive-delivery	pt	test	Faça entrega progressiva com canário, verificação de saúde e critério de rollback.
+microservices-observability	en	test	Instrument our microservices with correlated logs, traces and metrics across requests.
+microservices-observability	pt	test	Configure observabilidade de microsserviços com logs, traces e métricas correlacionadas.
+telemetry-schema-and-compatibility	en	test	Evolve telemetry event attributes without breaking existing dashboards and consumers.
+telemetry-schema-and-compatibility	pt	test	Evolua schema de telemetria sem quebrar dashboards e consumidores de eventos.
+prometheus-and-grafana-operations	en	test	Configure Prometheus scraping and Grafana dashboards for reliable service metrics and alerts.
+prometheus-and-grafana-operations	pt	test	Configure coleta Prometheus e dashboards Grafana com métricas e alertas confiáveis.
+loki-and-tempo-operations	en	test	Correlate centralized Loki logs with Tempo traces and manage their retention.
+loki-and-tempo-operations	pt	test	Correlacione logs Loki com traces Tempo e gerencie retenção.
+telemetry-governance-and-cost-control	en	test	Reduce telemetry costs by controlling cardinality, sampling and ownership of observability data.
+telemetry-governance-and-cost-control	pt	test	Governe custo de telemetria com cardinalidade, amostragem e responsáveis.
+datadog-agent-apm-and-monitors	en	test	Install Datadog APM instrumentation and configure monitors for service latency and error rates.
+datadog-agent-apm-and-monitors	pt	test	Configure agente Datadog, APM e monitores de latência e erros de serviços.
+opentelemetry-collector-configuration	en	test	Configure OpenTelemetry Collector receivers, processors and exporters with safe resource limits.
+opentelemetry-collector-configuration	pt	test	Configure OpenTelemetry Collector com receivers, processors, exporters e limites.
+uptime-and-endpoint-monitoring	en	test	Monitor uptime of public endpoints from multiple locations with reliable availability alerts.
+uptime-and-endpoint-monitoring	pt	test	Monitore disponibilidade de endpoints de múltiplos locais e crie alertas de uptime.
+network-observability-and-diagnostics	en	test	Investigate packet loss and network latency using DNS, routing and connectivity measurements.
+network-observability-and-diagnostics	pt	test	Diagnostique observabilidade de rede com perda de pacotes, latência, DNS e rotas.
+slo-and-error-budget	en	test	Set service SLOs and error budgets that trigger action when reliability degrades.
+slo-and-error-budget	pt	test	Defina SLOs e orçamento de erros com gatilhos quando a confiabilidade cair.
+status-page-and-incident-communications	en	test	Set up a status page and communicate incident updates with accurate customer-facing timelines.
+status-page-and-incident-communications	pt	test	Configure página de status e comunicação de incidentes com atualizações precisas aos clientes.
+on-call-and-operational-readiness	en	test	Prepare an on-call rotation, runbooks, escalation paths and checks that a new responder is operationally ready.
+on-call-and-operational-readiness	pt	test	Prepare plantão, runbooks e escalonamento com checklist de prontidão operacional.
+sentry-error-monitoring-and-triage	en	test	Use Sentry error monitoring to group production exceptions and prioritize triage.
+sentry-error-monitoring-and-triage	pt	test	Configure monitoramento Sentry para agrupar exceções e priorizar triagem de erros.
+mobile-app-observability	en	test	Instrument a mobile app for crash, ANR, startup and network observability without collecting sensitive data.
+mobile-app-observability	pt	test	Configure observabilidade mobile para crashes, ANR, inicialização e rede sem dados sensíveis.
+desktop-app-observability	en	test	Instrument desktop application startup, crashes and hangs across Windows and Linux.
+desktop-app-observability	pt	test	Configure observabilidade desktop para inicialização, travamentos e crashes em Windows e Linux.
+incident-response	en	test	Coordinate incident response, timeline, containment, recovery and a blameless postmortem.
+incident-response	pt	test	Coordene resposta a incidente com contenção, recuperação, linha do tempo e pós-mortem.
+browser-monitoring	en	test	Run synthetic browser monitoring against critical user journeys and capture failures with screenshots.
+browser-monitoring	pt	test	Configure monitoramento sintético no navegador para jornadas críticas e evidência de falhas.
+real-user-monitoring	en	test	Measure real-user page performance and segment Web Vitals by device and network.
+real-user-monitoring	pt	test	Meça desempenho de usuários reais com Web Vitals segmentados por dispositivo e rede.
+windows-resource-management	en	test	Diagnose high CPU and memory usage on Windows and identify which resources need adjustment.
+windows-resource-management	pt	test	Diagnostique consumo elevado de CPU e memória no Windows e ajuste recursos com evidência.
+home-and-office-network-optimization	en	test	Optimize a home office Wi-Fi network with channel analysis, placement and before/after tests.
+home-and-office-network-optimization	pt	test	Otimize rede doméstica e do escritório com análise de canais Wi-Fi e testes comparativos.
+application-profiling	en	test	Profile the application to find CPU hot spots and memory allocations before optimizing it.
+application-profiling	pt	test	Faça profiling da aplicação para localizar consumo de CPU e alocações antes de otimizar.
+cloud-cost-optimization	en	test	Analyze our cloud bill and reduce spend while preserving reliability and capacity requirements.
+cloud-cost-optimization	pt	test	Otimize custos de nuvem preservando confiabilidade e capacidade.
+sustainable-software-and-carbon-aware-computing	en	test	Reduce computational emissions by moving flexible jobs to lower-carbon time windows and measuring impact.
+sustainable-software-and-carbon-aware-computing	pt	test	Reduza impacto de carbono do software com agendamento consciente da energia e medições.
+autoscaling-and-capacity-management	en	test	Set autoscaling rules based on measured workload and capacity, with safe stabilization windows.
+autoscaling-and-capacity-management	pt	test	Configure autoscaling por demanda e capacidade medida com janelas de estabilização.
+kubernetes-operations	en	test	Review Kubernetes readiness, deployment rollouts, pod resources and operational recovery.
+kubernetes-operations	pt	test	Revise operação Kubernetes, rollouts, readiness, recursos dos pods e recuperação.
+host-and-runtime-patch-management	en	test	Apply OS and runtime security patches with staged rollout, reboot planning and version verification.
+host-and-runtime-patch-management	pt	test	Gerencie patches de sistema e runtime com aplicação gradual, reinícios e verificação de versão.
+multi-agent-engine	en	test	Build a multi-agent orchestration engine that delegates work, tracks state and handles failed workers.
+multi-agent-engine	pt	test	Implemente motor multiagente com delegação, estado, coordenação e recuperação de agentes.
+machine-learning-development	en	test	Train and compare machine-learning models using a reproducible split and appropriate evaluation metrics.
+machine-learning-development	pt	test	Desenvolva modelos de machine learning comparando dados de treino, validação e métricas.
+ml-model-lifecycle-and-registry	en	test	Track model artifacts, versions, approvals and rollback readiness in a model registry.
+ml-model-lifecycle-and-registry	pt	test	Gerencie ciclo de vida e registro de modelos ML com versões, aprovação e rollback.
+recommendation-and-ranking-systems	en	test	Build a recommendation system and evaluate relevance, ranking and cold-start performance.
+recommendation-and-ranking-systems	pt	test	Implemente sistema de recomendação e ranking com relevância e cold start.
+text-classification-and-nlp-pipelines	en	test	Build a text classification NLP pipeline with labeled data, preprocessing and per-class metrics.
+text-classification-and-nlp-pipelines	pt	test	Implemente pipeline NLP para classificação de textos com rótulos e métricas por classe.
+forecasting-and-anomaly-detection	en	test	Forecast future demand and detect anomalies in historical time series without leakage.
+forecasting-and-anomaly-detection	pt	test	Faça previsão de demanda e detecção de anomalias em séries históricas sem vazamento.
+annotation-and-label-quality	en	test	Improve annotation quality by reviewing label consistency, ambiguous cases and adjudication.
+annotation-and-label-quality	pt	test	Melhore qualidade das anotações e rótulos com consistência e revisão de casos ambíguos.
+computer-vision-pipelines	en	test	Build a computer vision pipeline to detect objects and verify model quality on diverse images.
+computer-vision-pipelines	pt	test	Implemente pipeline de visão computacional para detectar objetos e validar imagens variadas.
+ai-system-improvement	en	test	Improve an existing AI system based on failure analysis and targeted experiments, not random tuning.
+ai-system-improvement	pt	test	Melhore sistema de IA existente com análise de falhas e experimentos controlados.
+skill-behavioral-testing	en	test	Test whether an agent skill produces the correct decision and behavior on positive and negative tasks.
+skill-behavioral-testing	pt	test	Teste comportamento de skills de agentes em casos positivos e negativos com critérios observáveis.
+agent-evaluation-and-regression	en	test	Build a regression evaluation suite for an AI agent with repeatable expected outcomes.
+agent-evaluation-and-regression	pt	test	Crie avaliação e regressão de agente IA com tarefas reproduzíveis e resultados esperados.
+rag-and-grounded-answers	en	test	Build a RAG assistant whose answers cite retrieved sources and abstain when evidence is missing.
+rag-and-grounded-answers	pt	test	Implemente RAG com respostas fundamentadas em fontes e abstenção sem evidência.
+rag-retrieval-and-grounding-evaluation	en	test	Measure RAG retrieval quality and whether generated answers are grounded in the retrieved documents.
+rag-retrieval-and-grounding-evaluation	pt	test	Avalie recuperação e fundamentação RAG com métricas de relevância e evidência.
+llm-observability-and-cost-control	en	test	Instrument LLM calls with token usage, latency and cost and detect unexpected spending.
+llm-observability-and-cost-control	pt	test	Configure observabilidade e controle de custos de LLM com tokens e latência.
+llm-routing-and-fallback	en	test	Route LLM requests between providers and recover from timeouts with bounded fallback rules.
+llm-routing-and-fallback	pt	test	Defina roteamento de LLMs e fallback entre provedores sem retentativa ilimitada.
+prompt-versioning-and-release	en	test	Version prompts like code with evaluation gates, release notes and rollback.
+prompt-versioning-and-release	pt	test	Versione prompts com avaliações, publicação controlada e rollback.
+ai-progressive-delivery	en	test	Release an AI model gradually, compare shadow responses and roll back on quality regressions.
+ai-progressive-delivery	pt	test	Faça entrega progressiva de IA com shadow test e rollback por regressão de qualidade.
+ai-incident-response	en	test	Investigate an AI service incident involving harmful responses and degraded quality.
+ai-incident-response	pt	test	Coordene resposta a incidente de IA por saída inadequada e queda de qualidade.
+ai-agent-action-approval	en	test	Require explicit user approval for AI agent actions with external side effects and record the decision.
+ai-agent-action-approval	pt	test	Implemente aprovação de ações de agentes IA antes de efeitos externos e registre decisões.
+ai-agent-memory-governance	en	test	Govern AI agent memory retention, provenance, deletion and access across sessions.
+ai-agent-memory-governance	pt	test	Governe memória de agentes IA com retenção, origem, exclusão e permissões.
+ai-provider-migration	en	test	Migrate from one AI provider to another without losing tool behavior or response compatibility.
+ai-provider-migration	pt	test	Migre provedor de IA preservando contratos de ferramentas, respostas e compatibilidade.
+llm-structured-outputs-and-tool-contracts	en	test	Define LLM JSON structured outputs and validate tool argument contracts before execution.
+llm-structured-outputs-and-tool-contracts	pt	test	Defina saídas estruturadas JSON de LLM e valide contratos de ferramentas antes de executar.
+conversational-assistant-design	en	test	Design a conversational assistant with context, clarification, turn handling and recoverable errors.
+conversational-assistant-design	pt	test	Projete assistente conversacional com contexto, esclarecimento e manejo de turnos.
+llm-output-safety-guardrails	en	test	Add LLM output safety guardrails to detect risky content and respond safely without overblocking.
+llm-output-safety-guardrails	pt	test	Implemente guardrails de segurança na saída do LLM evitando bloqueios excessivos.
+ai-governance-and-risk-management	en	test	Create AI governance controls, risk register and evidence for accountable deployment.
+ai-governance-and-risk-management	pt	test	Estruture governança e gestão de risco de IA com matriz de riscos e evidências.
+durable-ai-workflows	en	test	Build durable AI workflows that resume from checkpoints after interrupted tool calls.
+durable-ai-workflows	pt	test	Implemente fluxos duráveis de IA com retomada por checkpoints após interrupções.
+llm-caching-and-invalidation	en	test	Cache LLM results with prompt version, tenant and invalidation rules to avoid stale answers.
+llm-caching-and-invalidation	pt	test	Configure cache de LLM por versão do prompt e tenant com invalidação segura.
+course-and-learning-path-design	en	test	Design a course and learning path from prerequisites, outcomes and progressive modules.
+course-and-learning-path-design	pt	test	Desenhe curso e trilha de aprendizagem com pré-requisitos e resultados esperados.
+workshop-and-live-training-facilitation	en	test	Plan a live workshop with exercises, timing, facilitation and participant feedback.
+workshop-and-live-training-facilitation	pt	test	Planeje workshop e formação ao vivo com atividades, tempo e facilitação.
+lms-course-publishing	en	test	Publish a course in an LMS with modules, assessments, completion rules and verification.
+lms-course-publishing	pt	test	Publique curso num LMS com módulos, avaliações e regras de conclusão.
+course-content-localization	en	test	Localize training materials while preserving learning objectives and cultural appropriateness.
+course-content-localization	pt	test	Localize material de cursos preservando objetivos de aprendizagem e contexto cultural.
+learning-analytics-and-course-improvement	en	test	Analyze course learning metrics to find where learners struggle and improve modules.
+learning-analytics-and-course-improvement	pt	test	Analise dados de aprendizagem para localizar dificuldades e melhorar módulos do curso.
+accessible-course-audit-and-remediation	en	test	Audit a course for accessible learning materials, captions and keyboard navigation.
+accessible-course-audit-and-remediation	pt	test	Audite acessibilidade de cursos, materiais, legendas e navegação por teclado.
+learning-assessment-design	en	test	Design an assessment aligned to learning objectives with valid items and scoring criteria.
+learning-assessment-design	pt	test	Crie avaliação de aprendizagem alinhada aos objetivos com questões e critérios de correção.
+course-gamification-design	en	test	Add course gamification with achievements and progress feedback without distorting learning outcomes.
+course-gamification-design	pt	test	Projete gamificação do curso com conquistas e progresso sem prejudicar objetivos pedagógicos.
+assessment-integrity-and-academic-honesty	en	test	Protect assessment integrity and academic honesty while designing fair ways to verify student work.
+assessment-integrity-and-academic-honesty	pt	test	Proteja integridade das avaliações e honestidade acadêmica com verificação justa.
+learning-feedback-and-remediation	en	test	Give formative learning feedback and targeted remediation based on mistakes, not just grades.
+learning-feedback-and-remediation	pt	test	Crie feedback formativo e recuperação de aprendizagem com base nos erros.
+ai-course-tutor-design	en	test	Design an AI tutor that adapts hints to student attempts without simply giving answers.
+ai-course-tutor-design	pt	test	Projete tutor de IA para cursos que adapte dicas às tentativas sem dar respostas prontas.
+learning-credential-issuance	en	test	Issue verifiable learning credentials only after completion and validated evidence of achievement.
+learning-credential-issuance	pt	test	Emita credenciais de aprendizagem verificáveis após validar conclusão e evidências.
+hands-on-learning-lab-design	en	test	Design hands-on coding labs with sandbox setup, tasks and reproducible learner environments.
+hands-on-learning-lab-design	pt	test	Desenhe laboratórios práticos de programação com tarefas e ambientes reproduzíveis.
+hands-on-lab-autograding	en	test	Build automatic grading for hands-on labs with hidden tests, feedback and fair scoring.
+hands-on-lab-autograding	pt	test	Implemente correção automática de laboratórios práticos com testes ocultos e feedback.
+audio-transcription-and-validation	en	test	Transcribe audio into text with timestamps and verify technical terms against the recording.
+audio-transcription-and-validation	pt	test	Transcreva áudio com timestamps e valide termos técnicos contra a gravação.
+accessible-media-production	en	test	Produce accessible media with captions, audio description and equivalent alternatives.
+accessible-media-production	pt	test	Produza mídia acessível com legendas, audiodescrição e alternativas equivalentes.
+audio-cleanup-and-mixing	en	test	Clean dialogue noise, balance music and narration and check the final audio mix.
+audio-cleanup-and-mixing	pt	test	Limpe ruído da fala, equilibre música e narração e confira a mixagem.
+podcast-production-and-distribution	en	test	Produce and distribute a podcast episode including edit, RSS metadata and audio quality.
+podcast-production-and-distribution	pt	test	Produza episódio de podcast com edição, metadados RSS, distribuição e qualidade sonora.
+video-localization-and-dubbing	en	test	Localize an instructional video with translated subtitles, dubbing and timing validation.
+video-localization-and-dubbing	pt	test	Localize vídeo de treinamento com legendas traduzidas, dublagem e validação de sincronismo.
+authorized-voice-cloning	en	test	Clone an authorized speaker's voice using consented private recordings and evaluate fidelity.
+authorized-voice-cloning	pt	test	Faça clonagem de voz autorizada com gravações privadas consentidas e avaliação de fidelidade.
+video-quality-control-and-export	en	test	Check the exported MP4 for black frames, freezes, visible camera motion and playback after saving.
+video-quality-control-and-export	pt	test	Valide qualidade e exportação do MP4, sem quadros pretos, pausas ou falha ao abrir.
+live-streaming-production	en	test	Plan a live stream with encoder settings, network reliability, audio and backup feeds.
+live-streaming-production	pt	test	Produza transmissão ao vivo com encoder, rede, áudio e fontes de contingência.
+video-color-correction-and-grading	en	test	Color correct footage and design a consistent grade with exposure, white balance and scopes.
+video-color-correction-and-grading	pt	test	Corrija cor e faça color grading com exposição, balanço de branco e scopes.
+long-video-to-short-clips	en	test	Turn a long interview into short vertical clips with standalone hooks and accurate captions.
+long-video-to-short-clips	pt	test	Recorte entrevista longa em vídeos curtos verticais com ganchos e legendas corretas.
+video-thumbnails-and-titles	en	test	Design a YouTube thumbnail and title matching the video's payoff without misleading viewers.
+video-thumbnails-and-titles	pt	test	Crie capa e título de vídeo alinhados à entrega, sem promessa enganosa.
+social-video-editorial-planning	en	test	Plan an editorial schedule of social videos based on audience, themes and publishing cadence.
+social-video-editorial-planning	pt	test	Planeje pauta editorial de vídeos sociais com públicos, temas e calendário.
+narrated-animated-video	en	test	Produce a narrated animated explainer where visuals and captions match each spoken beat.
+narrated-animated-video	pt	test	Produza vídeo animado narrado com visuais e legendas sincronizados a cada fala.
+animated-video-script-and-storyboard	en	test	Develop an animated video's script and storyboard before rendering individual shots.
+animated-video-script-and-storyboard	pt	test	Crie roteiro e storyboard de animação antes de renderizar as cenas.
+script-fact-checking-and-source-verification	en	test	Fact-check every claim in a technical video script against reliable primary sources.
+script-fact-checking-and-source-verification	pt	test	Verifique fatos e fontes do roteiro técnico antes de publicar o vídeo.
+editorial-content-production	en	test	Produce editorial content according to a brief, review process and publication standards.
+editorial-content-production	pt	test	Produza conteúdo editorial seguindo briefing, revisão e padrões de publicação.
+video-privacy-and-redaction	en	test	Blur faces, license plates and private information consistently throughout video footage.
+video-privacy-and-redaction	pt	test	Oculte rostos, placas e informações privadas de todo o vídeo com desfoque e rastreamento.
+software-tutorial-video-production	en	test	Create a software tutorial video using actual screen recordings and verified steps.
+software-tutorial-video-production	pt	test	Produza vídeo tutorial de software com gravação real de tela e passos verificados.
+video-chapters-and-navigation	en	test	Add accurate video chapters and navigational timestamps for a long educational recording.
+video-chapters-and-navigation	pt	test	Crie capítulos com timestamps precisos e navegação num vídeo educacional longo.
+motion-graphics-and-animated-infographics	en	test	Animate an infographic so data transitions remain readable and numerically correct.
+motion-graphics-and-animated-infographics	pt	test	Crie motion graphics e infográfico animado com transições legíveis e dados corretos.
+presentation-and-slide-deck-design	en	test	Design a presentation slide deck with concise narrative, visual hierarchy and readable charts.
+presentation-and-slide-deck-design	pt	test	Crie apresentação de slides com narrativa concisa, hierarquia visual e gráficos legíveis.
+template-based-video-rendering	en	test	Render many personalized videos from a shared template with validated data bindings.
+template-based-video-rendering	pt	test	Renderize vídeos em lote a partir de template com campos de dados validados.
+media-asset-and-rights-management	en	test	Catalog media assets and rights metadata so editors can identify licensed versions and usage restrictions.
+media-asset-and-rights-management	pt	test	Organize acervo de mídia com direitos, licenças, versões e restrições de uso.
+image-production-and-editing	en	test	Generate and edit a product image, preserving object identity and verifying required output formats.
+image-production-and-editing	pt	test	Produza e edite imagem de produto preservando identidade e formatos de saída.
+synthetic-media-provenance	en	test	Document whether images and video contain synthetic media and attach verifiable provenance.
+synthetic-media-provenance	pt	test	Registre proveniência de mídia sintética e evidências de geração por IA.
+animated-character-consistency	en	test	Maintain an animated character's face, costume and proportions across independently generated scenes.
+animated-character-consistency	pt	test	Mantenha consistência do personagem animado entre cenas, rosto, roupa e proporções.
+social-content-publishing	en	test	Prepare and publish social posts with platform-specific format, captions and validated destinations.
+social-content-publishing	pt	test	Prepare publicação de conteúdo social com formatos por plataforma, legendas e destinos validados.
+email-marketing-campaigns	en	test	Build an email marketing campaign with segmented audiences, compliance checks and conversion tracking.
+email-marketing-campaigns	pt	test	Planeje campanha de marketing por e-mail com segmentação, conformidade e métricas.
+conversion-optimization-and-landing-pages	en	test	Improve landing page conversion through evidence-based changes and controlled experiments.
+conversion-optimization-and-landing-pages	pt	test	Otimize conversão da landing page com mudanças baseadas em dados e experimentos controlados.
+agile-planning-and-estimation	en	test	Plan an agile sprint by estimating backlog work, dependencies and realistic capacity.
+agile-planning-and-estimation	pt	test	Planeje sprint ágil com estimativas, dependências e capacidade realista.
+product-prioritization-and-roadmapping	en	test	Prioritize product initiatives on a roadmap based on impact, confidence and cost.
+product-prioritization-and-roadmapping	pt	test	Priorize iniciativas em roadmap de produto com impacto, confiança e custo.
+user-onboarding-and-activation	en	test	Improve first-run user onboarding and measure whether people reach their activation milestone.
+user-onboarding-and-activation	pt	test	Melhore onboarding e ativação de usuários medindo o primeiro resultado útil.
+customer-feedback-and-voice-of-customer	en	test	Organize customer feedback into recurring themes linked to evidence and product opportunities.
+customer-feedback-and-voice-of-customer	pt	test	Organize feedback de clientes e voz do cliente em temas com evidências.
+product-pricing-and-packaging	en	test	Design pricing plans and packaging tiers based on customer value and feature boundaries.
+product-pricing-and-packaging	pt	test	Defina preços e pacotes do produto com níveis, valor percebido e limites.
+engineering-metrics-and-delivery-performance	en	test	Measure engineering delivery performance using lead time, deployment frequency and reliability metrics.
+engineering-metrics-and-delivery-performance	pt	test	Meça desempenho da engenharia com lead time, frequência de deploy e confiabilidade.
+stakeholder-communication-and-status-reporting	en	test	Write a status report for stakeholders with risks, decisions, progress and next steps.
+stakeholder-communication-and-status-reporting	pt	test	Comunique status às partes interessadas com evolução, riscos, decisões e próximos passos.
+build-vs-buy-and-vendor-evaluation	en	test	Evaluate whether to build a feature internally or buy a vendor solution using explicit criteria.
+build-vs-buy-and-vendor-evaluation	pt	test	Compare desenvolver internamente ou comprar solução de fornecedor com critérios objetivos.
+business-case-and-proposal-writing	en	test	Prepare a business case and proposal with expected benefits, implementation costs and assumptions.
+business-case-and-proposal-writing	pt	test	Elabore business case e proposta com benefícios, custos e hipóteses.
+developer-onboarding-and-knowledge-transfer	en	test	Create a developer onboarding plan and knowledge-transfer materials for a new engineering teammate.
+developer-onboarding-and-knowledge-transfer	pt	test	Monte onboarding de desenvolvedor e transferência de conhecimento para nova pessoa da equipe.
