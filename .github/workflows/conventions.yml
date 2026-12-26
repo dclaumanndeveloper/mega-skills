@@ -3,6 +3,7 @@ name: Convenções do catálogo
 on:
   pull_request:
     paths:
+      - '.github/workflows/conventions.yml'
       - 'skills/**'
       - 'README.md'
       - 'scripts/check-conventions.py'
@@ -16,6 +17,7 @@ on:
   push:
     branches: [main]
     paths:
+      - '.github/workflows/conventions.yml'
       - 'skills/**'
       - 'README.md'
       - 'scripts/check-conventions.py'
@@ -68,3 +70,42 @@ jobs:
           node-version: '24'
       - run: npm ci --ignore-scripts --no-audit --no-fund
       - run: npm test
+
+  framework-plugin-example:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: skills/framework-plugin-development/scripts
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npm test
+
+  rust-example:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        working-directory: skills/rust-development-and-cargo/scripts
+    steps:
+      - uses: actions/checkout@v4
+      - run: rustup toolchain install 1.85.0 --profile minimal --component rustfmt --component clippy
+      - run: cargo +1.85.0 fmt --all -- --check
+      - run: cargo +1.85.0 clippy --workspace --all-targets --locked --offline -- -D warnings
+      - run: cargo +1.85.0 test --workspace --locked --offline
+      - run: cargo +1.85.0 build --workspace --locked --offline
+
+  compiler-example:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: skills/compiler-and-transpiler-development/scripts
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -B test_compiler.py

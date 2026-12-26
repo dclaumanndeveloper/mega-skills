@@ -5,6 +5,8 @@ description: "Use when authoring custom linter plugins, AST diagnostics and safe
 
 # Custom linters and static analysis
 
+For a complete translation pipeline that emits executable target code rather than lint diagnostics, use [compiler-and-transpiler-development](../compiler-and-transpiler-development/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Detect languages, versions, parsers, inherited settings, workspaces, editor, hooks and CI. Run the current linter without fixes and record baseline counts by rule and path. Prefer configuring an existing rule when it covers the requirement.

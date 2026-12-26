@@ -7,6 +7,8 @@ description: "Use when compiling code to WebAssembly or integrating Wasm modules
 
 Esta skill trata de **módulos Wasm** (Rust, C/C++, Go, AssemblyScript e outros) e da integração com o hospedeiro. Desempenho geral do front-end fica em `../frontend-performance-optimization/SKILL.md`, profiling em `../application-profiling/SKILL.md`, isolamento de código não confiável em `../untrusted-code-execution-sandboxing/SKILL.md` e extensões de navegador em `../desktop-and-browser-extension-development/SKILL.md`.
 
+Para desenvolvimento de workspace Rust nativo fora da fronteira Wasm, use [rust-development-and-cargo](../rust-development-and-cargo/SKILL.md).
+
 ## Parte 1 — Leitura e diagnóstico
 
 1. Defina o motivo de usar Wasm: cálculo intenso (processamento de imagem, criptografia, parsing), reaproveitar uma biblioteca existente, portabilidade ou isolamento de plugins. Se JavaScript atende, registre e não adicione a complexidade.

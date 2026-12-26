@@ -1,6 +1,6 @@
 ---
 name: release-versioning-and-publishing
-description: "Use when automating application releases or publishing libraries and SDKs to registries. Use ao planejar versionamento, changelogs e publicação automatizada de aplicações, bibliotecas e SDKs."
+description: "Use when automating software releases, publishing libraries and SDK packages to npm or other registries, checking published artifact integrity and resuming partial publication. Use ao planejar versionamento, changelogs e publicação automatizada de aplicações, bibliotecas e SDKs, conferir versões no registro e retomar publicação parcial."
 ---
 
 # Release versioning and automated publishing

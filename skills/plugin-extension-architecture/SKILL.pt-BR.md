@@ -1,9 +1,11 @@
 ---
 name: plugin-extension-architecture
-description: "Use when an application needs host-managed plugin extension points, compatibility rules, or a lifecycle for installing, activating, upgrading, and disabling extensions. Use ao projetar pontos de extensão e o ciclo de vida de plugins."
+description: "Use when designing a host-managed plugin extension registry for third-party extensions, compatibility and contract versions, activation, upgrades, disabling and capability revocation. Use ao projetar pontos de extensão e o ciclo de vida de plugins, registro de extensões de terceiros no aplicativo hospedeiro, ativação e revogação de acesso."
 ---
 
 # Arquitetura extensível por plugins
+
+Para desenvolver e empacotar um plugin concreto contra a API de extensão já existente do framework hospedeiro, use [framework-plugin-development](../framework-plugin-development/SKILL.md).
 
 ## Parte 1 — Leitura e diagnóstico
 
@@ -26,3 +28,5 @@ Em revisão ou auditoria completa, entregue o relatório em `.md` e `.pdf` mesmo
 ### Exemplo
 
 Para permitir plugins, defina os pontos de extensão e o manifesto com versão do contrato, o ciclo de instalar, ativar, atualizar e desativar, e teste um plugin incompatível sendo recusado.
+
+Em instalação parcial, aplique as verificações mínimas equivalentes e registre pendências.
