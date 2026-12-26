@@ -143,3 +143,25 @@ jobs:
         run: |
           cc -std=c11 -Wall -Wextra -Werror test_header.c -Ltarget/debug -lchecked_ffi -o target/test_header
           LD_LIBRARY_PATH=target/debug target/test_header
+
+  python-typing-example:
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+        python: ['3.11', '3.12']
+    runs-on: ${{ matrix.os }}
+    defaults:
+      run:
+        working-directory: skills/python-development-and-typing/scripts
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python }}
+      - run: python -m pip install --require-hashes --only-binary=:all: -r requirements-dev.txt
+      - run: python -m pip check
+      - run: python -m ruff check .
+      - run: python -m ruff format --check .
+      - run: python -m mypy
+      - run: python -m pytest

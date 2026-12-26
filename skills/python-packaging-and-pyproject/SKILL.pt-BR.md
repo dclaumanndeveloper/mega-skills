@@ -5,6 +5,8 @@ description: "Use when creating, fixing, or publishing a Python package or proje
 
 # Empacotamento Python e pyproject
 
+Para desenvolvimento na linguagem Python, tipagem e async, use [python-development-and-typing](../python-development-and-typing/SKILL.md).
+
 Esta skill trata de **como um projeto Python é descrito, construído e instalado**. Use [release-versioning-and-publishing](../release-versioning-and-publishing/SKILL.md) para política de versões e changelogs, [dependency-update-automation](../dependency-update-automation/SKILL.md) para manter dependências atualizadas, [sbom-and-artifact-provenance](../sbom-and-artifact-provenance/SKILL.md) para a procedência dos artefatos publicados e [reproducible-development-environments](../reproducible-development-environments/SKILL.md) para o ambiente de desenvolvimento.
 
 ## Parte 1 — Leitura e planejamento

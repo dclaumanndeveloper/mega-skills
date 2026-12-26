@@ -195,14 +195,14 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Segurança | 51 |
 | Arquitetura | 40 |
 | Dados | 51 |
-| Desenvolvimento | 120 |
+| Desenvolvimento | 121 |
 | Entrega e CI/CD | 14 |
 | Operação e desempenho | 31 |
 | IA e agentes | 31 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 144 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **508** |
+| **Total do repositório** | **509** |
 
 ### Segurança
 
@@ -445,6 +445,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`framework-scaffolding-and-project-generators`](skills/framework-scaffolding-and-project-generators/SKILL.md) | Cria geradores de projetos para frameworks com npm create, templates configuráveis, instalação e testes multiplataforma. |
 | [`javascript-framework-evolution`](skills/javascript-framework-evolution/SKILL.md) | Atualiza frameworks próprios em JavaScript e TypeScript, testa compatibilidade e migrações e automatiza novas versões no npm. |
 | [`framework-plugin-development`](skills/framework-plugin-development/SKILL.md) | Desenvolve plugins instaláveis para frameworks existentes, com contratos públicos, hooks, isolamento, matriz de versões e testes em consumidor separado. |
+| [`python-development-and-typing`](skills/python-development-and-typing/SKILL.md) | Desenvolve código Python com tipagem estática, asyncio, validação, recursos e testes multiplataforma. |
 | [`python-packaging-and-pyproject`](skills/python-packaging-and-pyproject/SKILL.md) | Descreve, constrói e publica pacotes Python com pyproject.toml, dependências, wheels e publicação confiável. |
 | [`chat-bot-and-messaging-app-development`](skills/chat-bot-and-messaging-app-development/SKILL.md) | Cria bots e apps para Slack, Teams, Discord, Telegram e WhatsApp: eventos, assinatura, permissões, limites e entrega confiável. |
 | [`spreadsheet-modeling-and-automation`](skills/spreadsheet-modeling-and-automation/SKILL.md) | Projeta, audita e automatiza planilhas no Excel e no Google Sheets: estrutura, fórmulas, validação, proteção e scripts. |

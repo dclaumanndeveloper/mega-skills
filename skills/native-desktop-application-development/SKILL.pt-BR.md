@@ -5,6 +5,8 @@ description: "Use when building or reviewing native desktop applications with WP
 
 # Desenvolvimento de aplicativos desktop nativos
 
+Para desenvolvimento na linguagem Python, tipagem e async, use [python-development-and-typing](../python-development-and-typing/SKILL.md).
+
 ## Parte 1 — Leitura e avaliação
 
 1. Inspecione arquivos do projeto, dependências, alvos de build e CI. Registre o framework, versões de sistema e arquiteturas de CPU suportadas, jornadas críticas e ferramentas necessárias para cada alvo.

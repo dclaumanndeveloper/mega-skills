@@ -5,6 +5,8 @@ description: "Use when creating, fixing, or publishing a Python package or proje
 
 # Python packaging and pyproject
 
+For Python language development, typing and async use [python-development-and-typing](../python-development-and-typing/SKILL.md).
+
 This skill covers **how a Python project is described, built, and installed**. Use [release-versioning-and-publishing](../release-versioning-and-publishing/SKILL.md) for version policy and changelogs, [dependency-update-automation](../dependency-update-automation/SKILL.md) for keeping dependencies current, [sbom-and-artifact-provenance](../sbom-and-artifact-provenance/SKILL.md) for provenance of published artifacts, and [reproducible-development-environments](../reproducible-development-environments/SKILL.md) for developer setup.
 
 ## Part 1 — Reading and planning
