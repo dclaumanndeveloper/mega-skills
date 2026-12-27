@@ -7,6 +7,8 @@ description: "Use when building or evolving a compiler, interpreter, DSL, or sou
 
 Use this workflow for language tools that consume a program and emit another program or executable representation, not for ordinary compiler configuration or lint diagnostics.
 
+To integrate code analysis and navigation with editors via LSP, use [language-server-development](../language-server-development/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Identify the input language and version, target runtime or language, supported syntax, types and features, and intended behavior at each boundary. Pin the toolchain and select a trusted baseline or language specification, not just snapshots of previous output.
