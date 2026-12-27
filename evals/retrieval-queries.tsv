@@ -1146,3 +1146,5 @@ mcp-client-and-tool-discovery	en	test	Implement an MCP client over stdio that di
 mcp-client-and-tool-discovery	pt	test	Quero construir um cliente MCP via stdio, descobrir ferramentas de forma paginada e bloquear chamadas fora da lista permitida.
 mcp-client-and-tool-discovery	en	test	My MCP host loses its transport session after a disconnect; negotiate capabilities again, refresh tool discovery and avoid unsafe retries.
 mcp-client-and-tool-discovery	pt	test	Meu host MCP via Streamable HTTP perde a sessão; ajuste a reconexão, negociação de capacidades e descoberta de ferramentas.
+language-server-development	pt	test	Minha linguagem precisa de um servidor LSP com sugestões ao digitar e ir para definição no Neovim.
+language-server-development	en	test	Build a language server for my DSL that updates diagnostics on edits and supports safe rename in VS Code.

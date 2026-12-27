@@ -7,6 +7,8 @@ description: "Use when building or evolving a compiler, interpreter, DSL, or sou
 
 Use este fluxo para ferramentas de linguagem que recebem um programa e emitem outro programa ou representação executável, não para configuração comum de compiladores ou diagnósticos de lint.
 
+Para integrar análise e navegação aos editores via LSP, use [language-server-development](../language-server-development/SKILL.md).
+
 ## Parte 1 — Análise e planejamento
 
 1. Identifique linguagem e versão de entrada, runtime ou linguagem de destino, sintaxe, tipos e recursos suportados e comportamento esperado em cada fronteira. Fixe o toolchain e escolha uma referência confiável ou especificação da linguagem, não apenas snapshots de saídas anteriores.

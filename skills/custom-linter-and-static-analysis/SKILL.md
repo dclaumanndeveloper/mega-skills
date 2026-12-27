@@ -7,6 +7,8 @@ description: "Use when authoring custom linter plugins, AST diagnostics and safe
 
 For a complete translation pipeline that emits executable target code rather than lint diagnostics, use [compiler-and-transpiler-development](../compiler-and-transpiler-development/SKILL.md).
 
+To integrate code analysis and navigation with editors via LSP, use [language-server-development](../language-server-development/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Detect languages, versions, parsers, inherited settings, workspaces, editor, hooks and CI. Run the current linter without fixes and record baseline counts by rule and path. Prefer configuring an existing rule when it covers the requirement.

@@ -1,0 +1,11 @@
+{
+  "name": "mega-skills-lsp-example",
+  "private": true,
+  "scripts": {
+    "test": "python3 test_server.py"
+  },
+  "dependencies": {
+    "vscode-languageserver": "9.0.1",
+    "vscode-languageserver-textdocument": "1.0.12"
+  }
+}
