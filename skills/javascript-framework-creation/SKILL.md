@@ -7,6 +7,8 @@ description: "Use when creating a new JavaScript or TypeScript framework with it
 
 To build a project generator with npm create and configurable templates, use [framework-scaffolding-and-project-generators](../framework-scaffolding-and-project-generators/SKILL.md).
 
+To distribute an independent plugin consuming the framework API, use [framework-plugin-development](../framework-plugin-development/SKILL.md).
+
 ## Part 1 — Analysis and planning
 
 1. Confirm the product is a framework controlling execution of consumer code. Identify domain, problem, audience, target (server, browser or both) and a minimal use case. For an existing framework use javascript-framework-evolution.

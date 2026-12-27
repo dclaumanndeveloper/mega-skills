@@ -1,0 +1,9 @@
+{
+  "name": "mega-skills-fastify-status-example",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "exports": { ".": { "types": "./index.d.ts", "import": "./index.js" } },
+  "files": ["index.js", "index.d.ts"],
+  "peerDependencies": { "fastify": "^5.0.0" }
+}
