@@ -1,0 +1,4 @@
+{
+  let label = "olá # \"let"; # note
+  let count = 42;
+}

@@ -1,0 +1,13 @@
+==================
+Bindings
+==================
+{
+  let label = "olá # \"let"; # note
+  let count = 42;
+}
+---
+(source_file
+  (statement (block
+    (statement (binding (identifier) (string)))
+    (comment)
+    (statement (binding (identifier) (number))))))

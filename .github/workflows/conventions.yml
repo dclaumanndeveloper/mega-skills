@@ -234,3 +234,26 @@ jobs:
       - name: Test formatter CLI and idempotence
         working-directory: skills/code-formatter-development/scripts
         run: python3 -B test_formatter.py
+
+  editor-grammars-example:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: skills/syntax-highlighting-and-editor-grammars/scripts
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm ci --ignore-scripts --no-audit --no-fund
+      - run: npm test
+      - name: Verify and run Tree-sitter CLI 0.25.10
+        run: |
+          cd "$RUNNER_TEMP"
+          curl -fsSL --retry 3 https://github.com/tree-sitter/tree-sitter/releases/download/v0.25.10/tree-sitter-linux-x64.gz -o cli.gz
+          echo '8283ddba69253c698f6e987ba0e2f9285e079c8db4d36ebe1394b5bb3a0ebdfd  cli.gz' | sha256sum -c -
+          gzip -dc cli.gz > tree-sitter
+          chmod +x tree-sitter
+          cd -
+          PATH="$RUNNER_TEMP:$PATH" sh test-tree.sh

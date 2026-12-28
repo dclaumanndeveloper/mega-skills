@@ -1,0 +1,11 @@
+{
+  "name": "mega-editor-grammar",
+  "private": true,
+  "scripts": {
+    "test": "node --test grammar.test.cjs"
+  },
+  "dependencies": {
+    "vscode-oniguruma": "2.0.1",
+    "vscode-textmate": "9.4.1"
+  }
+}
