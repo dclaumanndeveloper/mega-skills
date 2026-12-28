@@ -37,3 +37,4 @@ For a deployment CLI, define `deploy`, `status`, and `rollback`; set precedence 
 - [shell-scripting-and-automation](../shell-scripting-and-automation/SKILL.md) for writing safe shell scripts.
 
 In a partial installation, apply the equivalent minimum checks and record any pending work.
+- [repl-and-interactive-console-development](../repl-and-interactive-console-development/SKILL.md)

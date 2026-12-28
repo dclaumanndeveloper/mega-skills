@@ -1154,3 +1154,5 @@ code-formatter-development	pt	test	Preciso criar um formatador para minha lingua
 code-formatter-development	en	test	Build a pretty printer for our DSL that preserves string literals and formats on save.
 syntax-highlighting-and-editor-grammars	pt	test	Quero colorir palavras-chave da minha linguagem no VS Code e dobrar blocos no Neovim.
 syntax-highlighting-and-editor-grammars	en	test	Help me fix a TextMate grammar that highlights comments inside quoted strings.
+repl-and-interactive-console-development	pt	test	Quero um console interativo que lembre as variáveis entre comandos e aceite expressões em várias linhas.
+repl-and-interactive-console-development	en	test	Build a REPL for my interpreter with tab completion and a way to reset the current session.
