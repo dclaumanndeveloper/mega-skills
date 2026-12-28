@@ -45,3 +45,4 @@ Abra um documento com `use dog`, solicite a correção que insere `let dog` e co
 - [project-review-router](../project-review-router/SKILL.md)
 - [debug-adapter-development](../debug-adapter-development/SKILL.md)
 - [code-formatter-development](../code-formatter-development/SKILL.md)
+- [syntax-highlighting-and-editor-grammars](../syntax-highlighting-and-editor-grammars/SKILL.md)

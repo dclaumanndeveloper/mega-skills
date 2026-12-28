@@ -1,0 +1,18 @@
+{
+  "scopeName": "source.sprig",
+  "patterns": [
+    {"name": "comment.line.number-sign.sprig", "match": "#.*$"},
+    {
+      "name": "string.quoted.double.sprig",
+      "begin": "\"",
+      "end": "\"|$",
+      "patterns": [{"name": "constant.character.escape.sprig", "match": "\\\\."}]
+    },
+    {"name": "keyword.declaration.sprig", "match": "\\b(let)\\b"},
+    {"name": "variable.other.sprig", "match": "[A-Za-z_][A-Za-z_0-9]*"},
+    {"name": "constant.numeric.sprig", "match": "[0-9]+"},
+    {"name": "keyword.operator.assignment.sprig", "match": "="},
+    {"name": "punctuation.section.block.sprig", "match": "[{}]"},
+    {"name": "punctuation.terminator.sprig", "match": ";"}
+  ]
+}

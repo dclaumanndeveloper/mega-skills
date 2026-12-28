@@ -1152,3 +1152,5 @@ debug-adapter-development	pt	test	Quero criar um adaptador para o nvim-dap pausa
 debug-adapter-development	en	test	Help me implement a debugger for VS Code that handles conditional breakpoints and stepping over statements.
 code-formatter-development	pt	test	Preciso criar um formatador para minha linguagem que respeite comentários e indente só as linhas selecionadas.
 code-formatter-development	en	test	Build a pretty printer for our DSL that preserves string literals and formats on save.
+syntax-highlighting-and-editor-grammars	pt	test	Quero colorir palavras-chave da minha linguagem no VS Code e dobrar blocos no Neovim.
+syntax-highlighting-and-editor-grammars	en	test	Help me fix a TextMate grammar that highlights comments inside quoted strings.

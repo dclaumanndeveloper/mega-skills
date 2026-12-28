@@ -195,14 +195,14 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Segurança | 51 |
 | Arquitetura | 40 |
 | Dados | 51 |
-| Desenvolvimento | 125 |
+| Desenvolvimento | 126 |
 | Entrega e CI/CD | 14 |
 | Operação e desempenho | 31 |
 | IA e agentes | 32 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 144 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **514** |
+| **Total do repositório** | **515** |
 
 ### Segurança
 
@@ -435,6 +435,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`shell-scripting-and-automation`](skills/shell-scripting-and-automation/SKILL.md) | Escreve e reforça scripts de shell: aspas, erros, portabilidade, idempotência e testes. |
 | [`technical-debt-assessment-and-prioritization`](skills/technical-debt-assessment-and-prioritization/SKILL.md) | Identifica, mede e prioriza dívida técnica e define um plano de pagamento justificado. |
 | [`custom-linter-and-static-analysis`](skills/custom-linter-and-static-analysis/SKILL.md) | Cria regras de análise estática com AST, diagnósticos de arquitetura, correções automáticas e testes de regressão. |
+| [`syntax-highlighting-and-editor-grammars`](skills/syntax-highlighting-and-editor-grammars/SKILL.md) | Cria gramáticas TextMate e Tree-sitter para realce de sintaxe, indentação e dobramento de código. |
 | [`code-formatter-development`](skills/code-formatter-development/SKILL.md) | Cria formatadores de código com saída idempotente, preservação de comentários e formatação por intervalo. |
 | [`debug-adapter-development`](skills/debug-adapter-development/SKILL.md) | Implementa adaptadores DAP para depuração passo a passo, pontos de parada condicionais e inspeção de variáveis. |
 | [`language-server-development`](skills/language-server-development/SKILL.md) | Implementa servidores LSP com diagnósticos, autocompletar, navegação e renomeação de símbolos. |

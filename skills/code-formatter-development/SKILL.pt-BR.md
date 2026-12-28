@@ -42,3 +42,4 @@ Crie um formatador para uma linguagem própria que transforme `x="a  # b"# nota`
 - [custom-linter-and-static-analysis](../custom-linter-and-static-analysis/SKILL.md)
 - [compiler-and-transpiler-development](../compiler-and-transpiler-development/SKILL.md)
 - [project-review-router](../project-review-router/SKILL.md)
+- [syntax-highlighting-and-editor-grammars](../syntax-highlighting-and-editor-grammars/SKILL.md)
