@@ -225,3 +225,12 @@ jobs:
       - name: Test DAP over stdio
         working-directory: skills/debug-adapter-development/scripts
         run: python3 -B test_adapter.py
+
+  code-formatter-example:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Test formatter CLI and idempotence
+        working-directory: skills/code-formatter-development/scripts
+        run: python3 -B test_formatter.py

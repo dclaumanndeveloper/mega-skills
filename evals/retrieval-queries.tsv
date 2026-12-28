@@ -1150,3 +1150,5 @@ language-server-development	pt	test	Minha linguagem precisa de um servidor LSP c
 language-server-development	en	test	Build a language server for my DSL that updates diagnostics on edits and supports safe rename in VS Code.
 debug-adapter-development	pt	test	Quero criar um adaptador para o nvim-dap pausar meu interpretador e mostrar as variáveis locais.
 debug-adapter-development	en	test	Help me implement a debugger for VS Code that handles conditional breakpoints and stepping over statements.
+code-formatter-development	pt	test	Preciso criar um formatador para minha linguagem que respeite comentários e indente só as linhas selecionadas.
+code-formatter-development	en	test	Build a pretty printer for our DSL that preserves string literals and formats on save.

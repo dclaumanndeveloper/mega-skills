@@ -44,3 +44,4 @@ Abra um documento com `use dog`, solicite a correção que insere `let dog` e co
 - [release-versioning-and-publishing](../release-versioning-and-publishing/SKILL.md)
 - [project-review-router](../project-review-router/SKILL.md)
 - [debug-adapter-development](../debug-adapter-development/SKILL.md)
+- [code-formatter-development](../code-formatter-development/SKILL.md)

@@ -45,3 +45,4 @@ When a controller imports @app/db directly, flag the import and recommend the se
 - [code-review-and-pr-feedback](../code-review-and-pr-feedback/SKILL.md)
 - [release-versioning-and-publishing](../release-versioning-and-publishing/SKILL.md)
 - [project-review-router](../project-review-router/SKILL.md)
+- [code-formatter-development](../code-formatter-development/SKILL.md)
