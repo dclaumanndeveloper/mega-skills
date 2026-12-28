@@ -37,3 +37,4 @@ Ao criar uma CLI de deploy, defina comandos `deploy`, `status` e `rollback`, pre
 - [shell-scripting-and-automation](../shell-scripting-and-automation/SKILL.md) para escrever scripts de shell seguros.
 
 Em instalação parcial, aplique as verificações mínimas equivalentes e registre o que ficou pendente.
+- [repl-and-interactive-console-development](../repl-and-interactive-console-development/SKILL.md)

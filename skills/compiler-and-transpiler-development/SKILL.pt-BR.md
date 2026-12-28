@@ -48,3 +48,4 @@ Transforme uma linguagem pequena de expressões com inteiros, variáveis, parên
 - [property-based-testing](../property-based-testing/SKILL.md) para casos gerados.
 
 Em uma instalação parcial, aplique as verificações mínimas equivalentes e registre pendências.
+- [repl-and-interactive-console-development](../repl-and-interactive-console-development/SKILL.md)

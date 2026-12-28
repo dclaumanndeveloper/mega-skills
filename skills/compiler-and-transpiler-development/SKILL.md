@@ -48,3 +48,4 @@ Transform a small expression language containing integers, variables, parenthese
 - [property-based-testing](../property-based-testing/SKILL.md) for generated cases.
 
 In a partial installation, apply the equivalent minimum checks and record any pending work.
+- [repl-and-interactive-console-development](../repl-and-interactive-console-development/SKILL.md)
