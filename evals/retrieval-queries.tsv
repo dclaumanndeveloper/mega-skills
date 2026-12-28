@@ -1148,3 +1148,5 @@ mcp-client-and-tool-discovery	en	test	My MCP host loses its transport session af
 mcp-client-and-tool-discovery	pt	test	Meu host MCP via Streamable HTTP perde a sessão; ajuste a reconexão, negociação de capacidades e descoberta de ferramentas.
 language-server-development	pt	test	Minha linguagem precisa de um servidor LSP com sugestões ao digitar e ir para definição no Neovim.
 language-server-development	en	test	Build a language server for my DSL that updates diagnostics on edits and supports safe rename in VS Code.
+debug-adapter-development	pt	test	Quero criar um adaptador para o nvim-dap pausar meu interpretador e mostrar as variáveis locais.
+debug-adapter-development	en	test	Help me implement a debugger for VS Code that handles conditional breakpoints and stepping over statements.

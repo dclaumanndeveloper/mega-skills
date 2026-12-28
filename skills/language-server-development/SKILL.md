@@ -43,3 +43,4 @@ Open a document containing `use dog`, request the fix inserting `let dog` and co
 - [custom-linter-and-static-analysis](../custom-linter-and-static-analysis/SKILL.md)
 - [release-versioning-and-publishing](../release-versioning-and-publishing/SKILL.md)
 - [project-review-router](../project-review-router/SKILL.md)
+- [debug-adapter-development](../debug-adapter-development/SKILL.md)
