@@ -120,7 +120,11 @@ class Instruction:
 
 def compile_expression(source, names=()):
     """Parse and lower to an immutable stack instruction sequence."""
-    root = Parser(source).parse()
+    return lower_expression(Parser(source).parse(), names)
+
+
+def lower_expression(root, names=()):
+    """Lower a parsed integer tree after optional external semantic checks."""
     names = set(names)
     out = []
 

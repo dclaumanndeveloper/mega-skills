@@ -50,3 +50,4 @@ Transform a small expression language containing integers, variables, parenthese
 In a partial installation, apply the equivalent minimum checks and record any pending work.
 - [repl-and-interactive-console-development](../repl-and-interactive-console-development/SKILL.md)
 - [virtual-machine-and-bytecode-development](../virtual-machine-and-bytecode-development/SKILL.md)
+- [type-system-and-inference-development](../type-system-and-inference-development/SKILL.md)

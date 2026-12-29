@@ -195,14 +195,14 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Segurança | 51 |
 | Arquitetura | 40 |
 | Dados | 51 |
-| Desenvolvimento | 131 |
+| Desenvolvimento | 132 |
 | Entrega e CI/CD | 14 |
 | Operação e desempenho | 31 |
 | IA e agentes | 32 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 144 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **520** |
+| **Total do repositório** | **521** |
 
 ### Segurança
 
@@ -435,6 +435,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`shell-scripting-and-automation`](skills/shell-scripting-and-automation/SKILL.md) | Escreve e reforça scripts de shell: aspas, erros, portabilidade, idempotência e testes. |
 | [`technical-debt-assessment-and-prioritization`](skills/technical-debt-assessment-and-prioritization/SKILL.md) | Identifica, mede e prioriza dívida técnica e define um plano de pagamento justificado. |
 | [`custom-linter-and-static-analysis`](skills/custom-linter-and-static-analysis/SKILL.md) | Cria regras de análise estática com AST, diagnósticos de arquitetura, correções automáticas e testes de regressão. |
+| [`type-system-and-inference-development`](skills/type-system-and-inference-development/SKILL.md) | Cria verificadores de tipos para linguagens próprias com inferência, unificação, genéricos e diagnósticos LSP. |
 | [`jit-compiler-development`](skills/jit-compiler-development/SKILL.md) | Cria compiladores JIT com detecção de trechos frequentes, cache de código e retorno ao interpretador. |
 | [`assembler-and-linker-development`](skills/assembler-and-linker-development/SKILL.md) | Cria montadores Assembly e linkers para resolver símbolos e gerar bytecode a partir de vários módulos. |
 | [`virtual-machine-and-bytecode-development`](skills/virtual-machine-and-bytecode-development/SKILL.md) | Cria máquinas virtuais com validação de bytecode, chamadas, coleta de lixo e desmontagem de instruções. |
