@@ -51,3 +51,4 @@ Em uma instalação parcial, aplique as verificações mínimas equivalentes e r
 - [repl-and-interactive-console-development](../repl-and-interactive-console-development/SKILL.md)
 - [virtual-machine-and-bytecode-development](../virtual-machine-and-bytecode-development/SKILL.md)
 - [type-system-and-inference-development](../type-system-and-inference-development/SKILL.md)
+- [compiler-optimization-and-ir-development](../compiler-optimization-and-ir-development/SKILL.md)
