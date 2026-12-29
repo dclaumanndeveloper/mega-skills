@@ -195,14 +195,14 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Segurança | 51 |
 | Arquitetura | 40 |
 | Dados | 51 |
-| Desenvolvimento | 133 |
+| Desenvolvimento | 134 |
 | Entrega e CI/CD | 14 |
 | Operação e desempenho | 31 |
 | IA e agentes | 32 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 144 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **522** |
+| **Total do repositório** | **523** |
 
 ### Segurança
 
@@ -435,6 +435,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`shell-scripting-and-automation`](skills/shell-scripting-and-automation/SKILL.md) | Escreve e reforça scripts de shell: aspas, erros, portabilidade, idempotência e testes. |
 | [`technical-debt-assessment-and-prioritization`](skills/technical-debt-assessment-and-prioritization/SKILL.md) | Identifica, mede e prioriza dívida técnica e define um plano de pagamento justificado. |
 | [`custom-linter-and-static-analysis`](skills/custom-linter-and-static-analysis/SKILL.md) | Cria regras de análise estática com AST, diagnósticos de arquitetura, correções automáticas e testes de regressão. |
+| [`compiler-backend-and-native-codegen`](skills/compiler-backend-and-native-codegen/SKILL.md) | Gera Assembly, objetos e executáveis nativos a partir da IR com validação de ABI e compilação cruzada. |
 | [`compiler-optimization-and-ir-development`](skills/compiler-optimization-and-ir-development/SKILL.md) | Desenvolve passes de otimização de compiladores com representação intermediária, análise de fluxo e testes de equivalência. |
 | [`type-system-and-inference-development`](skills/type-system-and-inference-development/SKILL.md) | Cria verificadores de tipos para linguagens próprias com inferência, unificação, genéricos e diagnósticos LSP. |
 | [`jit-compiler-development`](skills/jit-compiler-development/SKILL.md) | Cria compiladores JIT com detecção de trechos frequentes, cache de código e retorno ao interpretador. |
