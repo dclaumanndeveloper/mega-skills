@@ -53,3 +53,4 @@ In a partial installation, apply the equivalent minimum checks and record any pe
 - [type-system-and-inference-development](../type-system-and-inference-development/SKILL.md)
 - [compiler-optimization-and-ir-development](../compiler-optimization-and-ir-development/SKILL.md)
 - [compiler-backend-and-native-codegen](../compiler-backend-and-native-codegen/SKILL.md)
+- [incremental-compilation-and-cache](../incremental-compilation-and-cache/SKILL.md)

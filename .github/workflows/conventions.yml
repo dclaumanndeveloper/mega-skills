@@ -354,3 +354,14 @@ jobs:
             result=$("qemu-$arch" -L "/usr/$arch-linux-gnu" "$arch/program" 4)
             test "$result" = 14
           done
+
+  incremental-compilation-example:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    defaults:
+      run:
+        working-directory: skills/incremental-compilation-and-cache/scripts
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -B test_incremental.py
+      - run: python3 -B benchmark.py
