@@ -42,3 +42,4 @@ Compile `2 + 3 * x` com x igual a 4. Confirme que MUL precede ADD e que a VM ret
 - [untrusted-code-execution-sandboxing](../untrusted-code-execution-sandboxing/SKILL.md)
 - [project-review-router](../project-review-router/SKILL.md)
 - [assembler-and-linker-development](../assembler-and-linker-development/SKILL.md)
+- [jit-compiler-development](../jit-compiler-development/SKILL.md)

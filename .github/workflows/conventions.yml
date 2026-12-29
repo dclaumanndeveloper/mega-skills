@@ -298,3 +298,18 @@ jobs:
       - name: Assemble, link and run MSV1 modules
         working-directory: skills/assembler-and-linker-development/scripts
         run: python3 -B test_assembler.py
+
+  jit-compiler-example:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: skills/jit-compiler-development/scripts
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements.txt
+      - run: python -B test_jit.py
+      - run: python -B benchmark.py
