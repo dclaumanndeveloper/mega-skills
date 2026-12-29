@@ -1160,3 +1160,5 @@ jupyter-kernel-development	pt	test	Quero executar minha linguagem em células do
 jupyter-kernel-development	en	test	Turn my interpreter into a Jupyter kernel that returns HTML tables in a notebook.
 virtual-machine-and-bytecode-development	pt	test	Preciso de uma máquina virtual para rodar o bytecode do meu compilador e validar os saltos antes de executar.
 virtual-machine-and-bytecode-development	en	test	Build a stack VM with a bytecode disassembler and a collector that preserves objects across calls.
+assembler-and-linker-development	pt	test	Quero montar dois arquivos Assembly e ligar as chamadas de função entre eles usando rótulos.
+assembler-and-linker-development	en	test	Build a static linker for my custom VM that resolves imported symbols and reports duplicate exports.
