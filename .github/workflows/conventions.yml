@@ -333,3 +333,24 @@ jobs:
       - uses: actions/checkout@v4
       - run: python3 -B test_optimizer.py
       - run: python3 -B benchmark.py
+
+  native-codegen-example:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    defaults:
+      run:
+        working-directory: skills/compiler-backend-and-native-codegen/scripts
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 -B test_native.py
+      - run: python3 -B benchmark.py
+      - name: Cross-compile and execute ARM64 and RV64 binaries
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y gcc-aarch64-linux-gnu gcc-riscv64-linux-gnu libc6-dev-arm64-cross libc6-dev-riscv64-cross qemu-user
+          for arch in aarch64 riscv64; do
+            python3 -B native.py '2+3*x' "$arch" --cc "$arch-linux-gnu-gcc"
+            readelf -h "$arch/compute.o"
+            result=$("qemu-$arch" -L "/usr/$arch-linux-gnu" "$arch/program" 4)
+            test "$result" = 14
+          done
