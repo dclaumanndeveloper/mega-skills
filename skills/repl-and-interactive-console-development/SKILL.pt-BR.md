@@ -42,3 +42,4 @@ Digite `x=(1+` e depois `2)*3` na linha seguinte. Confira o resultado 9, tente `
 - [compiler-and-transpiler-development](../compiler-and-transpiler-development/SKILL.md)
 - [debug-adapter-development](../debug-adapter-development/SKILL.md)
 - [project-review-router](../project-review-router/SKILL.md)
+- [jupyter-kernel-development](../jupyter-kernel-development/SKILL.md)

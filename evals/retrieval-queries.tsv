@@ -1156,3 +1156,5 @@ syntax-highlighting-and-editor-grammars	pt	test	Quero colorir palavras-chave da 
 syntax-highlighting-and-editor-grammars	en	test	Help me fix a TextMate grammar that highlights comments inside quoted strings.
 repl-and-interactive-console-development	pt	test	Quero um console interativo que lembre as variáveis entre comandos e aceite expressões em várias linhas.
 repl-and-interactive-console-development	en	test	Build a REPL for my interpreter with tab completion and a way to reset the current session.
+jupyter-kernel-development	pt	test	Quero executar minha linguagem em células do JupyterLab e manter variáveis entre elas.
+jupyter-kernel-development	en	test	Turn my interpreter into a Jupyter kernel that returns HTML tables in a notebook.
