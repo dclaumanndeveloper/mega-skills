@@ -42,3 +42,4 @@ Altere price de 10 para 11 em uma cópia de example.json. Apenas price, subtotal
 - [monorepo-build-and-ci](../monorepo-build-and-ci/SKILL.md)
 - [language-server-development](../language-server-development/SKILL.md)
 - [project-review-router](../project-review-router/SKILL.md)
+- [package-manager-development](../package-manager-development/SKILL.md)
