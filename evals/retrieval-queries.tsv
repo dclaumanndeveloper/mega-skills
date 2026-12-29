@@ -1170,3 +1170,5 @@ compiler-optimization-and-ir-development	pt	test	Quero otimizar a representaçã
 compiler-optimization-and-ir-development	en	test	Implement an SSA pass to propagate constants across branches and verify that the optimized program behaves the same.
 compiler-backend-and-native-codegen	pt	test	Quero gerar executáveis nativos ARM64 a partir das instruções do meu compilador sem depender da máquina virtual.
 compiler-backend-and-native-codegen	en	test	Implement a compiler backend that lowers my IR into object files and handles register allocation for x86-64.
+incremental-compilation-and-cache	pt	test	Meu compilador refaz o projeto inteiro a cada edição. Quero recompilar só os módulos afetados e reaproveitar os artefatos.
+incremental-compilation-and-cache	en	test	Add incremental builds to my compiler and invalidate cached modules when their imports change.
