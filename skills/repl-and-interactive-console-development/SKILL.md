@@ -42,3 +42,4 @@ Enter `x=(1+` then `2)*3` on the next line. Verify 9, try `x=1//0` and confirm `
 - [compiler-and-transpiler-development](../compiler-and-transpiler-development/SKILL.md)
 - [debug-adapter-development](../debug-adapter-development/SKILL.md)
 - [project-review-router](../project-review-router/SKILL.md)
+- [jupyter-kernel-development](../jupyter-kernel-development/SKILL.md)
