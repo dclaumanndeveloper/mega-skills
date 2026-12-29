@@ -35,6 +35,12 @@ def compile_source(source, bindings):
     return encode(rows + [("RET", 0)])
 
 
+class VerificationError(ValueError):
+    def __init__(self, pc, message):
+        self.pc = pc
+        super().__init__(message)
+
+
 def verify(blob):
     if (type(blob) is not bytes or not blob.startswith(HEADER)
             or not 14 <= len(blob) <= 10244 or (len(blob) - 4) % 10):
@@ -58,26 +64,27 @@ def verify(blob):
             raise ValueError("invalid target or fallthrough")
         if pc in heights:
             if heights[pc] != depth:
-                raise ValueError("inconsistent stack depth")
+                raise VerificationError(pc, "inconsistent stack depth")
             continue
         heights[pc] = depth
         op, arg = code[pc]
         if op == "RET":
             if depth != 1:
-                raise ValueError("return requires one value")
+                raise VerificationError(pc, "return requires one value")
             continue
         needed = 2 if op in MATH else int(op in ("NEG", "JZ"))
         if depth < needed:
-            raise ValueError("stack underflow")
+            raise VerificationError(pc, "stack underflow")
         depth += int(op in ("PUSH", "CALL")) - int(op in MATH or op == "JZ")
         if depth > 64:
-            raise ValueError("stack limit")
+            raise VerificationError(pc, "stack limit")
         if op in TARGETS:
             work.append((arg, 0 if op == "CALL" else depth))
         if op != "JMP":
             work.append((pc + 1, depth))
     if len(heights) != len(code):
-        raise ValueError("unreachable instructions")
+        missing = next(i for i in range(len(code)) if i not in heights)
+        raise VerificationError(missing, "unreachable instructions")
     return code
 
 

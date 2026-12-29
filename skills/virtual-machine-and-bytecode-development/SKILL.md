@@ -41,3 +41,4 @@ Compile `2 + 3 * x` with x set to 4. Confirm MUL precedes ADD and the VM returns
 - [compiler-and-transpiler-development](../compiler-and-transpiler-development/SKILL.md)
 - [untrusted-code-execution-sandboxing](../untrusted-code-execution-sandboxing/SKILL.md)
 - [project-review-router](../project-review-router/SKILL.md)
+- [assembler-and-linker-development](../assembler-and-linker-development/SKILL.md)
