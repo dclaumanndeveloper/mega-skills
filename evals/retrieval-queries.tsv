@@ -1158,3 +1158,5 @@ repl-and-interactive-console-development	pt	test	Quero um console interativo que
 repl-and-interactive-console-development	en	test	Build a REPL for my interpreter with tab completion and a way to reset the current session.
 jupyter-kernel-development	pt	test	Quero executar minha linguagem em células do JupyterLab e manter variáveis entre elas.
 jupyter-kernel-development	en	test	Turn my interpreter into a Jupyter kernel that returns HTML tables in a notebook.
+virtual-machine-and-bytecode-development	pt	test	Preciso de uma máquina virtual para rodar o bytecode do meu compilador e validar os saltos antes de executar.
+virtual-machine-and-bytecode-development	en	test	Build a stack VM with a bytecode disassembler and a collector that preserves objects across calls.
