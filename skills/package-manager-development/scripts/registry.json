@@ -1,0 +1,23 @@
+{
+  "base": {
+    "1.0.0": {
+      "source": "20",
+      "deps": {},
+      "sha256": "f5ca38f748a1d6eaf726b8a42fb575c3c71f1864a8143301782de13da2d9202b"
+    },
+    "1.1.0": {
+      "source": "21",
+      "deps": {},
+      "sha256": "6f4b6612125fb3a0daecd2799dfd6c9c299424fd920f9b308110a2c1fbd8f443"
+    }
+  },
+  "answer": {
+    "1.0.0": {
+      "source": "base*2",
+      "deps": {
+        "base": "^1.0.0"
+      },
+      "sha256": "eb1f7c0beea385430c75517f1de3cfe823ff90dbb733905aadf747eb08069f71"
+    }
+  }
+}

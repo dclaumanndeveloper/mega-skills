@@ -42,3 +42,4 @@ Change price from 10 to 11 in a copy of example.json. Expect only price, subtota
 - [monorepo-build-and-ci](../monorepo-build-and-ci/SKILL.md)
 - [language-server-development](../language-server-development/SKILL.md)
 - [project-review-router](../project-review-router/SKILL.md)
+- [package-manager-development](../package-manager-development/SKILL.md)
