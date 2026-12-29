@@ -1162,3 +1162,5 @@ virtual-machine-and-bytecode-development	pt	test	Preciso de uma máquina virtual
 virtual-machine-and-bytecode-development	en	test	Build a stack VM with a bytecode disassembler and a collector that preserves objects across calls.
 assembler-and-linker-development	pt	test	Quero montar dois arquivos Assembly e ligar as chamadas de função entre eles usando rótulos.
 assembler-and-linker-development	en	test	Build a static linker for my custom VM that resolves imported symbols and reports duplicate exports.
+jit-compiler-development	pt	test	Quero acelerar a minha máquina virtual compilando em tempo de execução os trechos de bytecode mais usados.
+jit-compiler-development	en	test	Add a JIT to my interpreter and measure when native compilation pays off.
