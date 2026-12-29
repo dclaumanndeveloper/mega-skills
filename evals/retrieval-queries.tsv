@@ -1164,3 +1164,5 @@ assembler-and-linker-development	pt	test	Quero montar dois arquivos Assembly e l
 assembler-and-linker-development	en	test	Build a static linker for my custom VM that resolves imported symbols and reports duplicate exports.
 jit-compiler-development	pt	test	Quero acelerar a minha máquina virtual compilando em tempo de execução os trechos de bytecode mais usados.
 jit-compiler-development	en	test	Add a JIT to my interpreter and measure when native compilation pays off.
+type-system-and-inference-development	pt	test	Quero que minha linguagem infira o tipo das variáveis e recuse operações entre booleanos e inteiros antes de compilar.
+type-system-and-inference-development	en	test	Build a type checker for my DSL that rejects infinite types and checks generic function calls.
