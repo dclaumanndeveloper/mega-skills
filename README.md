@@ -1,6 +1,6 @@
 # mega-skills
 
-> **English first, Português abaixo.** A curated collection of skills for AI coding agents across security, architecture, data, development, delivery, operations, AI, education, content production and engineering management. Each skill is a `SKILL.md` that says when to use it, how to run the workflow and what to verify before delivering.
+> **English first, Português abaixo.** A curated collection of skills for AI coding agents across security, architecture, data, development, delivery, operations, AI, education, content production, paid marketing and engineering management. Each skill is a `SKILL.md` that says when to use it, how to run the workflow and what to verify before delivering.
 
 ## Overview
 
@@ -44,6 +44,7 @@ Not sure where to begin? Install a focused bundle of 11 to 12 skills instead of 
 | `ai-engineering` | RAG, agents, evaluation, guardrails | `python3 scripts/bundles.py ai-engineering` |
 | `data-analytics` | Pipelines, lineage, governance, analysis | `python3 scripts/bundles.py data-analytics` |
 | `content-and-media` | Video, audio, editorial, social | `python3 scripts/bundles.py content-and-media` |
+| `paid-marketing` | Paid ads, creative, landing pages, measurement | `python3 scripts/bundles.py paid-marketing` |
 
 Each command prints a ready-to-run `npx skills add` line; copy and run it.
 
@@ -85,7 +86,7 @@ Then install one bundle, or everything:
 /plugin install mega-skills@mega-skills
 ```
 
-Bundle plugins are named `mega-skills-<bundle>` (`security`, `backend-and-data`, `architecture`, `delivery`, `operations`, `ai-engineering`, `data-analytics`, `content-and-media`). `.claude-plugin/marketplace.json` is generated from `bundles/bundles.json` with `python3 scripts/bundles.py --write-marketplace`, and CI fails if they drift apart.
+Bundle plugins are named `mega-skills-<bundle>` (`security`, `backend-and-data`, `architecture`, `delivery`, `operations`, `ai-engineering`, `data-analytics`, `content-and-media`, `paid-marketing`). `.claude-plugin/marketplace.json` is generated from `bundles/bundles.json` with `python3 scripts/bundles.py --write-marketplace`, and CI fails if they drift apart.
 
 ## License
 
@@ -95,7 +96,7 @@ Bundle plugins are named `mega-skills-<bundle>` (`security`, `backend-and-data`,
 
 ## Português
 
-Coleção de skills em português para agentes de IA. Os fluxos cobrem engenharia de software, segurança, bancos de dados, infraestrutura, operação, machine learning, produção de conteúdo e gestão de engenharia.
+Coleção de skills em português para agentes de IA. Os fluxos cobrem engenharia de software, segurança, bancos de dados, infraestrutura, operação, machine learning, produção de conteúdo, marketing digital e gestão de engenharia.
 
 Cada skill fica em `skills/<nome>/` com `SKILL.md` (inglês) e `SKILL.pt-BR.md` (português) e define quando usar o fluxo, como executá-lo e o que verificar antes de entregar. Você pode usar uma skill isoladamente ou encadear várias no mesmo projeto.
 
@@ -201,8 +202,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | IA e agentes | 32 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 144 |
+| Marketing Digital e Tráfego Pago | 10 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **527** |
+| **Total do repositório** | **537** |
 
 ### Segurança
 
@@ -767,6 +769,23 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 | [`social-content-performance`](skills/social-content-performance/SKILL.md) | Analisa retenção, alcance e engajamento e gera relatórios sob demanda ou periódicos. |
 | [`email-marketing-campaigns`](skills/email-marketing-campaigns/SKILL.md) | Planeja campanhas de e-mail marketing com consentimento, segmentação, descadastro, entregabilidade e medição. |
 | [`conversion-optimization-and-landing-pages`](skills/conversion-optimization-and-landing-pages/SKILL.md) | Melhora páginas de captação e funis: proposta de valor, estrutura, formulários, prova social, medição e testes. |
+
+### Marketing Digital e Tráfego Pago
+
+Comece por `paid-traffic-management` para coordenar os canais. O pacote `paid-marketing` inclui as dez skills desta área e as duas de produção de anúncios e páginas de destino. Para imprimir o comando de instalação, rode `python3 scripts/bundles.py paid-marketing`.
+
+| Skill | Quando usar |
+| --- | --- |
+| [`paid-traffic-management`](skills/paid-traffic-management/SKILL.md) | Planejar tráfego pago, distribuir verba entre canais e coordenar campanhas de mídia paga. |
+| [`meta-ads-management`](skills/meta-ads-management/SKILL.md) | Configurar campanhas, conjuntos de anúncios e posicionamentos no Meta Ads para Facebook e Instagram. |
+| [`google-ads-management`](skills/google-ads-management/SKILL.md) | Montar campanhas de Pesquisa, Display, Shopping, Performance Max e YouTube no Google Ads. |
+| [`marketing-conversion-tracking`](skills/marketing-conversion-tracking/SKILL.md) | Configurar pixels de anúncios, GTM, GA4, API de Conversões da Meta e deduplicação de eventos. |
+| [`paid-media-performance-optimization`](skills/paid-media-performance-optimization/SKILL.md) | Analisar gastos, ROAS, CPA, CPC, CAC e ritmo de investimento para otimizar lances e verba. |
+| [`tiktok-ads-management`](skills/tiktok-ads-management/SKILL.md) | Configurar campanhas no TikTok Ads Manager, permissões Spark Ads e grupos de anúncios em vídeo. |
+| [`paid-media-remarketing`](skills/paid-media-remarketing/SKILL.md) | Criar públicos de remarketing, janelas de recência, exclusões de compradores e controle de frequência. |
+| [`advertising-creative-testing`](skills/advertising-creative-testing/SKILL.md) | Comparar criativos de anúncios pagos, testar ganchos e chamadas para ação e decidir a rotação das peças. |
+| [`marketing-funnel-optimization`](skills/marketing-funnel-optimization/SKILL.md) | Otimizar o funil de vendas após a captação, qualificação de leads, repasse comercial e conversão no CRM. |
+| [`marketing-attribution-analysis`](skills/marketing-attribution-analysis/SKILL.md) | Conciliar atribuição de vendas entre canais, conversões duplicadas nas plataformas e modelos de crédito por pedido. |
 
 ### Produto e gestão de engenharia
 

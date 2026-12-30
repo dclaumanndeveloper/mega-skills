@@ -43,6 +43,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - name: Testar métricas e deduplicação de mídia paga
+        run: python3 -B evals/test_paid_marketing.py
       - name: Testar pool de processos
         run: python3 -B skills/parallel-processing-and-worker-pools/scripts/test_worker_pool.py
       - name: Testar avaliador de regras de negócio
