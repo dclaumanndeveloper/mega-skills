@@ -43,3 +43,4 @@ Install answer and confirm base 1.1.0 produces 42. Restore offline and check tha
 - [dependency-update-automation](../dependency-update-automation/SKILL.md)
 - [project-review-router](../project-review-router/SKILL.md)
 - [package-registry-development](../package-registry-development/SKILL.md)
+- [toolchain-and-version-manager-development](../toolchain-and-version-manager-development/SKILL.md)
