@@ -28,7 +28,7 @@ class NoRedirect(HTTPRedirectHandler):
 
 def registry(location, private=False):
     url = urlsplit(str(location))
-    if url.scheme or private:
+    if private or (url.scheme and not Path(location).drive):
         if url.scheme != "https" or not url.hostname or url.username is not None or url.query or url.fragment:
             raise ValueError("use a trusted HTTPS registry without embedded credentials")
         request = Request(str(location))
