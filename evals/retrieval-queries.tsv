@@ -1176,3 +1176,5 @@ package-manager-development	pt	test	Quero criar um gerenciador de pacotes para m
 package-manager-development	en	test	Build a package resolver that pins transitive dependencies in a lockfile and restores them from a local cache.
 package-registry-development	pt	test	Quero hospedar um registro privado de pacotes para cada organização com busca e publicação autenticada.
 package-registry-development	en	test	Build a registry server that accepts signed package uploads and prevents overwriting a released version.
+toolchain-and-version-manager-development	pt	test	Quero criar uma ferramenta como o nvm que escolha a versão do runtime ao entrar em cada projeto.
+toolchain-and-version-manager-development	en	test	Build a toolchain manager that switches compiler versions automatically using a project pin file.
