@@ -158,6 +158,25 @@
         "./skills/social-content-performance",
         "./skills/presentation-and-slide-deck-design"
       ]
+    },
+    {
+      "name": "mega-skills-paid-marketing",
+      "source": "./",
+      "description": "Digital marketing and paid media: Paid campaigns, creative production, landing pages, conversion tracking and attribution.",
+      "skills": [
+        "./skills/paid-traffic-management",
+        "./skills/meta-ads-management",
+        "./skills/google-ads-management",
+        "./skills/marketing-conversion-tracking",
+        "./skills/paid-media-performance-optimization",
+        "./skills/tiktok-ads-management",
+        "./skills/paid-media-remarketing",
+        "./skills/advertising-creative-testing",
+        "./skills/marketing-funnel-optimization",
+        "./skills/marketing-attribution-analysis",
+        "./skills/sponsored-content-production",
+        "./skills/conversion-optimization-and-landing-pages"
+      ]
     }
   ]
 }

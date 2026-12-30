@@ -1178,3 +1178,23 @@ package-registry-development	pt	test	Quero hospedar um registro privado de pacot
 package-registry-development	en	test	Build a registry server that accepts signed package uploads and prevents overwriting a released version.
 toolchain-and-version-manager-development	pt	test	Quero criar uma ferramenta como o nvm que escolha a versão do runtime ao entrar em cada projeto.
 toolchain-and-version-manager-development	en	test	Build a toolchain manager that switches compiler versions automatically using a project pin file.
+paid-traffic-management	en	test	Help me split a monthly advertising budget across search and social for a new store.
+paid-traffic-management	pt	test	Como distribuir minha verba de tráfego pago entre redes sociais e busca durante o lançamento?
+meta-ads-management	en	test	Set up Facebook and Instagram ad sets for website purchases in Ads Manager and leave them paused.
+meta-ads-management	pt	test	Monte uma campanha no Meta Ads para vender pelo Instagram e Facebook com prévia dos posicionamentos.
+google-ads-management	en	test	Review my Google Ads Shopping feed and build a paused Search campaign with negative keywords.
+google-ads-management	pt	test	Configure anúncios no Google Shopping e revise os grupos de produtos do Merchant Center.
+marketing-conversion-tracking	en	test	Our pixel and Conversions API count one checkout twice. Fix the purchase event IDs.
+marketing-conversion-tracking	pt	test	Minha compra aparece duas vezes no Pixel e na API de Conversões da Meta. Corrija a deduplicação.
+paid-media-performance-optimization	en	test	My ad spend is ahead of plan and CPA is rising. Which bids or budgets should change?
+paid-media-performance-optimization	pt	test	Analise ROAS e CAC das campanhas e proponha como realocar a verba sem aumentar o orçamento.
+tiktok-ads-management	en	test	Prepare Spark Ads in TikTok Ads Manager using an authorized creator post and verify the expiry date.
+tiktok-ads-management	pt	test	Configure grupos de anúncios no TikTok Ads para vendas e valide a autorização do criador no Spark Ads.
+paid-media-remarketing	en	test	Build retargeting audiences for abandoned carts and stop showing ads to recent buyers.
+paid-media-remarketing	pt	test	Crie públicos de remarketing para carrinhos abandonados com exclusões e limite de frequência.
+advertising-creative-testing	en	test	Compare ad video hooks and tell me whether uneven placement delivery invalidates the creative test.
+advertising-creative-testing	pt	test	Quero testar duas aberturas de anúncio em vídeo e decidir qual criativo manter sem confundir o efeito do público.
+marketing-funnel-optimization	en	test	Our paid leads sit unassigned in the CRM. Find the sales handoff bottleneck and test routing rules.
+marketing-funnel-optimization	pt	test	Os leads dos anúncios chegam ao CRM, mas poucos viram vendas. Analise a qualificação e o tempo até o primeiro contato.
+marketing-attribution-analysis	en	test	Google and Meta both claim the same orders. Reconcile revenue and compare last-click with linear attribution.
+marketing-attribution-analysis	pt	test	Compare primeiro e último clique e descubra por que a soma das vendas atribuídas aos canais supera o faturamento.

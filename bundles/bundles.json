@@ -194,6 +194,31 @@
         "social-content-performance",
         "presentation-and-slide-deck-design"
       ]
+    },
+    {
+      "name": "paid-marketing",
+      "title": {
+        "en": "Digital marketing and paid media",
+        "pt": "Marketing Digital e Tráfego Pago"
+      },
+      "description": {
+        "en": "Paid campaigns, creative production, landing pages, conversion tracking and attribution.",
+        "pt": "Campanhas pagas, produção de anúncios, páginas de destino, rastreamento e atribuição."
+      },
+      "skills": [
+        "paid-traffic-management",
+        "meta-ads-management",
+        "google-ads-management",
+        "marketing-conversion-tracking",
+        "paid-media-performance-optimization",
+        "tiktok-ads-management",
+        "paid-media-remarketing",
+        "advertising-creative-testing",
+        "marketing-funnel-optimization",
+        "marketing-attribution-analysis",
+        "sponsored-content-production",
+        "conversion-optimization-and-landing-pages"
+      ]
     }
   ]
 }
