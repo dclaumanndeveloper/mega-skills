@@ -42,3 +42,4 @@ Instale answer e confira o resultado 42 com base 1.1.0. Restaure offline e confi
 - [compiler-and-transpiler-development](../compiler-and-transpiler-development/SKILL.md)
 - [dependency-update-automation](../dependency-update-automation/SKILL.md)
 - [project-review-router](../project-review-router/SKILL.md)
+- [package-registry-development](../package-registry-development/SKILL.md)

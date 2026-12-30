@@ -195,14 +195,14 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | Segurança | 51 |
 | Arquitetura | 40 |
 | Dados | 51 |
-| Desenvolvimento | 136 |
+| Desenvolvimento | 137 |
 | Entrega e CI/CD | 14 |
 | Operação e desempenho | 31 |
 | IA e agentes | 32 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 144 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **525** |
+| **Total do repositório** | **526** |
 
 ### Segurança
 
@@ -435,6 +435,7 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | [`shell-scripting-and-automation`](skills/shell-scripting-and-automation/SKILL.md) | Escreve e reforça scripts de shell: aspas, erros, portabilidade, idempotência e testes. |
 | [`technical-debt-assessment-and-prioritization`](skills/technical-debt-assessment-and-prioritization/SKILL.md) | Identifica, mede e prioriza dívida técnica e define um plano de pagamento justificado. |
 | [`custom-linter-and-static-analysis`](skills/custom-linter-and-static-analysis/SKILL.md) | Cria regras de análise estática com AST, diagnósticos de arquitetura, correções automáticas e testes de regressão. |
+| [`package-registry-development`](skills/package-registry-development/SKILL.md) | Cria registros de pacotes públicos e privados com publicação assinada, versões imutáveis e acesso por organização. |
 | [`package-manager-development`](skills/package-manager-development/SKILL.md) | Cria gerenciadores de pacotes com resolução transitiva, lockfile, verificação de integridade e instalação offline. |
 | [`incremental-compilation-and-cache`](skills/incremental-compilation-and-cache/SKILL.md) | Implementa compilação incremental com cache persistente, grafo de dependências e recompilação seletiva por módulo. |
 | [`compiler-backend-and-native-codegen`](skills/compiler-backend-and-native-codegen/SKILL.md) | Gera Assembly, objetos e executáveis nativos a partir da IR com validação de ABI e compilação cruzada. |
