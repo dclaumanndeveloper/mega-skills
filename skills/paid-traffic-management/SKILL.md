@@ -32,7 +32,7 @@ For a full review or audit generate technical reports in `.md` and `.pdf` follow
 
 ### Example
 
-For a BRL 5,000 ceiling, reserve BRL 500 and verify that channel allocations total at most BRL 4,500.
+Plan a paid traffic budget across search and social channels. For a BRL 5,000 ceiling, reserve BRL 500 and verify that channel allocations total at most BRL 4,500.
 
 ## Related skills
 

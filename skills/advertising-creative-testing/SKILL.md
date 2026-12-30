@@ -32,7 +32,7 @@ For a full review or audit generate technical reports in `.md` and `.pdf` follow
 
 ### Example
 
-Two openings share a landing page but one ran only in Stories. Flag placement bias before selecting a winner.
+Compare video ad creative variants in a paid campaign. Two openings share a landing page but one ran only in Stories. Flag placement bias before selecting a winner.
 
 ## Related skills
 

@@ -32,7 +32,7 @@ For a full review or audit generate technical reports in `.md` and `.pdf` follow
 
 ### Example
 
-Prepare an Instagram Reels ad set for purchases and verify that checkout initiation is not selected as the purchase goal.
+Review a Meta Ads campaign in Ads Manager. Prepare an Instagram Reels ad set for purchases and verify that checkout initiation is not selected as the purchase goal.
 
 ## Related skills
 

@@ -32,7 +32,7 @@ Em revisão ou auditoria completa, gere relatórios técnicos em `.md` e `.pdf` 
 
 ### Exemplo
 
-Duas aberturas usam a mesma página, mas uma só rodou em Stories. Aponte o viés de posicionamento antes de escolher a vencedora.
+Compare variantes de criativos em um teste de anúncios pagos em vídeo. Duas aberturas usam a mesma página, mas uma só rodou em Stories. Aponte o viés de posicionamento antes de escolher a vencedora.
 
 ## Skills relacionadas
 

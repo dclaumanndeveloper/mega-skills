@@ -32,7 +32,7 @@ Em revisão ou auditoria completa, gere relatórios técnicos em `.md` e `.pdf` 
 
 ### Exemplo
 
-Para um teto de R$ 5.000, reserve R$ 500 e confira se a soma dos canais fica em até R$ 4.500.
+Distribua a verba de tráfego pago entre busca e redes sociais. Para um teto de R$ 5.000, reserve R$ 500 e confira se a soma dos canais fica em até R$ 4.500.
 
 ## Skills relacionadas
 

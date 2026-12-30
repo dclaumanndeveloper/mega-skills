@@ -32,7 +32,7 @@ Em revisão ou auditoria completa, gere relatórios técnicos em `.md` e `.pdf` 
 
 ### Exemplo
 
-Crie janelas de carrinho de 0 a 7 e de 8 a 30 dias completos. Confira se compradores ou visitantes que revogaram consentimento ficam fora de ambas.
+Configure públicos de remarketing para visitantes que saíram sem pagar. Crie janelas de carrinho de 0 a 7 e de 8 a 30 dias completos. Confira se compradores ou visitantes que revogaram consentimento ficam fora de ambas.
 
 ## Skills relacionadas
 

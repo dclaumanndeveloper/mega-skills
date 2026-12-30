@@ -38,7 +38,7 @@ O cenário sintético local espera um evento único, uma duplicata e um bloqueio
 
 ### Exemplo
 
-Para um pedido pago, envie eventos de teste com o mesmo ID no navegador e servidor. Confira uma conversão e nenhum disparo publicitário após recusa quando exigido consentimento.
+Valide a deduplicação de compras entre o Pixel e a API de Conversões da Meta. Para um pedido pago, envie eventos de teste com o mesmo ID no navegador e servidor. Confira uma conversão e nenhum disparo publicitário após recusa quando exigido consentimento.
 
 ## Skills relacionadas
 

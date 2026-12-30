@@ -38,7 +38,7 @@ The local fixture expects one unique event, one duplicate and one blocked event.
 
 ### Example
 
-For one paid order, send test browser and server events with the same ID. Verify one conversion and no advertising dispatch after refusal where consent is required.
+Validate deduplication between Meta Pixel and Conversions API. For one paid order, send test browser and server events with the same ID. Verify one conversion and no advertising dispatch after refusal where consent is required.
 
 ## Related skills
 

@@ -32,7 +32,7 @@ For a full review or audit generate technical reports in `.md` and `.pdf` follow
 
 ### Example
 
-Create cart windows of 0–7 and 8–30 completed days. Verify that a buyer or opted-out visitor belongs to neither.
+Set up remarketing audiences for shoppers who left without paying. Create cart windows of 0–7 and 8–30 completed days. Verify that a buyer or opted-out visitor belongs to neither.
 
 ## Related skills
 

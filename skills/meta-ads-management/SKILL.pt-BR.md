@@ -32,7 +32,7 @@ Em revisão ou auditoria completa, gere relatórios técnicos em `.md` e `.pdf` 
 
 ### Exemplo
 
-Prepare um conjunto para compras no Instagram Reels e confira se o evento selecionado representa a compra concluída.
+Revise uma campanha no Gerenciador de Anúncios da Meta. Prepare um conjunto para compras no Instagram Reels e confira se o evento selecionado representa a compra concluída.
 
 ## Skills relacionadas
 
