@@ -39,6 +39,7 @@ Distribua a verba de tráfego pago entre busca e redes sociais. Para um teto de 
 - [meta-ads-management](../meta-ads-management/SKILL.md)
 - [google-ads-management](../google-ads-management/SKILL.md)
 - [tiktok-ads-management](../tiktok-ads-management/SKILL.md)
+- [linkedin-ads-management](../linkedin-ads-management/SKILL.md)
 - [marketing-conversion-tracking](../marketing-conversion-tracking/SKILL.md)
 - [paid-media-performance-optimization](../paid-media-performance-optimization/SKILL.md)
 - [paid-media-remarketing](../paid-media-remarketing/SKILL.md)

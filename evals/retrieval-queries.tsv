@@ -1198,3 +1198,5 @@ marketing-funnel-optimization	en	test	Our paid leads sit unassigned in the CRM. 
 marketing-funnel-optimization	pt	test	Os leads dos anúncios chegam ao CRM, mas poucos viram vendas. Analise a qualificação e o tempo até o primeiro contato.
 marketing-attribution-analysis	en	test	Google and Meta both claim the same orders. Reconcile revenue and compare last-click with linear attribution.
 marketing-attribution-analysis	pt	test	Compare primeiro e último clique e descubra por que a soma das vendas atribuídas aos canais supera o faturamento.
+linkedin-ads-management	pt	test	Quero captar decisores de empresas pelo LinkedIn e enviar os leads do formulário direto ao CRM.
+linkedin-ads-management	en	test	Build a LinkedIn ABM campaign for enterprise accounts and check Lead Gen Form submissions against won deals.

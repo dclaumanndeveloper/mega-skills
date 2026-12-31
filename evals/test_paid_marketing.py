@@ -8,6 +8,22 @@ check = runpy.run_path(str(ROOT / "marketing-conversion-tracking/scripts/check_e
 
 
 class PaidMarketing(unittest.TestCase):
+    def test_linkedin_crm(self):
+        report = runpy.run_path(str(ROOT / "linkedin-ads-management/scripts/reconcile.py"))["report"]
+        forms = [("c", "ad", "r1", "a"), ("c", "ad", "r2", "b"), ("other", "ad", "r3", "x")]
+        stages = [("a", "MQL"), ("b", "MQL"), ("a", "SQL"), ("x", "SQL")]
+        wins = [("a", "d1", 200000), ("x", "d2", 70000)]
+        result = report("c", 50000, forms * 2, stages * 2, wins * 2)
+        self.assertEqual(result, dict(responses=2, leads=2, mql=2, sql=1, wins=1,
+                                      revenue_minor=200000, cpl_minor="25000.00", roas="4.00"))
+        with self.assertRaisesRegex(ValueError, "conflicting deal"):
+            report("c", 50000, forms, stages, wins + [("a", "d1", 1)])
+        with self.assertRaisesRegex(ValueError, "conflicting form"):
+            report("c", 50000, forms + [("c", "ad", "r1", "b")], stages, wins)
+        empty = report("c", 0, [], [], [])
+        self.assertIsNone(empty["roas"])
+        self.assertIsNone(empty["cpl_minor"])
+
     def test_metrics(self):
         self.assertEqual(metrics("500", 200, 20, "2000", "800", 10),
                          dict(CPC="2.50", CPA="25.00", ROAS="4.00", CAC="80.00"))

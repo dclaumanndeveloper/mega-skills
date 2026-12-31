@@ -32,7 +32,7 @@ npx --yes skills add dclaumanndeveloper/mega-skills --skill "rest-api-design" -g
 
 ### Start here: bundles by role
 
-Not sure where to begin? Install a focused bundle of 11 to 12 skills instead of the whole catalog. Each command comes from [`bundles/bundles.json`](bundles/bundles.json); print it with `python3 scripts/bundles.py <bundle>` and list them with `python3 scripts/bundles.py --list`.
+Not sure where to begin? Install a focused bundle of 11 to 13 skills instead of the whole catalog. Each command comes from [`bundles/bundles.json`](bundles/bundles.json); print it with `python3 scripts/bundles.py <bundle>` and list them with `python3 scripts/bundles.py --list`.
 
 | Bundle | For | Install command |
 |---|---|---|
@@ -202,9 +202,9 @@ Cada skill aparece uma vez, na área que melhor descreve seu uso principal.
 | IA e agentes | 32 |
 | Educação e treinamento | 14 |
 | Produção de conteúdo e mídia | 144 |
-| Marketing Digital e Tráfego Pago | 10 |
+| Marketing Digital e Tráfego Pago | 11 |
 | Produto e gestão de engenharia | 12 |
-| **Total do repositório** | **537** |
+| **Total do repositório** | **538** |
 
 ### Segurança
 
@@ -772,7 +772,7 @@ Para definir o estilo de escrita, use [brand-voice-and-editorial-style](skills/b
 
 ### Marketing Digital e Tráfego Pago
 
-Comece por `paid-traffic-management` para coordenar os canais. O pacote `paid-marketing` inclui as dez skills desta área e as duas de produção de anúncios e páginas de destino. Para imprimir o comando de instalação, rode `python3 scripts/bundles.py paid-marketing`.
+Comece por `paid-traffic-management` para coordenar os canais. O pacote `paid-marketing` inclui as onze skills desta área e as duas de produção de anúncios e páginas de destino. Para imprimir o comando de instalação, rode `python3 scripts/bundles.py paid-marketing`.
 
 | Skill | Quando usar |
 | --- | --- |
@@ -782,6 +782,7 @@ Comece por `paid-traffic-management` para coordenar os canais. O pacote `paid-ma
 | [`marketing-conversion-tracking`](skills/marketing-conversion-tracking/SKILL.md) | Configurar pixels de anúncios, GTM, GA4, API de Conversões da Meta e deduplicação de eventos. |
 | [`paid-media-performance-optimization`](skills/paid-media-performance-optimization/SKILL.md) | Analisar gastos, ROAS, CPA, CPC, CAC e ritmo de investimento para otimizar lances e verba. |
 | [`tiktok-ads-management`](skills/tiktok-ads-management/SKILL.md) | Configurar campanhas no TikTok Ads Manager, permissões Spark Ads e grupos de anúncios em vídeo. |
+| [`linkedin-ads-management`](skills/linkedin-ads-management/SKILL.md) | Gerenciar campanhas B2B no LinkedIn Ads, segmentação ABM, Lead Gen Forms e integração com CRM. |
 | [`paid-media-remarketing`](skills/paid-media-remarketing/SKILL.md) | Criar públicos de remarketing, janelas de recência, exclusões de compradores e controle de frequência. |
 | [`advertising-creative-testing`](skills/advertising-creative-testing/SKILL.md) | Comparar criativos de anúncios pagos, testar ganchos e chamadas para ação e decidir a rotação das peças. |
 | [`marketing-funnel-optimization`](skills/marketing-funnel-optimization/SKILL.md) | Otimizar o funil de vendas após a captação, qualificação de leads, repasse comercial e conversão no CRM. |
